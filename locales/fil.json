@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Lokal na On-Device na Storage at Walang Third-Party na Pagbabahagi",
     "s2_ul": [
-      "Ang lahat ng data ay naka-store <strong>sa iyong iPhone o iPad lamang</strong> sa loob ng secure na iOS, iPadOS / Android / Android storage container.",
+      "Ang lahat ng data ay naka-store <strong>sa iyong iPhone, iPad o Android lamang</strong> sa loob ng secure na iOS / iPadOS / Android storage container.",
       "Ang App ay nangangailangan ng <strong>walang pagpaparehistro</strong> at walang user account.",
       "Ang developer ay <strong>walang access</strong> sa iyong mga talaan, walang nangongolekta ng analytics o data ng lokasyon, at <strong>hindi kailanman nagpapadala o nagbabahagi</strong> ng anumang data sa mga panlabas na server o mga third party."
     ],
