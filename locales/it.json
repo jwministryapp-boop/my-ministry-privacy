@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "Informativa sulla Privacy e Supporto — JW Ministry",
-    "meta_desc": "Informativa sulla Privacy ufficiale e supporto per l'app JW Ministry su iOS e iPadOS. Archiviazione 100% locale sul dispositivo.",
+    "meta_desc": "Informativa sulla Privacy ufficiale e supporto per l'app JW Ministry su iOS, iPadOS e Android. Archiviazione 100% locale sul dispositivo.",
     "back_home": "Pagina principale",
     "sup_title": "Supporto Utenti — JW Ministry",
     "sup_desc": "Per domande, suggerimenti o segnalazioni di bug nell'app, contatta lo sviluppatore:",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. Archiviazione 100% locale e nessuna condivisione con terze parti",
     "s2_ul": [
-      "Tutti i dati sono memorizzati <strong>solo localmente sul tuo iPhone o iPad</strong>.",
+      "Tutti i dati sono memorizzati <strong>solo localmente sul tuo iPhone, iPad o Android</strong>.",
       "L'App <strong>non richiede registrazione</strong> né creazione di un account.",
       "Lo sviluppatore <strong>non ha accesso</strong> alle tue note, non raccoglie dati analitici o di posizione e <strong>non trasmette mai</strong> alcun dato a server esterni."
     ],
@@ -355,7 +355,7 @@
       "<strong>Notifiche:</strong> utilizzate esclusivamente per promemoria locali sul dispositivo (rapporto il 1° del mese e visite ulteriori)."
     ],
     "s4_t": "4. Backup ed eliminazione dei dati",
-    "s4_p": "Puoi esportare in qualsiasi momento un file di backup completo nel tuo iCloud Drive personale o nell'app File. Disinstallando l'App dal dispositivo, tutti i dati locali vengono eliminati.",
+    "s4_p": "Puoi esportare in qualsiasi momento un file di backup completo nel tuo iCloud Drive / Google Drive personale o nell'app File. Disinstallando l'App dal dispositivo, tutti i dati locali vengono eliminati.",
     "s5_t": "5. Contatti",
     "s5_p": "Per qualsiasi domanda relativa a questa Informativa sulla Privacy, puoi scrivere a:"
   },

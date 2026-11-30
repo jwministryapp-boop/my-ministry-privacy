@@ -356,7 +356,7 @@
   ],
   "privacy_page": {
     "page_title": "Privacy Policy & User Support — JW Ministry",
-    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS & iPadOS app. 100% local on-device data storage with zero external servers.",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
     "back_home": "Back to Home",
     "sup_title": "JW Ministry — User Support",
     "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone or iPad</strong> within the secure iOS / iPadOS storage container.",
+      "All data is stored <strong>solely on your iPhone or iPad</strong> within the secure iOS, iPadOS / Android / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -386,7 +386,7 @@
       "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
     ],
     "s4_t": "4. Backups & Data Deletion",
-    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS share sheet (for example, saving to your personal iCloud Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
     "s5_t": "5. Contact",
     "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
   },

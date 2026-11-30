@@ -341,7 +341,7 @@
   ],
   "privacy_page": {
     "page_title": "Politica de Confidențialitate pentru „JW Ministry” — JW Ministry",
-    "meta_desc": "Politica oficială de confidențialitate și asistență pentru utilizatori pentru aplicația JW Ministry iOS și iPadOS. Stocare de date 100% locală pe dispozitiv, fără servere externe.",
+    "meta_desc": "Politica oficială de confidențialitate și asistență pentru utilizatori pentru aplicația JW Ministry iOS, iPadOS și Android. Stocare de date 100% locală pe dispozitiv, fără servere externe.",
     "back_home": "Pagina principală",
     "sup_title": "Suport Utilizatori — JW Ministry",
     "sup_desc": "Dacă ai întrebări, sugestii sau ai găsit o eroare în aplicație, scrie dezvoltatorului:",
@@ -361,7 +361,7 @@
     ],
     "s2_t": "2. Stocare 100% locală pe dispozitiv și fără partajare terță parte",
     "s2_ul": [
-      "Toate datele sunt stocate <strong>exclusiv pe iPhone sau iPad</strong> în containerul de stocare securizat iOS/iPadOS.",
+      "Toate datele sunt stocate <strong>exclusiv pe iPhone sau iPad</strong> în containerul de stocare securizat iOS, iPadOS / Android / Android.",
       "Aplicația necesită <strong>nicio înregistrare</strong> și niciun cont de utilizator.",
       "Dezvoltatorul nu are <strong>acces</strong> la înregistrările dvs., nu colectează date de analiză sau locație și nu <strong>nu transmite sau partajează niciodată</strong> date cu servere externe sau terțe părți."
     ],
@@ -371,7 +371,7 @@
       "<strong>Notificări:</strong> utilizate exclusiv pentru mementourile locale de pe dispozitiv (cum ar fi mementoul de raport de prima lună sau mementourile de vizită retur)."
     ],
     "s4_t": "4. Copii de rezervă și ștergere a datelor",
-    "s4_p": "Puteți exporta oricând un fișier de rezervă complet (inclusiv fotografii din teritoriu) prin intermediul foii standard de partajare iOS (de exemplu, salvarea în aplicația personală iCloud Drive sau Fișiere). Dezinstalarea aplicației de pe dispozitiv șterge definitiv toate datele locale ale aplicației.",
+    "s4_p": "Puteți exporta oricând un fișier de rezervă complet (inclusiv fotografii din teritoriu) prin intermediul foii standard de partajare iOS / Android (de exemplu, salvarea în aplicația personală iCloud Drive / Google Drive sau Fișiere). Dezinstalarea aplicației de pe dispozitiv șterge definitiv toate datele locale ale aplicației.",
     "s5_t": "5. Contact",
     "s5_p": "Dacă aveți întrebări cu privire la această politică de confidențialitate sau aplicație, vă rugăm să contactați dezvoltatorul la:"
   },

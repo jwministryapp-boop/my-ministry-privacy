@@ -321,7 +321,7 @@
   ],
   "privacy_page": {
     "page_title": "Privacybeleid & Support — JW Ministry",
-    "meta_desc": "Officieel privacybeleid en gebruikersondersteuning van de iOS-app JW Ministry. 100% lokale gegevensopslag op je iPhone en iPad.",
+    "meta_desc": "Officieel privacybeleid en gebruikersondersteuning van de iOS / Android-app JW Ministry. 100% lokale gegevensopslag op je iPhone en iPad.",
     "back_home": "Terug naar de startpagina",
     "sup_title": "Gebruikersondersteuning van JW Ministry",
     "sup_desc": "Heb je een vraag, suggestie of een fout gevonden in de app? Neem gerust contact met ons op:",
@@ -336,13 +336,13 @@
       "Tijdregistraties van de velddienst, kalenderplannen en maanddoelen;",
       "Lijst van bijbelstudenten, bezoekgeschiedenis en persoonlijke notities;",
       "Gebiedskaarten, adressen, bezoekstatussen en foto's die u zelf uit uw fotobibliotheek toevoegt;",
-      "App-instellingen en lokale reservekopieën (JSON-bestanden) die u zelf opslaat in bijvoorbeeld iCloud Drive of de Bestanden-app."
+      "App-instellingen en lokale reservekopieën (JSON-bestanden) die u zelf opslaat in bijvoorbeeld iCloud Drive / Google Drive of de Bestanden-app."
     ],
     "s2_t": "2. Geen gegevensoverdracht aan derden",
     "s2_ul": [
       "De App maakt geen gebruik van externe databases, analysetrackers of advertentienetwerken.",
       "De ontwikkelaar heeft op geen enkele wijze toegang tot uw aantekeningen, gebieden of rapporten.",
-      "Wanneer u zelf een back-upbestand opslaat in iCloud Drive, valt deze opslag onder het standaard beveiligings- en privacybeleid van Apple."
+      "Wanneer u zelf een back-upbestand opslaat in iCloud Drive / Google Drive, valt deze opslag onder het standaard beveiligings- en privacybeleid van Apple."
     ],
     "s3_t": "3. Toestemmingen op het apparaat",
     "s3_ul": [

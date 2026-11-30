@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "Privatlivspolitik for “JW Ministry” — JW Ministry",
-    "meta_desc": "Officiel privatlivspolitik og brugersupport til JW Ministry iOS & iPadOS app. 100 % lokal datalagring på enheden med nul eksterne servere.",
+    "meta_desc": "Officiel privatlivspolitik og brugersupport til JW Ministry iOS, iPadOS & Android app. 100 % lokal datalagring på enheden med nul eksterne servere.",
     "back_home": "Til forsiden",
     "sup_title": "JW Ministry — Brugersupport",
     "sup_desc": "Hvis du har spørgsmål, forslag eller har fundet en fejl i appen, kan du kontakte udvikleren:",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. 100 % lokal lagring på enheden og ingen tredjepartsdeling",
     "s2_ul": [
-      "Alle data gemmes <strong>kun på din iPhone eller iPad</strong> i den sikre iOS/iPadOS-lagerbeholder.",
+      "Alle data gemmes <strong>kun på din iPhone eller iPad</strong> i den sikre iOS, iPadOS / Android / Android-lagerbeholder.",
       "Appen kræver <strong>ingen registrering</strong> og ingen brugerkonto.",
       "Udvikleren har <strong>ingen adgang</strong> til dine optegnelser, indsamler ingen analyse- eller placeringsdata og <strong>sender eller deler aldrig</strong> nogen data med eksterne servere eller tredjeparter."
     ],
@@ -355,7 +355,7 @@
       "<strong>Underretninger:</strong> bruges udelukkende til lokale påmindelser på enheden (såsom påmindelsen om den første i måneden rapport eller påmindelser om genbesøg)."
     ],
     "s4_t": "4. Sikkerhedskopier og datasletning",
-    "s4_p": "Du kan til enhver tid eksportere en komplet sikkerhedskopifil (inklusive områdebilleder) via standard iOS-delingsarket (for eksempel ved at gemme på dit personlige iCloud Drive eller Files-app). Afinstallation af appen fra din enhed sletter permanent alle lokale appdata.",
+    "s4_p": "Du kan til enhver tid eksportere en komplet sikkerhedskopifil (inklusive områdebilleder) via standard iOS / Android-delingsarket (for eksempel ved at gemme på dit personlige iCloud Drive / Google Drive eller Files-app). Afinstallation af appen fra din enhed sletter permanent alle lokale appdata.",
     "s5_t": "5. Kontakt",
     "s5_p": "Hvis du har spørgsmål vedrørende denne privatlivspolitik eller appen, bedes du kontakte udvikleren på:"
   },

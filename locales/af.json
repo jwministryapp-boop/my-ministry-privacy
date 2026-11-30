@@ -356,7 +356,7 @@
   ],
   "privacy_page": {
     "page_title": "Privaatheidsbeleid en gebruikersondersteuning — JW Ministry",
-    "meta_desc": "Amptelike privaatheidsbeleid en gebruikersondersteuning vir die JW Ministry iOS & iPadOS-toepassing. 100% plaaslike databerging op die toestel met geen eksterne bedieners nie.",
+    "meta_desc": "Amptelike privaatheidsbeleid en gebruikersondersteuning vir die JW Ministry iOS, iPadOS & Android-toepassing. 100% plaaslike databerging op die toestel met geen eksterne bedieners nie.",
     "back_home": "Terug na die huis",
     "sup_title": "JW Ministry — Gebruikersondersteuning",
     "sup_desc": "As jy vrae het, voorstelle vir nuwe kenmerke, of 'n fout in die toepassing gevind het, kontak gerus die ontwikkelaar:",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Plaaslike berging op die toestel en geen deling deur derdepartye nie",
     "s2_ul": [
-      "Alle data word <strong>slegs op jou iPhone of iPad</strong> in die veilige iOS / iPadOS-berginghouer gestoor.",
+      "Alle data word <strong>slegs op jou iPhone of iPad</strong> in die veilige iOS, iPadOS / Android / Android-berginghouer gestoor.",
       "Die toepassing vereis <strong>geen registrasie</strong> en geen gebruikersrekening nie.",
       "Die ontwikkelaar het <strong>geen toegang</strong> tot jou rekords nie, samel geen ontleding of liggingdata in nie, en <strong>stuur of deel</strong> nooit enige data met eksterne bedieners of derde partye nie."
     ],
@@ -386,7 +386,7 @@
       "<strong>Kennisgewings:</strong> word uitsluitlik gebruik vir plaaslike aanmanings op die toestel (soos die 1ste-van-die-maand-verslagherinnering of herbesoekherinnerings)."
     ],
     "s4_t": "4. Rugsteun en data-skrap",
-    "s4_p": "Jy kan enige tyd 'n volledige rugsteunlêer (insluitend gebiedfoto's) uitvoer via die standaard iOS-deelblad (byvoorbeeld stoor na jou persoonlike iCloud Drive of Files-toepassing). As u die toepassing van u toestel af deïnstalleer, word alle plaaslike toepassingdata permanent uitgevee.",
+    "s4_p": "Jy kan enige tyd 'n volledige rugsteunlêer (insluitend gebiedfoto's) uitvoer via die standaard iOS / Android-deelblad (byvoorbeeld stoor na jou persoonlike iCloud Drive / Google Drive of Files-toepassing). As u die toepassing van u toestel af deïnstalleer, word alle plaaslike toepassingdata permanent uitgevee.",
     "s5_t": "5. Kontak",
     "s5_p": "As jy enige vrae het oor hierdie privaatheidsbeleid of die toepassing, kontak asseblief die ontwikkelaar by:"
   },

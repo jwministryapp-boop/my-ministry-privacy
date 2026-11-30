@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "“JW Ministry” Gizlilik Politikası — JW Ministry",
-    "meta_desc": "JW Ministry iOS ve iPadOS uygulaması için Resmi Gizlilik Politikası ve Kullanıcı Desteği. Sıfır harici sunucuyla %100 yerel cihaz içi veri depolama.",
+    "meta_desc": "JW Ministry iOS, iPadOS ve Android uygulaması için Resmi Gizlilik Politikası ve Kullanıcı Desteği. Sıfır harici sunucuyla %100 yerel cihaz içi veri depolama.",
     "back_home": "Ana Sayfa",
     "sup_title": "JW Ministry — Kullanıcı Desteği",
     "sup_desc": "Sorularınız, yeni özellik önerileriniz veya hata bildirimleriniz için geliştiriciye yazabilirsiniz:",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. %100 Yerel Cihaz İçi Depolama ve Üçüncü Taraf Paylaşımı Yok",
     "s2_ul": [
-      "Tüm veriler <strong>yalnızca iPhone veya iPad'inizde</strong> güvenli iOS / iPadOS depolama konteynerinde saklanır.",
+      "Tüm veriler <strong>yalnızca iPhone veya iPad'inizde</strong> güvenli iOS, iPadOS / Android / Android depolama konteynerinde saklanır.",
       "Uygulama <strong>kayıt gerektirmez</strong> ve kullanıcı hesabı gerektirmez.",
       "Geliştiricinin kayıtlarınıza <strong>erişimi</strong> yoktur, hiçbir analiz veya konum verisi toplamaz ve herhangi bir veriyi harici sunucularla veya üçüncü taraflarla <strong>asla iletmez veya paylaşmaz</strong>."
     ],
@@ -355,7 +355,7 @@
       "<strong>Bildirimler:</strong> yalnızca yerel cihaz içi hatırlatıcılar için kullanılır (örneğin ayın 1'i rapor hatırlatıcısı veya tekrar ziyaret hatırlatıcıları)."
     ],
     "s4_t": "4. Yedeklemeler ve Verilerin Silinmesi",
-    "s4_p": "Tam bir yedekleme dosyasını (bölge fotoğrafları dahil) istediğiniz zaman standart iOS paylaşım sayfası aracılığıyla (örneğin, kişisel iCloud Drive'ınıza veya Dosyalar uygulamanıza kaydederek) dışa aktarabilirsiniz. Uygulamanın cihazınızdan kaldırılması tüm yerel Uygulama verilerini kalıcı olarak siler.",
+    "s4_p": "Tam bir yedekleme dosyasını (bölge fotoğrafları dahil) istediğiniz zaman standart iOS / Android paylaşım sayfası aracılığıyla (örneğin, kişisel iCloud Drive / Google Drive'ınıza veya Dosyalar uygulamanıza kaydederek) dışa aktarabilirsiniz. Uygulamanın cihazınızdan kaldırılması tüm yerel Uygulama verilerini kalıcı olarak siler.",
     "s5_t": "5. İletişim",
     "s5_p": "Bu Gizlilik Politikasına veya Uygulamaya ilişkin herhangi bir sorunuz varsa lütfen şu adresten geliştiriciyle iletişime geçin:"
   },

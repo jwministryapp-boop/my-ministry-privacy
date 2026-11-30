@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "Polityka Prywatności i Wsparcie — JW Ministry",
-    "meta_desc": "Oficjalna Polityka Prywatności i wsparcie aplikacji JW Ministry na iOS i iPadOS. 100% lokalne przechowywanie danych na urządzeniu.",
+    "meta_desc": "Oficjalna Polityka Prywatności i wsparcie aplikacji JW Ministry na iOS, iPadOS i Android. 100% lokalne przechowywanie danych na urządzeniu.",
     "back_home": "Strona główna",
     "sup_title": "Wsparcie użytkowników JW Ministry",
     "sup_desc": "Jeśli masz pytania, sugestie dotyczące nowych funkcji lub znalazłeś błąd w aplikacji, skontaktuj się z twórcą:",
@@ -355,7 +355,7 @@
       "<strong>Powiadomienia:</strong> służą wyłącznie do lokalnych przypomnień na urządzeniu (o sprawozdaniu 1. dnia miesiąca i odwiedzinach ponownych)."
     ],
     "s4_t": "4. Kopie zapasowe i usuwanie danych",
-    "s4_p": "Możesz w każdej chwili wyeksportować plik kopii zapasowej do swojego iCloud Drive lub aplikacji Pliki. Odinstalowanie Aplikacji trwale usuwa wszystkie lokalne dane z urządzenia.",
+    "s4_p": "Możesz w każdej chwili wyeksportować plik kopii zapasowej do swojego iCloud Drive / Google Drive lub aplikacji Pliki. Odinstalowanie Aplikacji trwale usuwa wszystkie lokalne dane z urządzenia.",
     "s5_t": "5. Kontakt",
     "s5_p": "W razie pytań dotyczących niniejszej Polityki Prywatności prosimy o kontakt pod adresem:"
   },

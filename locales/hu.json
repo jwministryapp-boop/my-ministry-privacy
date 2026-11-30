@@ -341,7 +341,7 @@
   ],
   "privacy_page": {
     "page_title": "A „JW Ministry” alkalmazás adatvédelmi irányelvei — JW Ministry",
-    "meta_desc": "Hivatalos adatvédelmi szabályzat és felhasználói támogatás a JW Ministry iOS és iPadOS alkalmazáshoz. 100%-ban helyi adattárolás az eszközön nulla külső szerverrel.",
+    "meta_desc": "Hivatalos adatvédelmi szabályzat és felhasználói támogatás a JW Ministry iOS, iPadOS és Android alkalmazáshoz. 100%-ban helyi adattárolás az eszközön nulla külső szerverrel.",
     "back_home": "Főoldal",
     "sup_title": "JW Ministry — Felhasználói támogatás",
     "sup_desc": "Ha kérdésed, javaslatod van, vagy hibát találtál az alkalmazásban, írj a fejlesztőnek:",
@@ -361,7 +361,7 @@
     ],
     "s2_t": "2. 100%-os helyi eszköztárhely és nincs harmadik fél általi megosztás",
     "s2_ul": [
-      "Az összes adat <strong>kizárólag iPhone-ján vagy iPadjén</strong> a biztonságos iOS/iPadOS tárolótárolóban tárolódik.",
+      "Az összes adat <strong>kizárólag iPhone-ján vagy iPadjén</strong> a biztonságos iOS, iPadOS / Android / Android tárolótárolóban tárolódik.",
       "Az alkalmazáshoz <strong>nincs regisztráció</strong> és felhasználói fiók.",
       "A fejlesztő <strong>nincs hozzáférése</strong> az Ön nyilvántartásaihoz, nem gyűjt analitikai vagy helyadatokat, és <strong>soha nem továbbít vagy oszt meg</strong> semmilyen adatot külső szerverekkel vagy harmadik felekkel."
     ],
@@ -371,7 +371,7 @@
       "<strong>Értesítések:</strong> kizárólag az eszközön található helyi emlékeztetőkhöz (például a hónap 1. jelentésére vagy a visszatérő látogatásra vonatkozó emlékeztetőkre) használható."
     ],
     "s4_t": "4. Biztonsági mentések és adatok törlése",
-    "s4_p": "Bármikor exportálhat egy teljes biztonsági másolatot (beleértve a területi fényképeket is) az iOS szabványos megosztási lapján keresztül (például személyes iCloud Drive-ra vagy Fájlok alkalmazásba mentve). Az alkalmazás eltávolítása az eszközről véglegesen törli az összes helyi alkalmazásadatot.",
+    "s4_p": "Bármikor exportálhat egy teljes biztonsági másolatot (beleértve a területi fényképeket is) az iOS / Android szabványos megosztási lapján keresztül (például személyes iCloud Drive / Google Drive-ra vagy Fájlok alkalmazásba mentve). Az alkalmazás eltávolítása az eszközről véglegesen törli az összes helyi alkalmazásadatot.",
     "s5_t": "5. Kapcsolat",
     "s5_p": "Ha bármilyen kérdése van a jelen Adatvédelmi szabályzattal vagy az alkalmazással kapcsolatban, forduljon a fejlesztőhöz a következő címen:"
   },

@@ -356,7 +356,7 @@
   ],
   "privacy_page": {
     "page_title": "Politika e privatësisë dhe mbështetja e përdoruesit — Ministria e JW",
-    "meta_desc": "Politika zyrtare e privatësisë dhe mbështetja e përdoruesit për aplikacionin JW Ministry iOS dhe iPadOS. 100% ruajtja lokale e të dhënave në pajisje me zero serverë të jashtëm.",
+    "meta_desc": "Politika zyrtare e privatësisë dhe mbështetja e përdoruesit për aplikacionin JW Ministry iOS / Android dhe iPadOS. 100% ruajtja lokale e të dhënave në pajisje me zero serverë të jashtëm.",
     "back_home": "Kthehu në shtëpi",
     "sup_title": "JW Ministry — Mbështetja e përdoruesit",
     "sup_desc": "Nëse keni pyetje, sugjerime për veçori të reja ose keni gjetur një gabim në aplikacion, mos ngurroni të kontaktoni zhvilluesin:",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% hapësirë ruajtëse lokale në pajisje dhe pa ndarje nga palët e treta",
     "s2_ul": [
-      "Të gjitha të dhënat ruhen <strong>vetëm në iPhone ose iPad tuaj</strong> brenda kontejnerit të sigurt të ruajtjes së iOS / iPadOS.",
+      "Të gjitha të dhënat ruhen <strong>vetëm në iPhone ose iPad tuaj</strong> brenda kontejnerit të sigurt të ruajtjes së iOS, iPadOS / Android / Android.",
       "Aplikacioni nuk kërkon <strong>pa regjistrim</strong> dhe asnjë llogari përdoruesi.",
       "Zhvilluesi nuk ka <strong>nuk ka qasje</strong> në të dhënat tuaja, nuk mbledh të dhëna analitike ose vendndodhjeje dhe <strong>nuk transmeton ose ndan</strong> asnjë të dhënë me serverë të jashtëm ose palë të treta."
     ],
@@ -386,7 +386,7 @@
       "<strong>Njoftimet:</strong> përdoren ekskluzivisht për alarmet rikujtuese lokale në pajisje (të tilla si rikujtuesit e raportit të 1-të të muajit ose rikujtuesit e vizitës së kthimit)."
     ],
     "s4_t": "4. Rezervimet dhe fshirja e të dhënave",
-    "s4_p": "Ju mund të eksportoni një skedar të plotë rezervë (përfshirë fotot e territorit) në çdo kohë nëpërmjet fletës standarde të përbashkët të iOS (për shembull, duke e ruajtur në aplikacionin tuaj personal iCloud Drive ose Files). Çinstalimi i aplikacionit nga pajisja juaj fshin përgjithmonë të gjitha të dhënat lokale të aplikacionit.",
+    "s4_p": "Ju mund të eksportoni një skedar të plotë rezervë (përfshirë fotot e territorit) në çdo kohë nëpërmjet fletës standarde të përbashkët të iOS / Android (për shembull, duke e ruajtur në aplikacionin tuaj personal iCloud Drive / Google Drive ose Files). Çinstalimi i aplikacionit nga pajisja juaj fshin përgjithmonë të gjitha të dhënat lokale të aplikacionit.",
     "s5_t": "5. Kontaktoni",
     "s5_p": "Nëse keni ndonjë pyetje në lidhje me këtë politikë të privatësisë ose aplikacionin, ju lutemi kontaktoni zhvilluesin në:"
   },

@@ -356,7 +356,7 @@
   ],
   "privacy_page": {
     "page_title": "Politiki Yibanga & Inkunga y'abakoresha - JW Ministry",
-    "meta_desc": "Politiki Yibanga Yemewe nubufasha bwabakoresha kuri JW Ministry ya iOS & iPadOS. 100% byibanze kubikoresho byabitswe hamwe na zeru zo hanze.",
+    "meta_desc": "Politiki Yibanga Yemewe nubufasha bwabakoresha kuri JW Ministry ya iOS, iPadOS & Android. 100% byibanze kubikoresho byabitswe hamwe na zeru zo hanze.",
     "back_home": "Subira Murugo",
     "sup_title": "JW Ministry - Inkunga y'abakoresha",
     "sup_desc": "Niba ufite ibibazo, ibyifuzo kubintu bishya, cyangwa wasanze ikosa muri porogaramu, wumve neza kuvugana nuwitezimbere:",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Byibanze Kubikoresho-Kubika & Nta Mugabane wa gatatu",
     "s2_ul": [
-      "Amakuru yose abitswe <strong> gusa kuri iPhone cyangwa iPad </strong> mububiko bwizewe bwa iOS / iPadOS.",
+      "Amakuru yose abitswe <strong> gusa kuri iPhone cyangwa iPad </strong> mububiko bwizewe bwa iOS, iPadOS / Android / Android.",
       "Porogaramu isaba <strong> nta kwiyandikisha </strong> kandi nta konte y'abakoresha.",
       "Iterambere rifite <strong> ntagishobora kubona </strong> inyandiko zawe, ntikusanya isesengura cyangwa amakuru yaho, kandi <strong> ntabwo yigeze yohereza cyangwa kugabana </strong> amakuru ayo ari yo yose hamwe na seriveri yo hanze cyangwa abandi bantu."
     ],
@@ -386,7 +386,7 @@
       "<strong> Amatangazo: </strong> yakoreshejwe gusa kubibutsa byibikoresho byibikoresho (nka 1-ukwezi-kwibutsa raporo yibutsa cyangwa kwibutsa gusura)."
     ],
     "s4_t": "4. Ibikubiyemo no gusiba amakuru",
-    "s4_p": "Urashobora kohereza hanze dosiye yububiko bwuzuye (harimo amafoto yubutaka) umwanya uwariwo wose ukoresheje urupapuro rusanzwe rwa iOS (urugero, kubika kuri porogaramu yawe bwite ya iCloud cyangwa porogaramu ya Fayili). Kuramo porogaramu mubikoresho byawe bisiba burundu amakuru yose yaho.",
+    "s4_p": "Urashobora kohereza hanze dosiye yububiko bwuzuye (harimo amafoto yubutaka) umwanya uwariwo wose ukoresheje urupapuro rusanzwe rwa iOS / Android (urugero, kubika kuri porogaramu yawe bwite ya iCloud / Google Drive cyangwa porogaramu ya Fayili). Kuramo porogaramu mubikoresho byawe bisiba burundu amakuru yose yaho.",
     "s5_t": "5. Twandikire",
     "s5_p": "Niba ufite ikibazo kijyanye niyi Politiki Yibanga cyangwa Porogaramu, nyamuneka hamagara uwatezimbere kuri:"
   },

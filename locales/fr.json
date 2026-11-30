@@ -337,7 +337,7 @@
   ],
   "privacy_page": {
     "page_title": "Politique de Confidentialité & Support — JW Ministry",
-    "meta_desc": "Politique de confidentialité officielle et support utilisateur de l'application JW Ministry pour iOS et iPadOS. Stockage 100 % local sur votre appareil.",
+    "meta_desc": "Politique de confidentialité officielle et support utilisateur de l'application JW Ministry pour iOS, iPadOS et Android. Stockage 100 % local sur votre appareil.",
     "back_home": "Retour à l'accueil",
     "sup_title": "Support Utilisateur — JW Ministry",
     "sup_desc": "Si vous avez des questions, des suggestions ou si vous avez rencontré un bug dans l'application, contactez le développeur :",
@@ -357,7 +357,7 @@
     ],
     "s2_t": "2. Stockage 100 % local et aucun partage avec des tiers",
     "s2_ul": [
-      "Toutes les données sont conservées <strong>uniquement en local sur votre iPhone ou iPad</strong> dans le conteneur sécurisé d'iOS / iPadOS.",
+      "Toutes les données sont conservées <strong>uniquement en local sur votre iPhone ou iPad</strong> dans le conteneur sécurisé d'iOS, iPadOS / Android / Android.",
       "L'Application <strong>ne nécessite aucune inscription</strong> ni création de compte.",
       "Le développeur <strong>n'a aucun accès</strong> à vos données, ne collecte aucune statistique ni géolocalisation, et <strong>ne transmet jamais</strong> vos informations à des serveurs externes ou à des tiers."
     ],
@@ -367,7 +367,7 @@
       "<strong>Notifications :</strong> utilisées exclusivement pour des rappels locaux sur votre appareil (comme le rappel d'envoi du rapport le 1er du mois ou les rappels de nouvelles visites)."
     ],
     "s4_t": "4. Sauvegarde et suppression des données",
-    "s4_p": "Vous pouvez exporter à tout moment un fichier de sauvegarde complet via le menu standard d'iOS (par exemple vers votre iCloud Drive personnel ou l'application Fichiers). La suppression de l'Application efface toutes les données locales de votre appareil.",
+    "s4_p": "Vous pouvez exporter à tout moment un fichier de sauvegarde complet via le menu standard d'iOS / Android (par exemple vers votre iCloud Drive / Google Drive personnel ou l'application Fichiers). La suppression de l'Application efface toutes les données locales de votre appareil.",
     "s5_t": "5. Contacter",
     "s5_p": "Pour toute question concernant cette Politique de Confidentialité ou l'Application, vous pouvez écrire à :"
   },

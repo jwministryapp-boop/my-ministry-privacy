@@ -337,7 +337,7 @@
   ],
   "privacy_page": {
     "page_title": "Política de Privacidade e Suporte — JW Ministry",
-    "meta_desc": "Política de Privacidade oficial e suporte ao usuário do aplicativo JW Ministry para iOS e iPadOS. Armazenamento 100% local no aparelho.",
+    "meta_desc": "Política de Privacidade oficial e suporte ao usuário do aplicativo JW Ministry para iOS, iPadOS e Android. Armazenamento 100% local no aparelho.",
     "back_home": "Página inicial",
     "sup_title": "Suporte ao Usuário — JW Ministry",
     "sup_desc": "Se você tiver dúvidas, sugestões de melhorias ou encontrou algum erro no aplicativo, entre em contato com o desenvolvedor:",
@@ -357,7 +357,7 @@
     ],
     "s2_t": "2. Armazenamento 100% local e sem compartilhamento com terceiros",
     "s2_ul": [
-      "Todos os dados são armazenados <strong>apenas localmente no seu iPhone ou iPad</strong> no armazenamento seguro do iOS / iPadOS.",
+      "Todos os dados são armazenados <strong>apenas localmente no seu iPhone ou iPad</strong> no armazenamento seguro do iOS, iPadOS / Android / Android.",
       "O Aplicativo <strong>não exige cadastro</strong> nem criação de conta.",
       "O desenvolvedor <strong>não tem acesso</strong> às suas anotações, não coleta dados analíticos ou de localização e <strong>jamais envia ou compartilha</strong> dados com servidores externos ou terceiros."
     ],
@@ -367,7 +367,7 @@
       "<strong>Notificações:</strong> usadas exclusivamente para lembretes locais no seu aparelho (como o lembrete de envio do relatório no dia 1º do mês ou alertas de revisitas)."
     ],
     "s4_t": "4. Backup e exclusão de dados",
-    "s4_p": "Você pode exportar um arquivo de backup completo a qualquer momento usando o menu padrão do iOS (salvando no seu iCloud Drive pessoal ou no app Arquivos). Ao desinstalar o Aplicativo, todos os dados locais são removidos do aparelho.",
+    "s4_p": "Você pode exportar um arquivo de backup completo a qualquer momento usando o menu padrão do iOS / Android (salvando no seu iCloud Drive / Google Drive pessoal ou no app Arquivos). Ao desinstalar o Aplicativo, todos os dados locais são removidos do aparelho.",
     "s5_t": "5. Contato",
     "s5_p": "Em caso de dúvidas sobre esta Política de Privacidade ou sobre o Aplicativo, entre em contato pelo e-mail:"
   },

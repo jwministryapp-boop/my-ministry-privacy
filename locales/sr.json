@@ -356,7 +356,7 @@
   ],
   "privacy_page": {
     "page_title": "Политика приватности и корисничка подршка — JW Ministry",
-    "meta_desc": "Званична политика приватности и корисничка подршка за апликацију JW Ministry за иОС и иПадОС. 100% локално складиште података на уређају са нула спољних сервера.",
+    "meta_desc": "Званична политика приватности и корисничка подршка за апликацију JW Ministry за iOS, iPadOS и Android. 100% локално складиште података на уређају са нула спољних сервера.",
     "back_home": "Повратак кући",
     "sup_title": "JW Ministry — корисничка подршка",
     "sup_desc": "Ако имате питања, предлоге за нове функције или сте пронашли грешку у апликацији, слободно контактирајте програмера:",
@@ -386,7 +386,7 @@
       "<стронг>Обавештења:</стронг> се користе искључиво за локалне подсетнике на уређају (као што су подсетници за извештај за 1. у месецу или подсетници за повратне посете)."
     ],
     "s4_t": "4. Резервне копије и брисање података",
-    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS share sheet (for example, saving to your personal iCloud Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
     "s5_t": "5. Контакт",
     "s5_p": "Ако имате било каквих питања у вези са овом политиком приватности или апликацијом, контактирајте програмера на:"
   },

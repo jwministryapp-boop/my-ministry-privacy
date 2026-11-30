@@ -341,7 +341,7 @@
   ],
   "privacy_page": {
     "page_title": "Zásady ochrany osobních údajů aplikace „JW Ministry“ — JW Ministry",
-    "meta_desc": "Oficiální zásady ochrany osobních údajů a uživatelská podpora pro aplikaci JW Ministry pro iOS a iPadOS. 100% místní úložiště dat na zařízení s nulovými externími servery.",
+    "meta_desc": "Oficiální zásady ochrany osobních údajů a uživatelská podpora pro aplikaci JW Ministry pro iOS, iPadOS a Android. 100% místní úložiště dat na zařízení s nulovými externími servery.",
     "back_home": "Na hlavní stránku",
     "sup_title": "Podpora uživatelů — JW Ministry",
     "sup_desc": "Máte-li dotazy, návrhy na vylepšení nebo jste našli chybu, napište vývojáři:",
@@ -361,7 +361,7 @@
     ],
     "s2_t": "2. 100% místní úložiště na zařízení a žádné sdílení třetími stranami",
     "s2_ul": [
-      "Všechna data jsou uložena <strong>pouze ve vašem iPhonu nebo iPadu</strong> v zabezpečeném kontejneru úložiště iOS / iPadOS.",
+      "Všechna data jsou uložena <strong>pouze ve vašem iPhonu nebo iPadu</strong> v zabezpečeném kontejneru úložiště iOS, iPadOS / Android / Android.",
       "Aplikace nevyžaduje <strong>žádnou registraci</strong> a žádný uživatelský účet.",
       "Vývojář nemá <strong>žádný přístup</strong> k vašim záznamům, neshromažďuje žádné analytické údaje ani údaje o poloze a <strong>nikdy nepřenáší ani nesdílí</strong> žádná data s externími servery nebo třetími stranami."
     ],
@@ -371,7 +371,7 @@
       "<strong>Oznámení:</strong> používá se výhradně pro místní připomenutí na zařízení (jako je připomenutí přehledu prvního dne v měsíci nebo připomenutí opětovné návštěvy)."
     ],
     "s4_t": "4. Zálohy a mazání dat",
-    "s4_p": "Úplný záložní soubor (včetně fotografií území) můžete kdykoli exportovat prostřednictvím standardního listu sdílení pro iOS (například uložením na váš osobní iCloud Drive nebo do aplikace Soubory). Odinstalováním aplikace ze zařízení trvale smažete všechna data místní aplikace.",
+    "s4_p": "Úplný záložní soubor (včetně fotografií území) můžete kdykoli exportovat prostřednictvím standardního listu sdílení pro iOS / Android (například uložením na váš osobní iCloud Drive / Google Drive nebo do aplikace Soubory). Odinstalováním aplikace ze zařízení trvale smažete všechna data místní aplikace.",
     "s5_t": "5. Kontakt",
     "s5_p": "Máte-li jakékoli dotazy týkající se těchto Zásad ochrany osobních údajů nebo aplikace, kontaktujte vývojáře na adrese:"
   },

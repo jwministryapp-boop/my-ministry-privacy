@@ -356,7 +356,7 @@
   ],
   "privacy_page": {
     "page_title": "Privatumo politika ir vartotojų palaikymas – JW Ministry",
-    "meta_desc": "Oficiali JW Ministry iOS ir iPadOS programos privatumo politika ir naudotojų palaikymas. 100 % vietinė duomenų saugykla įrenginyje be jokių išorinių serverių.",
+    "meta_desc": "Oficiali JW Ministry iOS, iPadOS ir Android programos privatumo politika ir naudotojų palaikymas. 100 % vietinė duomenų saugykla įrenginyje be jokių išorinių serverių.",
     "back_home": "Back to Home",
     "sup_title": "JW Ministry – vartotojų palaikymas",
     "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone or iPad</strong> within the secure iOS / iPadOS storage container.",
+      "All data is stored <strong>solely on your iPhone or iPad</strong> within the secure iOS, iPadOS / Android / Android storage container.",
       "Programai nereikia <strong>be registracijos</strong> ir naudotojo paskyros.",
       "Kūrėjas <strong>neturi prieigos</strong> prie jūsų įrašų, nerenka analizės ar vietos duomenų ir <strong>niekada neperduoda ir nebendrina</strong> jokių duomenų su išoriniais serveriais ar trečiosiomis šalimis."
     ],
@@ -386,7 +386,7 @@
       "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
     ],
     "s4_t": "4. Backups & Data Deletion",
-    "s4_p": "Galite bet kada eksportuoti visą atsarginės kopijos failą (įskaitant teritorijos nuotraukas) naudodami standartinį „iOS“ bendrinimo lapą (pavyzdžiui, išsaugoti asmeniniame „iCloud“ diske arba programėlėje „Files“). Pašalinus programą iš įrenginio visam laikui ištrinami visi vietiniai programos duomenys.",
+    "s4_p": "Galite bet kada eksportuoti visą atsarginės kopijos failą (įskaitant teritorijos nuotraukas) naudodami standartinį „iOS / Android“ bendrinimo lapą (pavyzdžiui, išsaugoti asmeniniame „iCloud / Google Drive“ diske arba programėlėje „Files“). Pašalinus programą iš įrenginio visam laikui ištrinami visi vietiniai programos duomenys.",
     "s5_t": "5. Contact",
     "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
   },

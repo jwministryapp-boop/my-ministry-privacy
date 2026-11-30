@@ -339,7 +339,7 @@
   ],
   "privacy_page": {
     "page_title": "Política de Privacidad y Soporte — JW Ministry",
-    "meta_desc": "Política de privacidad oficial y soporte de la aplicación JW Ministry para iOS y iPadOS. Almacenamiento 100% local en tu dispositivo.",
+    "meta_desc": "Política de privacidad oficial y soporte de la aplicación JW Ministry para iOS, iPadOS y Android. Almacenamiento 100% local en tu dispositivo.",
     "back_home": "Página principal",
     "sup_title": "Soporte de usuarios — JW Ministry",
     "sup_desc": "Si tienes preguntas, sugerencias o encontraste algún error en la aplicación, puedes escribir al desarrollador:",
@@ -359,7 +359,7 @@
     ],
     "s2_t": "2. Almacenamiento 100% local y sin transferencia a terceros",
     "s2_ul": [
-      "Todos los datos se almacenan <strong>únicamente de forma local en tu iPhone o iPad</strong> dentro del contenedor seguro de iOS / iPadOS.",
+      "Todos los datos se almacenan <strong>únicamente de forma local en tu iPhone o iPad</strong> dentro del contenedor seguro de iOS, iPadOS / Android / Android.",
       "La Aplicación <strong>no requiere registro</strong> ni creación de cuenta.",
       "El desarrollador <strong>no tiene acceso</strong> a tus registros, no recopila analíticas ni ubicación, y <strong>nunca envía ni comparte</strong> datos con servidores externos ni terceros."
     ],
@@ -369,7 +369,7 @@
       "<strong>Notificaciones:</strong> se utilizan exclusivamente para recordatorios locales en tu dispositivo (como el aviso el día 1 del mes para entregar el informe o los avisos de revisitas)."
     ],
     "s4_t": "4. Copias de seguridad y eliminación de datos",
-    "s4_p": "Puedes exportar un archivo de copia de seguridad completo en cualquier momento mediante el menú estándar de iOS (por ejemplo, guardándolo en tu iCloud Drive personal o en la app Archivos). Al desinstalar la Aplicación, todos los datos locales se eliminan del dispositivo.",
+    "s4_p": "Puedes exportar un archivo de copia de seguridad completo en cualquier momento mediante el menú estándar de iOS / Android (por ejemplo, guardándolo en tu iCloud Drive / Google Drive personal o en la app Archivos). Al desinstalar la Aplicación, todos los datos locales se eliminan del dispositivo.",
     "s5_t": "5. Contacto",
     "s5_p": "Para cualquier consulta sobre esta Política de Privacidad o el funcionamiento de la Aplicación, escríbenos a:"
   },

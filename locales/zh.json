@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "隱私權政策與支援 — JW Ministry",
-    "meta_desc": "JW Ministry iOS 與 iPadOS 應用程式官方隱私權政策與使用者支援。100% 裝置端本機資料儲存。",
+    "meta_desc": "JW Ministry iOS, iPadOS 與 Android 應用程式官方隱私權政策與使用者支援。100% 裝置端本機資料儲存。",
     "back_home": "返回首頁",
     "sup_title": "JW Ministry 使用者支援",
     "sup_desc": "若您有任何問題、功能建議或發現程式錯誤，歡迎透過以下方式聯繫開發者：",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. 100% 本機儲存且絕不與第三方分享",
     "s2_ul": [
-      "所有資料<strong>僅儲存在您的 iPhone 或 iPad 本機</strong>的安全容器內。",
+      "所有資料<strong>僅儲存在您的 iPhone, iPad 或 Android 本機</strong>的安全容器內。",
       "本應用程式<strong>無需註冊</strong>，亦無需建立帳號。",
       "開發者<strong>無法存取</strong>您的任何記錄，不收集分析數據或定位資訊，且<strong>絕不傳送或分享</strong>任何資料予外部伺服器或第三方。"
     ],
@@ -355,7 +355,7 @@
       "<strong>通知：</strong>僅用於裝置端的本地提醒（例如每月1日報告提醒或續訪提醒）。"
     ],
     "s4_t": "4. 資料備份與刪除",
-    "s4_p": "您可隨時透過 iOS 標準分享選單匯出完整備份檔案至個人的 iCloud Drive 或「檔案」App。從裝置移除本應用程式時，所有本機資料將一併刪除。",
+    "s4_p": "您可隨時透過 iOS / Android 標準分享選單匯出完整備份檔案至個人的 iCloud Drive / Google Drive 或「檔案」App。從裝置移除本應用程式時，所有本機資料將一併刪除。",
     "s5_t": "5. 聯絡方式",
     "s5_p": "如對本隱私權政策有任何疑問，請聯絡開發者："
   },

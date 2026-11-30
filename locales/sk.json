@@ -341,7 +341,7 @@
   ],
   "privacy_page": {
     "page_title": "Zásady ochrany súkromia aplikácie „JW Ministry“ — JW Ministry",
-    "meta_desc": "Oficiálne zásady ochrany osobných údajov a používateľská podpora pre aplikáciu JW Ministry pre iOS a iPadOS. 100% miestne ukladanie údajov na zariadení bez externých serverov.",
+    "meta_desc": "Oficiálne zásady ochrany osobných údajov a používateľská podpora pre aplikáciu JW Ministry pre iOS, iPadOS a Android. 100% miestne ukladanie údajov na zariadení bez externých serverov.",
     "back_home": "Na hlavnú stránku",
     "sup_title": "Podpora používateľov — JW Ministry",
     "sup_desc": "Ak máte otázky, návrhy alebo ste našli chybu v aplikácii, napíšte vývojárovi:",
@@ -361,7 +361,7 @@
     ],
     "s2_t": "2. 100% miestne úložisko na zariadení a žiadne zdieľanie tretími stranami",
     "s2_ul": [
-      "Všetky údaje sú uložené <strong>iba na vašom iPhone alebo iPad</strong> v zabezpečenom úložnom kontajneri iOS / iPadOS.",
+      "Všetky údaje sú uložené <strong>iba na vašom iPhone alebo iPad</strong> v zabezpečenom úložnom kontajneri iOS, iPadOS / Android / Android.",
       "Aplikácia nevyžaduje <strong>žiadnu registráciu</strong> a žiadny používateľský účet.",
       "Vývojár nemá <strong>žiadny prístup</strong> k vašim záznamom, nezhromažďuje žiadne analytické údaje ani údaje o polohe a <strong>nikdy neprenáša ani nezdieľa</strong> žiadne údaje s externými servermi alebo tretími stranami."
     ],
@@ -371,7 +371,7 @@
       "<strong>Upozornenia:</strong> používajú sa výlučne na miestne pripomienky na zariadení (ako je pripomenutie správy za prvý deň v mesiaci alebo pripomienky opätovnej návštevy)."
     ],
     "s4_t": "4. Zálohy a vymazanie údajov",
-    "s4_p": "Úplný záložný súbor (vrátane fotografií územia) môžete kedykoľvek exportovať prostredníctvom štandardného zdieľaného hárku systému iOS (napríklad uložením na váš osobný iCloud Drive alebo aplikáciu Súbory). Odinštalovaním aplikácie zo zariadenia sa natrvalo odstránia všetky údaje miestnej aplikácie.",
+    "s4_p": "Úplný záložný súbor (vrátane fotografií územia) môžete kedykoľvek exportovať prostredníctvom štandardného zdieľaného hárku systému iOS / Android (napríklad uložením na váš osobný iCloud Drive / Google Drive alebo aplikáciu Súbory). Odinštalovaním aplikácie zo zariadenia sa natrvalo odstránia všetky údaje miestnej aplikácie.",
     "s5_t": "5. Kontakt",
     "s5_p": "Ak máte akékoľvek otázky týkajúce sa týchto Zásad ochrany osobných údajov alebo aplikácie, kontaktujte vývojára na adrese:"
   },

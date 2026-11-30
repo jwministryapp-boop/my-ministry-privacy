@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "”JW Ministry” -sovelluksen tietosuojakäytäntö — JW Ministry",
-    "meta_desc": "Virallinen tietosuojakäytäntö ja käyttäjätuki JW Ministry iOS- ja iPadOS-sovellukselle. 100 % paikallinen tietojen tallennus laitteessa ilman ulkoisia palvelimia.",
+    "meta_desc": "Virallinen tietosuojakäytäntö ja käyttäjätuki JW Ministry iOS, iPadOS- ja Android-sovellukselle. 100 % paikallinen tietojen tallennus laitteessa ilman ulkoisia palvelimia.",
     "back_home": "Etusivulle",
     "sup_title": "JW Ministry — Käyttäjätuki",
     "sup_desc": "Jos sinulla on kysyttävää, kehitysehdotuksia tai löysit virheen sovelluksesta, ota yhteyttä:",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. 100 % paikallinen laitteen tallennustila ja ei kolmannen osapuolen jakamista",
     "s2_ul": [
-      "Kaikki tiedot tallennetaan <strong>ainoastaan ​​iPhoneen tai iPadiin</strong> suojattuun iOS-/iPadOS-tallennussäiliöön.",
+      "Kaikki tiedot tallennetaan <strong>ainoastaan ​​iPhoneen tai iPadiin</strong> suojattuun iOS, iPadOS-/Android-tallennussäiliöön.",
       "Sovellus edellyttää <strong>ei rekisteröintiä</strong> eikä käyttäjätiliä.",
       "Kehittäjällä <strong>ei ole pääsyä</strong> tietueihisi, hän ei kerää analytiikka- tai sijaintitietoja ja <strong>ei koskaan lähetä tai jaa</strong> tietoja ulkoisten palvelimien tai kolmansien osapuolien kanssa."
     ],
@@ -355,7 +355,7 @@
       "<strong>Ilmoitukset:</strong> käytetään vain paikallisiin laitteisiin liittyviin muistutuksiin (kuten kuukauden ensimmäisen raporttimuistutuksen tai uusintakäynnin muistutuksiin)."
     ],
     "s4_t": "4. Varmuuskopiot ja tietojen poistaminen",
-    "s4_p": "Voit viedä täydellisen varmuuskopiotiedoston (mukaan lukien aluekuvat) milloin tahansa tavallisen iOS-jakoarkin kautta (esimerkiksi tallentamalla henkilökohtaiseen iCloud Driveen tai Tiedostot-sovellukseen). Sovelluksen poistaminen laitteestasi poistaa pysyvästi kaikki paikalliset sovellustiedot.",
+    "s4_p": "Voit viedä täydellisen varmuuskopiotiedoston (mukaan lukien aluekuvat) milloin tahansa tavallisen iOS / Android-jakoarkin kautta (esimerkiksi tallentamalla henkilökohtaiseen iCloud Drive / Google Driveen tai Tiedostot-sovellukseen). Sovelluksen poistaminen laitteestasi poistaa pysyvästi kaikki paikalliset sovellustiedot.",
     "s5_t": "5. Ota yhteyttä",
     "s5_p": "Jos sinulla on kysyttävää tästä tietosuojakäytännöstä tai sovelluksesta, ota yhteyttä kehittäjään osoitteessa:"
   },

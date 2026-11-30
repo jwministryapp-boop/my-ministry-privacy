@@ -325,7 +325,7 @@
   ],
   "privacy_page": {
     "page_title": "Kebijakan Privasi untuk “JW Ministry” — JW Ministry",
-    "meta_desc": "Kebijakan Privasi Resmi dan Dukungan Pengguna untuk aplikasi JW Ministry iOS & iPadOS. 100% penyimpanan data lokal di perangkat tanpa server eksternal.",
+    "meta_desc": "Kebijakan Privasi Resmi dan Dukungan Pengguna untuk aplikasi JW Ministry iOS, iPadOS & Android. 100% penyimpanan data lokal di perangkat tanpa server eksternal.",
     "back_home": "Beranda",
     "sup_title": "Dukungan Pengguna — JW Ministry",
     "sup_desc": "Jika Anda memiliki pertanyaan, saran fitur, atau menemukan bug, silakan hubungi pengembang:",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. 100% Penyimpanan Lokal di Perangkat & Tidak Ada Berbagi dengan Pihak Ketiga",
     "s2_ul": [
-      "Semua data disimpan <strong>hanya di iPhone atau iPad Anda</strong> dalam wadah penyimpanan iOS/iPadOS yang aman.",
+      "Semua data disimpan <strong>hanya di iPhone atau iPad Anda</strong> dalam wadah penyimpanan iOS, iPadOS / Android / Android yang aman.",
       "Aplikasi ini <strong>tidak memerlukan registrasi</strong> dan tidak memerlukan akun pengguna.",
       "Pengembang <strong>tidak memiliki akses</strong> ke catatan Anda, tidak mengumpulkan analisis atau data lokasi, dan <strong>tidak pernah mengirimkan atau membagikan</strong> data apa pun dengan server eksternal atau pihak ketiga."
     ],
@@ -355,7 +355,7 @@
       "<strong>Pemberitahuan:</strong> digunakan secara eksklusif untuk pengingat lokal di perangkat (seperti pengingat laporan tanggal 1 setiap bulan atau pengingat kunjungan kembali)."
     ],
     "s4_t": "4. Pencadangan & Penghapusan Data",
-    "s4_p": "Anda dapat mengekspor file cadangan lengkap (termasuk foto wilayah) kapan saja melalui lembar berbagi iOS standar (misalnya, menyimpannya ke iCloud Drive pribadi atau aplikasi Files). Mencopot pemasangan Aplikasi dari perangkat Anda akan menghapus secara permanen semua data Aplikasi lokal.",
+    "s4_p": "Anda dapat mengekspor file cadangan lengkap (termasuk foto wilayah) kapan saja melalui lembar berbagi iOS / Android standar (misalnya, menyimpannya ke iCloud Drive / Google Drive pribadi atau aplikasi Files). Mencopot pemasangan Aplikasi dari perangkat Anda akan menghapus secara permanen semua data Aplikasi lokal.",
     "s5_t": "5. Kontak",
     "s5_p": "Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi atau Aplikasi ini, silakan hubungi pengembang di:"
   },
