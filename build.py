@@ -88,7 +88,7 @@ def render(code, d, is_root=False):
         schema_shots.append(f"{base_url}/screenshots/{enc_folder}/{fname}")
         t_attr = 'data-theme-shot="dark"' if fname in ("7.jpg", "8.jpg") else 'data-theme-shot="light"'
         shots_html.append(f"""<article class="shot-card" {t_attr}>
-          <div class="iphone-frame"><img data-shot-file="{fname}" src="{src}" alt="{stitle} — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="{fname}" src="{src}" onerror="this.onerror=null;this.src='{prefix}/screenshots/English/{fname}';" alt="{stitle} — JW Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>{stitle}</h3><p>{sdesc}</p></div>
         </article>""")
 

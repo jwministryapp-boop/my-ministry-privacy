@@ -1,0 +1,74 @@
+python3 - << 'EOF'
+import os, glob
+
+SITE_DIR = "/Users/misters/jwminisrty-site"
+DESKTOP = os.path.expanduser("~/Desktop")
+PREFIX = "JWMinistry_Site_part"
+MAX_CHARS = 80000  # ~80-85 КБ — читается полностью за один раз без обрезки
+
+# Удаляем старые части, если были
+for old in glob.glob(os.path.join(DESKTOP, f"{PREFIX}*.txt")):
+    os.remove(old)
+
+# Собираем все ключевые исходные файлы сайта (без дублирования 27 сгенерированных HTML)
+files_to_collect = [
+    "config.json",
+    "build.py",
+    "templates/page.html",
+    "templates/privacy.html",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "404.html",
+    "llms.txt",
+    "robots.txt",
+    "CNAME"
+]
+
+# Добавляем все 27 языковых JSON-файлов
+locale_files = sorted(glob.glob(os.path.join(SITE_DIR, "locales", "*.json")))
+for lf in locale_files:
+    files_to_collect.append(os.path.relpath(lf, SITE_DIR))
+
+chunks = []
+current_chunk = []
+current_size = 0
+
+# В начало первой части добавим дерево папок и скриншотов для полной картины
+tree_info = ["=== СТРУКТУРА ПРОЕКТА САЙТА ==="]
+shots_dir = os.path.join(SITE_DIR, "screenshots")
+if os.path.exists(shots_dir):
+    shot_folders = sorted([d for d in os.listdir(shots_dir) if os.path.isdir(os.path.join(shots_dir, d))])
+    tree_info.append(f"Папки со скриншотами ({len(shot_folders)} шт.): {', '.join(shot_folders)}")
+tree_header = "\n".join(tree_info) + "\n\n"
+current_chunk.append(tree_header)
+current_size += len(tree_header)
+
+for rel_path in files_to_collect:
+    full_path = os.path.join(SITE_DIR, rel_path)
+    if not os.path.exists(full_path):
+        continue
+    with open(full_path, "r", encoding="utf-8", errors="replace") as f:
+        content = f.read()
+    
+    block = f"\n{'='*70}\nFILE: {rel_path}\n{'='*70}\n{content}\n"
+    
+    # Если блок не помещается в текущую часть — сохраняем текущую и начинаем новую
+    if current_size + len(block) > MAX_CHARS and current_chunk:
+        chunks.append("".join(current_chunk))
+        current_chunk = [block]
+        current_size = len(block)
+    else:
+        current_chunk.append(block)
+        current_size += len(block)
+
+if current_chunk:
+    chunks.append("".join(current_chunk))
+
+for idx, text in enumerate(chunks, 1):
+    out_path = os.path.join(DESKTOP, f"{PREFIX}{idx}.txt")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(text)
+    print(f"✅ Создан: {out_path} ({len(text.encode('utf-8')) // 1024} KB)")
+
+print(f"\nГотово! Всего частей сайта на Рабочем столе: {len(chunks)}")
+EOF

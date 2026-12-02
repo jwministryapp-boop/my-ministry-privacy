@@ -69,6 +69,10 @@ function switchScreenshotLanguage(folderName, displayLangName, badgeEl) {
 
   document.querySelectorAll('img[data-shot-file]').forEach(function(img) {
     var file = img.getAttribute('data-shot-file');
+    img.onerror = function() {
+      this.onerror = null;
+      this.src = prefix + '/screenshots/English/' + file;
+    };
     img.src = prefix + '/screenshots/' + encodedFolder + '/' + file;
   });
 
