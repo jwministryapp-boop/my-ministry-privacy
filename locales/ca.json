@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "ca",
+  "og_locale": "ca_ES",
+  "name": "Català",
+  "flag": "🇪🇸",
+  "title": "JW Ministry: aplicació per als testimonis de Jehovà: servei de camp, informes i territoris",
+  "description": "Aplicació gratuïta dels Testimonis de Jehovà per a iPhone i iPad: temporitzador del servei de camp, informe mensual, hores de pioner, calendari, horari de lectura de la Bíblia, hàbits espirituals i territoris.",
+  "keywords": "JW Ministry, Jehovà, testimoni, servei de camp, informe, temporitzador, pioner, hores, bíblia, estudi, calendari, visita de tornada, territoris, hàbits espirituals, programació de lectura de la Bíblia, giny, planificador, notes",
+  "nav_screens": "Pantalles d'aplicacions",
+  "nav_features": "Totes les característiques",
+  "nav_languages": "Més de 35 idiomes",
+  "nav_privacy": "Privadesa",
+  "nav_donate": "Projecte de suport",
+  "nav_faq": "Preguntes freqüents",
+  "badge": "Disponible per a iPhone i iPad • Versió 2.3 • Més de 35 idiomes",
+  "hero_title": "Servei de camp, hores de pioners, territoris i lectura de la Bíblia",
+  "hero_sub": "Aplicació gratuïta i 100% privada per als Testimonis de Jehovà a iPhone i iPad: temporitzador de servei en directe amb ginys, informe mensual, calendari de pioners, territoris casa per casa, visites de tornada, estudis bíblics, hàbits espirituals i un programa de lectura de la Bíblia de 66 llibres.",
+  "cta_appstore": "Descarrega a l'App Store",
+  "cta_donate": "Donar suport al desenvolupador",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Idiomes d'interfície",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Dades privades i fora de línia",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Disseny natiu de SwiftUI",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Gratuït, sense subscripcions",
+  "screens_title": "Exploreu totes les pantalles de JW Ministry",
+  "screens_sub": "Captures de pantalla reals de l'aplicació. Navega per les 8 pantalles, des del temporitzador del ministeri en directe i la llista d'estudiants de la Bíblia fins als objectius del calendari pioners, les targetes de territori i el mode fosc OLED.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Pestanya Inici i Temporitzador en directe",
+      "Feu un seguiment del vostre temps de ministeri fins al segon (08:04:08). Posa en pausa, desa per informar o restableix amb un sol toc. Augmenteu els estudis bíblics durant la sessió, adjunteu estudiants de la Bíblia específics (p. ex., Àlex), escriviu notes de la sessió (número de territori, acompanyant) i consulteu el temps total dedicat avui."
+    ],
+    [
+      "1-1.jpg",
+      "Hàbits espirituals i anells de progrés",
+      "Feu un seguiment dels hàbits espirituals diaris, setmanals i mensuals (text diari, lectura de la Bíblia, preparació de reunions, culte familiar), obriu el text diari directament a la biblioteca JW i afegiu hàbits personalitzats."
+    ],
+    [
+      "1-2.jpg",
+      "Horari de lectura de la Bíblia",
+      "Quadrícula interactiva dels 66 llibres de la Bíblia amb 5 rutes de lectura (clàssic, cronològic, Evangelis primer, equilibrat, més curt primer), previsió de la data de finalització i lectura d'un toc a la biblioteca JW."
+    ],
+    [
+      "2.jpg",
+      "2. Gestor d'Estudiants de la Bíblia",
+      "Manteniu una llista organitzada dels vostres estudiants de la Bíblia. Enregistreu la publicació exacta de l'estudi, la lliçó i la secció (per exemple: \"Gaudeu la vida per sempre!, lliçó 24, secció 3\") i afegiu estudiants nous en qüestió de segons."
+    ],
+    [
+      "3.jpg",
+      "3. Any de servei i informes mensuals",
+      "Canvia entre els anys de servei (2025–2026, 2026–2027), supervisa les hores totals de l'any de servei i les hores restants, revisa cada mes amb registres de sessions detallats, recomptes d'estudis, etiquetes d'estudiants i comparteix el teu informe mensual el dia 1."
+    ],
+    [
+      "4.jpg",
+      "4. Calendari Pioneer i progrés de l'objectiu",
+      "Consulteu la vostra funció actual (Poner habitual: 50 h, Auxiliar 15/30 h o Editor) i l'objectiu mensual personal (p. ex., 55 h). La barra de progrés visual mostra les hores completades aquest mes, les hores mensuals restants i el saldo complet de l'any de servei juntament amb la vostra programació diària."
+    ],
+    [
+      "5.jpg",
+      "5. Targetes del territori i registre de porta a porta",
+      "Adjunteu fotos de mapes o edificis del territori (p. ex., Territori A-8), filtreu adreces i registreu cada visita amb la data, l'estat de la visita ('Primera visita', 'No a casa', 'Refusa') i notes a la porta com ara 'Sense intercomunicador'."
+    ],
+    [
+      "6.jpg",
+      "6. Configuració flexible i còpia de seguretat al núvol",
+      "Exporteu o importeu còpies de seguretat JSON completes mitjançant els botons superiors del núvol. Configureu la vostra funció de servei, l'objectiu horari mensual personalitzat, l'any de servei de setembre a agost, recordatoris d'informes de l'1 del mes a les 20:00 i les notificacions de visites de retorn després de N dies."
+    ],
+    [
+      "7.jpg",
+      "7. Mode fosc OLED negre veritable (temporitzador)",
+      "Dissenyat per a la comoditat durant els testimonis nocturns i l'estalvi de bateria als iPhones OLED. Els accents morats d'alt contrast mantenen els controls clars en qualsevol il·luminació."
+    ],
+    [
+      "8.jpg",
+      "8. Mode fosc OLED (configuració i objectius)",
+      "Cada pantalla, full i widget s'adapten perfectament a les aparences clares i fosques del sistema iOS."
+    ]
+  ],
+  "feat_sec_title": "Tot el que necessiteu per al ministeri organitzat",
+  "feat_sec_sub": "Creat específicament al voltant del flux de treball real d'editors, pioners auxiliars, pioners regulars i pioners especials.",
+  "features": [
+    [
+      "⏱️",
+      "Temporitzador intel·ligent, widgets i activitats en directe",
+      "Inicieu el temporitzador del ministeri des de l'aplicació, el giny de la pantalla d'inici o la pantalla de bloqueig. El teu temporitzador actiu es manté visible a l'illa dinàmica i la pantalla de bloqueig fins i tot quan l'iPhone està bloquejat."
+    ],
+    [
+      "📚",
+      "Estudis bíblics i progrés de publicacions",
+      "Enllaça els estudis bíblics directament amb les entrades d'informes diaris. Feu un seguiment del nom de cada alumne i de la lliçó actual a \"Gaudeu la vida per sempre!\" o qualsevol altre ajut a l'estudi."
+    ],
+    [
+      "📊",
+      "Funcions de servei i objectius horàries personals",
+      "Admet Publisher, Auxiliary Pioneer (15 o 30 hores), Regular Pioneer (50 hores), Special Pioneer / Missionary (90/100 hores), a més d'una substitució personalitzada d'\"Objectiu personal\" (p. ex., 55 hores/mes)."
+    ],
+    [
+      "🗓️",
+      "Any de servei (setembre-agost) i calendari",
+      "Planifiqueu les reunions del ministeri, els horaris recurrents i el culte familiar al calendari. Compareu les hores previstes amb les reals, convertiu les sessions planificades en entrades d'informes amb un simple lliscament i feu un seguiment del vostre objectiu pioner anual."
+    ],
+    [
+      "🗺️",
+      "Territoris, apartaments i recordatoris de visites",
+      "Creeu targetes per a territoris, edificis d'apartaments de diversos pisos i cases privades. Adjunteu fotos de mapes, targetes de codi de colors, cerqueu per adreça o nom del resident i rebeu recordatoris automàtics per tornar a visitar."
+    ],
+    [
+      "🔒",
+      "Privadesa 100% al dispositiu i còpies de seguretat completes",
+      "Sense registre, sense comptes, sense servidors externs i sense analítiques. Tots els registres i les fotos del territori es mantenen localment al vostre iPhone/iPad, amb l'exportació i restauració instantània de còpies de seguretat a iCloud Drive o Files."
+    ]
+  ],
+  "lang_sec_title": "Totalment localitzat en més de 35 idiomes",
+  "lang_sec_sub": "La interfície de l'aplicació, els widgets i les notificacions coincideixen automàticament amb l'idioma del vostre dispositiu:",
+  "donate_badge": "Projecte independent i sense publicitat",
+  "donate_title": "Donar suport al desenvolupament de JW Ministry",
+  "donate_sub": "JW Ministry és creat i mantingut per un desenvolupador independent per a ús personal. No hi ha anuncis, ni nivells de pagament ni subscripcions. Si l'aplicació facilita el vostre ministeri, podeu donar suport a futures actualitzacions d'iOS i a la renovació de la llicència de desenvolupador d'Apple:",
+  "card_fiat_title": "Suport amb targeta (a tot el món)",
+  "card_fiat_desc": "Consell ràpid d'un sol cop o assistència mensual des de qualsevol país mitjançant Boosty o Patreon:",
+  "btn_boosty": "Suport a Boosty (targetes/Apple Pay)",
+  "btn_patreon": "Suport a Patreon",
+  "card_crypto_title": "Transferència de criptografia directa (comissió de plataforma del 0%)",
+  "card_crypto_desc": "Transferència instantània directament a la cartera del desenvolupador:",
+  "usdt_label": "USDT (només xarxa TRC-20 / TRON):",
+  "ton_label": "TON/USDT (xarxa TON):",
+  "copy_btn": "Còpia",
+  "copied_msg": "Copiat!",
+  "crypto_warn": "Per a USDT (TRC-20), envieu actius només a través de la xarxa TRON.",
+  "faq_title": "Preguntes freqüents",
+  "faqs": [
+    [
+      "Com complementa JW Ministry la Biblioteca JW per als Testimonis de Jehovà?",
+      "Tot i que la JW Library s'utilitza per llegir la Bíblia, les publicacions i les reunions de la congregació, JW Ministry està dissenyada específicament per fer un seguiment del vostre ministeri de camp personal: registrar les hores d'informes del servei del camp, planificar el vostre horari de pioner regular o auxiliar (15, 30, 50 o 100 hores), gestionar els registres personals del territori i fer el seguiment dels estudiants de la Bíblia."
+    ],
+    [
+      "On es guarden els meus registres del ministeri i les notes del territori?",
+      "Exclusivament al vostre dispositiu (iPhone o iPad). L'aplicació no té una base de dades externa ni un servidor al núvol, cosa que garanteix la total confidencialitat de les vostres notes i adreces personals."
+    ],
+    [
+      "Com puc transferir les meves dades a un iPhone o iPad nou?",
+      "Obriu la pestanya Configuració i toqueu la icona de càrrega al núvol a l'extrem superior dret per exportar un fitxer de còpia de seguretat complet (incloses les fotos del territori) a iCloud Drive o AirDrop. Al dispositiu nou, toqueu la icona de descàrrega al núvol per restaurar-ho tot en un sol toc."
+    ],
+    [
+      "Com funcionen els recordatoris automàtics de visites de tornada?",
+      "A Configuració → Notificacions, activeu \"Recorda les visites de tornada a adreces\" i configureu l'interval (per exemple, 3 dies). Si no heu registrat una visita de seguiment a una adreça durant aquest període, l'aplicació us ho recordarà suaument."
+    ],
+    [
+      "L'aplicació és compatible amb l'any de servei setembre-agost?",
+      "Sí! Tant la pestanya Informe com el resum del calendari calculen les hores mensuals i anuals durant l'any de servei oficial de setembre a agost, incloses les hores restants per assolir el vostre objectiu pioner anual."
+    ],
+    [
+      "JW Ministry és un bon substitut de ServicePlanner o MyTime a l'iPhone?",
+      "Sí! JW Ministry es manté activament per a les últimes versions d'iOS i iPadOS, que inclou activitats en directe a la pantalla de bloqueig i l'illa dinàmica, ginys interactius de la pantalla d'inici, un generador d'edificis d'apartaments, seguiment del calendari planificat i real i còpies de seguretat d'iCloud Drive amb un sol toc."
+    ],
+    [
+      "L'aplicació funciona completament fora de línia durant el ministeri porta a porta?",
+      "Absolutament. Tots els temporitzadors, mapes de territori, registres d'apartaments i notes d'estudiants de la Bíblia funcionen 100% fora de línia sense necessitat de dades mòbils ni Wi-Fi."
+    ],
+    [
+      "Puc convertir un esdeveniment del ministeri planificat al calendari en una entrada d'informe?",
+      "Sí. Simplement feu lliscar qualsevol sessió del ministeri planificada al calendari i toqueu \"Per informar\"; la durada es registra automàticament al vostre informe mensual i es dedueix de les hores planejades restants."
+    ],
+    [
+      "El JW Ministry inclou un programa de lectura de la Bíblia integrat amb la JW Library?",
+      "Sí! A la pestanya Hàbits de la pantalla d'inici, obteniu un programa de lectura de la Bíblia interactiu de 66 llibres amb 5 rutes de lectura (clàssic, cronològic, Evangelis primer, barreja equilibrada, més curta primer), una previsió de data de finalització i enllaços \"Llegir a JW Library\" d'un toc per al següent capítol sense llegir i el text diari."
+    ],
+    [
+      "Com funciona el rastrejador d'hàbits espirituals?",
+      "Us permet comprovar els hàbits espirituals diaris, setmanals i mensuals (text diari, lectura de la Bíblia, preparació de reunions, estudi personal, culte familiar, difusió de JW i presentació d'informes) amb anells de progrés visual i suport per a hàbits personalitzats."
+    ]
+  ],
+  "footer_privacy": "Política de privadesa",
+  "footer_issues": "Suport i comentaris de GitHub",
+  "footer_contact": "Contacta amb el desenvolupador",
+  "seo_sec_title": "Creat per al servei de camp dels Testimonis de Jehovà i el ministeri pioner",
+  "seo_sec_sub": "Com JW Ministry ajuda els editors, els pioners auxiliars, els pioners regulars i els pioners especials a organitzar el seu any de servei.",
+  "seo_pillars": [
+    [
+      "Pioners regulars i especials (50, 90 i 100 hores / Any de servei de 600 hores)",
+      "Ser pioner habitual requereix fer un seguiment tant de l'objectiu mensual de 50 hores com de l'objectiu de l'any de servei de setembre a agost de 600 hores. JW Ministry calcula automàticament les hores de ministeri completades, el saldo mensual restant i el progrés de l'any de servei complet. Estableix un objectiu mensual personal personalitzat (p. ex., 55 hores), programa els dies del ministeri al Calendari i compara les teves hores planificades amb el temps real que has informat."
+    ],
+    [
+      "Pioners auxiliars (15 i 30 hores) i editors de la congregació",
+      "Unir-se a una campanya especial, a la visita del superintendent de circuit o a la temporada de Memorial com a pioner auxiliar? Canvia el teu paper a Auxiliary Pioneer (15 h o 30 h) en segons. Els editors de la congregació poden registrar les sessions diàries del ministeri, fer un seguiment dels estudis bíblics i habilitar una notificació automàtica l'1 de cada mes a les 20:00 perquè no oblideu mai enviar el vostre informe de servei del camp."
+    ],
+    [
+      "Territoris casa a casa, generador d'apartaments i visites de tornada",
+      "Substituïu els fulls de paper per targetes de territori digital organitzades. Adjunteu fotos de mapes del territori, targetes de codi de colors amb 10 colors elegants i genereu edificis d'apartaments sencers de diversos pisos per entrades i pisos amb un sol toc. Enregistreu els estats de \"Primera visita\", \"No a casa\" o \"Rebuig\", cerqueu a tots els territoris per adreça o nom del resident i rebeu recordatoris automàtics quan sigui el moment de tornar a visitar."
+    ],
+    [
+      "Progrés dels estudiants de la Bíblia i substitució moderna d'iOS per a aplicacions heretades",
+      "Manteniu una llista detallada dels vostres estudiants de la Bíblia juntament amb la seva publicació d'estudi actual (com ara \"Gaudeu la vida per sempre!\"), el número de la lliçó i la secció. Connecteu els estudiants directament a la vostra sessió de temporitzador perquè el vostre recompte d'estudis mensual sigui sempre precís. Construït de manera nativa amb SwiftUI per als últims models d'iPhone i iPad, JW Ministry és l'alternativa moderna ideal a les aplicacions descontinuades com ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant i Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "Cerques populars del servei de camp cobertes per JW Ministry:",
+  "seo_tags": [
+    "aplicació de servei de camp dels testimonis de Jehovà",
+    "informe del servei de camp dels testimonis de Jehovà",
+    "les hores de pioner dels testimonis de Jehovà",
+    "jw horaris i horaris habituals dels pioners",
+    "jw pioner auxiliar 15 i 30 hores",
+    "Seguidor d'hores de pioner especial de jw",
+    "servei dels testimonis de Jehovà any 2026",
+    "planificador anual de jw i servei",
+    "Descàrrega gratuïta de l'aplicació d'informes de servei de camp jw",
+    "Aplicació de gestor de territoris jw per a iOS",
+    "planificador de serveis jw & my time jw alternative",
+    "aplicació d'horari de lectura de la bíblia jw",
+    "rastrejador diari de lectura de la Bíblia per a iPhone",
+    "jw hàbits espirituals i seguiment de rutines",
+    "pla de lectura cronològica de la Bíblia iOS"
+  ],
+  "qr_scan_title": "Escaneja amb iPhone/iPad",
+  "qr_scan_sub": "Apunteu la càmera per obrir-la a l'App Store",
+  "shot_lang_label": "Idioma de la interfície a les captures de pantalla:",
+  "comp_title": "Per què els editors i els pioners canvien a JW Ministry",
+  "comp_sub": "Comparació paral·lela per al seguiment del servei de camp, la programació pionera i la gestió del territori.",
+  "comp_headers": [
+    "Característica",
+    "Quadern de paper",
+    "Aplicacions heretades",
+    "JW Ministeri 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Temporitzador del Ministeri en directe a la pantalla de bloqueig i l'illa dinàmica",
+      "No",
+      "No",
+      "Sí (activitats en directe)"
+    ],
+    [
+      "Calculadora d'objectius Pioneer (15, 30, 50, 100 h) i Any de servei de 600 h",
+      "Càlcul manual",
+      "Parcial",
+      "Objectiu automàtic + personalitzat"
+    ],
+    [
+      "Calendari planificat versus real i conversió de lliscar a informe",
+      "No",
+      "No",
+      "Flux de treball d'1 lliscament integrat"
+    ],
+    [
+      "Generador d'edificis d'apartaments + fotos del territori i 10 etiquetes de colors",
+      "Tapes de paper",
+      "Només text",
+      "Targetes visuals completes + cerca"
+    ],
+    [
+      "Recordatoris de visites de tornada i notificació d'informes del 1r del mes",
+      "No",
+      "Bàsica",
+      "Notificacions intel·ligents d'iOS"
+    ],
+    [
+      "Privadesa 100% al dispositiu i còpia de seguretat completa d'iCloud Drive amb fotos",
+      "Fàcil de perdre",
+      "Sovint es trenca al nou iOS",
+      "Restauració instantània i fora de línia"
+    ],
+    [
+      "Suport natiu per a iOS, iPad, mode fosc OLED i més de 35 idiomes",
+      "—",
+      "Descatalogat",
+      "Arquitectura moderna de SwiftUI"
+    ]
+  ],
+  "filter_all": "Tots (10)",
+  "filter_light": "Llum (8)",
+  "filter_dark": "fosc (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Novetats a la versió 2.0.1",
+  "wn_items": [
+    "Nou rastrejador d'hàbits espirituals a la pestanya Inici: anells de progrés diaris/setmanals/mensuals, hàbits personalitzats, configuració de l'estat civil per al culte familiar i un recordatori d'informe urgent el dia 5.",
+    "Programa de lectura de la Bíblia: 5 rutes de lectura, seguiment de capítols als 66 llibres, previsió de la data de finalització i enllaços \"Llegir a la biblioteca JW\" d'un sol toc.",
+    "Seguiment de l'objectiu dual a Calendari i widgets: visualitzeu tant el vostre requisit de funció (p. ex., 30 h/50 h) com un objectiu mensual personal addicional en un anell de progrés doble.",
+    "Compatibilitat de disseny adaptatiu complet per a pantalles plegables d'iPhone Duo i iPadOS.",
+    "S'han afegit enllaços \"Comparteix l'aplicació\" i \"lloc web de l'aplicació\" a Configuració."
+  ],
+  "howto_name": "Com fer el seguiment de les hores de servei de camp i la programació de Pioneer a l'iPhone",
+  "howto_steps": [
+    [
+      "Definiu la vostra funció de servei i l'objectiu mensual",
+      "Trieu Publisher, Auxiliary Pioneer (15/30 h) o Regular Pioneer (50 h) a Configuració o establiu un objectiu horària mensual personalitzat."
+    ],
+    [
+      "Executeu el temporitzador o la programació en directe al calendari",
+      "Feu un seguiment del ministeri de camp a la pantalla de bloqueig i a l'illa dinàmica, o feu lliscar els esdeveniments programats del calendari directament al vostre informe."
+    ],
+    [
+      "Territoris de registre i estudis bíblics",
+      "Enregistreu les visites de casa per casa, l'estat dels apartaments i adjunteu els estudiants de la Bíblia amb la seva lliçó actual."
+    ],
+    [
+      "Comparteix el teu informe mensual de servei de camp",
+      "El dia 1 del mes, obriu la pestanya Informe per revisar i compartir les vostres hores completades i els estudis bíblics."
+    ]
+  ],
+  "nav_comp": "Comparació",
+  "sticky_sub": "iPhone i iPad • Gratuït",
+  "feature_badges": [
+    "Seguiment del temps • Activitats en directe",
+    "Estudis bíblics • Progrés de la lliçó",
+    "Funcions de servei • 15 / 30 / 50 / 100 h",
+    "Any de servei • Pla vs. Real",
+    "Registre del territori • Cerca i alertes",
+    "Privadesa al dispositiu • Còpia de seguretat d'iCloud"
+  ],
+  "pillar_badges": [
+    "Ministeri Pioner Regular i Especial",
+    "Pioners i editors auxiliars",
+    "Territoris de casa a casa i personals",
+    "Estudis bíblics i disseny modern d'iOS"
+  ],
+  "pillar_Checklists": [
+    [
+      "Seguiment automàtic de 50 h mensuals i 600 h de setembre a agost",
+      "Substitució de l'objectiu d'hora mensual personalitzada (p. ex., 55 h/mes)",
+      "Barra de progrés doble que compara les hores programades amb les informades"
+    ],
+    [
+      "Canvia amb un sol toc als objectius Auxiliary Pioneer de 15 o 30 h",
+      "Format i compartició instantània d'informes mensuals el dia 1",
+      "Notificació de recordatori suau l'1 de cada mes a les 20:00"
+    ],
+    [
+      "Generador d'apartaments de diverses plantes per entrades i pisos",
+      "Fotos del mapa del territori, 10 temes de colors i cerca instantània de residents/adreces",
+      "Recordatoris automàtics de visites de retorn després del nombre de dies que hàgiu triat"
+    ],
+    [
+      "Feu un seguiment de les lliçons exactes a \"Gaudeu la vida per sempre!\" per a cada alumne",
+      "Creat de manera nativa per a iOS i iPadOS amb Dynamic Island i OLED Dark Mode",
+      "Reemplaçament modern complet de les aplicacions ServicePlanner i MyTime heretades"
+    ]
+  ],
+  "rev_title": "Estimat per Publishers & Pioneers Worldwide",
+  "rev_sub": "Felicitacions reals dels germans i germanes que fan servir JW Ministry al seu servei del camp diari.",
+  "reviews": [
+    [
+      "Alex, pioner habitual",
+      "Tenir les hores planificades mensualment sumes automàticament al calendari juntament amb les meves hores reals informades és un canvi de joc per mantenir el meu programa de 50 hores en bon camí."
+    ],
+    [
+      "Sarah, pionera auxiliar",
+      "El temporitzador d'activitat en directe de la pantalla de bloqueig i la conversió amb 1 llisca dels plans de Calendar a les entrades d'informes fan que el seguiment sigui de 15 i 30 hores sense esforç. Net, ràpid i 100% privat."
+    ],
+    [
+      "David, editor de la congregació",
+      "El generador de l'edifici d'apartaments i la cerca instantània a través de les notes del territori van substituir tots els meus fulls de paper. Els recordatoris de visites de tornada m'ajuden a no perdre'm cap seguiment."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Total automàtic d'hores planificades mensuals al calendari amb una barra de progrés dual planificada i real.",
+    "Conversió amb 1 llisca de qualsevol sessió del ministeri de Calendar programada directament en una entrada d'informe mensual.",
+    "Cerca instantània per adreça o nom de resident als territoris, a més de 10 temes de colors per a targetes de territori.",
+    "Suport del proper any de servei (2026–2027) a la pestanya Informe amb un resum del saldo anual elegant.",
+    "Optimització total per a les darreres versions d'iOS i iPadOS i protecció de còpia de seguretat millorada al dispositiu."
+  ],
+  "bible_page": {
+    "title": "6 plans de lectura de la Bíblia i seguiment d'hàbits espirituals | Ministeri JW",
+    "desc": "Pràctic programa diari de lectura de la Bíblia per a iPhone i iPad: els 66 llibres, 6 plans (clàssic, cronològic i més), previsió de finalització i integració de JW Library.",
+    "h1": "Horari de lectura de la Bíblia i seguiment d'hàbits espirituals",
+    "intro": "Feu un seguiment de cada capítol dels 66 llibres de la Bíblia, trieu entre 6 plans de lectura, consulteu la vostra data estimada de finalització i obriu el següent capítol no llegit o el text diari directament a JW Library.",
+    "routes_title": "6 plans de lectura de la Bíblia integrats",
+    "s1_t": "66 Books Interactive Grid",
+    "s1_d": "Marqueu capítols i feu un seguiment del progrés a través de les Escriptures gregues hebrees i cristianes.",
+    "s2_t": "Hàbits espirituals quotidians",
+    "s2_d": "Els sons de progrés per al dia, la setmana i el mes a més d'un toc de text diari a JW Library.",
+    "routes": [
+      [
+        "1. Clàssic",
+        "Del Gènesi a l'Apocalipsi: lectura seqüencial de tota la Bíblia."
+      ],
+      [
+        "2. Cronològic",
+        "Llibres ordenats per ordre d'esdeveniments històrics i escrits."
+      ],
+      [
+        "3. Evangelis Primer",
+        "Comenceu per les Escriptures Gregues Cristianes i després passeu a les Escriptures Hebrees."
+      ],
+      [
+        "4. Barreja equilibrada",
+        "Alternant història, poesia i Evangelis per a una varietat diària."
+      ],
+      [
+        "5. El més curt primer",
+        "Des dels llibres més curts fins als més llargs per a una ràpida sensació de progrés."
+      ],
+      [
+        "6. Bíblia sencera en un any",
+        "Llegiu tota la Bíblia en 365 dies: de 3 a 4 capítols al dia amb un indicador de progrés diari clar."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Calculadora d'horaris Pioneer (15, 30, 50 i 600 hores) | Ministeri JW",
+    "desc": "Calculadora gratuïta d'hores de pioners en línia per als Testimonis de Jehovà. Calcula el teu horari setmanal i diari de servei de camp per a un pioner de 15 h, 30 h auxiliar o 50 h regular (any de servei de 600 h).",
+    "h1": "Calculadora d'horaris Pioneer",
+    "intro": "Planifiqueu les vostres hores de servei de camp per a 15 h o 30 h de Pioneer auxiliar, Pioneer regular de 50 h (600 hores per any de servei) o un objectiu personalitzat.",
+    "label_goal": "Objectiu mensual",
+    "opt_15": "Pioner auxiliar — 15 h/mes",
+    "opt_30": "Auxiliar Pioneer — 30 h/mes",
+    "opt_50": "Regular Pioneer — 50 h/mes",
+    "opt_90": "Pioner especial — 90 h/mes",
+    "opt_100": "Pioner especial — 100 h/mes",
+    "label_days": "Dies ministerials per setmana",
+    "res_week": "Hores per setmana",
+    "res_day": "Hores per dia de ministeri",
+    "res_year": "Per any de servei",
+    "unit_h": "h",
+    "cta_app": "Horari de seguiment a JW Ministry",
+    "cta_bible": "Horari de lectura de la Bíblia"
+  },
+  "wn_title_23": "Novetats a la versió 2.3 (inclòs 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Suport d'iOS 16+ i «Les meves tasques»:</strong> disponible de nou en més dispositius; La pantalla d'inici mostra fins a 3 properes tasques (entre setmana, cap de setmana, a més de la nova categoria «Altres» per a tasques personals) i les píndoles del temporitzador (+ / −) s'apliquen immediatament.",
+    "<strong>Visió general de l'any de servei (mapa de calor de 365 dies):</strong> mapa de calor d'activitat interactiu de 365 dies amb un resum anual detallat del ministeri.",
+    "<strong>«Hores de crèdit» i Exportació neta de l'editor:</strong> feu un seguiment de les hores de crèdit incloses en els totals anuals pioners i s'inclouen per separat a les exportacions d'informes, a més d'un format d'informe net per als editors.",
+    "<strong>Seguiment del període de retenció del territori:</strong> recordatori automàtic de devolució de 2 setmanes i neteja de notes amb un sol toc (tot mantenint les adreces i les marques \"No truquis\").",
+    "<strong>\"Hort espiritual\" i premis interactius:</strong> feu créixer el vostre jardí, guanyeu premis per assolir objectius constantment i establiu recordatoris intel·ligents per a hàbits espirituals i plans de calendari.",
+    "<strong>Enllaç d'Estudiants de la Bíblia i JW Library millorat:</strong> recompte mensual únic d'estudiants, edició/eliminació ràpida directament de l'informe i redirecció automàtica de l'App Store si la biblioteca JW no està instal·lada."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Altres formes de pagament (Crypto · 0% de quota)",
+    "hm_kicker": "Novetat a v2.2 – v2.3 • Vista prèvia interactiva",
+    "hm_title": "Tot el vostre any de servei, d'un cop d'ull.",
+    "hm_sub": "El mapa de calor de visió general de l'any de servei de 365 dies mostra el vostre ritme diari, les hores de crèdit i el saldo anual de pioners. Passa el cursor o toca qualsevol dia:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Any de servei Total",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Jornades actives",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Per davant de Goal",
+    "hm_hint": "Passeu el cursor o toqueu qualsevol quadrat del dia per inspeccionar-lo",
+    "hm_less": "Menys",
+    "hm_more": "Més",
+    "cta_h2": "El teu ministeri, en bon camí.",
+    "cta_p": "Baixeu JW Ministry gratuïtament per a iPhone, iPad i iPhone Duo. Admet iOS 16 i posteriors.",
+    "cta_meta": "Gratis per sempre · Sense anuncis · Més de 35 idiomes · 100% privat",
+    "cta_qr_lbl": "Escaneja per descarregar",
+    "bento_head_t": "Dissenyat fins al més mínim detall.",
+    "bento_head_s": "Els aspectes més destacats de JW Ministry 2.3: ràpid, tranquil i pensat per a dispositius Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Visió general de l'any de servei",
+        "Mapa de calor d'activitat interactiu de 365 dies",
+        "Vegeu tot el vostre any de servei d'un cop d'ull, amb Hores de crèdit i totals anuals pioners."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Suport més ampli",
+        "iPhone, iPad i iPhone Duo",
+        "Disponible de nou en més dispositius amb Dynamic Island nadius, Activitats en directe i dissenys plegables."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Idiomes d'interfície",
+        "Localització realment global",
+        "Gairebé el doble d'idiomes que alternatives. Els widgets i les alertes coincideixen amb el vostre dispositiu automàticament."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Al dispositiu i fora de línia",
+        "Privat per disseny",
+        "Sense comptes, sense servidors externs, sense rastrejadors. Còpia de seguretat de JSON + Fotos amb 1 toc a iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Per sempre. Zero Anuncis.",
+        "Sense subscripcions ni murs de pagament",
+        "Totes les funcions (jardí espiritual, les meves tasques i horari de lectura de la Bíblia) són 100% gratuïtes."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Un canvi de joc per als pioners",
+        "Tenir les hores planificades mensualment sumades automàticament juntament amb les meves hores reals informades manté el meu programa de 50 hores en bon camí.",
+        "Alex · App Store"
+      ],
+      [
+        "Jardí espiritual i hàbits",
+        "Si marqueu el text diari i la lectura de la Bíblia amb enllaços d'un sol toc a la biblioteca de JW, les rutines espirituals diàries són senzilles.",
+        "Sarah · App Store"
+      ],
+      [
+        "Net, ràpid i privat",
+        "El temporitzador d'activitat en directe de la pantalla de bloqueig i la conversió amb 1 llisca dels plans de Calendar a les entrades d'informes funcionen perfectament.",
+        "Hannah · App Store"
+      ],
+      [
+        "S'han substituït tots els papers",
+        "El generador d'apartaments i el rastrejador de períodes amb territori amb neteja de notes amb un sol toc són genials.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "El mapa de calor de 365 dies és fantàstic",
+        "La descripció general de l'any de servei a la v2.2/2.3 sembla una aplicació nativa d'Apple i realment motiva la coherència.",
+        "Daniel · App Store"
+      ],
+      [
+        "Sense anuncis, 100% fora de línia",
+        "Sense registre, sense subscripcions, funciona als soterranis sense senyal i es restaura en qüestió de segons mitjançant iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Hores de crèdit fetes correctament",
+        "Finalment, una aplicació que inclou les hores de crèdit en els totals anuals pioners i les enumera clarament quan s'exporten informes.",
+        "Nathan · App Store"
+      ],
+      [
+        "Preciós a l'iPad",
+        "Revisar el meu programa de lectura de la Bíblia i Les meves tasques a l'iPad al vespre és tranquil i sense esforç.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pausa el moviment",
+    "play_lbl": "▶ Reprendre el moviment",
+    "pi_lbl1": "Actual: 50 h / 50 h",
+    "pi_lbl2": "Any de servei: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1r · 20:00 — Presentar informe",
+    "pi_terr": "Territori A-8 · Edifici 1",
+    "pi_study_b": "Gaudeix de la vida per sempre!",
+    "pi_study_t": "Lliçó 24 · Secció 3"
+  }
+}

@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, yehova, şahitleri, tarla hizmeti, sahalar, rapor, öncü, saat, kutsal kitap, tetkik, tekrar ziyaret, takvim, zamanlayıcı, notlar",
   "nav_screens": "Ekranlar",
   "nav_features": "Özellikler",
-  "nav_languages": "35+ Dil",
+  "nav_languages": "60+ Dil",
   "nav_privacy": "Gizlilik",
   "nav_donate": "Destek Ol",
   "nav_faq": "SSS",
-  "badge": "iPhone ve iPad • Sürüm 2.0.1 • 35+ Dil",
+  "badge": "iPhone ve iPad • Sürüm 2.3 • 60+ Dil",
   "hero_title": "Tarla hizmeti, rapor, öncülük, sahalar ve Kutsal Kitap okuma",
   "hero_sub": "iPhone ve iPad için ücretsiz ve gizli Yehova'nın Şahitleri uygulaması: widget'lı sayaç, aylık rapor, öncü takvimi, saha kartları, tekrar ziyaretler, Kutsal Kitap tetkikleri, ruhi alışkanlıklar ve okuma programı.",
   "cta_appstore": "App Store'dan İndir",
   "cta_donate": "Geliştiriciyi Destekle",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Arayüz Dili",
   "stat_2_val": "100%",
   "stat_2_lbl": "Yerel ve Gizli",
@@ -192,7 +192,7 @@
     "Özellik",
     "Kağıt Notlar",
     "Eski Uygulamalar",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -232,7 +232,7 @@
       "%100 Çevrimdışı ve güvenli"
     ],
     [
-      "Yeni iOS, iPad, OLED karanlık mod ve 35+ dil desteği",
+      "Yeni iOS, iPad, OLED karanlık mod ve 60+ dil desteği",
       "—",
       "Güncellenmiyor",
       "Modern SwiftUI tasarımı"
@@ -368,11 +368,11 @@
     "En yeni iOS ve iPadOS sürümleri için tam optimizasyon ve güçlendirilmiş yedekleme koruması."
   ],
   "bible_page": {
-    "title": "5 Kutsal Kitap okuma programı ve ruhi alışkanlık takibi | JW Ministry",
-    "desc": "iPhone ve iPad için kullanışlı günlük Kutsal Kitap okuma programı: 66 kitabın tamamı, 5 seçenek (klasik, kronolojik ve diğerleri), bitiş tahmini ve JW Library entegrasyonu.",
+    "title": "6 Kutsal Kitap okuma programı ve ruhi alışkanlık takibi | JW Ministry",
+    "desc": "iPhone ve iPad için kullanışlı günlük Kutsal Kitap okuma programı: 66 kitabın tamamı, 6 seçenek (klasik, kronolojik ve diğerleri), bitiş tahmini ve JW Library entegrasyonu.",
     "h1": "5 Kutsal Kitap okuma programı ve ruhi alışkanlık takibi",
-    "intro": "iPhone ve iPad için kullanışlı günlük Kutsal Kitap okuma programı: 66 kitabın tamamı, 5 seçenek (klasik, kronolojik ve diğerleri), bitiş tahmini ve JW Library entegrasyonu.",
-    "routes_title": "5 Yerleşik İncil Okuma Planı",
+    "intro": "iPhone ve iPad için kullanışlı günlük Kutsal Kitap okuma programı: 66 kitabın tamamı, 6 seçenek (klasik, kronolojik ve diğerleri), bitiş tahmini ve JW Library entegrasyonu.",
+    "routes_title": "6 Yerleşik İncil Okuma Planı",
     "s1_t": "66 Kitap İnteraktif Izgara",
     "s1_d": "Bölümleri işaretleyin ve İbranice ve Yunanca Kutsal Yazılardaki ilerlemeyi takip edin.",
     "s2_t": "Günlük Manevi Alışkanlıklar",
@@ -397,6 +397,10 @@
       [
         "5. Önce En Kısa",
         "Hızlı bir ilerleme hissi için en kısa kitaplardan en uzunlarına kadar."
+      ],
+      [
+        "6. Bir Yılda Bütün İncil",
+        "İncil'in tamamını 365 gün içinde, günde 3-4 bölüm olarak ve net bir günlük ilerleme takibiyle okuyun."
       ]
     ]
   },
@@ -418,5 +422,127 @@
     "unit_h": "sa",
     "cta_app": "JW Ministry Takip Programı",
     "cta_bible": "İncil Okuma Programı"
+  },
+  "wn_title_23": "Sürüm 2.3'teki Yenilikler (2.1–2.2 dahil)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Desteği ve «Ödevlerim»:</strong> yine daha fazla cihazda mevcut; Ana ekran yaklaşan 3 ödevi gösterir (hafta ortası, hafta sonu artı kişisel görevler için yeni \"Diğer\" kategorisi) ve zamanlayıcı hapları (+ / −) hemen uygulanır.",
+    "<strong>Hizmet Yılına Genel Bakış (365 Günlük Isı Haritası):</strong> Ayrıntılı yıllık bakanlık özetini içeren etkileşimli 365 günlük aktivite ısı haritası.",
+    "<strong>«Kredi Saatleri» ve Temiz Yayıncı Dışa Aktarımı:</strong> öncü yıllık toplamlara dahil edilen ve rapor dışa aktarımlarında ayrı olarak listelenen kredi saatlerinin yanı sıra Yayıncılar için temiz bir rapor formatını izleyin.",
+    "<strong>Bölge Bekletme Dönemi Takibi:</strong> 2 haftalık otomatik iade hatırlatıcısı ve tek dokunuşla not temizleme (adresleri ve \"Arama\" işaretlerini korurken).",
+    "<strong>İnteraktif \"Ruhsal Bahçe\" ve Ödüller:</strong> Bahçenizi büyütün, hedeflerinize sürekli olarak ulaşarak ödüller kazanın ve manevi alışkanlıklar ve takvim planları için akıllı hatırlatıcılar ayarlayın.",
+    "<strong>Geliştirilmiş İncil Tetkikçileri ve JW Kütüphane Bağlantısı:</strong> benzersiz aylık öğrenci sayısı, doğrudan rapordan hızlı düzenleme/kaldırma ve JW Kütüphanesi yüklü değilse otomatik App Store yönlendirmesi."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Diğer ödeme yöntemleri (Kripto · %0 ücret)",
+    "hm_kicker": "v2.2 – v2.3'teki yenilikler • İnteraktif Önizleme",
+    "hm_title": "Bir bakışta tüm hizmet yılınız.",
+    "hm_sub": "365 Günlük Hizmet Yılına Genel Bakış ısı haritası günlük hızınızı, Kredi Saatlerinizi ve yıllık öncü bakiyenizi gösterir. Herhangi bir gün üzerine gelin veya dokunun:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Hizmet Yılı Toplamı",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktif Günler",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Gol Önünde",
+    "hm_hint": "İncelemek için herhangi bir gün karesinin üzerine gelin veya dokunun",
+    "hm_less": "Daha az",
+    "hm_more": "Daha Fazla",
+    "cta_h2": "Bakanlığınız yolunda.",
+    "cta_p": "JW Minister'ı iPhone, iPad ve iPhone Duo için ücretsiz indirin. iOS 16 ve sonraki sürümleri destekler.",
+    "cta_meta": "Sonsuza kadar ücretsiz · Reklamsız · 60+ dil · %100 özel",
+    "cta_qr_lbl": "İndirmek için tarayın",
+    "bento_head_t": "En küçük ayrıntısına kadar tasarlandı.",
+    "bento_head_s": "JW Minister 2.3'ün öne çıkan özellikleri: hızlı, sakin ve Apple cihazları için özenle hazırlanmış.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Hizmet Yılına Genel Bakış",
+        "Etkileşimli 365 günlük etkinlik ısı haritası",
+        "Kredi Saatleri ve öncü yıllık toplamlarla birlikte tüm hizmet yılınızı bir bakışta görün."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Daha Geniş Destek",
+        "iPhone, iPad ve iPhone Duo",
+        "Yerel Dinamik Ada, Canlı Etkinlikler ve katlanabilir düzenlerle yeniden daha fazla cihazda kullanılabilir."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Arayüz Dilleri",
+        "Gerçekten küresel yerelleştirme",
+        "Alternatiflerin neredeyse iki katı kadar dil. Widget'lar ve uyarılar cihazınızla otomatik olarak eşleşir."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Cihazda ve Çevrimdışı",
+        "Tasarım gereği özel",
+        "Hesap yok, harici sunucu yok, sıfır izleyici. JSON + Fotoğrafları iCloud Drive'a yedeklemeye 1 dokunun."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Sonsuza kadar. Sıfır Reklam.",
+        "Abonelik veya ödeme duvarı yok",
+        "Her özellik (Manevi Bahçe, Ödevlerim ve İncil Okuma Programı) %100 ücretsizdir."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Öncüler için oyun değiştirici",
+        "Aylık olarak planlanan saatlerin rapor edilen fiili saatlerle birlikte otomatik olarak toplanması, 50 saatlik programımın yolunda gitmesini sağlıyor.",
+        "Alex · App Store"
+      ],
+      [
+        "Manevi Bahçe ve Alışkanlıklar",
+        "Tek dokunuşla JW Library bağlantılarıyla Günlük Metin ve Kutsal Kitap okumalarını kontrol etmek, günlük manevi rutinleri zahmetsiz hale getirir.",
+        "Sarah · App Store"
+      ],
+      [
+        "Temiz, hızlı ve özel",
+        "Kilit Ekranı Canlı Etkinlik zamanlayıcısı ve Takvim planlarından Rapor girişlerine tek kaydırmayla dönüştürme sorunsuz bir şekilde çalışır.",
+        "Hannah · App Store"
+      ],
+      [
+        "Tüm kağıt fişlerini değiştirdi",
+        "Tek dokunuşla not temizleme özelliğine sahip apartman oluşturucu ve bölge tutma dönemi izleyicisi mükemmeldir.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 günlük ısı haritası harika",
+        "v2.2/2.3'teki Hizmet Yılına Genel Bakış, yerel bir Apple uygulamasına benziyor ve tutarlılığı gerçekten motive ediyor.",
+        "Daniel · App Store"
+      ],
+      [
+        "Sıfır reklam, %100 çevrimdışı",
+        "Kayıt yok, abonelik yok, bodrum katlarında sinyal olmadan çalışıyor ve iCloud Drive aracılığıyla saniyeler içinde geri yükleniyor.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kredi saatleri doğru uygulandı",
+        "Son olarak, öncü yıllık toplamlarda Kredi Saatleri'ni içeren ve raporları dışa aktarırken bunları temiz bir şekilde listeleyen bir uygulama.",
+        "Nathan · App Store"
+      ],
+      [
+        "iPad'de muhteşem",
+        "Akşamları iPad'de Kutsal Kitap okuma programımı ve Ödevlerimi gözden geçirmek sakin ve zahmetsiz geliyor.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Hareketi duraklat",
+    "play_lbl": "▶ Harekete devam et",
+    "pi_lbl1": "Gerçek: 50 sa / 50 sa",
+    "pi_lbl2": "Hizmet Yılı: 604 / 600 saat",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Raporu Gönder",
+    "pi_terr": "Bölge A-8 · Bina 1",
+    "pi_study_b": "Sonsuza Kadar Hayatın Tadını Çıkarın!",
+    "pi_study_t": "Ders 24 · Bölüm 3"
   }
 }

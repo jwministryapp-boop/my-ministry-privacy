@@ -1,6 +1,7 @@
 from datetime import date
 #!/usr/bin/env python3
 import os
+import re
 import json
 from urllib.parse import quote
 
@@ -61,6 +62,127 @@ def get_ga_script():
     gtag('js', new Date());
     gtag('config', '{ga_id}');
   </script>"""
+
+
+def build_clean_v23_sections(code, d, prefix):
+    ui = d.get("v23_ui", LANGS["en"].get("v23_ui", {}))
+    sec_hm = f"""<section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">{ui.get("hm_kicker", "")}</span>
+              <h2>{ui.get("hm_title", "")}</h2>
+              <p>{ui.get("hm_sub", "")}</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>{ui.get("hm_s1_v", "604 h")}</strong><span>{ui.get("hm_s1_l", "")}</span></div>
+              <div class="hm-pill"><strong>{ui.get("hm_s2_v", "231")}</strong><span>{ui.get("hm_s2_l", "")}</span></div>
+              <div class="hm-pill"><strong>{ui.get("hm_s3_v", "+4.0 h")}</strong><span>{ui.get("hm_s3_l", "")}</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">{ui.get("hm_hint", "")}</span>
+            <span class="heatmap-legend">{ui.get("hm_less", "Less")} <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> {ui.get("hm_more", "More")}</span>
+          </div>
+        </div>
+      </div>
+    </section>"""
+
+    sec_cta = f"""<section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="{prefix}/assets/logo.png" alt="JW Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW Ministry v{CFG["version"]}</strong>
+            </div>
+            <h2>{ui.get("cta_h2", "")}</h2>
+            <p>{ui.get("cta_p", "")}</p>
+            <div class="cta-row">
+              <a href="{CFG["app_store_url"]}" class="btn btn-primary" target="_blank" rel="noopener"> {d.get("cta_appstore", "Download on the App Store")}</a>
+            </div>
+            <div class="final-cta-meta">{ui.get("cta_meta", "")}</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="{prefix}/assets/img/qr-appstore.png" alt="QR App Store JW Ministry" width="120" height="120" loading="lazy" />
+            <span>{ui.get("cta_qr_lbl", "")}</span>
+          </div>
+        </div>
+      </div>
+    </section>"""
+    return sec_hm, sec_cta
+
+def build_apple_and_reviews(code, d):
+    ui = d.get("v23_ui", LANGS["en"].get("v23_ui", {}))
+    b_cards_html = "".join([
+        f'<article class="ab-card {span}"><div><span class="ab-kicker">{kicker}</span><div class="ab-big-num">{num}</div></div><div><h3>{title}</h3><p>{desc}</p></div></article>'
+        for span, num, kicker, title, desc in ui.get("bento_cards", [])
+    ])
+    sec_apple = f"""<section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>{ui.get("bento_head_t", "")}</h2>
+          <p>{ui.get("bento_head_s", "")}</p>
+        </div>
+        <div class="apple-bento-grid">{b_cards_html}</div>
+      </div>
+    </section>"""
+
+    def make_cards(lst):
+        return "".join([
+            f'<article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">{t}</div><p class="rev-pro-body">{b}</p></div><div class="rev-pro-meta">{a}</div></article>'
+            for t, b, a in lst
+        ])
+
+    r1_html = make_cards(ui.get("rev_row1", []))
+    r2_html = make_cards(ui.get("rev_row2", []))
+    pause_lbl = ui.get("pause_lbl", "❚❚ Pause motion")
+    play_lbl = ui.get("play_lbl", "▶ Resume motion")
+    marquee_html = f"""<div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="{pause_lbl}" data-play="{play_lbl}" onclick="toggleReviewsMarquee(this)" aria-pressed="false">{pause_lbl}</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track">{r1_html}{r1_html}</div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track">{r2_html}{r2_html}</div>
+            </div>
+          </div>
+        </div>"""
+    return sec_apple, marquee_html
+
+def get_pillar_infographic(idx, code):
+    ui = LANGS.get(code, LANGS["en"]).get("v23_ui", LANGS["en"].get("v23_ui", {}))
+    if idx == 0:
+        return f"""<div class="pi-viz pi-bars">
+            <div class="pi-row"><span>{ui.get("pi_lbl1", "Actual: 50 h / 50 h")}</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>{ui.get("pi_lbl2", "Service Year: 604 / 600 h")}</span><strong>{ui.get("pi_plus", "+4 h")}</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>"""
+    if idx == 1:
+        return f"""<div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">{ui.get("pi_b1", "15 h")}</span><span class="pi-chip active">{ui.get("pi_b2", "30 h")}</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>{ui.get("pi_rem", "1st · 20:00 — Submit Report")}</span></div>
+          </div>"""
+    if idx == 2:
+        return f"""<div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>{ui.get("pi_terr", "Territory A-8 · Building 1")}</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>"""
+    return f"""<div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>{ui.get("pi_study_b", "Enjoy Life Forever!")}</strong><span>{ui.get("pi_study_t", "Lesson 24 · Section 3")}</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>"""
 
 def render(code, d, is_root=False):
     prefix = "." if is_root else ".."
@@ -147,9 +269,11 @@ def render(code, d, is_root=False):
         c_items = p_checks[idx] if idx < len(p_checks) else []
         li_html = "".join([f"<li>{check_svg}<span>{ci}</span></li>" for ci in c_items])
         ul_block = f'<ul class="pillar-list">{li_html}</ul>' if li_html else ""
+        viz_block = get_pillar_infographic(idx, code)
         seo_pillars_html.append(f'''<article class="seo-card">
           <span class="pillar-kicker">{pkicker}</span>
           <h3>{pt}</h3>
+          {viz_block}
           <p>{pd}</p>
           {ul_block}
         </article>''')
@@ -177,7 +301,10 @@ def render(code, d, is_root=False):
 
     faqs_html = [f'<details class="faq-item"><summary>{q}</summary><p>{a}</p></details>' for q, a in d["faqs"]]
     reviews_html = [f'<article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“{rt}”</p><div class="review-author">{ra}</div></article>' for ra, rt in d.get("reviews", [])]
+    wn_items_23_html = [f"<li>{item}</li>" for item in d.get("wn_items_23", d.get("wn_items", []))]
     wn_items_html = [f"<li>{item}</li>" for item in d.get("wn_items", [])]
+    sec_hm, sec_cta = build_clean_v23_sections(code, d, prefix)
+    sec_apple, marquee_html = build_apple_and_reviews(code, d)
     wn_items_18_html = [f"<li>{item}</li>" for item in d.get("wn_items_18", [])]
 
     schema = [
@@ -226,6 +353,7 @@ def render(code, d, is_root=False):
 
     replacements = {
         "{{PREFIX}}": prefix,
+        "{{HTML_DIR}}": d.get("dir", "ltr"),
         "{{CANONICAL_URL}}": canonical,
         "{{HREFLANG_TAGS}}": "\n  ".join(hreflangs),
         "{{LANG_PILLS}}": "\n        ".join(pills),
@@ -247,7 +375,13 @@ def render(code, d, is_root=False):
         "{{LANG_BADGES}}": "\n            ".join(badges_html),
         "{{FAQ_LIST}}": "\n          ".join(faqs_html),
         "{{REVIEWS_GRID}}": "\n          ".join(reviews_html),
+        "{{WN_TITLE_23}}": d.get("wn_title_23", d.get("wn_title", "What's New in Version 2.3")),
+        "{{WN_LIST_ITEMS_23}}": "\n            ".join(wn_items_23_html),
         "{{WN_LIST_ITEMS}}": "\n            ".join(wn_items_html),
+        "{{SECTION_HEATMAP_SPOTLIGHT}}": sec_hm,
+        "{{SECTION_FINAL_CTA}}": sec_cta,
+        "{{SECTION_APPLE_BENTO}}": sec_apple,
+        "{{REVIEWS_MARQUEE_HTML}}": marquee_html,
         "{{WN_LIST_ITEMS_18}}": "\n            ".join(wn_items_18_html),
         "{{GA_SCRIPT}}": get_ga_script(),
         "{{APP_STORE_ID}}": CFG["app_store_id"],
@@ -257,6 +391,7 @@ def render(code, d, is_root=False):
         "{{PATREON_URL}}": CFG["patreon_url"],
         "{{USDT_TRC20}}": CFG["usdt_trc20"],
         "{{TON_ADDRESS}}": CFG["ton_address"],
+        "{{OTHER_PAY_TITLE}}": d.get("v23_ui", {}).get("other_pay_title", "Other payment methods (Crypto · 0% fee)"),
         "{{CONTACT_EMAIL}}": CFG["contact_email"],
         "{{GITHUB_ISSUES_URL}}": CFG["github_issues_url"]
     }
@@ -267,6 +402,10 @@ def render(code, d, is_root=False):
     html = TEMPLATE
     for k, v in replacements.items():
         html = html.replace(k, v)
+    if "<body" in html:
+        head_part, body_part = html.split("<body", 1)
+        body_part = body_part.replace("JW Ministry", "JW&nbsp;Ministry")
+        html = head_part + "<body" + body_part
     return html
 
 with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
@@ -303,9 +442,7 @@ url_blocks.append(f"  <url>\n    <loc>{base_url}/ru/pioneer-calculator/</loc>\n 
 url_blocks.append(f"  <url>\n    <loc>{base_url}/bible-reading-schedule/</loc>\n    <lastmod>{today_iso}</lastmod>\n    <lastmod>{date.today().isoformat()}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>")
 url_blocks.append(f"  <url>\n    <loc>{base_url}/ru/bible-reading-schedule/</loc>\n    <lastmod>{today_iso}</lastmod>\n    <lastmod>{date.today().isoformat()}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>")
 url_blocks.append(f"  <url>\n    <loc>{base_url}/privacy-policy.html</loc>\n    <lastmod>{today_iso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>")
-for lc in CFG["supported_langs"]:
-    if lc != "en":
-        url_blocks.append(f"  <url>\n    <loc>{base_url}/{lc}/privacy-policy.html</loc>\n    <lastmod>{today_iso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>")
+# Single English privacy-policy.html only in sitemap
 
 sitemap_content = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "\n".join(url_blocks) + "\n</urlset>\n"
 with open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -377,12 +514,29 @@ def render_privacy(code, d, is_root=False):
         html = html.replace(k, v)
     return html
 
-with open(os.path.join(BASE, "privacy-policy.html"), "w", encoding="utf-8") as f:
-    f.write(render_privacy("en", LANGS["en"], is_root=True))
+PRIV_REDIRECT_HTML = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://jwministry.org/privacy-policy.html" />
+  <meta http-equiv="refresh" content="0; url=https://jwministry.org/privacy-policy.html" />
+  <title>Redirecting to Privacy Policy — JW Ministry</title>
+  <script>window.location.replace("https://jwministry.org/privacy-policy.html");</script>
+</head>
+<body>
+  <p>Redirecting to <a href="https://jwministry.org/privacy-policy.html">Privacy Policy</a>...</p>
+</body>
+</html>"""
 
-for code, data in LANGS.items():
+with open(os.path.join(BASE, "privacy-policy.html"), "w", encoding="utf-8") as f:
+    en_priv = render_privacy("en", LANGS["en"], is_root=True)
+    en_priv = re.sub(r'<script>\(function\(\)\{try\{var ua=.*?</script>', '', en_priv, flags=re.S)
+    f.write(en_priv)
+
+for code in LANGS.keys():
     with open(os.path.join(BASE, code, "privacy-policy.html"), "w", encoding="utf-8") as f:
-        f.write(render_privacy(code, data, is_root=False))
+        f.write(PRIV_REDIRECT_HTML)
 
 print("✅ Политика конфиденциальности и Поддержка сгенерированы на всех 6 языках!")
 
@@ -511,7 +665,7 @@ if os.path.exists(calc_tpl_file):
             "{{APP_STORE_URL}}": CFG.get("app_store_url", "https://apps.apple.com/us/app/jw-ministry/id6756040136"),
             "{{CURRENT_LANG_LABEL}}": f'{d.get("flag","")} {d.get("name", code)}',
             "{{LANG_LINKS}}": "\n".join(lang_links),
-            "{{BADGE}}": "JW Ministry • v2.0.1",
+            "{{BADGE}}": f"JW Ministry • v{CFG['version']}",
             "{{H1}}": cp["h1"],
             "{{INTRO}}": cp["intro"],
             "{{LBL_GOAL}}": cp["label_goal"],
@@ -556,10 +710,26 @@ for code in CFG["supported_langs"]:
             _html = _hf.read()
         if "jw-tools-bar" not in _html and "<footer" in _html:
             _bar = f"""
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="{_bible_href}" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 {_bible_lbl} →</a>
-      <a href="{_calc_href}" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ {_calc_lbl} →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="{_bible_href}" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>{_bible_lbl}</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="{_calc_href}" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>{_calc_lbl}</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 """

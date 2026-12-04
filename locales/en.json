@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehovah, witness, field service, report, timer, pioneer, hours, bible, study, calendar, return visit, territories, spiritual habits, bible reading schedule, widget, planner, notes",
   "nav_screens": "App Screens",
   "nav_features": "All Features",
-  "nav_languages": "35+ Languages",
+  "nav_languages": "60+ Languages",
   "nav_privacy": "Privacy",
   "nav_donate": "Support Project",
   "nav_faq": "FAQ",
-  "badge": "Available for iPhone & iPad • Version 2.0.1 • 35+ Languages",
+  "badge": "Available for iPhone & iPad • Version 2.3 • 60+ Languages",
   "hero_title": "Field Service, Pioneer Hours, Territories & Bible Reading",
   "hero_sub": "Free, 100% private app for Jehovah's Witnesses on iPhone and iPad: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.",
   "cta_appstore": "Download on the App Store",
   "cta_donate": "Support the Developer",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Interface Languages",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline & Private Data",
@@ -114,7 +114,7 @@
       "No registration, no accounts, no external servers, and zero analytics. All records and territory photos stay locally on your iPhone/iPad, with instant backup export & restore to iCloud Drive or Files."
     ]
   ],
-  "lang_sec_title": "Fully Localized into 35+ Languages",
+  "lang_sec_title": "Fully Localized into 60+ Languages",
   "lang_sec_sub": "The app interface, widgets, and notifications automatically match your device language:",
   "donate_badge": "Independent & Ad-Free Project",
   "donate_title": "Support the Development of JW Ministry",
@@ -223,7 +223,7 @@
     "Feature",
     "Paper Notebook",
     "Legacy Apps",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -263,7 +263,7 @@
       "Offline & Instant Restore"
     ],
     [
-      "Native Support for Latest iOS, iPad, OLED Dark Mode & 35+ Languages",
+      "Native Support for Latest iOS, iPad, OLED Dark Mode & 60+ Languages",
       "—",
       "Discontinued",
       "Modern SwiftUI Architecture"
@@ -399,11 +399,11 @@
     "Full optimization for the latest iOS & iPadOS releases and enhanced on-device backup protection."
   ],
   "bible_page": {
-    "title": "5 Bible Reading Schedule Plans & Spiritual Habits Tracker | JW Ministry",
-    "desc": "Convenient daily Bible reading schedule for iPhone & iPad: all 66 books, 5 plans (Classic, Chronological, and more), completion forecast, and JW Library integration.",
+    "title": "6 Bible Reading Schedule Plans & Spiritual Habits Tracker | JW Ministry",
+    "desc": "Convenient daily Bible reading schedule for iPhone & iPad: all 66 books, 6 plans (Classic, Chronological, and more), completion forecast, and JW Library integration.",
     "h1": "Bible Reading Schedule & Spiritual Habits Tracker",
-    "intro": "Track every chapter across all 66 Bible books, choose from 5 reading plans, see your estimated completion date, and open the next unread chapter or Daily Text directly in JW Library.",
-    "routes_title": "5 Built-in Bible Reading Plans",
+    "intro": "Track every chapter across all 66 Bible books, choose from 6 reading plans, see your estimated completion date, and open the next unread chapter or Daily Text directly in JW Library.",
+    "routes_title": "6 Built-in Bible Reading Plans",
     "s1_t": "66 Books Interactive Grid",
     "s1_d": "Check off chapters and track progress across Hebrew and Christian Greek Scriptures.",
     "s2_t": "Daily Spiritual Habits",
@@ -428,6 +428,10 @@
       [
         "5. Shortest First",
         "From the shortest books to the longest for a quick sense of progress."
+      ],
+      [
+        "6. Whole Bible in a Year",
+        "Read the entire Bible in 365 days — 3–4 chapters a day with a clear daily progress tracker."
       ]
     ]
   },
@@ -449,5 +453,127 @@
     "unit_h": "h",
     "cta_app": "Track Schedule in JW Ministry",
     "cta_bible": "Bible Reading Schedule"
+  },
+  "wn_title_23": "What's New in Version 2.3 (incl. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Support & «My Assignments»:</strong> available on more devices again; Home screen shows up to 3 upcoming assignments (midweek, weekend, plus new «Other» category for personal tasks), and timer pills (+ / −) apply immediately.",
+    "<strong>Service Year Overview (365-Day Heatmap):</strong> interactive 365-day activity heatmap with a detailed yearly ministry summary.",
+    "<strong>«Credit Hours» & Clean Publisher Export:</strong> track credit hours included in pioneer yearly totals and listed separately in report exports, plus a clean report format for Publishers.",
+    "<strong>Territory Holding Period Tracker:</strong> automatic 2-week return reminder and one-tap note cleanup (while keeping addresses and «Do not call» marks).",
+    "<strong>Interactive «Spiritual Garden» & Awards:</strong> grow your garden, earn awards for consistently reaching goals, and set smart reminders for spiritual habits and calendar plans.",
+    "<strong>Improved Bible Students & JW Library Link:</strong> unique monthly student count, quick edit/remove right from the report, and automatic App Store redirect if JW Library is not installed."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Other payment methods (Crypto · 0% fee)",
+    "hm_kicker": "New in v2.2 – v2.3 • Interactive Preview",
+    "hm_title": "Your entire service year, at a glance.",
+    "hm_sub": "The 365-day Service Year Overview heatmap shows your daily pace, Credit Hours, and annual pioneer balance. Hover or tap any day:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Service Year Total",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Active Days",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Ahead of Goal",
+    "hm_hint": "Hover or tap any day square to inspect",
+    "hm_less": "Less",
+    "hm_more": "More",
+    "cta_h2": "Your ministry, on track.",
+    "cta_p": "Download JW Ministry free for iPhone, iPad, and iPhone Duo. Supports iOS 16 and later.",
+    "cta_meta": "Free forever · No ads · 60+ languages · 100% private",
+    "cta_qr_lbl": "Scan to download",
+    "bento_head_t": "Designed down to the smallest detail.",
+    "bento_head_s": "The highlights of JW Ministry 2.3 — fast, calm, and thoughtfully crafted for Apple devices.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Service Year Overview",
+        "Interactive 365-day activity heatmap",
+        "See your entire year of service at a glance, complete with Credit Hours and pioneer yearly totals."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Broader Support",
+        "iPhone, iPad & iPhone Duo",
+        "Available on more devices again with native Dynamic Island, Live Activities, and foldable layouts."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Interface Languages",
+        "Truly global localization",
+        "Almost twice as many languages as alternatives. Widgets and alerts match your device automatically."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "On-Device & Offline",
+        "Private by design",
+        "No accounts, no external servers, zero trackers. 1-tap JSON + Photos backup to iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Forever. Zero Ads.",
+        "No subscriptions or paywalls",
+        "Every feature — Spiritual Garden, My Assignments, and Bible Reading Schedule — is 100% free."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Game changer for pioneers",
+        "Having monthly planned hours automatically totaled alongside my actual reported hours keeps my 50-hour schedule on track.",
+        "Alex · App Store"
+      ],
+      [
+        "Spiritual Garden & Habits",
+        "Checking off Daily Text and Bible reading with 1-tap JW Library links makes daily spiritual routines effortless.",
+        "Sarah · App Store"
+      ],
+      [
+        "Clean, fast & private",
+        "Lock Screen Live Activity timer and 1-swipe conversion from Calendar plans to Report entries work seamlessly.",
+        "Hannah · App Store"
+      ],
+      [
+        "Replaced all paper slips",
+        "The apartment generator and territory holding period tracker with one-tap note cleanup are brilliant.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-day heatmap is awesome",
+        "The Service Year Overview in v2.2/2.3 looks like a native Apple app and really motivates consistency.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero ads, 100% offline",
+        "No sign-up, no subscriptions, works in basements with no signal, and restores in seconds via iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Credit hours done right",
+        "Finally an app that includes Credit Hours in pioneer yearly totals and lists them cleanly when exporting reports.",
+        "Nathan · App Store"
+      ],
+      [
+        "Gorgeous on iPad",
+        "Reviewing my Bible reading schedule and My Assignments on iPad in the evening feels calm and effortless.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pause motion",
+    "play_lbl": "▶ Resume motion",
+    "pi_lbl1": "Actual: 50 h / 50 h",
+    "pi_lbl2": "Service Year: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1st · 20:00 — Submit Report",
+    "pi_terr": "Territory A-8 · Building 1",
+    "pi_study_b": "Enjoy Life Forever!",
+    "pi_study_t": "Lesson 24 · Section 3"
   }
 }

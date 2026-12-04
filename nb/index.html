@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nb">
+<html lang="nb" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="nb_NO" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Gratis app for Jehovas vitner på iPhone og iPad: timer, månedsrapport, pionertimer, kalender, bibelleseplan, åndelige vaner, distriktskort og bibelstudier.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Norwegian%20Bokm%C3%A5l/1.jpg",
       "https://jwministry.org/screenshots/Norwegian%20Bokm%C3%A5l/1-1.jpg",
@@ -251,8 +305,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -260,9 +314,9 @@
           <a href="#screens">Skjermbilder</a>
           <a href="#features">Funksjoner</a>
           <a href="#comparison">Sammenligning</a>
-          <a href="#languages">35+ Språk</a>
+          <a href="#languages">60+ Språk</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Personvern</a>
+          <a href="../privacy-policy.html">Personvern</a>
           <a href="#donate" class="nav-donate-pill">Støtt</a>
         </nav>
 
@@ -272,7 +326,8 @@
             <span>Norsk Bokmål</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -308,6 +363,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -323,19 +405,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Skjermbilder</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Funksjoner</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Sammenligning</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Språk</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Språk</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Personvern</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Personvern</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Støtt</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">For iPhone og iPad • Versjon 2.0.1 • 35+ Språk</span>
+          <span class="badge">For iPhone og iPad • Versjon 2.3 • 60+ Språk</span>
           <h1>Felttjeneste, rapport, pionertimer, distrikter og bibelleseplan</h1>
           <p class="lead">Gratis og privat app for Jehovas vitner på iPhone og iPad: timer med widgeter, månedsrapport, pionerkalender, distriktskort, gjenbesøk, bibelstudier, åndelige vaner og bibelleseplan.</p>
           <div class="cta-row">
@@ -346,23 +429,32 @@
               Støtt utvikleren
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Språk</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Språk</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Lokalt & Privat</div></div>
           <div class="stat-box"><div class="stat-val">iPhone & iPad</div><div class="stat-lbl">Ekte iOS-design</div></div>
           <div class="stat-box"><div class="stat-val">0 Reklame</div><div class="stat-lbl">Helt gratis</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Skann med kameraet for å laste ned i App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Skann med kameraet for å laste ned i App Store</div>
@@ -375,13 +467,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Utforsk alle skjermbildene i JW Ministry</h2>
+          <h2>Utforsk alle skjermbildene i JW&nbsp;Ministry</h2>
           <p>Ekte skjermbilder på norsk — fra tjenestetidtaker og bibelkurser til pionerkalender, distriktskort og mørk OLED-modus.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Språk på skjermbilder:</span>
               <strong id="active-shot-lang-name">Norsk Bokmål</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -395,94 +499,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Start-fanen & Tjenestetidtaker — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Start-fanen & Tjenestetidtaker — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Start-fanen & Tjenestetidtaker</h3><p>Mål tiden i felttjenesten på sekundet, legg til bibelkurser, velg elev og skriv distriktsnotater.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Åndelige vaner og fremdriftsringer — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Åndelige vaner og fremdriftsringer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Åndelige vaner og fremdriftsringer</h3><p>Følg daglige, ukentlige og månedlige vaner (dagstekst, bibellesning, møteforberedelse, familiestudium), åpne dagsteksten direkte i JW Library og legg til egne vaner.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Bibelleseplan — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Bibelleseplan — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Bibelleseplan</h3><p>Interaktiv oversikt over alle 66 bibelbøker med 5 leseruter (Klassisk, Kronologisk, Evangeliene først, Balansert, Korte først), beregnet sluttdato og direkte åpning i JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Bibelkurselever — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Bibelkurselever — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Bibelkurselever</h3><p>Lagre hver elev med aktuell publikasjon, leksjon og punkt (f.eks. «Et håp om en lys framtid, leksjon 24»).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Månedsrapport & Tjenesteår — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Månedsrapport & Tjenesteår — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Månedsrapport & Tjenesteår</h3><p>Bytt mellom tjenesteår (2025–2026, 2026–2027), se totalt antall timer og del rapporten den 1. i måneden.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalender & Pionermål — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalender & Pionermål — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Kalender & Pionermål</h3><p>Velg oppgave (Alminnelig pioner – 50 t, Hjelpepioner – 15/30 t eller Forkynner) eller sett et personlig månedsmål.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Distriktskort & Fra hus til hus — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Distriktskort & Fra hus til hus — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Distriktskort & Fra hus til hus</h3><p>Legg ved bilder av distriktskartet, filtrer adresser og noter hvert besøk («Første besøk», «Ikke hjemme», «Avvist»).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Innstillinger, Påminnelser & iCloud-backup — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Innstillinger, Påminnelser & iCloud-backup — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Innstillinger, Påminnelser & iCloud-backup</h3><p>Eksporter og importer fulle sikkerhetskopier, slå på rapportpåminnelse den 1. kl. 20:00 og varsler for gjenbesøk.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED Mørk modus (Tidtaker) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED Mørk modus (Tidtaker) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. OLED Mørk modus (Tidtaker)</h3><p>Behagelig mørkt tema for kveldsforkynnelse og batterisparing.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Mørk modus (Innstillinger) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Norwegian%20Bokm%C3%A5l/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Mørk modus (Innstillinger) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED Mørk modus (Innstillinger)</h3><p>Tilpasser seg automatisk lys og mørk modus i iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Designet ned til minste detalj.</h2>
+          <p>Høydepunktene i JW&nbsp;Ministry 2.3 – raskt, rolig og gjennomtenkt laget for Apple-enheter.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Tjenesteårsoversikt</span><div class="ab-big-num">365</div></div><div><h3>Interaktivt 365-dagers aktivitetsvarmekart</h3><p>Se hele tjenesteåret ditt på et øyeblikk, komplett med kreditttimer og årlige pionerer.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Bredere støtte</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad og iPhone Duo</h3><p>Tilgjengelig på flere enheter igjen med innfødte Dynamic Island, Live Activities og sammenleggbare oppsett.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Grensesnittspråk</span><div class="ab-big-num">60+</div></div><div><h3>Virkelig global lokalisering</h3><p>Nesten dobbelt så mange språk som alternativer. Widgets og varsler samsvarer automatisk med enheten din.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">På enheten og frakoblet</span><div class="ab-big-num">100%</div></div><div><h3>Privat av design</h3><p>Ingen kontoer, ingen eksterne servere, null sporere. 1-trykks JSON + Bilder-sikkerhetskopi til iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">For alltid. Null annonser.</span><div class="ab-big-num">Free</div></div><div><h3>Ingen abonnementer eller betalingsmurer</h3><p>Hver funksjon – Spiritual Garden, My Assignments og Bibelleseplan – er 100 % gratis.</p></div></article></div>
       </div>
     </section>
 
@@ -545,22 +659,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Nyheter i versjon 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Hva er nytt i versjon 2.3 (inkl. 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>iOS 16+ Support & «Mine oppdrag»:</strong> tilgjengelig på flere enheter igjen; Startskjermen viser opptil 3 kommende oppgaver (midtuke, helg, pluss ny «Annet»-kategori for personlige oppgaver), og tidtakerpiller (+/-) gjelder umiddelbart.</li>
+            <li><strong>Tjenesteårsoversikt (365-dagers varmekart):</strong> interaktivt 365-dagers aktivitetsvarmekart med et detaljert årlig departementsoppsummering.</li>
+            <li><strong>«Credit Hours» & Clean Publisher Export:</strong> spor kreditttimer inkludert i pionerens årlige totaler og oppført separat i rapporteksporter, pluss et rent rapportformat for publisister.</li>
+            <li><strong>Territory Holding Period Tracker:</strong> automatisk 2-ukers returpåminnelse og notatopprydding med ett trykk (mens adresser og «Ikke ring»-merker beholdes).</li>
+            <li><strong>Interaktiv «Åndelig hage» og priser:</strong> skap hagen din, tjen priser for konsekvent å nå mål, og sett smarte påminnelser om åndelige vaner og kalenderplaner.</li>
+            <li><strong>Forbedret Bible Students & JW Library Link:</strong> unik månedlig elevtelling, rask redigering/fjerning rett fra rapporten, og automatisk App Store-viderekobling hvis JW Library ikke er installert.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Ny seksjon «Åndelige vaner» på Start-fanen: fremdriftsringer (Dag / Uke / Måned), egne vaner, valg for familiestudium og viktig påminnelse den 5. i måneden.</li>
             <li>Bibelleseplan: 5 leseruter, kapittelsporing i alle 66 bøker, estimert sluttdato og knappen «Les i JW Library».</li>
             <li>Dobbelt mål i Kalender og widgeter: vis både pionermålet (30 eller 50 t) og et ekstra personlig månedsmål i en dobbeltring.</li>
             <li>Full tilpasning for brettbar iPhone Duo-skjerm og iPadOS.</li>
             <li>Lagt til «Del appen» og «Nettside» i Innstillinger.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Automatisk summering av planlagte timer i Kalenderen med dobbel fremdriftslinje (Planlagt vs. Faktisk).</li>
             <li>Konverter en planlagt tjenesteavtale i Kalenderen direkte til rapporten med ett sveip.</li>
             <li>Lynraskt søk etter adresse eller navn i alle distrikter samt 10 fargetemaer for distriktskort.</li>
@@ -571,14 +694,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Nytt i v2.2 – v2.3 • Interaktiv forhåndsvisning</span>
+              <h2>Hele tjenesteåret ditt, på et øyeblikk.</h2>
+              <p>Varmekartet for 365-dagers serviceåroversikt viser ditt daglige tempo, kreditttimer og årlig pionersaldo. Hold markøren eller trykk på hvilken som helst dag:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Tjenesteår totalt</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Aktive dager</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Foran mål</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Hold musepekeren eller trykk på en dagfire for å inspisere</span>
+            <span class="heatmap-legend">Mindre <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Mer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Hvorfor forkynnere og pionerer velger JW Ministry</h2>
+          <h2>Hvorfor forkynnere og pionerer velger JW&nbsp;Ministry</h2>
           <p>Sammenligning for felttjenesterapport, pionertimeplan og distriktskort.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Funksjon</th><th class="">Papirnotater</th><th class="">Eldre apper</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Live-tidtaker på låseskjermen & Dynamic Island</td><td class="">Nei</td><td class="">Nei</td><td class="highlight-col">Ja (Live Activities)</td></tr><tr><td class="">Pionertimer (15, 30, 50 t) & tjenesteår (600 t) beregning</td><td class="">Manuelt</td><td class="">Delvis</td><td class="highlight-col">Automatisk + Eget mål</td></tr><tr><td class="">Plan vs. Faktisk i Kalenderen & sveip til Rapport</td><td class="">Nei</td><td class="">Nei</td><td class="highlight-col">Med ett sveip</td></tr><tr><td class="">Blokk-/leilighetsgenerator + Distriktsbilder & 10 farger</td><td class="">Papirlapper</td><td class="">Kun tekst</td><td class="highlight-col">Visuelle kort + Søk</td></tr><tr><td class="">Påminnelser om gjenbesøk & rapport den 1. i måneden</td><td class="">Nei</td><td class="">Enkel</td><td class="highlight-col">Smarte iOS-varsler</td></tr><tr><td class="">100 % lokalt personvern & full iCloud Drive-backup med bilder</td><td class="">Lett å miste</td><td class="">Feil ved bytte av iPhone</td><td class="highlight-col">100 % Offline & trygt</td></tr><tr><td class="">Støtter nyeste iOS, iPad, OLED mørk modus & 35+ språk</td><td class="">—</td><td class="">Oppdateres ikke</td><td class="highlight-col">Moderne SwiftUI-design</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Funksjon</th><th class="">Papirnotater</th><th class="">Eldre apper</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Live-tidtaker på låseskjermen & Dynamic Island</td><td class="">Nei</td><td class="">Nei</td><td class="highlight-col">Ja (Live Activities)</td></tr><tr><td class="">Pionertimer (15, 30, 50 t) & tjenesteår (600 t) beregning</td><td class="">Manuelt</td><td class="">Delvis</td><td class="highlight-col">Automatisk + Eget mål</td></tr><tr><td class="">Plan vs. Faktisk i Kalenderen & sveip til Rapport</td><td class="">Nei</td><td class="">Nei</td><td class="highlight-col">Med ett sveip</td></tr><tr><td class="">Blokk-/leilighetsgenerator + Distriktsbilder & 10 farger</td><td class="">Papirlapper</td><td class="">Kun tekst</td><td class="highlight-col">Visuelle kort + Søk</td></tr><tr><td class="">Påminnelser om gjenbesøk & rapport den 1. i måneden</td><td class="">Nei</td><td class="">Enkel</td><td class="highlight-col">Smarte iOS-varsler</td></tr><tr><td class="">100 % lokalt personvern & full iCloud Drive-backup med bilder</td><td class="">Lett å miste</td><td class="">Feil ved bytte av iPhone</td><td class="highlight-col">100 % Offline & trygt</td></tr><tr><td class="">Støtter nyeste iOS, iPad, OLED mørk modus & 60+ språk</td><td class="">—</td><td class="">Oppdateres ikke</td><td class="highlight-col">Moderne SwiftUI-design</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -587,37 +736,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Utviklet for Jehovas vitners felttjeneste og pionertjeneste</h2>
-          <p>Hvordan JW Ministry hjelper forkynnere og pionerer gjennom hele tjenesteåret.</p>
+          <p>Hvordan JW&nbsp;Ministry hjelper forkynnere og pionerer gjennom hele tjenesteåret.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Alminnelige & Spesialpionerer</span>
           <h3>Alminnelige pionerer og spesialpionerer (50, 90 & 100 timer / Tjenesteår 600 timer)</h3>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Faktisk: 50 timer / 50 timer</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Tjenesteår: 604 / 600 timer</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
           <p>Hold enkelt oversikt over månedsmålet på 50 timer og årsmålet på 600 timer fra september til august. Sett et personlig mål (f.eks. 55 timer) og sammenlign planlagte timer med faktiske timer i Kalenderen.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatisk balanse for 50 t/måned og 600 t i tjenesteåret</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Personlig månedlig timemål (f.eks. 55 timer)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dobbel fremdriftslinje: planlagte vs. rapporterte timer</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Hjelpepionerer & Forkynnere</span>
           <h3>Hjelpepionerer (15 & 30 timer) og menighetsforkynnere</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1. · 20:00 — Send inn rapport</span></div>
+          </div>
           <p>I kampanjemåneder eller rundt minnehøytiden kan du bytte til Hjelpepioner (15 eller 30 timer) med ett trykk. Påminnelsen den 1. kl. 20:00 hjelper deg å huske rapporten.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Raskt bytte til 15 eller 30 timers hjelpepionermål</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Del månedsrapporten med ett trykk</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatisk påminnelse den 1. hver måned kl. 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Fra hus til hus & Distrikter</span>
           <h3>Fra-hus-til-hus distrikter, oppganger & gjenbesøk</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Territorium A-8 · Bygning 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Lag digitale distriktskort med kartbilde, 10 farger og leilighetsgenerator. Noter «Ikke hjemme» og søk raskt på navn eller gate.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Leilighetsgenerator etter oppgang og etasje</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Distriktsbilder, 10 farger og raskt søk på navn eller adresse</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatiske påminnelser om gjenbesøk</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Bibelkurser & iOS</span>
           <h3>Bibelkursoversikt & moderne erstatning for ServicePlanner / MyTime</h3>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Nyt livet for alltid!</strong><span>Leksjon 24 · Del 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
           <p>Lagre hver elevs aktuelle leksjon i «Et håp om en lys framtid». Bygget spesielt for iPhone og iPad.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Hold oversikt over leksjoner i «Et håp om en lys framtid»</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Widgeter, Dynamic Island og OLED mørk modus</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Moderne erstatter for ServicePlanner og MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Populære søk knyttet til felttjenesten:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Populære søk knyttet til felttjenesten:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Jehovas vitner felttjenesten</span>
             <span class="seo-tag">felttjenesterapport JW iPhone</span>
             <span class="seo-tag">alminnelig pioner (50 timer)</span>
@@ -625,7 +801,7 @@
             <span class="seo-tag">tjenesteår (september–august) 2026–2027</span>
             <span class="seo-tag">personlige distrikter og gjenbesøk</span>
             <span class="seo-tag">bibelkurser («Et håp om en lys framtid»)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -635,12 +811,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Tilbakemeldinger fra forkynnere og pionerer</h2>
-          <p>Hva brødre og søstre sier om å bruke JW Ministry i tjenesten.</p>
+          <p>Hva brødre og søstre sier om å bruke JW&nbsp;Ministry i tjenesten.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Å se summen av planlagte timer i Kalenderen ved siden av mine faktiske timer gjør det så mye enklere å holde timeplanen på 50 timer.”</p><div class="review-author">Jonas, Alminnelig pioner</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Tidtakeren på låseskjermen og muligheten til å sveipe en plan fra Kalenderen direkte til rapporten fungerer helt supert.”</p><div class="review-author">Nora, Hjelpepioner</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Leilighetsgeneratoren og navnesøket i distriktskortene har erstattet alle de løse papirlappene mine.”</p><div class="review-author">Kristian, Forkynner</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Pause bevegelse" data-play="▶ Fortsett bevegelse" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Pause bevegelse</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Game changer for pionerer</div><p class="rev-pro-body">Å ha månedlige planlagte timer automatisk summert sammen med mine faktiske rapporterte timer, holder 50-timers timeplanen min på rett spor.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Åndelig hage og vaner</div><p class="rev-pro-body">Å krysse av for daglig tekst og bibellesning med 1-tapps JW Library-koblinger gjør daglige åndelige rutiner uanstrengt.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Rent, raskt og privat</div><p class="rev-pro-body">Låseskjerm Live Activity timer og 1-sveip konvertering fra kalenderplaner til Rapportoppføringer fungerer sømløst.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Byttet alle papirlapper</div><p class="rev-pro-body">Leilighetsgeneratoren og territoriumholdingsperioden med ett-trykks notatopprydding er genialt.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Game changer for pionerer</div><p class="rev-pro-body">Å ha månedlige planlagte timer automatisk summert sammen med mine faktiske rapporterte timer, holder 50-timers timeplanen min på rett spor.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Åndelig hage og vaner</div><p class="rev-pro-body">Å krysse av for daglig tekst og bibellesning med 1-tapps JW Library-koblinger gjør daglige åndelige rutiner uanstrengt.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Rent, raskt og privat</div><p class="rev-pro-body">Låseskjerm Live Activity timer og 1-sveip konvertering fra kalenderplaner til Rapportoppføringer fungerer sømløst.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Byttet alle papirlapper</div><p class="rev-pro-body">Leilighetsgeneratoren og territoriumholdingsperioden med ett-trykks notatopprydding er genialt.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dagers varmekart er kjempebra</div><p class="rev-pro-body">Service Year Overview i v2.2/2.3 ser ut som en innebygd Apple-app og motiverer virkelig til konsistens.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Null annonser, 100 % offline</div><p class="rev-pro-body">Ingen registrering, ingen abonnementer, fungerer i kjellere uten signal, og gjenopprettes på sekunder via iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kreditttimer gjort riktig</div><p class="rev-pro-body">Endelig en app som inkluderer kreditttimer i pionerens årlige totaler og viser dem rent når du eksporterer rapporter.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nydelig på iPad</div><p class="rev-pro-body">Å gjennomgå bibellesplanen min og Mine oppgaver på iPad om kvelden føles rolig og uanstrengt.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dagers varmekart er kjempebra</div><p class="rev-pro-body">Service Year Overview i v2.2/2.3 ser ut som en innebygd Apple-app og motiverer virkelig til konsistens.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Null annonser, 100 % offline</div><p class="rev-pro-body">Ingen registrering, ingen abonnementer, fungerer i kjellere uten signal, og gjenopprettes på sekunder via iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kreditttimer gjort riktig</div><p class="rev-pro-body">Endelig en app som inkluderer kreditttimer i pionerens årlige totaler og viser dem rent når du eksporterer rapporter.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nydelig på iPad</div><p class="rev-pro-body">Å gjennomgå bibellesplanen min og Mine oppgaver på iPad om kvelden føles rolig og uanstrengt.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -686,6 +870,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -696,48 +907,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Uavhengig prosjekt uten reklame</span>
-            <h2>Støtt utviklingen av JW Ministry</h2>
-            <p>JW Ministry er helt gratis og uten abonnementer. Hvis appen hjelper deg i tjenesten, kan du støtte fremtidige iOS-oppdateringer og den årlige Apple Developer-lisensen:</p>
+            <h2>Støtt utviklingen av JW&nbsp;Ministry</h2>
+            <p>JW&nbsp;Ministry er helt gratis og uten abonnementer. Hvis appen hjelper deg i tjenesten, kan du støtte fremtidige iOS-oppdateringer og den årlige Apple Developer-lisensen:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Støtt med kort (Verden over)</h3>
               <p>Rask støtte via Boosty eller Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Støtt på Boosty</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Støtt på Patreon</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Direkte kryptooverføring (0 % gebyr)</h3>
-              <p>Direkte til utviklerens lommebok:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (kun TRC-20 / TRON-nettverk):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Kopiert!" onclick="copyWalletText('usdt-addr', this)">Kopier</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Andre betalingsmetoder (Crypto · 0 % gebyr)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Direkte til utviklerens lommebok:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (kun TRC-20 / TRON-nettverk):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Kopiert!" onclick="copyWalletText('usdt-addr', this)">Kopier</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (TON-nettverk):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Kopiert!" onclick="copyWalletText('ton-addr', this)">Kopier</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (TON-nettverk):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Kopiert!" onclick="copyWalletText('ton-addr', this)">Kopier</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -750,27 +966,65 @@
           <h2>Ofte stilte spørsmål (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Hvordan utfyller JW Ministry appen JW Library?</summary><p>Mens JW Library brukes til bibellesning, publikasjoner og møter, er JW Ministry laget for din personlige felttjeneste: tidsregistrering, pionerplanlegging (15, 30, 50 t), distriktsnotater og bibelkurser.</p></details>
+          <details class="faq-item"><summary>Hvordan utfyller JW&nbsp;Ministry appen JW Library?</summary><p>Mens JW Library brukes til bibellesning, publikasjoner og møter, er JW&nbsp;Ministry laget for din personlige felttjeneste: tidsregistrering, pionerplanlegging (15, 30, 50 t), distriktsnotater og bibelkurser.</p></details>
           <details class="faq-item"><summary>Hvor lagres rapportene og distriktsnotatene mine?</summary><p>Utelukkende lokalt på din egen iPhone eller iPad. Ingen data sendes til eksterne servere.</p></details>
           <details class="faq-item"><summary>Hvordan overfører jeg dataene mine til en ny iPhone?</summary><p>Under Innstillinger trykker du på sky-ikonet øverst til høyre for å eksportere en full sikkerhetskopi til iCloud Drive og gjenoppretter den på den nye enheten.</p></details>
           <details class="faq-item"><summary>Fungerer appen uten internett i felttjenesten?</summary><p>Ja, appen fungerer 100 % offline uten mobildata eller Wi-Fi.</p></details>
         </div>
       </div>
     </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Din tjeneste, på rett spor.</h2>
+            <p>Last ned JW&nbsp;Ministry gratis for iPhone, iPad og iPhone Duo. Støtter iOS 16 og nyere.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Last ned i App Store</a>
+            </div>
+            <div class="final-cta-meta">Gratis for alltid · Ingen annonser · 60+ språk · 100 % privat</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Skann for å laste ned</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/nb/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Bibelleseplan →</a>
-      <a href="/nb/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Pioneer tidsplankalkulator →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/nb/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Bibelleseplan</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/nb/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Pioneer tidsplankalkulator</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Personvernerklæring</a>
+        <a href="../privacy-policy.html">Personvernerklæring</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">GitHub Support</a>
         <a href="mailto:jwministry.app@outlook.com">Kontakt utvikleren (jwministry.app@outlook.com)</a>
       </div>
@@ -780,9 +1034,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone og iPad • Gratis</div>
       </div>
     </div>

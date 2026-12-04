@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sk">
+<html lang="sk" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="sk_SK" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Bezplatná aplikácia Jehovových svedkov pre iPhone a iPad: časovač, mesačná správa, hodiny priekopníka, kalendár, plán čítania Biblie, duchovné návyky, obvody a štúdiá.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Slovak/1.jpg",
       "https://jwministry.org/screenshots/Slovak/1-1.jpg",
@@ -283,8 +337,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -292,9 +346,9 @@
           <a href="#screens">Snímky</a>
           <a href="#features">Funkcie</a>
           <a href="#comparison">Porovnanie</a>
-          <a href="#languages">35+ Jazykov</a>
+          <a href="#languages">60+ Jazykov</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Súkromie</a>
+          <a href="../privacy-policy.html">Súkromie</a>
           <a href="#donate" class="nav-donate-pill">Podporiť</a>
         </nav>
 
@@ -304,7 +358,8 @@
             <span>Slovenčina</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -340,6 +395,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -355,19 +437,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Snímky</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Funkcie</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Porovnanie</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Jazykov</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Jazykov</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Súkromie</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Súkromie</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Podporiť</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Pre iPhone a iPad • Verzia 2.0.1 • 35+ Jazykov</span>
+          <span class="badge">Pre iPhone a iPad • Verzia 2.3 • 60+ Jazykov</span>
           <h1>Služba, správa, priekopník, obvody a plán čítania Biblie</h1>
           <p class="lead">Bezplatná a súkromná aplikácia Jehovových svedkov pre iPhone a iPad: časovač s widgetmi, mesačná správa, kalendár priekopníka, karty obvodov, opätovné návštevy, biblické štúdiá, duchovné návyky a plán čítania Biblie.</p>
           <div class="cta-row">
@@ -378,23 +461,32 @@
               Podporiť vývojára
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Slovak/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Slovak/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Slovak/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Slovak/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Slovak/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Slovak/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Jazyky rozhrania</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Jazyky rozhrania</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Offline a súkromné ​​údaje</div></div>
           <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Natívny dizajn SwiftUI</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Zadarmo, žiadne predplatné</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Namierte fotoaparát pre stiahnutie z App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Namierte fotoaparát pre stiahnutie z App Store</div>
@@ -407,13 +499,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Prezrite si každú obrazovku JW Ministry</h2>
+          <h2>Prezrite si každú obrazovku JW&nbsp;Ministry</h2>
           <p>Skutočné snímky obrazovky v slovenčine — od časovača služby a biblických štúdií až po kalendár priekopníka, obvody a tmavý režim OLED.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Jazyk rozhrania na snímkach:</span>
               <strong id="active-shot-lang-name">Slovenčina</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Slovak/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -427,94 +531,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Slovak/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Spustite funkciu Tab & Live Timer — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Slovak/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Spustite funkciu Tab & Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Spustite funkciu Tab & Live Timer</h3><p>Sledujte čas svojej služby až na sekundu (08:04:08). Pozastavte, uložte na nahlásenie alebo resetujte jedným klepnutím. Rozšírte štúdium Biblie počas stretnutia, pripojte konkrétnych študentov Biblie (napr. Alex), napíšte poznámky k relácii (číslo územia, spoločníka) a pozrite si celkový čas strávený dnes.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Slovak/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Duchovné návyky a kruhy pokroku — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Slovak/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Duchovné návyky a kruhy pokroku — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Duchovné návyky a kruhy pokroku</h3><p>Sledujte denné, týždenné a mesačné návyky (denný text, čítanie Biblie, príprava na zhromaždenia, rodinné uctievanie), otvárajte denný text priamo v JW Library a pridávajte vlastné návyky.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Slovak/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Plán čítania Biblie — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Slovak/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Plán čítania Biblie — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Plán čítania Biblie</h3><p>Interaktívna mriežka všetkých 66 biblických kníh s 5 plánmi čítania (Klasický, Chronologický, Najprv evanjeliá, Vyvážený, Najprv krátke), odhadom dokončenia a odkazom do JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Slovak/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Manažér Bádateľov Biblie — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Slovak/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Manažér Bádateľov Biblie — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Manažér Bádateľov Biblie</h3><p>Urobte si organizovaný zoznam svojich študentov Biblie. Zaznamenajte si presnú študijnú publikáciu, lekciu a sekciu (napríklad: 'Užite si život navždy!, lekcia 24, časť 3') a pridajte nových študentov v priebehu niekoľkých sekúnd.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Slovak/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Servisný rok a mesačné správy — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Slovak/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Servisný rok a mesačné správy — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Servisný rok a mesačné správy</h3><p>Prepínajte medzi rokmi služby (2025 – 2026, 2026 – 2027), sledujte celkový počet hodín servisného roku a zostávajúce hodiny, každý mesiac si prezerajte podrobné protokoly relácií, počty štúdií, značky študentov a zdieľajte svoj mesačný prehľad 1.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Slovak/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendár Pioneer a pokrok v cieľoch — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Slovak/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendár Pioneer a pokrok v cieľoch — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Kalendár Pioneer a pokrok v cieľoch</h3><p>Pozrite si svoju aktuálnu rolu (Pravidelný priekopník – 50 h, Pomocný 15/30 h alebo Vydavateľ) a osobný mesačný cieľ (napr. 55 h). Vizuálny indikátor priebehu zobrazuje hodiny dokončené tento mesiac, zostávajúce mesačné hodiny a zostatok za celý servisný rok popri vašom dennom pláne.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Slovak/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Karty území a denník od dverí k dverám — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Slovak/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Karty území a denník od dverí k dverám — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Karty území a denník od dverí k dverám</h3><p>Pripojte fotografie máp území alebo budov (napr. územie A-8), filtrujte adresy a zapíšte si každú návštevu s dátumom, stavom návštevy („Prvá návšteva“, „Nie som doma“, „Odmietnutie“) a poznámkami pri dverách, ako napríklad „Žiadny interkom“.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Slovak/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Flexibilné nastavenia a zálohovanie v cloude — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Slovak/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Flexibilné nastavenia a zálohovanie v cloude — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Flexibilné nastavenia a zálohovanie v cloude</h3><p>Exportujte alebo importujte úplné zálohy JSON pomocou horných cloudových tlačidiel. Nakonfigurujte si svoju servisnú rolu, vlastný mesačný cieľový počet hodín, služobný rok september – august, pripomenutia hlásenia prvého dňa v mesiaci o 20:00 a upozornenia na opätovnú návštevu po N dňoch.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Slovak/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Tmavý režim True Black OLED (časovač) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Slovak/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Tmavý režim True Black OLED (časovač) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. Tmavý režim True Black OLED (časovač)</h3><p>Navrhnuté pre pohodlie počas večerného svedka a šetrenie batérie na telefónoch OLED iPhone. Vysoko kontrastné fialové akcenty udržujú ovládanie jasné pri akomkoľvek osvetlení.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Slovak/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Tmavý režim OLED (Nastavenia a ciele) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Slovak/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Tmavý režim OLED (Nastavenia a ciele) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. Tmavý režim OLED (Nastavenia a ciele)</h3><p>Každá obrazovka, hárok a miniaplikácia sa bez problémov prispôsobia vzhľadu svetlého a tmavého systému iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Navrhnuté do najmenšieho detailu.</h2>
+          <p>To najlepšie z JW&nbsp;Ministry 2.3 — rýchle, pokojné a premyslene vytvorené pre zariadenia Apple.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Prehľad servisného roku</span><div class="ab-big-num">365</div></div><div><h3>Interaktívna 365-dňová teplotná mapa aktivít</h3><p>Pozrite si celý rok svojej služby na prvý pohľad, doplnený o kreditné hodiny a priekopnícke ročné súčty.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Širšia podpora</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad a iPhone Duo</h3><p>K dispozícii na viacerých zariadeniach opäť s natívnym dynamickým ostrovom, živými aktivitami a skladacími rozloženiami.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Jazyky rozhrania</span><div class="ab-big-num">60+</div></div><div><h3>Skutočne globálna lokalizácia</h3><p>Takmer dvakrát toľko jazykov ako alternatív. Widgety a upozornenia sa automaticky zhodujú s vaším zariadením.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Na zariadení a offline</span><div class="ab-big-num">100%</div></div><div><h3>Súkromné podľa návrhu</h3><p>Žiadne účty, žiadne externé servery, žiadne sledovače. 1-ťuknite na zálohovanie JSON + Fotky na iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">navždy. Nulové reklamy.</span><div class="ab-big-num">Free</div></div><div><h3>Žiadne predplatné ani paywally</h3><p>Každá funkcia – Duchovná záhrada, Moje úlohy a Rozvrh čítania Biblie – je 100% zadarmo.</p></div></article></div>
       </div>
     </section>
 
@@ -577,22 +691,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Čo je nové vo verzii 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Čo je nové vo verzii 2.3 (vrátane 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Podpora iOS 16+ a «Moje úlohy»:</strong> opäť k dispozícii na viacerých zariadeniach; Domovská obrazovka zobrazuje až 3 nadchádzajúce úlohy (uprostred týždňa, víkend, plus nová kategória «Iné» pre osobné úlohy) a tabletky časovača (+ / −) platia okamžite.</li>
+            <li><strong>Prehľad služobného roku (365-dňová teplotná mapa):</strong> interaktívna 365-dňová tepelná mapa aktivít s podrobným ročným zhrnutím služby.</li>
+            <li><strong>«Úverové hodiny» a čistý export vydavateľov:</strong> sledujte kreditné hodiny zahrnuté v priekopníckych ročných súčtoch a uvedené samostatne v exportoch prehľadov, plus čistý formát prehľadu pre vydavateľov.</li>
+            <li><strong>Sledovanie obdobia zadržania územia:</strong> automatické 2-týždňové pripomenutie návratu a vyčistenie poznámky jedným klepnutím (pri zachovaní adries a značiek „Nevolať“).</li>
+            <li><strong>Interaktívna «Duchovná záhrada» a ocenenia:</strong> pestujte svoju záhradu, získavajte ocenenia za neustále dosahovanie cieľov a nastavte si inteligentné pripomienky pre duchovné zvyky a plány v kalendári.</li>
+            <li><strong>Vylepšené prepojenie medzi študentmi Biblie a knižnicou JW:</strong> jedinečný mesačný počet študentov, rýchla úprava/odstránenie priamo zo správy a automatické presmerovanie z obchodu App Store, ak nie je nainštalovaná knižnica JW.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Nová sekcia „Duchovné návyky“ na karte Štart: kruhy pokroku (Deň / Týždeň / Mesiac), vlastné návyky, nastavenie pre rodinné uctievanie a naliehavé pripomenutie 5. dňa v mesiaci.</li>
             <li>Plán čítania Biblie: 5 trás čítania, sledovanie kapitol vo všetkých 66 knihách, odhad dátumu dokončenia a tlačidlo „Čítať v JW Library“.</li>
             <li>Dvojitý cieľ v Kalendári a widgetoch: zobrazuje súčasne normu úlohy (30 alebo 50 h) aj osobný mesačný cieľ v dvojitom kruhu.</li>
             <li>Plná optimalizácia rozhrania pre skladací displej iPhone Duo a iPadOS.</li>
             <li>Do Nastavení pridané tlačidlá „Zdieľať aplikáciu“ a „Web aplikácie“.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Automatický mesačný celkový počet plánovaných hodín v kalendári s dvojitým ukazovateľom priebehu plánovaného a skutočného stavu.</li>
             <li>Prevod akéhokoľvek plánovaného stretnutia služby Kalendár jedným potiahnutím prstom priamo na mesačný záznam v správe.</li>
             <li>Okamžité vyhľadávanie podľa adresy alebo mena bydliska v rôznych územiach, plus 10 farebných motívov pre karty území.</li>
@@ -603,14 +726,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Novinka vo verzii 2.2 – v2.3 • Interaktívna ukážka</span>
+              <h2>Celý váš služobný rok na prvý pohľad.</h2>
+              <p>Tepelná mapa 365-dňového prehľadu servisného roku zobrazuje vaše denné tempo, kreditné hodiny a ročný priekopnícky zostatok. Umiestnite kurzor myši alebo klepnite na ľubovoľný deň:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Celkom za rok služby</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Aktívne dni</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Pred cieľom</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Ak chcete vykonať kontrolu, umiestnite kurzor myši alebo klepnite na ľubovoľný štvorec dňa</span>
+            <span class="heatmap-legend">Menej <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Viac</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Prečo si zvestovatelia a priekopníci vyberajú JW Ministry</h2>
+          <h2>Prečo si zvestovatelia a priekopníci vyberajú JW&nbsp;Ministry</h2>
           <p>Porovnanie možností pri plánovaní služby, vedení obvodov a odovzdávaní správy.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Funkcia</th><th class="">Papierové poznámky</th><th class="">Staršie aplikácie</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Živý časovač ministerstva na uzamknutej obrazovke a Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Áno (živé aktivity)</td></tr><tr><td class="">Kalkulačka cieľov Pioneer (15, 30, 50, 100 h) a 600 h služobný rok</td><td class="">Manuálny výpočet</td><td class="">Čiastočné</td><td class="highlight-col">Automatický + vlastný cieľ</td></tr><tr><td class="">Plánovaný vs. skutočný kalendár a konverzia potiahnutím prstom do prehľadu</td><td class="">No</td><td class="">No</td><td class="highlight-col">Zabudovaný pracovný postup jedným prejdením prstom</td></tr><tr><td class="">Generátor bytových domov + fotky územia a 10 farebných značiek</td><td class="">Papierové lístky</td><td class="">Iba text</td><td class="highlight-col">Kompletné vizuálne karty + vyhľadávanie</td></tr><tr><td class="">Pripomienky opätovnej návštevy a upozornenie na prvý mesiac</td><td class="">No</td><td class="">Základné</td><td class="highlight-col">Inteligentné upozornenia systému iOS</td></tr><tr><td class="">100% súkromie na zariadení a úplná záloha na iCloud Drive s fotografiami</td><td class="">Ľahko stratiť</td><td class="">Na novom iOS sa často pokazí</td><td class="highlight-col">Offline a okamžité obnovenie</td></tr><tr><td class="">Natívna podpora pre najnovšie iOS, iPad, tmavý režim OLED a 35+ jazykov</td><td class="">—</td><td class="">Prerušené</td><td class="highlight-col">Moderná architektúra SwiftUI</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Funkcia</th><th class="">Papierové poznámky</th><th class="">Staršie aplikácie</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Živý časovač ministerstva na uzamknutej obrazovke a Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Áno (živé aktivity)</td></tr><tr><td class="">Kalkulačka cieľov Pioneer (15, 30, 50, 100 h) a 600 h služobný rok</td><td class="">Manuálny výpočet</td><td class="">Čiastočné</td><td class="highlight-col">Automatický + vlastný cieľ</td></tr><tr><td class="">Plánovaný vs. skutočný kalendár a konverzia potiahnutím prstom do prehľadu</td><td class="">No</td><td class="">No</td><td class="highlight-col">Zabudovaný pracovný postup jedným prejdením prstom</td></tr><tr><td class="">Generátor bytových domov + fotky územia a 10 farebných značiek</td><td class="">Papierové lístky</td><td class="">Iba text</td><td class="highlight-col">Kompletné vizuálne karty + vyhľadávanie</td></tr><tr><td class="">Pripomienky opätovnej návštevy a upozornenie na prvý mesiac</td><td class="">No</td><td class="">Základné</td><td class="highlight-col">Inteligentné upozornenia systému iOS</td></tr><tr><td class="">100% súkromie na zariadení a úplná záloha na iCloud Drive s fotografiami</td><td class="">Ľahko stratiť</td><td class="">Na novom iOS sa často pokazí</td><td class="highlight-col">Offline a okamžité obnovenie</td></tr><tr><td class="">Natívna podpora pre najnovšie iOS, iPad, tmavý režim OLED a 60+ jazykov</td><td class="">—</td><td class="">Prerušené</td><td class="highlight-col">Moderná architektúra SwiftUI</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -619,37 +768,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Vytvorené pre zvestovateľskú a priekopnícku službu Jehovových svedkov</h2>
-          <p>Ako JW Ministry pomáha zvestovateľom a priekopníkom počas celého služobného roka.</p>
+          <p>Ako JW&nbsp;Ministry pomáha zvestovateľom a priekopníkom počas celého služobného roka.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Pravidelná a špeciálna priekopnícka služba</span>
           <h3>Pravidelní a špeciálni priekopníci (50, 90 a 100 hodín / 600-hodinový servisný rok)</h3>
-          <p>Slúžiť ako pravidelný priekopník si vyžaduje sledovať 50-hodinový mesačný cieľ a 600-hodinový služobný rok od septembra do augusta. JW Ministry automaticky vypočíta vaše dokončené hodiny služby, zostávajúci mesačný zostatok a priebeh celého služobného roka. Nastavte si vlastný osobný mesačný cieľ (napr. 55 hodín), naplánujte si dni služby v Kalendári a porovnajte plánované hodiny so skutočným nahláseným časom.</p>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Skutočné: 50 h / 50 h</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Rok prevádzky: 604 / 600 h</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
+          <p>Slúžiť ako pravidelný priekopník si vyžaduje sledovať 50-hodinový mesačný cieľ a 600-hodinový služobný rok od septembra do augusta. JW&nbsp;Ministry automaticky vypočíta vaše dokončené hodiny služby, zostávajúci mesačný zostatok a priebeh celého služobného roka. Nastavte si vlastný osobný mesačný cieľ (napr. 55 hodín), naplánujte si dni služby v Kalendári a porovnajte plánované hodiny so skutočným nahláseným časom.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatické 50-hodinové mesačne a 600-hodinové sledovanie servisného roku od septembra do augusta</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Prepísanie vlastného mesačného cieľového počtu hodín (napr. 55 h/mesiac)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dvojitý indikátor priebehu porovnávajúci naplánované a nahlásené hodiny</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Pomocní priekopníci a vydavatelia</span>
           <h3>Pomocní priekopníci (15 a 30 hodín) a zboroví vydavatelia</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1. · 20:00 — Odoslať správu</span></div>
+          </div>
           <p>Pripojiť sa k špeciálnej kampani, návšteve krajského dozorcu alebo počas Pamätnej slávnosti ako pomocný priekopník? Prepnite svoju rolu na pomocného priekopníka (15 hodín alebo 30 hodín) v priebehu niekoľkých sekúnd. Zboroví zvestovatelia môžu zaznamenávať denné stretnutia služby, sledovať biblické štúdiá a povoliť automatické upozorňovanie vždy 1. dňa v mesiaci o 20:00, aby ste nikdy nezabudli odoslať správu zo zvestovateľskej služby.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Jedným klepnutím prepnite na 15 h alebo 30 h pomocné ciele Pioneer</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Okamžité formátovanie a zdieľanie mesačných správ 1</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Jemné upozornenie na pripomenutie vždy 1. dňa v mesiaci o 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Dom od domu a osobné územia</span>
           <h3>Územia od domu k domu, generátor bytov a spätné návštevy</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Územie A-8 · Budova 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Papierové lístky nahraďte organizovanými digitálnymi teritoriálnymi kartami. Pripojte fotografie máp území, farebné kartičky s 10 štýlovými farbami a vytvorte celé viacposchodové bytové domy podľa vchodov a poschodí jediným klepnutím. Zaznamenajte si stavy „Prvá návšteva“, „Nie som doma“ alebo „Odmietnutie“, hľadajte na všetkých územiach podľa adresy alebo mena bydliska a dostávajte automatické pripomienky, keď je čas vykonať opätovnú návštevu.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Viacposchodový bytový generátor podľa vchodov a poschodí</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Fotografie mapy územia, 10 farebných tém a okamžité vyhľadávanie obyvateľov/adresy</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatické pripomienky opätovnej návštevy po vami zvolenom počte dní</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Biblické štúdiá a moderný dizajn iOS</span>
           <h3>Pokrok študentov Biblie a moderná náhrada iOS za staršie aplikácie</h3>
-          <p>Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime.</p>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Užite si život navždy!</strong><span>Lekcia 24 · Sekcia 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
+          <p>Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW&nbsp;Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Sledujte presné lekcie v 'Užite si život navždy!' pre každého študenta</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Natívne vytvorené pre iOS a iPadOS s dynamickým ostrovom a tmavým režimom OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Kompletná moderná náhrada za staršie aplikácie ServicePlanner a MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Časté vyhľadávania týkajúce sa zvestovateľskej služby:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Časté vyhľadávania týkajúce sa zvestovateľskej služby:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Jehovových svedkov zvestovateľská služba</span>
             <span class="seo-tag">správa zo zvestovateľskej služby JW iPhone</span>
             <span class="seo-tag">pravidelný priekopník (50 hodín)</span>
@@ -657,7 +833,7 @@
             <span class="seo-tag">služobný rok (september–august) 2026–2027</span>
             <span class="seo-tag">osobné obvody a opätovné návštevy</span>
             <span class="seo-tag">biblické štúdiá („Tešte sa zo života navždy!“)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -667,12 +843,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Skúsenosti zvestovateľov a priekopníkov</h2>
-          <p>Čo hovoria bratia a sestry, ktorí používajú JW Ministry v každodennej službe.</p>
+          <p>Čo hovoria bratia a sestry, ktorí používajú JW&nbsp;Ministry v každodennej službe.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Automaticky sčítané mesačné plánované hodiny v kalendári spolu s mojimi skutočnými nahlásenými hodinami je zmena hry pre udržanie môjho 50-hodinového plánu.”</p><div class="review-author">Alex, pravidelný priekopník</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Časovač živej aktivity na uzamknutej obrazovke a konverzia plánov kalendára na položky prehľadu jedným prejdením prstom uľahčí sledovanie 15 a 30 hodín. Čistý, rýchly a 100% súkromný.”</p><div class="review-author">Sarah, pomocná priekopníčka</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Generátor bytového domu a okamžité vyhľadávanie naprieč územnými poznámkami nahradili všetky moje papieriky. Pripomenutia opätovnej návštevy mi pomáhajú, aby som nikdy nezmeškal žiadnu ďalšiu kontrolu.”</p><div class="review-author">David, zborový vydavateľ</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Pozastavenie pohybu" data-play="▶ Obnovte pohyb" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Pozastavenie pohybu</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Menič hier pre priekopníkov</div><p class="rev-pro-body">Vďaka automatickému súčtu mesačných plánovaných hodín spolu s mojimi skutočnými nahlásenými hodinami je môj 50-hodinový plán na správnej ceste.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Duchovná záhrada a zvyky</div><p class="rev-pro-body">Začiarknutím denného textu a čítania Biblie pomocou odkazov na JW Library jedným klepnutím uľahčíte každodenné duchovné rutiny.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Čistý, rýchly a súkromný</div><p class="rev-pro-body">Časovač živej aktivity na uzamknutej obrazovke a prevod z plánov Kalendára na položky prehľadu jedným prejdením prstom fungujú bez problémov.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Vymenené všetky papieriky</div><p class="rev-pro-body">Generátor bytov a sledovanie obdobia udržiavania územia s vyčistením poznámok jedným klepnutím sú skvelé.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Menič hier pre priekopníkov</div><p class="rev-pro-body">Vďaka automatickému súčtu mesačných plánovaných hodín spolu s mojimi skutočnými nahlásenými hodinami je môj 50-hodinový plán na správnej ceste.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Duchovná záhrada a zvyky</div><p class="rev-pro-body">Začiarknutím denného textu a čítania Biblie pomocou odkazov na JW Library jedným klepnutím uľahčíte každodenné duchovné rutiny.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Čistý, rýchly a súkromný</div><p class="rev-pro-body">Časovač živej aktivity na uzamknutej obrazovke a prevod z plánov Kalendára na položky prehľadu jedným prejdením prstom fungujú bez problémov.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Vymenené všetky papieriky</div><p class="rev-pro-body">Generátor bytov a sledovanie obdobia udržiavania územia s vyčistením poznámok jedným klepnutím sú skvelé.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dňová teplotná mapa je úžasná</div><p class="rev-pro-body">Prehľad servisného roku vo verzii 2.2/2.3 vyzerá ako natívna aplikácia Apple a skutočne motivuje k konzistentnosti.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nulové reklamy, 100 % offline</div><p class="rev-pro-body">Žiadna registrácia, žiadne predplatné, funguje v pivniciach bez signálu a obnovuje sa v priebehu niekoľkých sekúnd cez iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Úverové hodiny vykonané správne</div><p class="rev-pro-body">Konečne aplikácia, ktorá zahŕňa kreditné hodiny v priekopníckych ročných súčtoch a uvádza ich pri exporte prehľadov čisto.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nádherné na iPade</div><p class="rev-pro-body">Keď si večer prezerám môj rozvrh čítania Biblie a Moje úlohy na iPade, cítim sa pokojne a bez námahy.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dňová teplotná mapa je úžasná</div><p class="rev-pro-body">Prehľad servisného roku vo verzii 2.2/2.3 vyzerá ako natívna aplikácia Apple a skutočne motivuje k konzistentnosti.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nulové reklamy, 100 % offline</div><p class="rev-pro-body">Žiadna registrácia, žiadne predplatné, funguje v pivniciach bez signálu a obnovuje sa v priebehu niekoľkých sekúnd cez iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Úverové hodiny vykonané správne</div><p class="rev-pro-body">Konečne aplikácia, ktorá zahŕňa kreditné hodiny v priekopníckych ročných súčtoch a uvádza ich pri exporte prehľadov čisto.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nádherné na iPade</div><p class="rev-pro-body">Keď si večer prezerám môj rozvrh čítania Biblie a Moje úlohy na iPade, cítim sa pokojne a bez námahy.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -718,6 +902,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -728,48 +939,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Nezávislý projekt bez reklám a predplatného</span>
-            <h2>Podporte vývoj aplikácie JW Ministry</h2>
-            <p>Aplikácia JW Ministry je úplne zadarmo, bez reklám a predplatného. Ak vám v službe pomáha, môžete podporiť ďalšie aktualizácie iOS a ročnú licenciu Apple Developer:</p>
+            <h2>Podporte vývoj aplikácie JW&nbsp;Ministry</h2>
+            <p>Aplikácia JW&nbsp;Ministry je úplne zadarmo, bez reklám a predplatného. Ak vám v službe pomáha, môžete podporiť ďalšie aktualizácie iOS a ročnú licenciu Apple Developer:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Podpora kartou (Celosvetovo)</h3>
               <p>Rýchla podpora cez Boosty alebo Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Podporiť na Boosty</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Podporiť na Patreone</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Kryptomeny priamo (0% poplatok)</h3>
-              <p>Priamy prevod do peňaženky vývojára:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (iba sieť TRC-20 / TRON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Skopírované!" onclick="copyWalletText('usdt-addr', this)">Kopírovať</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Iné spôsoby platby (Crypto · 0% poplatok)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Priamy prevod do peňaženky vývojára:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (iba sieť TRC-20 / TRON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Skopírované!" onclick="copyWalletText('usdt-addr', this)">Kopírovať</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (sieť TON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Skopírované!" onclick="copyWalletText('ton-addr', this)">Kopírovať</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (sieť TON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Skopírované!" onclick="copyWalletText('ton-addr', this)">Kopírovať</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -782,31 +998,69 @@
           <h2>Často kladené otázky (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Ako JW Ministry dopĺňa JW Library pre Jehovových svedkov?</summary><p>Zatiaľ čo JW Library sa používa na čítanie Biblie, publikácií a zborových stretnutí, JW Ministry je účelovo vytvorená na sledovanie vašej osobnej zvestovateľskej služby: zaznamenávanie hodín hlásenia zvestovateľskej služby, plánovanie vášho pravidelného alebo pomocného priekopníckeho plánu (15, 30, 50 alebo 100 hodín), spravovanie záznamov o osobnom území a sledovanie študentov Biblie.</p></details>
+          <details class="faq-item"><summary>Ako JW&nbsp;Ministry dopĺňa JW Library pre Jehovových svedkov?</summary><p>Zatiaľ čo JW Library sa používa na čítanie Biblie, publikácií a zborových stretnutí, JW&nbsp;Ministry je účelovo vytvorená na sledovanie vašej osobnej zvestovateľskej služby: zaznamenávanie hodín hlásenia zvestovateľskej služby, plánovanie vášho pravidelného alebo pomocného priekopníckeho plánu (15, 30, 50 alebo 100 hodín), spravovanie záznamov o osobnom území a sledovanie študentov Biblie.</p></details>
           <details class="faq-item"><summary>Kde sú uložené moje ministerské záznamy a územné poznámky?</summary><p>Exkluzívne na vašom zariadení (iPhone alebo iPad). Aplikácia nemá žiadnu externú databázu ani cloudový server, čo zaisťuje úplnú dôvernosť vašich osobných poznámok a adries.</p></details>
           <details class="faq-item"><summary>Ako prenesiem svoje údaje do nového iPhonu alebo iPadu?</summary><p>Otvorte kartu Nastavenia a klepnutím na ikonu Cloud Upload v pravom hornom rohu exportujte úplný záložný súbor (vrátane fotografií územia) na iCloud Drive alebo AirDrop. Na svojom novom zariadení klepnite na ikonu Cloud Download a obnovte všetko jedným klepnutím.</p></details>
           <details class="faq-item"><summary>Ako fungujú automatické pripomienky opätovnej návštevy?</summary><p>V Nastaveniach → Upozornenia povoľte „Pripomenúť opätovné návštevy adries“ a nastavte interval (napríklad 3 dni). Ak ste v tomto období neprihlásili následnú návštevu adresy, aplikácia vám to jemne pripomenie.</p></details>
           <details class="faq-item"><summary>Podporuje aplikácia servisný rok september – august?</summary><p>Áno! Karta Prehľad aj súhrn kalendára počítajú mesačné a ročné hodiny počas oficiálneho služobného roku september – august vrátane zostávajúcich hodín do dosiahnutia vášho ročného priekopníckeho cieľa.</p></details>
-          <details class="faq-item"><summary>Je JW Ministry dobrou náhradou za ServicePlanner alebo MyTime na iPhone?</summary><p>Áno! JW Ministry je aktívne udržiavaný pre najnovšie vydania iOS a iPadOS, obsahuje živé aktivity na uzamknutej obrazovke a Dynamic Island, interaktívne miniaplikácie na domovskej obrazovke, generátor bytového domu, sledovanie kalendára plánovaného vs. skutočného a zálohovanie na iCloud Drive jedným klepnutím.</p></details>
+          <details class="faq-item"><summary>Je JW&nbsp;Ministry dobrou náhradou za ServicePlanner alebo MyTime na iPhone?</summary><p>Áno! JW&nbsp;Ministry je aktívne udržiavaný pre najnovšie vydania iOS a iPadOS, obsahuje živé aktivity na uzamknutej obrazovke a Dynamic Island, interaktívne miniaplikácie na domovskej obrazovke, generátor bytového domu, sledovanie kalendára plánovaného vs. skutočného a zálohovanie na iCloud Drive jedným klepnutím.</p></details>
           <details class="faq-item"><summary>Funguje aplikácia úplne offline počas služby od dverí k dverám?</summary><p>Absolútne. Všetky časovače, mapy území, záznamy bytov a poznámky študentov Biblie fungujú 100% offline bez potreby mobilných dát alebo Wi-Fi.</p></details>
           <details class="faq-item"><summary>Môžem previesť plánovanú udalosť služby v kalendári na záznam správy?</summary><p>áno. Jednoducho prejdite prstom po ľubovoľnom plánovanom stretnutí v kalendári a klepnite na „Nahlásiť“ – trvanie sa automaticky zaznamená do vašej mesačnej správy a odpočíta sa od zostávajúcich plánovaných hodín.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Vaša služba, na dobrej ceste.</h2>
+            <p>Stiahnite si JW&nbsp;Ministry zadarmo pre iPhone, iPad a iPhone Duo. Podporuje iOS 16 a novší.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Stiahnuť v App Store</a>
+            </div>
+            <div class="final-cta-meta">Navždy zadarmo · Žiadne reklamy · 60+ jazykov · 100% súkromné</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Naskenujte a stiahnite</span>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/sk/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Rozpis čítania Biblie →</a>
-      <a href="/sk/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Kalkulačka rozvrhu Pioneer →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/sk/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Rozpis čítania Biblie</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/sk/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Kalkulačka rozvrhu Pioneer</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Zásady ochrany súkromia</a>
+        <a href="../privacy-policy.html">Zásady ochrany súkromia</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">Podpora na GitHube</a>
         <a href="mailto:jwministry.app@outlook.com">Kontaktovať vývojára (jwministry.app@outlook.com)</a>
       </div>
@@ -816,9 +1070,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone a iPad • Zadarmo</div>
       </div>
     </div>

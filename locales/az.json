@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "az",
+  "og_locale": "az_AZ",
+  "name": "Azərbaycan",
+  "flag": "🇦🇿",
+  "title": "JW Nazirliyi — Yehovanın Şahidləri üçün Tətbiq: Sahə Xidməti, Hesabat və Ərazilər",
+  "description": "iPhone və iPad üçün pulsuz Yehovanın Şahidləri proqramı: sahə xidməti taymeri, aylıq hesabat, pioner saatları, təqvim, Müqəddəs Kitabı oxumaq cədvəli, ruhani vərdişlər və ərazilər.",
+  "keywords": "JW Nazirliyi, Yehova, şahid, sahə xidməti, hesabat, taymer, pioner, saatlar, İncil, öyrənmə, təqvim, təkrar səfər, ərazilər, ruhani vərdişlər, Müqəddəs Kitabı oxumaq cədvəli, vidjet, planlaşdırıcı, qeydlər",
+  "nav_screens": "Proqram Ekranları",
+  "nav_features": "Bütün Xüsusiyyətlər",
+  "nav_languages": "60+ Dil",
+  "nav_privacy": "Məxfilik",
+  "nav_donate": "Dəstək Layihəsi",
+  "nav_faq": "Tez-tez verilən suallar",
+  "badge": "iPhone və iPad üçün mövcuddur • Versiya 2.3 • 60+ Dil",
+  "hero_title": "Sahə Xidməti, Pioner Saatları, Ərazilər və Müqəddəs Kitab Oxuması",
+  "hero_sub": "iPhone və iPad-də Yehovanın Şahidləri üçün pulsuz, 100% özəl proqram: vidjetlərlə canlı xidmət taymer, aylıq hesabat, pioner təqvimi, evdən-evə ərazilər, təkrar ziyarətlər, Müqəddəs Kitab öyrənmələri, ruhani vərdişlər və 66 kitabdan ibarət Müqəddəs Kitab oxuma cədvəli.",
+  "cta_appstore": "App Store-da yükləyin",
+  "cta_donate": "Tərtibatçıya dəstək olun",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "İnterfeys Dilləri",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Oflayn və Şəxsi Məlumat",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Doğma SwiftUI Dizaynı",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Pulsuz, Abunəlik yoxdur",
+  "screens_title": "JW Nazirliyinin hər ekranını araşdırın",
+  "screens_sub": "Tətbiqdən faktiki ekran görüntüləri. Canlı xidmət taymerindən və Müqəddəs Kitabı öyrənənlər siyahısından qabaqcıl təqvim məqsədləri, ərazi kartları və OLED qaranlıq rejiminə qədər bütün 8 ekranı nəzərdən keçirin.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Nişanı və Canlı Taymeri başladın",
+      "Xidmət müddətinizi ikinciyə qədər izləyin (08:04:08). Fasilə edin, hesabat üçün yadda saxlayın və ya bir toxunuşla sıfırlayın. Sessiya zamanı Müqəddəs Kitab öyrənmələrini artırın, xüsusi Müqəddəs Kitabı öyrənənləri əlavə edin (məsələn, Aleks), sessiya qeydlərini yazın (ərazi nömrəsi, yoldaş) və bu gün sərf olunan ümumi vaxta baxın."
+    ],
+    [
+      "1-1.jpg",
+      "Ruhani Vərdişlər və Tərəqqi Üzükləri",
+      "Gündəlik, həftəlik və aylıq ruhani vərdişləri (Gündəlik Mətn, Müqəddəs Kitabı oxumaq, görüşə hazırlıq, Ailə İbadəti) izləyin, Gündəlik Mətni birbaşa JW Library-də açın və fərdi vərdişlər əlavə edin."
+    ],
+    [
+      "1-2.jpg",
+      "Müqəddəs Kitab Oxuma Cədvəli",
+      "5 oxu marşrutu (Klassik, Xronoloji, İlk Müjdə, Balanslaşdırılmış, Ən Qısa Birinci), tamamlanma tarixi proqnozu və JW Library-də 1 toxunuşla oxunuşu olan bütün 66 Müqəddəs Kitab kitabının interaktiv şəbəkəsi."
+    ],
+    [
+      "2.jpg",
+      "2. Müqəddəs Kitab Tədqiqatçıları Meneceri",
+      "Müqəddəs Kitabı öyrənənlərin mütəşəkkil siyahısını tutun. Tədqiqatın dəqiq nəşrini, dərsini və bölməsini qeyd edin (məsələn: 'Həyatdan həzz alın!, 24-cü dərs, 3-cü bölmə') və saniyələr ərzində yeni tələbələr əlavə edin."
+    ],
+    [
+      "3.jpg",
+      "3. Xidmət ili və Aylıq Hesabatlar",
+      "Xidmət illəri (2025–2026, 2026–2027) arasında keçid edin, ümumi xidmət ili saatlarına və qalan saatlara nəzarət edin, hər ay ətraflı sessiya qeydləri, təhsil sayları, tələbə etiketləri ilə nəzərdən keçirin və aylıq hesabatınızı 1-də paylaşın."
+    ],
+    [
+      "4.jpg",
+      "4. Pioner Təqvimi və Məqsəd Tərəqqi",
+      "Cari rolunuza (Daimi pioner – 50 saat, Köməkçi 15/30 saat və ya Nəşriyyatçı) və şəxsi aylıq hədəfinizə (məsələn, 55 saat) baxın. Vizual tərəqqi çubuğu bu ay tamamlanan saatları, qalan aylıq saatları və gündəlik cədvəlinizlə yanaşı tam xidmət ili balansını göstərir."
+    ],
+    [
+      "5.jpg",
+      "5. Ərazi Kartları və Qapıdan Qapıya Qeyd",
+      "Ərazi xəritələrinin və ya binaların (məsələn, Ərazi A-8) fotolarını əlavə edin, ünvanları süzün və hər səfəri tarix, ziyarət statusu (“İlk səfər”, “Evdə deyil”, “İmtina”) və “Domofon yoxdur” kimi giriş qeydləri ilə qeyd edin."
+    ],
+    [
+      "6.jpg",
+      "6. Çevik Parametrlər və Bulud Yedəkləmə",
+      "Üst bulud düymələri vasitəsilə tam JSON ehtiyat nüsxələrini ixrac edin və ya idxal edin. Xidmət rolunuzu, fərdi aylıq saat hədəfinizi, sentyabr-avqust xidmət ilinizi, saat 20:00-da ayın 1-i hesabat xatırlatmalarını və N gündən sonra təkrar ziyarət bildirişlərini konfiqurasiya edin."
+    ],
+    [
+      "7.jpg",
+      "7. Əsl Qara OLED Qaranlıq Rejim (Taymer)",
+      "Axşam şahidliyi zamanı rahatlıq və OLED iPhone-larda batareyaya qənaət üçün nəzərdə tutulmuşdur. Yüksək kontrastlı bənövşəyi vurğular istənilən işıqlandırmada nəzarəti aydın saxlayır."
+    ],
+    [
+      "8.jpg",
+      "8. OLED Qaranlıq Rejim (Parametrlər və Məqsədlər)",
+      "Hər bir ekran, vərəq və vidcet iOS sisteminin İşıq və Qaranlıq görünüşlərinə mükəmməl uyğunlaşır."
+    ]
+  ],
+  "feat_sec_title": "Mütəşəkkil Nazirlik üçün sizə lazım olan hər şey",
+  "feat_sec_sub": "Xüsusilə naşirlərin, köməkçi pionerlərin, daimi pionerlərin və xüsusi pionerlərin real iş axını ətrafında qurulmuşdur.",
+  "features": [
+    [
+      "⏱️",
+      "Ağıllı Taymer, Vidjetlər və Canlı Fəaliyyətlər",
+      "Xidmət taymerinizi proqramdan, Əsas Ekran vidcetindən və ya Kilid Ekranından başladın. Sizin aktiv taymeriniz hətta iPhone kilidli olduqda belə Dinamik Adada və Kilid Ekranında görünən qalır."
+    ],
+    [
+      "📚",
+      "Müqəddəs Kitab Tədqiqatları və Nəşr Tərəqqi",
+      "Gündəlik hesabat girişlərinizlə birbaşa Müqəddəs Kitab araşdırmalarını əlaqələndirin. Hər bir tələbənin adını və cari dərsini \"Həyatdan əbədi həzz alın!\" bölməsində izləyin. və ya hər hansı digər təhsil yardımı."
+    ],
+    [
+      "📊",
+      "Xidmət Rolları və Şəxsi Saat Hədəfləri",
+      "Publisher, Helper Pioneer (15 və ya 30 saat), Daimi Pioneer (50 saat), Xüsusi Pioner / Missioner (90/100 saat), üstəgəl fərdi “Şəxsi hədəf” ləğvini (məsələn, ayda 55 saat) dəstəkləyir."
+    ],
+    [
+      "🗓️",
+      "Xidmət ili (sentyabr-avqust) və təqvim",
+      "Təqvimdə xidmət görüşlərini, təkrarlanan cədvəlləri və Ailə İbadətini planlaşdırın. Planlaşdırılmış və faktiki saatları müqayisə edin, sürüşdürmə ilə planlaşdırılmış sessiyaları hesabat qeydlərinə çevirin və illik qabaqcıl hədəfinizi izləyin."
+    ],
+    [
+      "🗺️",
+      "Ərazilər, Mənzillər və Ziyarət Xatırlatmaları",
+      "Ərazilər, çoxmərtəbəli yaşayış binaları və fərdi evlər üçün kartlar yaradın. Xəritə şəkillərini, rəng kodlu kartları əlavə edin, ünvan və ya rezident adına görə axtarın və təkrar ziyarətlər etmək üçün avtomatik xatırlatmalar alın."
+    ],
+    [
+      "🔒",
+      "100% Cihazda Məxfilik və Tam Yedəkləmələr",
+      "Qeydiyyat yoxdur, hesab yoxdur, xarici server yoxdur və analitika sıfırdır. Bütün qeydlər və ərazi fotoşəkilləri iPhone/iPad-də yerli olaraq qalır, ani ehtiyat nüsxəsi ixracı və iCloud Disk və ya Fayllara bərpası ilə."
+    ]
+  ],
+  "lang_sec_title": "60+ Dildə Tamamilə Lokallaşdırılıb",
+  "lang_sec_sub": "Proqram interfeysi, vidjetlər və bildirişlər avtomatik olaraq cihazınızın dilinə uyğun gəlir:",
+  "donate_badge": "Müstəqil və Reklamsız Layihə",
+  "donate_title": "JW Nazirliyinin İnkişafına Dəstək",
+  "donate_sub": "JW Nazirliyi şəxsi istifadə üçün müstəqil tərtibatçı tərəfindən yaradılır və saxlanılır. Reklamlar, ödənişli səviyyələr və abunələr yoxdur. Proqram nazirliyinizi asanlaşdırırsa, siz gələcək iOS yeniləmələrini və Apple Developer lisenziyasının yenilənməsini dəstəkləyə bilərsiniz:",
+  "card_fiat_title": "Kartla Dəstək (Dünyada)",
+  "card_fiat_desc": "Boosty və ya Patreon vasitəsilə istənilən ölkədən sürətli birdəfəlik məsləhət və ya aylıq dəstək:",
+  "btn_boosty": "Boosty-də dəstək (Kartlar / Apple Pay)",
+  "btn_patreon": "Patreon-da dəstək",
+  "card_crypto_title": "Birbaşa Kripto Transferi (0% Platforma haqqı)",
+  "card_crypto_desc": "Birbaşa tərtibatçının cüzdanına dərhal köçürmə:",
+  "usdt_label": "USDT (yalnız TRC-20 / TRON Şəbəkəsi):",
+  "ton_label": "TON / USDT (TON Şəbəkəsi):",
+  "copy_btn": "Kopyalayın",
+  "copied_msg": "Kopyalandı!",
+  "crypto_warn": "USDT (TRC-20) üçün aktivləri yalnız TRON şəbəkəsi vasitəsilə göndərin.",
+  "faq_title": "Tez-tez verilən suallar",
+  "faqs": [
+    [
+      "JW Nazirliyi Yehovanın Şahidləri üçün JW Library-ni necə tamamlayır?",
+      "JW Library Müqəddəs Kitabı oxumaq, nəşrlər və yığıncaq görüşləri üçün istifadə edilsə də, JW Nazirliyi şəxsi tarla xidmətinizi izləmək üçün nəzərdə tutulub: tarla xidmətinin hesabat saatlarını qeyd etmək, müntəzəm və ya köməkçi pioner cədvəlinizi planlaşdırmaq (15, 30, 50 və ya 100 saat), şəxsi ərazi qeydlərini idarə etmək və Müqəddəs Kitabı öyrənənləri izləmək."
+    ],
+    [
+      "Mənim nazirlik qeydlərim və ərazi qeydlərim harada saxlanılır?",
+      "Yalnız sizin cihazınızda (iPhone və ya iPad). Tətbiqin şəxsi qeydlərinizin və ünvanlarınızın tam məxfiliyini təmin edən xarici verilənlər bazası və ya bulud serveri yoxdur."
+    ],
+    [
+      "Məlumatlarımı yeni iPhone və ya iPad-ə necə ötürə bilərəm?",
+      "Parametrlər sekmesini açın və tam ehtiyat nüsxə faylını (ərazi fotoşəkilləri daxil olmaqla) iCloud Drive və ya AirDrop-a ixrac etmək üçün yuxarı sağ küncdəki Bulud Yükləmə işarəsinə toxunun. Yeni cihazınızda hər şeyi bir toxunuşla bərpa etmək üçün Bulud Yükləmə ikonasına toxunun."
+    ],
+    [
+      "Avtomatik təkrar ziyarət xatırlatmaları necə işləyir?",
+      "Parametrlər → Bildirişlərdə 'Ünvanlara təkrar səfərlər haqqında xatırlat' funksiyasını aktivləşdirin və intervalı təyin edin (məsələn, 3 gün). Əgər həmin müddət ərzində bir ünvana növbəti ziyarəti qeydiyyatdan keçirməmisinizsə, proqram sizə yumşaq bir şəkildə xatırladacaq."
+    ],
+    [
+      "Tətbiq sentyabr-avqust xidmət ilini dəstəkləyirmi?",
+      "Bəli! Həm Hesabat sekmesi, həm də Təqvim xülasəsi illik öncül məqsədinizə çatmaq üçün qalan saatlar daxil olmaqla, rəsmi sentyabr-avqust xidmət ili üzrə aylıq və illik saatları hesablayır."
+    ],
+    [
+      "JW Nazirliyi iPhone-da ServicePlanner və ya MyTime-ı yaxşı əvəz edirmi?",
+      "Bəli! JW Nazirliyi, Kilid Ekranı və Dinamik Adada Canlı Fəaliyyətlər, interaktiv Əsas Ekran vidcetləri, yaşayış binası generatoru, Planlaşdırılmış və Faktiki təqvim izləmə və 1 kliklə iCloud Drive ehtiyat nüsxələrini özündə əks etdirən ən son iOS və iPadOS buraxılışları üçün fəal şəkildə saxlanılır."
+    ],
+    [
+      "Qapı-qapı xidmət zamanı proqram tamamilə oflayn işləyirmi?",
+      "Tamamilə. Bütün taymerlər, ərazi xəritələri, mənzil qeydləri və Müqəddəs Kitab öyrənmə qeydləri mobil data və ya Wi-Fi tələb etmədən 100% oflayn işləyir."
+    ],
+    [
+      "Təqvimdə planlaşdırılan nazirlik tədbirini Hesabat girişinə çevirə bilərəmmi?",
+      "Bəli. Sadəcə olaraq Təqvimdə hər hansı planlaşdırılmış nazirlik sessiyasına sürüşdürün və “Hesabat vermək” üzərinə klikləyin — müddət avtomatik olaraq aylıq hesabatınıza daxil edilir və qalan planlaşdırılmış saatlarınızdan çıxılır."
+    ],
+    [
+      "JW Nazirliyi JW Library ilə inteqrasiya olunmuş Müqəddəs Kitab Oxuma Cədvəlini ehtiva edirmi?",
+      "Bəli! Başlanğıc ekranındakı Vərdişlər sekmesinde siz 5 oxu marşrutu (Klassik, Xronoloji, İlk Müjdə, Balanslaşdırılmış Qarışıq, Ən Qısa Birinci), tamamlanma tarixi proqnozu və 1 toxunuşla “JW Library-də oxuyun” bölməsi və növbəti oxunmamış mətn üçün T linkləri olan 66 kitabdan ibarət interaktiv Müqəddəs Kitab Oxuma Cədvəli əldə edirsiniz."
+    ],
+    [
+      "Ruhani vərdişlər izləyicisi necə işləyir?",
+      "O, gündəlik, həftəlik və aylıq ruhani vərdişləri (Gündəlik Mətn, Müqəddəs Kitabın oxunması, yığıncağa hazırlıq, Fərdi Tədqiqat, Ailə İbadəti, JW Yayımları və hesabatların təqdim edilməsi) vizual tərəqqi zəngləri və fərdi vərdişlərə dəstək ilə yoxlamağa imkan verir."
+    ]
+  ],
+  "footer_privacy": "Məxfilik Siyasəti",
+  "footer_issues": "GitHub Dəstəyi və Əlaqə",
+  "footer_contact": "Tərtibatçı ilə əlaqə saxlayın",
+  "seo_sec_title": "Yehovanın Şahidlərinin Sahə Xidməti və Pioner Xidməti üçün tikilib",
+  "seo_sec_sub": "JW Nazirliyi təbliğçilərə, köməkçi pionerlərə, daimi pionerlərə və xüsusi pionerlərə xidmət ilini təşkil etməkdə necə kömək edir.",
+  "seo_pillars": [
+    [
+      "Daimi və Xüsusi Pionerlər (50, 90 və 100 Saat / 600 Saatlıq Xidmət İli)",
+      "Daimi pioner kimi xidmət etmək üçün həm aylıq 50 saat, həm də 600 saatlıq sentyabr-avqust xidmət ili hədəfinizi izləmək lazımdır. JW Nazirliyi başa çatdırdığınız xidmət saatlarını, qalan aylıq balansı və tam xidmət ili gedişatını avtomatik hesablayır. Fərdi şəxsi aylıq hədəf təyin edin (məsələn, 55 saat), Təqvimdə xidmət günlərini planlaşdırın və planlaşdırdığınız saatları faktiki hesabat vaxtınızla müqayisə edin."
+    ],
+    [
+      "Köməkçi Pionerlər (15 və 30 Saat) və Yığıncaq Təbliğçiləri",
+      "Köməkçi pioner kimi xüsusi kampaniyaya, rayon nəzarətçisinin səfərinə və ya Xatirə gecəsinə qoşulmaq? Rolunuzu saniyələr ərzində Köməkçi Pioneer (15 saat və ya 30 saat) ilə dəyişin. Yığıncaq təbliğçiləri gündəlik xidmət sessiyalarına daxil ola, Müqəddəs Kitab öyrənmələrini izləyə və hər ayın 1-i saat 20:00-da avtomatik bildirişi işə sala bilər ki, siz təbliğat xidməti hesabatınızı təqdim etməyi heç vaxt unutmayasınız."
+    ],
+    [
+      "Evdən-evə ərazilər, Mənzil Generatoru və Geri Səfərlər",
+      "Kağız vərəqlərini mütəşəkkil rəqəmsal ərazi kartları ilə əvəz edin. Ərazi xəritələrinin fotoşəkillərini, 10 qəşəng rənglə rəng kodu kartlarını əlavə edin və bir toxunuşla girişlər və mərtəbələr ilə bütün çoxmərtəbəli yaşayış binalarını yaradın. \"İlk səfər\", \"Evdə deyil\" və ya \"İmtina\" statuslarını qeyd edin, bütün ərazilərdə küçə ünvanı və ya sakinin adına görə axtarış edin və təkrar ziyarət vaxtı gələndə avtomatik xatırlatmalar alın."
+    ],
+    [
+      "Müqəddəs Kitab Tələbə Tərəqqi və Köhnə Proqramlar üçün Müasir iOS Dəyişdirilməsi",
+      "Müqəddəs Kitabı öyrənənlərin təfərrüatlı siyahısını, onların cari öyrənmə nəşrləri (məsələn, “Əbədi həyatdan həzz alın!”), dərs nömrəsi və bölmə ilə birlikdə saxlayın. Tələbələri birbaşa taymer sessiyanıza əlavə edin ki, aylıq təhsil sayınız həmişə dəqiq olsun. Ən son iPhone və iPad modelləri üçün yerli olaraq SwiftUI ilə qurulan JW Nazirliyi ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant və Nazirlik köməkçisi kimi dayandırılmış proqramlara ideal müasir alternativdir."
+    ]
+  ],
+  "seo_tags_title": "JW Nazirliyinin əhatə etdiyi populyar sahə xidməti axtarışları:",
+  "seo_tags": [
+    "Yehovanın Şahidi sahə xidməti proqramı",
+    "Yehovanın Şahidlərinin xidmət hesabatı",
+    "Yehovanın Şahidi pioner saatları",
+    "jw müntəzəm pioner saatları və cədvəli",
+    "jw köməkçi pioner 15 və 30 saat",
+    "jw xüsusi pioner saatları izləyicisi",
+    "Yehovanın Şahidlərinin xidmət ili 2026",
+    "jw və xidmət ili planlayıcısı",
+    "jw sahə xidməti hesabat proqramını pulsuz endirin",
+    "jw ərazi meneceri proqramı iOS",
+    "xidmət planlayıcısı jw və mənim vaxtım jw alternativi",
+    "jw bibliya oxu cədvəli proqramı",
+    "gündəlik Müqəddəs Kitab oxuma izləyicisi iPhone",
+    "jw mənəvi vərdişlər və gündəlik izləyici",
+    "xronoloji bibliya oxu planı iOS"
+  ],
+  "qr_scan_title": "iPhone / iPad ilə skan edin",
+  "qr_scan_sub": "App Store-da açmaq üçün kameranızı istiqamətləndirin",
+  "shot_lang_label": "Ekran görüntülərində interfeys dili:",
+  "comp_title": "Nə üçün Nəşriyyatçılar və Pionerlər JW Nazirliyinə keçirlər",
+  "comp_sub": "Sahə xidmətinin izlənilməsi, qabaqcıl işlərin planlaşdırılması və ərazinin idarə edilməsi üçün yan-yana müqayisə.",
+  "comp_headers": [
+    "Xüsusiyyət",
+    "Kağız dəftər",
+    "Köhnə Proqramlar",
+    "JW Nazirliyi 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Kilid Ekranı və Dinamik Adada Canlı Nazirlik Taymeri",
+      "yox",
+      "yox",
+      "Bəli (Canlı Fəaliyyətlər)"
+    ],
+    [
+      "Pioneer Məqsəd Kalkulyatoru (15, 30, 50, 100 saat) və 600 saat xidmət ili",
+      "Əllə hesablama",
+      "Qismən",
+      "Avtomatik + Fərdi Məqsəd"
+    ],
+    [
+      "Planlaşdırılmış və Faktiki Təqvim və Hesabata Sürüşdürün",
+      "yox",
+      "yox",
+      "Daxili 1-Swipe İş Akışı"
+    ],
+    [
+      "Mənzil Bina Generatoru + Ərazi Şəkilləri və 10 Rəng Teqləri",
+      "Kağız vərəqləri",
+      "Yalnız mətn",
+      "Tam Vizual Kartlar + Axtarış"
+    ],
+    [
+      "Yenidən Ziyarət Xatırlatmaları və Ayın 1-i Hesabat Bildirişi",
+      "yox",
+      "Əsas",
+      "Ağıllı iOS Bildirişləri"
+    ],
+    [
+      "100% Cihazda Məxfilik və Fotoşəkillərlə Tam iCloud Disk Yedəkləməsi",
+      "İtirmək asandır",
+      "Tez-tez yeni iOS-da pozulur",
+      "Oflayn və Ani Bərpa"
+    ],
+    [
+      "Ən son iOS, iPad, OLED Qaranlıq Rejim və 60+ Dil üçün yerli dəstək",
+      "—",
+      "Dayandırılıb",
+      "Müasir SwiftUI Memarlığı"
+    ]
+  ],
+  "filter_all": "Hamısı (10)",
+  "filter_light": "İşıq (8)",
+  "filter_dark": "Tünd (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Versiya 2.0.1-də yeniliklər",
+  "wn_items": [
+    "Başlanğıc nişanında yeni Ruhani Vərdişlər izləyicisi: Gündəlik/Həftəlik/Aylıq tərəqqi halqaları, fərdi vərdişlər, Ailə İbadəti üçün Ailə Vəziyyəti parametri və 5-də təcili hesabat xatırlatma.",
+    "Müqəddəs Kitabın Oxuma Cədvəli: 5 oxu marşrutu, bütün 66 kitab üzrə fəsil izləmə, tamamlanma tarixi proqnozu və 'JW Library-də oxuyun' linklərinə 1 kliklə.",
+    "Təqvim və Vidcetlərdə İkili Məqsəd izləmə: ikili irəliləyiş halqasında həm rol tələbinizə (məsələn, 30 saat / 50 saat), həm də əlavə şəxsi aylıq hədəfə baxın.",
+    "Qatlana bilən iPhone Duo ekranları və iPadOS üçün tam adaptiv layout dəstəyi.",
+    "Parametrlərdə \"Tətbiqi Paylaş\" və \"Tətbiq Vebsaytı\" bağlantıları əlavə edildi."
+  ],
+  "howto_name": "iPhone-da Sahə Xidməti Saatlarını və Pioner Cədvəlini necə izləmək olar",
+  "howto_steps": [
+    [
+      "Xidmət rolunuzu və aylıq hədəfinizi təyin edin",
+      "Parametrlərdə Nəşriyyatçı, Köməkçi Pioneer (15/30 saat) və ya Daimi Pioneer (50 saat) seçin və ya fərdi aylıq saat hədəfi təyin edin."
+    ],
+    [
+      "Təqvimdə canlı taymer və ya cədvəli işə salın",
+      "Kilid Ekranı və Dinamik Adada sahə nazirliyini izləyin və ya planlaşdırılan Təqvim hadisələrini birbaşa Hesabatınıza sürüşdürün."
+    ],
+    [
+      "Giriş əraziləri və Müqəddəs Kitab araşdırmaları",
+      "Evdən-evə ziyarətləri, mənzil statuslarını qeyd edin və Müqəddəs Kitabı öyrənənləri cari dərslərinə əlavə edin."
+    ],
+    [
+      "Aylıq xidmət hesabatınızı paylaşın",
+      "Ayın 1-də tamamlanmış saatlarınızı və Müqəddəs Kitab öyrənmələrini nəzərdən keçirmək və bölüşmək üçün Hesabat sekmesini açın."
+    ]
+  ],
+  "nav_comp": "Müqayisə",
+  "sticky_sub": "iPhone və iPad • Pulsuz",
+  "feature_badges": [
+    "Vaxtın İzlənməsi • Canlı Fəaliyyətlər",
+    "Müqəddəs Kitab Tədqiqatları • Dərsin gedişi",
+    "Xidmət Rolları • 15/30/50/100 h",
+    "Xidmət ili • Plan və faktiki",
+    "Ərazi Qeydiyyatı • Axtarış və Siqnallar",
+    "Cihazda Məxfilik • iCloud Yedəkləmə"
+  ],
+  "pillar_badges": [
+    "Daimi və Xüsusi Pionerlər Nazirliyi",
+    "Köməkçi Pionerlər və Nəşriyyatçılar",
+    "Evdən Evə və Şəxsi Ərazilər",
+    "Müqəddəs Kitab Tədqiqatları və Müasir iOS Dizaynı"
+  ],
+  "pillar_Checklists": [
+    [
+      "Avtomatik 50 saat aylıq və 600 saat sentyabr-avqust xidmət ilinin izlənilməsi",
+      "Fərdi aylıq saat hədəfinin ləğvi (məsələn, ayda 55 saat)",
+      "Planlaşdırılmış və bildirilmiş saatları müqayisə edən ikili irəliləyiş çubuğu"
+    ],
+    [
+      "Bir toxunuşla 15 saat və ya 30 saat Köməkçi Pioneer hədəflərinə keçin",
+      "Ani aylıq hesabatın formatlaşdırılması və 1-də paylaşılması",
+      "Hər ayın 1-i saat 20:00-da zərif xatırlatma bildirişi"
+    ],
+    [
+      "Giriş və mərtəbə ilə çoxmərtəbəli mənzil generatoru",
+      "Ərazi xəritəsi fotoşəkilləri, 10 rəngli mövzular və ani sakin/ünvan axtarışı",
+      "Seçdiyiniz gün sayından sonra avtomatik təkrar ziyarət xatırlatmaları"
+    ],
+    [
+      "\"Həyatdan əbədi həzz alın!\" bölməsində dəqiq dərsləri izləyin. hər bir tələbə üçün",
+      "Dynamic Island və OLED Dark Mode ilə iOS və iPadOS üçün yerli olaraq qurulmuşdur",
+      "Köhnə ServicePlanner və MyTime proqramları üçün tam müasir əvəzetmə"
+    ]
+  ],
+  "rev_title": "Dünya üzrə Publishers & Pioneers tərəfindən sevilir",
+  "rev_sub": "Gündəlik təbliğ xidmətində JW Nazirliyindən istifadə edən bacı-qardaşların real rəyi.",
+  "reviews": [
+    [
+      "Alex, Daimi Pioner",
+      "Aylıq planlaşdırılan saatların Təqvimdə mənim faktiki bildirilmiş saatlarımla yanaşı avtomatik olaraq cəmlənməsi 50 saatlıq cədvəlimi yolda saxlamaq üçün oyun dəyişdiricisidir."
+    ],
+    [
+      "Sara, Köməkçi Pioner",
+      "Kilid Ekranı Canlı Fəaliyyət taymeri və Təqvim planlarından Hesabat daxilolmalarına 1 sürüşdürmə çevrilməsi 15 və 30 saatlıq izləməni asanlaşdırır. Təmiz, sürətli və 100% özəl."
+    ],
+    [
+      "David, Yığıncaq Naşiri",
+      "Yaşayış binasının generatoru və ərazi qeydləri arasında ani axtarış bütün kağız vərəqlərimi əvəz etdi. Qayıdış ziyarəti xatırlatmaları mənə heç vaxt təqibi qaçırmamağa kömək edir."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "İkili Planlaşdırılan və Faktiki irəliləyiş paneli ilə Təqvimdə avtomatik aylıq planlaşdırılmış saatlar.",
+    "Hər hansı planlaşdırılmış Təqvim nazirlik sessiyasının birbaşa aylıq Hesabat girişinə 1 sürüşdürmə ilə çevrilməsi.",
+    "Ərazilər üzrə küçə ünvanı və ya sakin adına görə ani axtarış, üstəgəl ərazi kartları üçün 10 rəngli mövzu.",
+    "Qarşıdan gələn Xidmət İli (2026–2027) Hesabat sekmesinde parlaq illik balans xülasəsi ilə dəstək.",
+    "Ən son iOS və iPadOS buraxılışları üçün tam optimallaşdırma və cihazda təkmil ehtiyat mühafizəsi."
+  ],
+  "bible_page": {
+    "title": "6 Müqəddəs Kitab Oxuma Cədvəli Planları və Ruhani Vərdişlər İzləyicisi | JW Nazirliyi",
+    "desc": "iPhone və iPad üçün rahat gündəlik Müqəddəs Kitab oxuma cədvəli: bütün 66 kitab, 6 plan (Klassik, Xronoloji və daha çox), tamamlanma proqnozu və JW Library inteqrasiyası.",
+    "h1": "Müqəddəs Kitab Oxuma Cədvəli və Ruhani Vərdişlər İzləyicisi",
+    "intro": "Bütün 66 Müqəddəs Kitab kitabında hər fəsli izləyin, 6 oxu planından birini seçin, təxmini tamamlama tarixinizə baxın və növbəti oxunmamış fəsli və ya Gündəlik Mətni birbaşa JW Library-də açın.",
+    "routes_title": "6 Daxili İncil Oxu Planları",
+    "s1_t": "66 Kitablar İnteraktiv Grid",
+    "s1_d": "Fəsilləri yoxlayın və İbranicə və Xristianca Yunanca Müqəddəs Yazılar üzrə irəliləyişi izləyin.",
+    "s2_t": "Gündəlik Ruhani Vərdişlər",
+    "s2_d": "Gün, Həftə və Ay üçün tərəqqi zəngləri üstəgəl JW Library-də 1 toxunuşla Gündəlik Mətn.",
+    "routes": [
+      [
+        "1. Klassik",
+        "Yaradılışdan Vəhyə qədər - bütün Müqəddəs Kitabın ardıcıl oxunması."
+      ],
+      [
+        "2. Xronoloji",
+        "Tarixi hadisələrə və yazıya görə düzülmüş kitablar."
+      ],
+      [
+        "3. Əvvəlcə İncillər",
+        "Yunanca Müqəddəs Yazılarla başlayın, sonra İbranicə Müqəddəs Yazılara keçin."
+      ],
+      [
+        "4. Balanslaşdırılmış Qarışıq",
+        "Gündəlik müxtəliflik üçün alternativ tarix, poeziya və İncil."
+      ],
+      [
+        "5. Ən Qısa Birinci",
+        "Sürətli tərəqqi hissi üçün ən qısa kitablardan ən uzun kitablara qədər."
+      ],
+      [
+        "6. Bir ildə bütün İncil",
+        "Bütün Müqəddəs Kitabı 365 gündə oxuyun - aydın gündəlik tərəqqi izləyicisi ilə gündə 3-4 fəsil."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioner Cədvəli Kalkulyator (15, 30, 50 və 600 Saat) | JW Nazirliyi",
+    "desc": "Yehovanın Şahidləri üçün pulsuz onlayn pioner saatları kalkulyatoru. 15 saat, 30 saat köməkçi və ya 50 saat daimi pioner (600 saat xidmət ili) üçün həftəlik və gündəlik xidmət cədvəlinizi hesablayın.",
+    "h1": "Pioneer Cədvəli Kalkulyator",
+    "intro": "Sahə xidməti saatlarınızı 15 saat və ya 30 saat Köməkçi Pioneer, 50 saat Daimi Pioneer (hər xidmət ili üçün 600 saat) və ya fərdi məqsəd üçün planlaşdırın.",
+    "label_goal": "Aylıq məqsəd",
+    "opt_15": "Köməkçi Pioner — ayda 15 saat",
+    "opt_30": "Köməkçi Pioner - ayda 30 saat",
+    "opt_50": "Daimi Pioner - 50 saat/ay",
+    "opt_90": "Xüsusi Pioner — 90 saat/ay",
+    "opt_100": "Xüsusi Pioner — 100 saat/ay",
+    "label_days": "Həftədə nazirlik günləri",
+    "res_week": "Həftədə saatlar",
+    "res_day": "Nazirlik gününə saatlar",
+    "res_year": "Xidmət ilinə görə",
+    "unit_h": "h",
+    "cta_app": "JW Nazirliyində Cədvəli izləyin",
+    "cta_bible": "Müqəddəs Kitab Oxuma Cədvəli"
+  },
+  "wn_title_23": "Versiya 2.3-də yeniliklər (2.1–2.2 daxil olmaqla)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Dəstəyi və «Mənim tapşırıqlarım»:</strong> yenidən daha çox cihazda mövcuddur; Əsas ekran 3-ə qədər qarşıdan gələn tapşırığı göstərir (həftə içi, həftəsonu, üstəlik şəxsi tapşırıqlar üçün yeni “Digər” kateqoriyası) və taymer həbləri (+ / −) dərhal tətbiq olunur.",
+    "<strong>Xidmət İlinə Baxış (365 Günlük İstilik Xəritəsi):</strong> ətraflı illik nazirlik xülasəsi ilə interaktiv 365 günlük fəaliyyət istilik xəritəsi.",
+    "<strong>«Kredit Saatları» və Təmiz Nəşriyyat İxracatı:</strong> qabaqcıl illik cəmlərə daxil edilmiş və hesabat ixracında ayrıca siyahıya alınmış kredit saatlarını, üstəgəl Nəşriyyatçılar üçün təmiz hesabat formatını izləyin.",
+    "<strong>Ərazinin saxlanma müddəti izləyicisi:</strong> avtomatik 2 həftəlik qaytarma xatırladıcısı və bir toxunuşla qeydin təmizlənməsi (ünvanları və “Zəng etməyin” işarələrini saxlayarkən).",
+    "<strong>İnteraktiv \"Ruhani Bağ\" və Mükafatlar:</strong> bağınızı böyüdün, ardıcıl məqsədlərə çatmaq üçün mükafatlar qazanın və mənəvi vərdişlər və təqvim planları üçün ağıllı xatırlatmalar təyin edin.",
+    "<strong>Təkmilləşdirilmiş Müqəddəs Kitab Tədqiqatçıları və JW Library Linki:</strong> unikal aylıq tələbə sayı, hesabatdan cəld redaktə etmək/çıxarmaq və JW Library quraşdırılmayıbsa, avtomatik App Store yönləndirməsi."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Digər ödəniş üsulları (Kripto · 0% komissiya)",
+    "hm_kicker": "v2.2 – v2.3-də yenilik • İnteraktiv Önizləmə",
+    "hm_title": "Bütün xidmət iliniz bir baxışda.",
+    "hm_sub": "365 günlük Xidmət İlinə Baxış istilik xəritəsi gündəlik sürətinizi, Kredit Saatlarınızı və illik qabaqcıl balansınızı göstərir. İstənilən gün üzərinə sürüşdürün və ya toxunun:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Xidmət ili cəmi",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktiv Günlər",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Məqsəd Qabaqda",
+    "hm_hint": "Yoxlamaq üçün üzərinə sürüşdürün və ya istənilən gün kvadratına toxunun",
+    "hm_less": "Daha az",
+    "hm_more": "Daha çox",
+    "cta_h2": "Nazirlik yoldadır.",
+    "cta_p": "iPhone, iPad və iPhone Duo üçün JW Nazirliyini pulsuz yükləyin. iOS 16 və sonrakı versiyaları dəstəkləyir.",
+    "cta_meta": "Əbədi pulsuz · Reklamsız · 60+ dil · 100% özəl",
+    "cta_qr_lbl": "Yükləmək üçün skan edin",
+    "bento_head_t": "Ən kiçik detallara qədər dizayn edilmişdir.",
+    "bento_head_s": "JW Nazirliyi 2.3-ün əsas məqamları - sürətli, sakit və Apple cihazları üçün düşünülmüş şəkildə hazırlanmışdır.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Xidmət İlinə Baxış",
+        "İnteraktiv 365 günlük fəaliyyət istilik xəritəsi",
+        "Kredit Saatları və qabaqcıl illik cəmi ilə tam xidmət ilinizə bir baxışda baxın."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Daha Geniş Dəstək",
+        "iPhone, iPad və iPhone Duo",
+        "Doğma Dinamik Ada, Canlı Fəaliyyətlər və qatlana bilən tərtibatlarla yenidən daha çox cihazda əlçatandır."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "İnterfeys Dilləri",
+        "Həqiqətən qlobal lokalizasiya",
+        "Alternativlərdən demək olar ki, iki dəfə çox dil. Vidjetlər və xəbərdarlıqlar cihazınıza avtomatik uyğun gəlir."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Cihazda və Oflayn",
+        "Dizaynla özəl",
+        "Heç bir hesab, heç bir xarici server, sıfır izləyici. 1 klikləyin JSON + Fotoşəkillərin iCloud Diskinə yedəklənməsi."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Əbədi. Sıfır reklam.",
+        "Abunəlik və ya ödəniş divarları yoxdur",
+        "Hər bir funksiya – Ruhani Bağça, Mənim Tapşırıqlarım və İncil Oxu Cədvəli – 100% pulsuzdur."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Pionerlər üçün oyun dəyişdirici",
+        "Aylıq planlaşdırılmış saatları mənim faktiki hesabat saatlarımla birlikdə avtomatik toplamaq 50 saatlıq cədvəlimi yolda saxlayır.",
+        "Alex · App Store"
+      ],
+      [
+        "Ruhani Bağ və Vərdişlər",
+        "1 toxunuşla JW Library linkləri ilə Gündəlik Mətn və Müqəddəs Kitabın oxunmasını yoxlamaq gündəlik ruhani işləri asanlaşdırır.",
+        "Sarah · App Store"
+      ],
+      [
+        "Təmiz, sürətli və özəl",
+        "Ekranı Kilidləmə Canlı Fəaliyyət taymeri və Təqvim planlarından Hesabat daxilolmalarına 1 sürüşdürmə çevrilməsi problemsiz işləyir.",
+        "Hannah · App Store"
+      ],
+      [
+        "Bütün kağız vərəqləri dəyişdirildi",
+        "Bir toxunuşla qeydin təmizlənməsi ilə mənzil generatoru və ərazi saxlama müddəti izləyicisi parlaqdır.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 günlük istilik xəritəsi əladır",
+        "v2.2/2.3-də Xidmət İlinə İcmal doğma Apple proqramı kimi görünür və həqiqətən ardıcıllığı stimullaşdırır.",
+        "Daniel · App Store"
+      ],
+      [
+        "Sıfır reklam, 100% oflayn",
+        "Qeydiyyat yoxdur, abunə yoxdur, zirzəmilərdə siqnal olmadan işləyir və iCloud Drive vasitəsilə saniyələr ərzində bərpa olunur.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kredit saatları düzgün edildi",
+        "Nəhayət, kredit saatlarını qabaqcıl illik cəmlərə daxil edən və hesabatları ixrac edərkən onları təmiz siyahıya alan proqram.",
+        "Nathan · App Store"
+      ],
+      [
+        "iPad-də möhtəşəm",
+        "Axşam iPad-də Müqəddəs Kitab oxuma cədvəlimi və Tapşırıqlarımı nəzərdən keçirmək sakit və zəhmətsiz hiss edir.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Hərəkəti dayandırın",
+    "play_lbl": "▶ Hərəkəti davam etdirin",
+    "pi_lbl1": "Faktiki: 50 saat / 50 saat",
+    "pi_lbl2": "Xidmət ili: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1-ci · 20:00 — Hesabatı Göndər",
+    "pi_terr": "Ərazi A-8 · Bina 1",
+    "pi_study_b": "Əbədi həyatdan həzz alın!",
+    "pi_study_t": "Dərs 24 · Bölmə 3"
+  }
+}

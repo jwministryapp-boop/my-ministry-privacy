@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, martorii, iehova, predicare, raport, teritorii, pionier, ore, biblie, studiu, vizită ulterioară, calendar, cronometru, planificator, note",
   "nav_screens": "Capturi",
   "nav_features": "Funcții",
-  "nav_languages": "35+ Limbi",
+  "nav_languages": "60+ Limbi",
   "nav_privacy": "Confidențialitate",
   "nav_donate": "Susține",
   "nav_faq": "Întrebări",
-  "badge": "Disponibil pentru iPhone și iPad • Versiunea 2.0.1 • 35+ Limbi",
+  "badge": "Disponibil pentru iPhone și iPad • Versiunea 2.3 • 60+ Limbi",
   "hero_title": "Predicare, raport, pionierat, teritorii și citirea Bibliei",
   "hero_sub": "Aplicație gratuită și privată pentru Martorii lui Iehova pe iPhone și iPad: cronometru cu widgeturi, raport lunar, calendar de pionier, fișe de teritorii, vizite ulterioare, studii biblice, obiceiuri spirituale și program de citire a Bibliei.",
   "cta_appstore": "Descarcă din App Store",
   "cta_donate": "Susține dezvoltatorul",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Limbi de interfață",
   "stat_2_val": "100%",
   "stat_2_lbl": "Date offline și private",
@@ -208,7 +208,7 @@
     "Funcție",
     "Notițe pe hârtie",
     "Aplicații vechi",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -384,11 +384,11 @@
     "Optimizare completă pentru cele mai recente versiuni iOS și iPadOS și protecție îmbunătățită pentru backup pe dispozitiv."
   ],
   "bible_page": {
-    "title": "5 variante de program de citire a Bibliei și obiceiuri spirituale | JW Ministry",
-    "desc": "Program zilnic practic de citire a Bibliei pentru iPhone și iPad: toate cele 66 de cărți, 5 variante (clasic, cronologic și altele), estimare și integrare JW Library.",
+    "title": "6 variante de program de citire a Bibliei și obiceiuri spirituale | JW Ministry",
+    "desc": "Program zilnic practic de citire a Bibliei pentru iPhone și iPad: toate cele 66 de cărți, 6 variante (clasic, cronologic și altele), estimare și integrare JW Library.",
     "h1": "5 variante de program de citire a Bibliei și obiceiuri spirituale",
-    "intro": "Program zilnic practic de citire a Bibliei pentru iPhone și iPad: toate cele 66 de cărți, 5 variante (clasic, cronologic și altele), estimare și integrare JW Library.",
-    "routes_title": "5 planuri de citire a Bibliei încorporate",
+    "intro": "Program zilnic practic de citire a Bibliei pentru iPhone și iPad: toate cele 66 de cărți, 6 variante (clasic, cronologic și altele), estimare și integrare JW Library.",
+    "routes_title": "6 planuri de citire a Bibliei încorporate",
     "s1_t": "66 Cărți Grilă interactivă",
     "s1_d": "Bifați capitolele și urmăriți progresul în Scripturile ebraice și grecești creștine.",
     "s2_t": "Obiceiuri spirituale zilnice",
@@ -413,6 +413,10 @@
       [
         "5. Cel mai scurt primul",
         "De la cele mai scurte cărți la cele mai lungi pentru o senzație rapidă de progres."
+      ],
+      [
+        "6. Întreaga Biblie într-un an",
+        "Citiți întreaga Biblie în 365 de zile - 3-4 capitole pe zi, cu un indicator clar al progresului zilnic."
       ]
     ]
   },
@@ -434,5 +438,127 @@
     "unit_h": "h",
     "cta_app": "Programul de urmărire în JW Ministry",
     "cta_bible": "Programul de citire a Bibliei"
+  },
+  "wn_title_23": "Ce este nou în versiunea 2.3 (inclusiv 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Asistență iOS 16+ și „Tesiunile mele”:</strong> disponibil din nou pe mai multe dispozitive; Ecranul de pornire afișează până la 3 sarcini viitoare (la mijlocul săptămânii, weekend, plus noua categorie „Altele” pentru sarcini personale), iar pastilele de cronometru (+ / −) se aplică imediat.",
+    "<strong>Prezentare generală a anului de serviciu (Hartă termică 365 de zile):</strong> hartă termică interactivă de 365 de zile cu un rezumat anual detaliat al ministerului.",
+    "<strong>„Ore de credit” și Export Clean Publisher:</strong> urmăriți orele de credit incluse în totalurile anuale de pionier și listate separat în exporturile de rapoarte, plus un format de raport curat pentru editori.",
+    "<strong>Monitorizarea perioadei de deținere a teritoriului:</strong> memento automat de retur de 2 săptămâni și curățarea notelor cu o singură atingere (în timp ce se păstrează adresele și marcajele „Nu suna”).",
+    "<strong>„Grădina spirituală” interactivă și premii:</strong> creșteți-vă grădina, câștigați premii pentru atingerea constantă a obiectivelor și setați mementouri inteligente pentru obiceiurile spirituale și planurile de calendar.",
+    "<strong>Link îmbunătățit pentru Studenți în Biblie și Biblioteca JW:</strong> număr unic lunar de studenți, editare/eliminare rapidă direct din raport și redirecționare automată în App Store dacă Biblioteca JW nu este instalată."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Alte metode de plată (Crypto · 0% comision)",
+    "hm_kicker": "Nou în v2.2 – v2.3 • Previzualizare interactivă",
+    "hm_title": "Întregul tău an de serviciu, dintr-o privire.",
+    "hm_sub": "Harta termică de prezentare a anului de serviciu pe 365 de zile vă arată ritmul zilnic, orele de credit și soldul anual de pionier. Treceți cu mouse-ul sau atingeți în orice zi:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Total an de serviciu",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Zilele active",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Înainte de Goal",
+    "hm_hint": "Treceți cu mouse-ul sau atingeți orice pătrat de zi pentru a inspecta",
+    "hm_less": "Mai puțin",
+    "hm_more": "Mai mult",
+    "cta_h2": "Ministerul tău, pe drumul cel bun.",
+    "cta_p": "Descărcați JW Ministry gratuit pentru iPhone, iPad și iPhone Duo. Suportă iOS 16 și versiuni ulterioare.",
+    "cta_meta": "Gratuit pentru totdeauna · Fără reclame · Peste 35 de limbi · 100% privat",
+    "cta_qr_lbl": "Scanează pentru a descărca",
+    "bento_head_t": "Conceput până la cel mai mic detaliu.",
+    "bento_head_s": "Cele mai importante aspecte ale JW Ministry 2.3 — rapid, calm și gândit conceput pentru dispozitivele Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Prezentare generală a anului serviciului",
+        "Hartă termică interactivă pentru activități de 365 de zile",
+        "Vedeți dintr-o privire întregul an de serviciu, complet cu Orele de credit și totalurile anuale de pionier."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Suport mai larg",
+        "iPhone, iPad și iPhone Duo",
+        "Disponibil din nou pe mai multe dispozitive cu Dynamic Island nativ, Activități live și aspecte pliabile."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Limbi de interfață",
+        "Localizare cu adevărat globală",
+        "Aproape de două ori mai multe limbi decât alternative. Widgeturile și alertele se potrivesc automat cu dispozitivul dvs."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Pe dispozitiv și offline",
+        "Privat prin design",
+        "Fără conturi, fără servere externe, fără urmăritori. 1 atingere JSON + backup pentru fotografii pe iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Pentru totdeauna. Zero Reclame.",
+        "Fără abonamente sau paywall",
+        "Fiecare caracteristică — Grădina spirituală, Temele mele și Programul de citire a Bibliei — este 100% gratuită."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Schimbător de joc pentru pionieri",
+        "Dacă orele planificate lunare sunt însumate automat împreună cu orele raportate efectiv, îmi menține programul de 50 de ore pe drumul cel bun.",
+        "Alex · App Store"
+      ],
+      [
+        "Grădina spirituală și obiceiuri",
+        "Bifarea zilnică a textului și a citirii Bibliei cu link-uri JW Library cu o singură atingere face ca rutinele spirituale zilnice să fie simple.",
+        "Sarah · App Store"
+      ],
+      [
+        "Curat, rapid și privat",
+        "Ecran de blocare Temporizatorul de activitate în direct și conversia cu 1 glisare de la planurile Calendar la intrările de raport funcționează fără probleme.",
+        "Hannah · App Store"
+      ],
+      [
+        "S-au înlocuit toate foile de hârtie",
+        "Generatorul de apartamente și monitorul perioadei de păstrare a teritoriului cu curățarea notei cu o singură atingere sunt geniale.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Harta termică de 365 de zile este minunată",
+        "Prezentare generală a anului de serviciu din v2.2/2.3 arată ca o aplicație nativă Apple și motivează cu adevărat consecvența.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero reclame, 100% offline",
+        "Fără înscriere, fără abonamente, funcționează în subsoluri fără semnal și se restaurează în câteva secunde prin iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Orele de credit făcute corect",
+        "În cele din urmă, o aplicație care include ore de credit în totalurile anuale de pionier și le listează în mod curat atunci când exportați rapoarte.",
+        "Nathan · App Store"
+      ],
+      [
+        "Minunat pe iPad",
+        "Revizuirea programului meu de citire a Bibliei și a sarcinilor mele pe iPad seara se simte calmă și fără efort.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Întrerupeți mișcarea",
+    "play_lbl": "▶ Reluați mișcarea",
+    "pi_lbl1": "Actual: 50 h / 50 h",
+    "pi_lbl2": "Anul serviciului: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1 · 20:00 — Trimitere raport",
+    "pi_terr": "Teritoriul A-8 · Clădirea 1",
+    "pi_study_b": "Bucură-te de viață pentru totdeauna!",
+    "pi_study_t": "Lecția 24 · Secțiunea 3"
   }
 }

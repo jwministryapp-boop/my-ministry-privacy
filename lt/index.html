@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="lt">
+<html lang="lt" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="lt_LT" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Free Jehovah's Witnesses app for iPhone & iPad: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Lithuanian/1.jpg",
       "https://jwministry.org/screenshots/Lithuanian/1-1.jpg",
@@ -299,8 +353,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -308,9 +362,9 @@
           <a href="#screens">App Screens</a>
           <a href="#features">All Features</a>
           <a href="#comparison">Comparison</a>
-          <a href="#languages">35+ Languages</a>
+          <a href="#languages">60+ Languages</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Privatumas</a>
+          <a href="../privacy-policy.html">Privatumas</a>
           <a href="#donate" class="nav-donate-pill">Paramos projektas</a>
         </nav>
 
@@ -320,7 +374,8 @@
             <span>Lietuvių</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -356,6 +411,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -371,19 +453,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>App Screens</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>All Features</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Comparison</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Languages</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Languages</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Privatumas</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privatumas</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Paramos projektas</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Available for iPhone & iPad • Version 2.0.1 • 35+ Languages</span>
+          <span class="badge">Available for iPhone & iPad • Version 2.3 • 60+ Languages</span>
           <h1>Field Service, Pioneer Hours, Territories & Bible Reading</h1>
           <p class="lead">Free, 100% private app for Jehovah's Witnesses on iPhone and iPad: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.</p>
           <div class="cta-row">
@@ -394,23 +477,32 @@
               Palaikykite kūrėją
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Lithuanian/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Lithuanian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Lithuanian/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Lithuanian/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Lithuanian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Lithuanian/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Sąsajos kalbos</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Sąsajos kalbos</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Neprisijungus ir privatūs duomenys</div></div>
           <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Vietinis „SwiftUI“ dizainas</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Free, No Subscriptions</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Nukreipkite fotoaparatą, kad atidarytumėte „App Store“.">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Nukreipkite fotoaparatą, kad atidarytumėte „App Store“.</div>
@@ -423,13 +515,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Explore Every Screen of JW Ministry</h2>
+          <h2>Explore Every Screen of JW&nbsp;Ministry</h2>
           <p>Actual screenshots from the app. Browse all 8 screens — from the live ministry timer and Bible students list to pioneer calendar goals, territory cards, and OLED dark mode.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Sąsajos kalba ekrano kopijose:</span>
               <strong id="active-shot-lang-name">Lietuvių</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Lithuanian/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -443,94 +547,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Lithuanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Start Tab & Live Timer — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Lithuanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Start Tab & Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Start Tab & Live Timer</h3><p>Stebėkite savo tarnystės laiką iki sekundės (08:04:08). Pristabdykite, išsaugokite, kad praneštumėte, arba nustatykite iš naujo vienu bakstelėjimu. Padidinkite Biblijos studijas sesijos metu, pridėkite konkrečius Biblijos studentus (pvz., Aleksą), parašykite sesijos pastabas (teritorijos numerį, palydovą) ir peržiūrėkite bendrą šiandien praleistą laiką.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Lithuanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Dvasinių įpročių ir pažangos žiedai — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Lithuanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Dvasinių įpročių ir pažangos žiedai — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Dvasinių įpročių ir pažangos žiedai</h3><p>Stebėkite kasdienius, savaitinius ir mėnesinius dvasinius įpročius (kasdienį tekstą, Biblijos skaitymą, pasirengimą susitikimams, šeimos garbinimą), atidarykite kasdienį tekstą tiesiogiai JW Library ir pridėkite pasirinktinius įpročius.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Lithuanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Bible Reading Schedule — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Lithuanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Bible Reading Schedule — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Bible Reading Schedule</h3><p>Interaktyvus visų 66 Biblijos knygų tinklelis su 5 skaitymo maršrutais (klasikinis, chronologinis, evangelijos pirmiausia, subalansuotas, trumpiausias pirmas), pabaigos datos prognozė ir skaitymas vienu palietimu JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Lithuanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Bible Students Manager — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Lithuanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Bible Students Manager — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Bible Students Manager</h3><p>Turėkite tvarkingą Biblijos mokinių sąrašą. Įrašykite tikslią studijų publikaciją, pamoką ir skyrių (pvz.: „Džiaukitės gyvenimu amžinai!“, 24 pamoka, 3 skyrius) ir per kelias sekundes pridėkite naujų mokinių.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Lithuanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Service Year & Monthly Reports — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Lithuanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Service Year & Monthly Reports — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Service Year & Monthly Reports</h3><p>Perjunkite tarnavimo metus (2025–2026, 2026–2027), stebėkite visas tarnavimo metų valandas ir likusias valandas, peržiūrėkite kiekvieną mėnesį naudodami išsamius seansų žurnalus, studijų skaičių, studentų žymas ir 1 d. bendrinkite savo mėnesio ataskaitą.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Lithuanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Pioneer Calendar & Goal Progress — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Lithuanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Pioneer Calendar & Goal Progress — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Pioneer Calendar & Goal Progress</h3><p>Peržiūrėkite dabartinį savo vaidmenį (paprastas pionierius – 50 val., pagalbinis darbuotojas 15/30 val. arba leidėjas) ir asmeninį mėnesio tikslą (pvz., 55 val.). Vizualinėje eigos juostoje kartu su dienos tvarkaraščiu rodomos darbo valandos, likusios mėnesio valandos ir visas aptarnavimo metų balansas.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Lithuanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Territory Cards & Door-to-Door Log — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Lithuanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Territory Cards & Door-to-Door Log — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Territory Cards & Door-to-Door Log</h3><p>Attach photos of territory maps or buildings (e.g., Territory A-8), filter addresses, and log every visit with date, visit status ('First visit', 'Not at home', 'Refusal'), and doorway notes like 'No intercom'.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Lithuanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Flexible Settings & Cloud Backup — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Lithuanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Flexible Settings & Cloud Backup — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Flexible Settings & Cloud Backup</h3><p>Export or import full JSON backups via the top cloud buttons. Configure your service role, custom monthly hour target, September–August service year, 1st-of-the-month report reminders at 20:00, and return visit notifications after N days.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Lithuanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED Dark Mode (Timer) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Lithuanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED Dark Mode (Timer) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. True Black OLED Dark Mode (Timer)</h3><p>Designed for comfort during evening witnessing and battery saving on OLED iPhones. High-contrast purple accents keep controls clear in any lighting.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Lithuanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Dark Mode (Settings & Goals) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Lithuanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Dark Mode (Settings & Goals) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED Dark Mode (Settings & Goals)</h3><p>Every screen, sheet, and widget seamlessly adapts to iOS system Light and Dark appearances.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Sukurta iki smulkiausių detalių.</h2>
+          <p>„JW&nbsp;Ministry 2.3“ svarbiausi dalykai – greitas, ramus ir apgalvotai sukurtas „Apple“ įrenginiams.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Tarnavimo metų apžvalga</span><div class="ab-big-num">365</div></div><div><h3>Interaktyvus 365 dienų veiklos šilumos žemėlapis</h3><p>Vienu žvilgsniu peržiūrėkite visus savo tarnybos metus kartu su kredito valandomis ir pirmaujančiomis metinėmis sumomis.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Platesnis palaikymas</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad ir iPhone Duo</h3><p>Vėl pasiekiama daugiau įrenginių su vietine „Dynamic Island“, tiesiogine veikla ir sulankstomu išdėstymu.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Sąsajos kalbos</span><div class="ab-big-num">60+</div></div><div><h3>Tikrai globali lokalizacija</h3><p>Beveik dvigubai daugiau kalbų nei alternatyvų. Valdikliai ir įspėjimai automatiškai atitinka jūsų įrenginį.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Įrenginyje ir neprisijungus</span><div class="ab-big-num">100%</div></div><div><h3>Privatus pagal dizainą</h3><p>Nėra paskyrų, jokių išorinių serverių, nulis stebėjimo priemonių. 1 bakstelėkite JSON + nuotraukų atsarginę kopiją „iCloud Drive“.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Amžinai. Nulis skelbimų.</span><div class="ab-big-num">Free</div></div><div><h3>Jokių prenumeratų ar mokamų sienų</h3><p>Kiekviena funkcija – „Dvasinis sodas“, „Mano užduotys“ ir „Biblijos skaitymo tvarkaraštis“ – yra 100 % nemokama.</p></div></article></div>
       </div>
     </section>
 
@@ -593,22 +707,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Kas naujo 2.0.1 versijoje</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Kas naujo 2.3 versijoje (įskaitant 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>„iOS 16+“ palaikymas ir „Mano užduotys“:</strong> vėl pasiekiama daugiau įrenginių; Pradiniame ekrane rodomos iki 3 būsimų užduočių (savaitės vidurys, savaitgalis ir nauja kategorija „Kita“ asmeninėms užduotims), o laikmačio tabletės (+ / −) taikomos nedelsiant.</li>
+            <li><strong>Paslaugų metų apžvalga (365 dienų šilumos žemėlapis):</strong> interaktyvus 365 dienų veiklos planas su išsamia kasmetine ministerijos santrauka.</li>
+            <li><strong>„Kredito valandos“ ir švarus leidėjo eksportas:</strong> stebėkite kredito valandas, įtrauktas į pirmaujančias metines sumas ir nurodytas atskirai eksportuojant ataskaitas, taip pat švarus leidėjų ataskaitos formatas.</li>
+            <li><strong>Teritorijos laikymo laikotarpio stebėjimo priemonė:</strong> automatinis 2 savaičių grįžimo priminimas ir užrašų išvalymas vienu paspaudimu (išsaugant adresus ir „Neskambinti“ žymas).</li>
+            <li><strong>Interaktyvus „Dvasinis sodas“ ir apdovanojimai:</strong> auginkite savo sodą, gaukite apdovanojimų už nuolatinį tikslų siekimą ir nustatykite protingus priminimus apie dvasinius įpročius ir kalendorinius planus.</li>
+            <li><strong>Patobulinta Biblijos studentų ir JW bibliotekos nuoroda:</strong> unikalus mėnesinis studentų skaičius, greitas redagavimas / pašalinimas tiesiai iš ataskaitos ir automatinis programų parduotuvės peradresavimas, jei JW biblioteka neįdiegta.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Nauja dvasinių įpročių sekimo priemonė skirtuke Pradėti: dienos / savaitės / mėnesio pažangos žiedai, pasirinktiniai įpročiai, šeimos garbinimo šeiminės padėties nustatymas ir skubus pranešimo priminimas 5 d.</li>
             <li>Bible Reading Schedule: 5 reading routes, chapter tracking across all 66 books, completion date forecast, and 1-tap 'Read in JW Library' links.</li>
             <li>Dual Goal tracking in Calendar & Widgets: view both your role requirement (e.g., 30 h / 50 h) and an additional personal monthly target in a dual progress ring.</li>
             <li>Full adaptive layout support for foldable iPhone Duo screens and iPadOS.</li>
             <li>Added 'Share App' and 'App Website' links in Settings.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Automatic monthly planned-hours total in the Calendar with a dual Planned vs. Actual progress bar.</li>
             <li>1-swipe conversion of any scheduled Calendar ministry session directly into a monthly Report entry.</li>
             <li>Greita paieška pagal gatvės adresą arba gyventojo vardą visose teritorijose ir 10 spalvų temų teritorijų kortelėms.</li>
@@ -619,14 +742,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Naujiena v2.2 – v2.3 • Interaktyvi peržiūra</span>
+              <h2>Visus jūsų tarnavimo metus iš pirmo žvilgsnio.</h2>
+              <p>365 dienų tarnavimo metų apžvalgos šilumos žemėlapis rodo jūsų dienos tempą, kredito valandas ir metinį pionierių balansą. Užveskite pelės žymeklį arba bakstelėkite bet kurią dieną:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Tarnavimo metai Iš viso</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Aktyvios dienos</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Prieš tikslą</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Užveskite pelės žymeklį arba bakstelėkite bet kurį dienos kvadratą, kad patikrintumėte</span>
+            <span class="heatmap-legend">Mažiau <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Daugiau</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Kodėl leidėjai ir pionieriai pereina prie JW Ministry</h2>
+          <h2>Kodėl leidėjai ir pionieriai pereina prie JW&nbsp;Ministry</h2>
           <p>Šalutinis palyginimas lauko tarnybų stebėjimui, pionierių planavimui ir teritorijos valdymui.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Feature</th><th class="">Popierinis užrašų knygelė</th><th class="">Pasenusios programos</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Tiesioginis ministerijos laikmatis užrakinimo ekrane ir „Dynamic Island“.</td><td class="">No</td><td class="">No</td><td class="highlight-col">Taip (gyva veikla)</td></tr><tr><td class="">„Pioneer“ tikslo skaičiuoklė (15, 30, 50, 100 val.) ir 600 valandų tarnavimo metai</td><td class="">Rankinis skaičiavimas</td><td class="">Dalinis</td><td class="highlight-col">Automatic + Custom Goal</td></tr><tr><td class="">Suplanuota ir faktinė kalendoriaus konversija ir perbraukimas, kad praneštumėte</td><td class="">No</td><td class="">No</td><td class="highlight-col">Built-in 1-Swipe Workflow</td></tr><tr><td class="">Apartment Building Generator + Territory Photos & 10 Color Tags</td><td class="">Popieriaus lapeliai</td><td class="">Tik tekstas</td><td class="highlight-col">Full Visual Cards + Search</td></tr><tr><td class="">Priminimai apie pakartotinį apsilankymą ir 1-ojo mėnesio ataskaitos pranešimas</td><td class="">No</td><td class="">Basic</td><td class="highlight-col">Išmanieji iOS pranešimai</td></tr><tr><td class="">100% On-Device Privacy & Full iCloud Drive Backup with Photos</td><td class="">Easy to lose</td><td class="">Dažnai sugenda naujoje „iOS“.</td><td class="highlight-col">Neprisijungus ir momentinis atkūrimas</td></tr><tr><td class="">Vietinis naujausių iOS, iPad, OLED tamsaus režimo ir 35 ar daugiau kalbų palaikymas</td><td class="">—</td><td class="">Discontinued</td><td class="highlight-col">Šiuolaikinė „SwiftUI“ architektūra</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Feature</th><th class="">Popierinis užrašų knygelė</th><th class="">Pasenusios programos</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Tiesioginis ministerijos laikmatis užrakinimo ekrane ir „Dynamic Island“.</td><td class="">No</td><td class="">No</td><td class="highlight-col">Taip (gyva veikla)</td></tr><tr><td class="">„Pioneer“ tikslo skaičiuoklė (15, 30, 50, 100 val.) ir 600 valandų tarnavimo metai</td><td class="">Rankinis skaičiavimas</td><td class="">Dalinis</td><td class="highlight-col">Automatic + Custom Goal</td></tr><tr><td class="">Suplanuota ir faktinė kalendoriaus konversija ir perbraukimas, kad praneštumėte</td><td class="">No</td><td class="">No</td><td class="highlight-col">Built-in 1-Swipe Workflow</td></tr><tr><td class="">Apartment Building Generator + Territory Photos & 10 Color Tags</td><td class="">Popieriaus lapeliai</td><td class="">Tik tekstas</td><td class="highlight-col">Full Visual Cards + Search</td></tr><tr><td class="">Priminimai apie pakartotinį apsilankymą ir 1-ojo mėnesio ataskaitos pranešimas</td><td class="">No</td><td class="">Basic</td><td class="highlight-col">Išmanieji iOS pranešimai</td></tr><tr><td class="">100% On-Device Privacy & Full iCloud Drive Backup with Photos</td><td class="">Easy to lose</td><td class="">Dažnai sugenda naujoje „iOS“.</td><td class="highlight-col">Neprisijungus ir momentinis atkūrimas</td></tr><tr><td class="">Vietinis naujausių iOS, iPad, OLED tamsaus režimo ir 35 ar daugiau kalbų palaikymas</td><td class="">—</td><td class="">Discontinued</td><td class="highlight-col">Šiuolaikinė „SwiftUI“ architektūra</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -635,37 +784,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Built for Jehovah's Witnesses Field Service & Pioneer Ministry</h2>
-          <p>How JW Ministry helps publishers, auxiliary pioneers, regular pioneers, and special pioneers organize their service year.</p>
+          <p>How JW&nbsp;Ministry helps publishers, auxiliary pioneers, regular pioneers, and special pioneers organize their service year.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Nuolatinė ir specialioji pionierių tarnyba</span>
           <h3>Reguliarūs ir specialieji pionieriai (50, 90 ir 100 valandų / 600 valandų tarnybos metai)</h3>
-          <p>Tarnaujant nuolatiniu pionieriumi reikia sekti ir 50 valandų per mėnesį, ir 600 valandų rugsėjo–rugpjūčio mėn. JW Ministry automatiškai apskaičiuoja jūsų baigtas tarnybos valandas, likusį mėnesio likutį ir visą tarnybos metų eigą. Nustatykite tinkintą asmeninį mėnesio tikslą (pvz., 55 valandas), suplanuokite tarnybos dienas Kalendoriuje ir palyginkite planuojamas valandas su faktiniu praneštu laiku.</p>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Faktinis: 50 val. / 50 val</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Tarnavimo metai: 604 / 600 val</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
+          <p>Tarnaujant nuolatiniu pionieriumi reikia sekti ir 50 valandų per mėnesį, ir 600 valandų rugsėjo–rugpjūčio mėn. JW&nbsp;Ministry automatiškai apskaičiuoja jūsų baigtas tarnybos valandas, likusį mėnesio likutį ir visą tarnybos metų eigą. Nustatykite tinkintą asmeninį mėnesio tikslą (pvz., 55 valandas), suplanuokite tarnybos dienas Kalendoriuje ir palyginkite planuojamas valandas su faktiniu praneštu laiku.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatic 50 h monthly & 600 h September–August service year tracking</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Custom monthly hour target override (e.g., 55 h/month)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dual progress bar comparing scheduled vs. reported hours</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Auxiliary Pioneers & Publishers</span>
           <h3>Auxiliary Pioneers (15 & 30 Hours) and Congregation Publishers</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1 d. · 20:00 — Pateikite ataskaitą</span></div>
+          </div>
           <p>Prisidedate prie specialios kampanijos, rajono prižiūrėtojo vizito ar atminimo sezono pagalbiniu pionieriumi? Per kelias sekundes pakeiskite savo vaidmenį į pagalbinį pionierį (15 val. arba 30 val.). Kongregacijos skelbėjai gali registruoti kasdienes tarnystės sesijas, sekti Biblijos studijas ir įjungti automatinį pranešimą kiekvieno mėnesio 1 dieną 20:00, kad niekada nepamirštumėte pateikti lauko tarnybos ataskaitos.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Vienu paspaudimu perjunkite 15 arba 30 val. pagalbinius pionierius</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Momentinis mėnesio ataskaitų formatavimas ir bendrinimas 1 d</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Gentle reminder notification on the 1st of each month at 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">House-to-House & Personal Territories</span>
           <h3>House-to-House Territories, Apartment Generator & Return Visits</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Teritorija A-8 · 1 korpusas</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Pakeiskite lapelius sutvarkytomis skaitmeninėmis teritorijų kortelėmis. Pridėkite teritorijų žemėlapių nuotraukas, spalvų kodų korteles su 10 stilingų spalvų ir vienu bakstelėjimu generuokite ištisus daugiaaukščius daugiabučius pagal įėjimus ir aukštus. Įrašykite būsenas „Pirmas apsilankymas“, „Ne namuose“ arba „Atmetimas“, ieškokite visose teritorijose pagal gatvės adresą arba gyventojo vardą ir gaukite automatinius priminimus, kai laikas pakartotinai apsilankyti.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Daugiaaukštis buto generatorius prie įėjimų ir grindų</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Teritorijos žemėlapio nuotraukos, 10 spalvų temų ir momentinė gyventojų / adresų paieška</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automated return visit reminders after your chosen number of days</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Bible Studies & Modern iOS Design</span>
           <h3>Bible Student Progress & Modern iOS Replacement for Legacy Apps</h3>
-          <p>Tvarkykite išsamų Biblijos studentų sąrašą kartu su jų dabartiniu studijų leidiniu (pvz., „Džiaukitės gyvenimu amžinai!“), pamokos numeriu ir skyriumi. Prijunkite mokinius tiesiai prie laikmačio seanso, kad jūsų mėnesio studijų skaičius visada būtų tikslus. Sukurta naudojant „SwiftUI“, skirtą naujausiems „iPhone“ ir „iPad“ modeliams, „JW Ministry“ yra ideali moderni alternatyva nebenaudojamoms programoms, pvz., „ServicePlanner“, „MyTime“, „NW Publisher“, „My Service & Bible“, „Field Service Assistant“ ir „Ministry Assistant“.</p>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Mėgaukitės gyvenimu amžinai!</strong><span>24 pamoka · 3 skyrius</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
+          <p>Tvarkykite išsamų Biblijos studentų sąrašą kartu su jų dabartiniu studijų leidiniu (pvz., „Džiaukitės gyvenimu amžinai!“), pamokos numeriu ir skyriumi. Prijunkite mokinius tiesiai prie laikmačio seanso, kad jūsų mėnesio studijų skaičius visada būtų tikslus. Sukurta naudojant „SwiftUI“, skirtą naujausiems „iPhone“ ir „iPad“ modeliams, „JW&nbsp;Ministry“ yra ideali moderni alternatyva nebenaudojamoms programoms, pvz., „ServicePlanner“, „MyTime“, „NW Publisher“, „My Service & Bible“, „Field Service Assistant“ ir „Ministry Assistant“.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Sekite tikslias pamokas „Mėgaukis gyvenimu amžinai!“ kiekvienam mokiniui</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Built natively for iOS & iPadOS with Dynamic Island & OLED Dark Mode</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Complete modern replacement for legacy ServicePlanner & MyTime apps</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Populiarios „Field Service“ paieškos, kurias apima JW Ministry:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Populiarios „Field Service“ paieškos, kurias apima JW&nbsp;Ministry:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Jehovos liudytojų lauko tarnybos programa</span>
             <span class="seo-tag">Jehovos liudytojų lauko tarnybos ataskaita</span>
             <span class="seo-tag">Jehovos liudytojų pionierių valandos</span>
@@ -690,12 +866,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Mėgsta Publishers & Pioneers Worldwide</h2>
-          <p>Tikri atsiliepimai iš brolių ir seserų, naudojančių JW Ministry savo kasdienėje lauko tarnyboje.</p>
+          <p>Tikri atsiliepimai iš brolių ir seserų, naudojančių JW&nbsp;Ministry savo kasdienėje lauko tarnyboje.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Having the monthly planned hours automatically totaled in the Calendar alongside my actual reported hours is a game changer for keeping my 50-hour schedule on track.”</p><div class="review-author">Alex, Regular Pioneer</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Užrakinimo ekrano tiesioginės veiklos laikmatis ir 1 perbraukimas iš kalendoriaus planų į ataskaitų įrašus leidžia lengvai stebėti 15 ir 30 valandų. Švaru, greita ir 100% privatu.”</p><div class="review-author">Sara, pagalbinė pionierė</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Daugiabučio namo generatorius ir momentinė paieška visoje teritorijoje pakeitė visus mano lapelius. Priminimai apie pakartotinį apsilankymą man padeda niekada nepraleisti tolesnių veiksmų.”</p><div class="review-author">David, Congregation Publisher</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Pristabdyti judesį" data-play="▶ Tęsti judėjimą" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Pristabdyti judesį</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Žaidimų keitiklis pionieriams</div><p class="rev-pro-body">Automatiškai susumavus mėnesines suplanuotas valandas kartu su mano faktinėmis praneštomis valandomis, mano 50 valandų tvarkaraštis yra tinkamas.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Dvasinis sodas ir įpročiai</div><p class="rev-pro-body">Kasdieninio teksto ir Biblijos skaitymo patikrinimas naudojant JW Library nuorodas vienu bakstelėjimu palengvina kasdienę dvasinę veiklą.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Švaru, greita ir privatu</div><p class="rev-pro-body">Užrakinimo ekrano tiesioginės veiklos laikmatis ir 1 perbraukimo konvertavimas iš kalendoriaus planų į ataskaitų įrašus veikia sklandžiai.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Pakeisti visi popieriaus lapeliai</div><p class="rev-pro-body">Buto generatorius ir teritorijos laikymo laikotarpio stebėjimo priemonė su užrašų valymu vienu paspaudimu yra puikūs.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Žaidimų keitiklis pionieriams</div><p class="rev-pro-body">Automatiškai susumavus mėnesines suplanuotas valandas kartu su mano faktinėmis praneštomis valandomis, mano 50 valandų tvarkaraštis yra tinkamas.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Dvasinis sodas ir įpročiai</div><p class="rev-pro-body">Kasdieninio teksto ir Biblijos skaitymo patikrinimas naudojant JW Library nuorodas vienu bakstelėjimu palengvina kasdienę dvasinę veiklą.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Švaru, greita ir privatu</div><p class="rev-pro-body">Užrakinimo ekrano tiesioginės veiklos laikmatis ir 1 perbraukimo konvertavimas iš kalendoriaus planų į ataskaitų įrašus veikia sklandžiai.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Pakeisti visi popieriaus lapeliai</div><p class="rev-pro-body">Buto generatorius ir teritorijos laikymo laikotarpio stebėjimo priemonė su užrašų valymu vienu paspaudimu yra puikūs.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365 dienų šilumos žemėlapis yra nuostabus</div><p class="rev-pro-body">Paslaugos metų apžvalga 2.2/2.3 versijose atrodo kaip savoji Apple programa ir tikrai skatina nuoseklumą.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nulis skelbimų, 100 % neprisijungus</div><p class="rev-pro-body">Nereikia prisiregistruoti, nėra prenumeratos, veikia rūsiuose be signalo ir atkuriama per kelias sekundes naudojant „iCloud Drive“.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Tinkamai atliktos kredito valandos</div><p class="rev-pro-body">Pagaliau programa, kuri įtraukia kredito valandas į pirmaujančias metines sumas ir aiškiai jas išvardija eksportuojant ataskaitas.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Puikus iPad</div><p class="rev-pro-body">Vakare „iPad“ peržvelgdamas Biblijos skaitymo tvarkaraštį ir „Mano užduotis“ jaučiuosi ramus ir lengvas.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365 dienų šilumos žemėlapis yra nuostabus</div><p class="rev-pro-body">Paslaugos metų apžvalga 2.2/2.3 versijose atrodo kaip savoji Apple programa ir tikrai skatina nuoseklumą.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nulis skelbimų, 100 % neprisijungus</div><p class="rev-pro-body">Nereikia prisiregistruoti, nėra prenumeratos, veikia rūsiuose be signalo ir atkuriama per kelias sekundes naudojant „iCloud Drive“.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Tinkamai atliktos kredito valandos</div><p class="rev-pro-body">Pagaliau programa, kuri įtraukia kredito valandas į pirmaujančias metines sumas ir aiškiai jas išvardija eksportuojant ataskaitas.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Puikus iPad</div><p class="rev-pro-body">Vakare „iPad“ peržvelgdamas Biblijos skaitymo tvarkaraštį ir „Mano užduotis“ jaučiuosi ramus ir lengvas.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -703,7 +887,7 @@
     <section id="languages">
       <div class="container">
         <div class="loc-box">
-          <h2>Fully Localized into 35+ Languages</h2>
+          <h2>Fully Localized into 60+ Languages</h2>
           <p style="color: var(--muted); margin-top: 6px;">Programos sąsaja, valdikliai ir pranešimai automatiškai atitinka jūsų įrenginio kalbą:</p>
           <div class="loc-cloud">
             <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'English', this)" title="Preview English screenshots">English</span>
@@ -741,6 +925,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -751,48 +962,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Nepriklausomas projektas be skelbimų</span>
-            <h2>Remti JW Ministry plėtrą</h2>
+            <h2>Remti JW&nbsp;Ministry plėtrą</h2>
             <p>JW Ministeriją asmeniniam naudojimui kuria ir prižiūri nepriklausomas kūrėjas. Nėra skelbimų, nėra mokamų pakopų ir nėra prenumeratos. Jei programa palengvina jūsų darbą, galite palaikyti būsimus „iOS“ naujinius ir „Apple“ kūrėjo licencijos atnaujinimą:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Palaikymas kortele (visame pasaulyje)</h3>
               <p>Greitas vienkartinis patarimas arba mėnesinė pagalba iš bet kurios šalies per Boosty arba Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">„Boosty“ palaikymas (kortelės / „Apple Pay“)</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">„Patreon“ palaikymas</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Direct Crypto Transfer (0% Platform Fee)</h3>
-              <p>Momentinis pervedimas tiesiai į kūrėjo piniginę:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (tik TRC-20 / TRON tinklas):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Copied!" onclick="copyWalletText('usdt-addr', this)">Copy</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Kiti mokėjimo būdai (kriptovaliuta · 0 % mokestis)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Momentinis pervedimas tiesiai į kūrėjo piniginę:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (tik TRC-20 / TRON tinklas):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Copied!" onclick="copyWalletText('usdt-addr', this)">Copy</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (TON tinklas):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Copied!" onclick="copyWalletText('ton-addr', this)">Copy</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (TON tinklas):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Copied!" onclick="copyWalletText('ton-addr', this)">Copy</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -805,33 +1021,71 @@
           <h2>Frequently Asked Questions</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>How does JW Ministry complement JW Library for Jehovah's Witnesses?</summary><p>Nors JW Library naudojama Biblijai, leidiniams ir bendruomenės susirinkimams skaityti, JW Ministry yra skirta jūsų asmeninės lauko tarnystės stebėjimui: registruoti lauko tarnybos ataskaitų valandas, planuoti įprastą ar pagalbinio pionierių tvarkaraštį (15, 30, 50 arba 100 valandų), tvarkyti asmeninius teritorijos įrašus ir sekti Biblijos studentus.</p></details>
+          <details class="faq-item"><summary>How does JW&nbsp;Ministry complement JW Library for Jehovah's Witnesses?</summary><p>Nors JW Library naudojama Biblijai, leidiniams ir bendruomenės susirinkimams skaityti, JW&nbsp;Ministry yra skirta jūsų asmeninės lauko tarnystės stebėjimui: registruoti lauko tarnybos ataskaitų valandas, planuoti įprastą ar pagalbinio pionierių tvarkaraštį (15, 30, 50 arba 100 valandų), tvarkyti asmeninius teritorijos įrašus ir sekti Biblijos studentus.</p></details>
           <details class="faq-item"><summary>Kur saugomi mano tarnybos įrašai ir teritorijos užrašai?</summary><p>Exclusively on your device (iPhone or iPad). The app has no external database or cloud server, ensuring complete confidentiality of your personal notes and addresses.</p></details>
           <details class="faq-item"><summary>How do I transfer my data to a new iPhone or iPad?</summary><p>Atidarykite skirtuką Nustatymai ir viršutiniame dešiniajame kampe bakstelėkite įkėlimo iš debesies piktogramą, kad eksportuotumėte visą atsarginės kopijos failą (įskaitant teritorijos nuotraukas) į „iCloud Drive“ arba „AirDrop“. Naujame įrenginyje bakstelėkite atsisiuntimo iš debesies piktogramą, kad viską atkurtumėte vienu bakstelėjimu.</p></details>
           <details class="faq-item"><summary>How do automatic return visit reminders work?</summary><p>In Settings → Notifications, enable 'Remind about return visits to addresses' and set the interval (for example, 3 days). If you haven't logged a follow-up visit to an address within that period, the app will gently remind you.</p></details>
           <details class="faq-item"><summary>Does the app support the September–August Service Year?</summary><p>Taip! Ataskaitų skirtuke ir kalendoriaus suvestinėje apskaičiuojamos mėnesinės ir metinės valandos per oficialius rugsėjo–rugpjūčio tarnybos metus, įskaitant likusias valandas, kad pasiektumėte metinį pionieriaus tikslą.</p></details>
-          <details class="faq-item"><summary>Ar „JW Ministry“ yra geras „ServicePlanner“ ar „MyTime“ pakaitalas „iPhone“?</summary><p>Taip! JW Ministry aktyviai prižiūrima naujausių „iOS“ ir „iPadOS“ leidimų, kuriuose yra tiesioginė veikla užrakinimo ekrane ir „Dynamic Island“, interaktyvūs pagrindinio ekrano valdikliai, daugiabučio namo generatorius, planuoto ir faktinio kalendoriaus stebėjimas ir „iCloud Drive“ atsarginės kopijos vienu palietimu.</p></details>
+          <details class="faq-item"><summary>Ar „JW&nbsp;Ministry“ yra geras „ServicePlanner“ ar „MyTime“ pakaitalas „iPhone“?</summary><p>Taip! JW&nbsp;Ministry aktyviai prižiūrima naujausių „iOS“ ir „iPadOS“ leidimų, kuriuose yra tiesioginė veikla užrakinimo ekrane ir „Dynamic Island“, interaktyvūs pagrindinio ekrano valdikliai, daugiabučio namo generatorius, planuoto ir faktinio kalendoriaus stebėjimas ir „iCloud Drive“ atsarginės kopijos vienu palietimu.</p></details>
           <details class="faq-item"><summary>Does the app work completely offline during door-to-door ministry?</summary><p>Absolutely. All timers, territory maps, apartment records, and Bible student notes work 100% offline without requiring mobile data or Wi-Fi.</p></details>
           <details class="faq-item"><summary>Can I convert a planned ministry event in the Calendar into a Report entry?</summary><p>Taip. Tiesiog perbraukite bet kurią suplanuotą ministerijos sesiją Kalendoriuje ir palieskite „Pranešti“ – trukmė automatiškai įrašoma į jūsų mėnesio ataskaitą ir išskaičiuojama iš likusių suplanuotų valandų.</p></details>
-          <details class="faq-item"><summary>Does JW Ministry include a Bible Reading Schedule integrated with JW Library?</summary><p>Taip! Pradžios ekrano skirtuke „Įpročiai“ rasite interaktyvų 66 knygų Biblijos skaitymo tvarkaraštį su 5 skaitymo maršrutais (klasikinis, chronologinis, evangelijos pirmiausia, subalansuotas mišinys, trumpiausias pirmas), pabaigos datos prognozę ir 1 bakstelėjimo nuorodas „Skaityti JW Library“ kitam neskaitytam skyriui ir kasdieniniam tekstui.</p></details>
+          <details class="faq-item"><summary>Does JW&nbsp;Ministry include a Bible Reading Schedule integrated with JW Library?</summary><p>Taip! Pradžios ekrano skirtuke „Įpročiai“ rasite interaktyvų 66 knygų Biblijos skaitymo tvarkaraštį su 5 skaitymo maršrutais (klasikinis, chronologinis, evangelijos pirmiausia, subalansuotas mišinys, trumpiausias pirmas), pabaigos datos prognozę ir 1 bakstelėjimo nuorodas „Skaityti JW Library“ kitam neskaitytam skyriui ir kasdieniniam tekstui.</p></details>
           <details class="faq-item"><summary>How does the Spiritual Habits tracker work?</summary><p>Tai leidžia patikrinti kasdienius, savaitinius ir mėnesinius dvasinius įpročius (kasdienį tekstą, Biblijos skaitymą, pasirengimą susitikimui, asmenines studijas, šeimos garbinimą, JW transliaciją ir ataskaitų pateikimą) su vaizdiniais progreso žiedais ir pritaikytų įpročių palaikymu.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Jūsų ministerija, teisinga.</h2>
+            <p>Atsisiųskite „JW&nbsp;Ministry“ nemokamai, skirtus „iPhone“, „iPad“ ir „iPhone Duo“. Palaiko iOS 16 ir naujesnes versijas.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Download on the App Store</a>
+            </div>
+            <div class="final-cta-meta">Nemokama visam laikui · Nėra skelbimų · 35 ir daugiau kalbų · 100% privatu</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Nuskaityti atsisiųsti</span>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/lt/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Biblijos skaitymo tvarkaraštis →</a>
-      <a href="/lt/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Pioneer tvarkaraščio skaičiuoklė →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/lt/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Biblijos skaitymo tvarkaraštis</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/lt/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Pioneer tvarkaraščio skaičiuoklė</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Privatumo politika</a>
+        <a href="../privacy-policy.html">Privatumo politika</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">GitHub Support & Feedback</a>
         <a href="mailto:jwministry.app@outlook.com">Contact Developer (jwministry.app@outlook.com)</a>
       </div>
@@ -841,9 +1095,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone ir iPad • Nemokama</div>
       </div>
     </div>

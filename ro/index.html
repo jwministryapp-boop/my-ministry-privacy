@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="ro" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ro_RO" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Aplicație gratuită pentru Martorii lui Iehova pe iPhone și iPad: cronometru, raport lunar, ore pionier, calendar, program de citire a Bibliei, obiceiuri spirituale și teritorii.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Romanian/1.jpg",
       "https://jwministry.org/screenshots/Romanian/1-1.jpg",
@@ -283,8 +337,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -292,9 +346,9 @@
           <a href="#screens">Capturi</a>
           <a href="#features">Funcții</a>
           <a href="#comparison">Comparație</a>
-          <a href="#languages">35+ Limbi</a>
+          <a href="#languages">60+ Limbi</a>
           <a href="#faq">Întrebări</a>
-          <a href="./privacy-policy.html">Confidențialitate</a>
+          <a href="../privacy-policy.html">Confidențialitate</a>
           <a href="#donate" class="nav-donate-pill">Susține</a>
         </nav>
 
@@ -304,7 +358,8 @@
             <span>Română</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -340,6 +395,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -355,19 +437,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Capturi</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Funcții</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Comparație</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Limbi</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Limbi</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>Întrebări</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Confidențialitate</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Confidențialitate</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Susține</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Disponibil pentru iPhone și iPad • Versiunea 2.0.1 • 35+ Limbi</span>
+          <span class="badge">Disponibil pentru iPhone și iPad • Versiunea 2.3 • 60+ Limbi</span>
           <h1>Predicare, raport, pionierat, teritorii și citirea Bibliei</h1>
           <p class="lead">Aplicație gratuită și privată pentru Martorii lui Iehova pe iPhone și iPad: cronometru cu widgeturi, raport lunar, calendar de pionier, fișe de teritorii, vizite ulterioare, studii biblice, obiceiuri spirituale și program de citire a Bibliei.</p>
           <div class="cta-row">
@@ -378,23 +461,32 @@
               Susține dezvoltatorul
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Romanian/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Romanian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Romanian/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Romanian/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Romanian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Romanian/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Limbi de interfață</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Limbi de interfață</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Date offline și private</div></div>
           <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Design nativ SwiftUI</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Gratuit, fără abonamente</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Scanează pentru a descărca din App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Scanează pentru a descărca din App Store</div>
@@ -407,13 +499,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Explorează fiecare ecran din JW Ministry</h2>
+          <h2>Explorează fiecare ecran din JW&nbsp;Ministry</h2>
           <p>Capturi de ecran reale în limba română — de la cronometrul de predicare și studiile biblice până la calendarul de pionier, teritorii și modul întunecat OLED.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Limba interfeței în capturi:</span>
               <strong id="active-shot-lang-name">Română</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Romanian/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -427,94 +531,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Romanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Start Tab & Live Timer — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Romanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Start Tab & Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Start Tab & Live Timer</h3><p>Urmăriți timpul de slujire până la al doilea (08:04:08). Întrerupeți, salvați pentru a raporta sau resetați dintr-o singură atingere. Creșteți studiile biblice în timpul sesiunii, atașați anumiți studenți ai Bibliei (de exemplu, Alex), scrieți notele de sesiune (numărul teritoriului, însoțitorul) și vedeți timpul total petrecut astăzi.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Romanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Obiceiuri spirituale și inele de progres — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Romanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Obiceiuri spirituale și inele de progres — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Obiceiuri spirituale și inele de progres</h3><p>Urmărește obiceiurile zilnice, săptămânale și lunare (textul zilei, citirea Bibliei, pregătirea întrunirilor, închinarea în familie), deschide textul zilei în JW Library și adaugă obiceiuri proprii.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Romanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Program de citire a Bibliei — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Romanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Program de citire a Bibliei — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Program de citire a Bibliei</h3><p>Grilă interactivă cu toate cele 66 de cărți ale Bibliei, 5 trasee de citire (Clasic, Cronologic, Evangheliile mai întâi, Echilibrat, Cărți scurte), estimare de finalizare și deschidere directă în JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Romanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Manager Studenți în Biblie — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Romanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Manager Studenți în Biblie — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Manager Studenți în Biblie</h3><p>Păstrează o listă organizată a studenților tăi în Biblie. Înregistrați publicația exactă a studiului, lecția și secțiunea (de exemplu: „Bucurați-vă de viață pentru totdeauna!, lecția 24, secțiunea 3”) și adăugați noi studenți în câteva secunde.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Romanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Anul serviciului și rapoarte lunare — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Romanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Anul serviciului și rapoarte lunare — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Anul serviciului și rapoarte lunare</h3><p>Comutați între anii de serviciu (2025–2026, 2026–2027), monitorizați numărul total al orelor anului de serviciu și orele rămase, examinați în fiecare lună jurnalele detaliate ale sesiunilor, numărul de studii, etichetele studenților și trimiteți raportul dvs. lunar pe data de 1.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Romanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Calendar Pioneer și progresul obiectivelor — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Romanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Calendar Pioneer și progresul obiectivelor — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Calendar Pioneer și progresul obiectivelor</h3><p>Vedeți rolul dvs. actual (Pionier obișnuit – 50 de ore, Auxiliar 15/30 de ore sau Editor) și obiectivul lunar personal (de ex., 55 de ore). Bara vizuală de progres arată orele finalizate în această lună, orele lunare rămase și soldul întregului an de serviciu alături de programul tău zilnic.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Romanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Carduri de teritoriu și jurnal de la ușă la ușă — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Romanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Carduri de teritoriu și jurnal de la ușă la ușă — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Carduri de teritoriu și jurnal de la ușă la ușă</h3><p>Atașați fotografii cu hărți sau clădiri ale teritoriului (de exemplu, Teritoriul A-8), filtrați adresele și înregistrați fiecare vizită cu data, starea vizitei („Prima vizită”, „Nu acasă”, „Refuz”) și note precum „Fără interfon”.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Romanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Setări flexibile și backup în cloud — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Romanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Setări flexibile și backup în cloud — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Setări flexibile și backup în cloud</h3><p>Exportați sau importați copii de rezervă JSON complete prin butoanele de sus din cloud. Configurați-vă rolul de serviciu, ținta oră lunară personalizată, anul de serviciu septembrie-august, mementourile pentru raportul de 1-a lunii la ora 20:00 și notificările de vizită din nou după N zile.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Romanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED Dark Mode (Timer) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Romanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED Dark Mode (Timer) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. True Black OLED Dark Mode (Timer)</h3><p>Proiectat pentru confort în timpul mărturiei de seară și economisirea bateriei pe iPhone-urile OLED. Accentele violet cu contrast ridicat mențin comenzile clare în orice iluminare.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Romanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Dark Mode (Setări și obiective) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Romanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Dark Mode (Setări și obiective) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED Dark Mode (Setări și obiective)</h3><p>Fiecare ecran, foaie și widget se adaptează perfect la aparițiile Light și Dark ale sistemului iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Conceput până la cel mai mic detaliu.</h2>
+          <p>Cele mai importante aspecte ale JW&nbsp;Ministry 2.3 — rapid, calm și gândit conceput pentru dispozitivele Apple.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Prezentare generală a anului serviciului</span><div class="ab-big-num">365</div></div><div><h3>Hartă termică interactivă pentru activități de 365 de zile</h3><p>Vedeți dintr-o privire întregul an de serviciu, complet cu Orele de credit și totalurile anuale de pionier.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Suport mai larg</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad și iPhone Duo</h3><p>Disponibil din nou pe mai multe dispozitive cu Dynamic Island nativ, Activități live și aspecte pliabile.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Limbi de interfață</span><div class="ab-big-num">60+</div></div><div><h3>Localizare cu adevărat globală</h3><p>Aproape de două ori mai multe limbi decât alternative. Widgeturile și alertele se potrivesc automat cu dispozitivul dvs.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Pe dispozitiv și offline</span><div class="ab-big-num">100%</div></div><div><h3>Privat prin design</h3><p>Fără conturi, fără servere externe, fără urmăritori. 1 atingere JSON + backup pentru fotografii pe iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Pentru totdeauna. Zero Reclame.</span><div class="ab-big-num">Free</div></div><div><h3>Fără abonamente sau paywall</h3><p>Fiecare caracteristică — Grădina spirituală, Temele mele și Programul de citire a Bibliei — este 100% gratuită.</p></div></article></div>
       </div>
     </section>
 
@@ -577,22 +691,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Noutăți în versiunea 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Ce este nou în versiunea 2.3 (inclusiv 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Asistență iOS 16+ și „Tesiunile mele”:</strong> disponibil din nou pe mai multe dispozitive; Ecranul de pornire afișează până la 3 sarcini viitoare (la mijlocul săptămânii, weekend, plus noua categorie „Altele” pentru sarcini personale), iar pastilele de cronometru (+ / −) se aplică imediat.</li>
+            <li><strong>Prezentare generală a anului de serviciu (Hartă termică 365 de zile):</strong> hartă termică interactivă de 365 de zile cu un rezumat anual detaliat al ministerului.</li>
+            <li><strong>„Ore de credit” și Export Clean Publisher:</strong> urmăriți orele de credit incluse în totalurile anuale de pionier și listate separat în exporturile de rapoarte, plus un format de raport curat pentru editori.</li>
+            <li><strong>Monitorizarea perioadei de deținere a teritoriului:</strong> memento automat de retur de 2 săptămâni și curățarea notelor cu o singură atingere (în timp ce se păstrează adresele și marcajele „Nu suna”).</li>
+            <li><strong>„Grădina spirituală” interactivă și premii:</strong> creșteți-vă grădina, câștigați premii pentru atingerea constantă a obiectivelor și setați mementouri inteligente pentru obiceiurile spirituale și planurile de calendar.</li>
+            <li><strong>Link îmbunătățit pentru Studenți în Biblie și Biblioteca JW:</strong> număr unic lunar de studenți, editare/eliminare rapidă direct din raport și redirecționare automată în App Store dacă Biblioteca JW nu este instalată.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Secțiune nouă «Obiceiuri spirituale» în fila Start: inele de progres (Zi / Săptămână / Lună), obiceiuri personalizate, opțiune pentru Închinarea în familie și memento urgent pe data de 5.</li>
             <li>Program de citire a Bibliei: 5 trasee de citire, urmărirea capitolelor din toate cele 66 de cărți, estimare de finalizare și buton «Citește în JW Library».</li>
             <li>Obiectiv dublu în Calendar și widgeturi: afișează simultan norma rolului (30 sau 50 h) și un obiectiv lunar personal suplimentar.</li>
             <li>Adaptare completă a interfeței pentru ecranul pliabil iPhone Duo și iPadOS.</li>
             <li>Butoane noi «Distribuie aplicația» și «Site-ul aplicației» în Setări.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Totalul lunar automat al orelor planificate în Calendar cu o bară dublă de progres planificat vs. real.</li>
             <li>Conversia cu 1 glisare a oricărei sesiuni de slujire din Calendar programată direct într-o intrare lunară de raport.</li>
             <li>Căutare instantanee după adresa străzii sau numele rezidentului în teritorii, plus 10 teme de culoare pentru cardurile de teritoriu.</li>
@@ -603,14 +726,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Nou în v2.2 – v2.3 • Previzualizare interactivă</span>
+              <h2>Întregul tău an de serviciu, dintr-o privire.</h2>
+              <p>Harta termică de prezentare a anului de serviciu pe 365 de zile vă arată ritmul zilnic, orele de credit și soldul anual de pionier. Treceți cu mouse-ul sau atingeți în orice zi:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Total an de serviciu</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Zilele active</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Înainte de Goal</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Treceți cu mouse-ul sau atingeți orice pătrat de zi pentru a inspecta</span>
+            <span class="heatmap-legend">Mai puțin <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Mai mult</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>De ce vestitorii și pionierii aleg JW Ministry</h2>
+          <h2>De ce vestitorii și pionierii aleg JW&nbsp;Ministry</h2>
           <p>Comparație pentru raportul de predicare, planificarea orelor de pionier și evidența teritoriilor.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Funcție</th><th class="">Notițe pe hârtie</th><th class="">Aplicații vechi</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Temporizator de minister live pe ecranul de blocare și Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Da (Activități live)</td></tr><tr><td class="">Calculator de obiective Pioneer (15, 30, 50, 100 de ore) și 600 de ore de serviciu</td><td class="">Calcul manual</td><td class="">Parţial</td><td class="highlight-col">Obiectiv automat + personalizat</td></tr><tr><td class="">Calendar planificat vs. real și conversie prin glisare în raport</td><td class="">No</td><td class="">No</td><td class="highlight-col">Flux de lucru încorporat cu 1 glisare</td></tr><tr><td class="">Generator de clădiri de apartamente + fotografii din teritoriu și 10 etichete color</td><td class="">Foaie de hârtie</td><td class="">Doar text</td><td class="highlight-col">Carduri vizuale complete + Căutare</td></tr><tr><td class="">Memento-uri de vizită de întoarcere și notificare pentru primul raport al lunii</td><td class="">No</td><td class="">De bază</td><td class="highlight-col">Notificări inteligente iOS</td></tr><tr><td class="">100% confidențialitate pe dispozitiv și backup complet pe iCloud Drive cu fotografii</td><td class="">Usor de pierdut</td><td class="">Deseori se întrerupe pe noul iOS</td><td class="highlight-col">Offline și restaurare instantanee</td></tr><tr><td class="">Suport nativ pentru cele mai recente iOS, iPad, OLED Dark Mode și peste 35 de limbi</td><td class="">—</td><td class="">Întrerupt</td><td class="highlight-col">Arhitectura SwiftUI modernă</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Funcție</th><th class="">Notițe pe hârtie</th><th class="">Aplicații vechi</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Temporizator de minister live pe ecranul de blocare și Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Da (Activități live)</td></tr><tr><td class="">Calculator de obiective Pioneer (15, 30, 50, 100 de ore) și 600 de ore de serviciu</td><td class="">Calcul manual</td><td class="">Parţial</td><td class="highlight-col">Obiectiv automat + personalizat</td></tr><tr><td class="">Calendar planificat vs. real și conversie prin glisare în raport</td><td class="">No</td><td class="">No</td><td class="highlight-col">Flux de lucru încorporat cu 1 glisare</td></tr><tr><td class="">Generator de clădiri de apartamente + fotografii din teritoriu și 10 etichete color</td><td class="">Foaie de hârtie</td><td class="">Doar text</td><td class="highlight-col">Carduri vizuale complete + Căutare</td></tr><tr><td class="">Memento-uri de vizită de întoarcere și notificare pentru primul raport al lunii</td><td class="">No</td><td class="">De bază</td><td class="highlight-col">Notificări inteligente iOS</td></tr><tr><td class="">100% confidențialitate pe dispozitiv și backup complet pe iCloud Drive cu fotografii</td><td class="">Usor de pierdut</td><td class="">Deseori se întrerupe pe noul iOS</td><td class="highlight-col">Offline și restaurare instantanee</td></tr><tr><td class="">Suport nativ pentru cele mai recente iOS, iPad, OLED Dark Mode și peste 35 de limbi</td><td class="">—</td><td class="">Întrerupt</td><td class="highlight-col">Arhitectura SwiftUI modernă</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -619,37 +768,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Concepută pentru lucrarea de predicare și pionierat a Martorilor lui Iehova</h2>
-          <p>Cum îi ajută JW Ministry pe vestitori și pionieri pe tot parcursul anului de serviciu.</p>
+          <p>Cum îi ajută JW&nbsp;Ministry pe vestitori și pionieri pe tot parcursul anului de serviciu.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Ministerul de pionier regulat și special</span>
           <h3>Pionierii obișnuiți și speciali (50, 90 și 100 de ore / 600 de ore de serviciu an)</h3>
-          <p>Pentru a sluji ca pionier obișnuit, trebuie să urmăriți atât obiectivul lunar de 50 de ore, cât și obiectivul de 600 de ore pentru anul de serviciu septembrie-august. JW Ministry calculează automat orele de slujire finalizate, soldul lunar rămas și progresul întregului an de serviciu. Setați un obiectiv lunar personal personalizat (de exemplu, 55 de ore), programați zilele de minister în Calendar și comparați orele planificate cu timpul raportat efectiv.</p>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Actual: 50 h / 50 h</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Anul serviciului: 604 / 600 h</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
+          <p>Pentru a sluji ca pionier obișnuit, trebuie să urmăriți atât obiectivul lunar de 50 de ore, cât și obiectivul de 600 de ore pentru anul de serviciu septembrie-august. JW&nbsp;Ministry calculează automat orele de slujire finalizate, soldul lunar rămas și progresul întregului an de serviciu. Setați un obiectiv lunar personal personalizat (de exemplu, 55 de ore), programați zilele de minister în Calendar și comparați orele planificate cu timpul raportat efectiv.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Urmărire automată a anului de serviciu 50 de ore lunar și 600 de ore septembrie-august</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Modificare personalizată a obiectivului orar lunar (de exemplu, 55 de ore/lună)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Bară de progres dublă care compară orele programate cu orele raportate</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Pionierii și editorii auxiliari</span>
           <h3>Pionierii auxiliari (15 și 30 de ore) și editorii congregației</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1 · 20:00 — Trimitere raport</span></div>
+          </div>
           <p>Vă alăturați unei campanii speciale, unei vizite a supraveghetorului de circumscripție sau al sezonului Comemorativ ca pionier auxiliar? Schimbați-vă rolul la Pioneer auxiliar (15 ore sau 30 de ore) în câteva secunde. Editorii congregației pot înregistra sesiunile zilnice de slujire, pot urmări studiile biblice și pot activa o notificare automată pe data de 1 a fiecărei luni, la ora 20:00, astfel încât să nu uitați niciodată să trimiteți raportul de serviciu.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Comutare cu o singură apăsare la obiectivele Auxiliary Pioneer de 15 ore sau 30 de ore</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Formatarea și partajarea instantanee a raportului lunar pe 1</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Notificare blândă de memento pe data de 1 a fiecărei luni la ora 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Casă în casă și teritorii personale</span>
           <h3>Teritorii de la casă la casă, generator de apartamente și vizite de întoarcere</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Teritoriul A-8 · Clădirea 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Înlocuiți fișele de hârtie cu carduri de teritoriu digitale organizate. Atașați fotografii cu hărți ale teritoriului, carduri cu coduri de culoare cu 10 culori elegante și generați blocuri întregi cu mai multe etaje după intrări și etaje dintr-o singură atingere. Înregistrați stările „Prima vizită”, „Nu acasă” sau „Refuz”, căutați în toate teritoriile după adresa străzii sau numele rezidentului și primiți mementouri automate când este timpul să efectuați o vizită din nou.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Generator de apartamente cu mai multe etaje pe intrări și etaje</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Fotografii pe hartă teritorială, 10 teme de culoare și căutare instantanee pentru rezidenți/adresă</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Mementouri automate ale vizitelor de întoarcere după numărul de zile ales</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Studii biblice și design modern iOS</span>
           <h3>Progresul studenților în Biblie și înlocuirea modernă a iOS pentru aplicațiile vechi</h3>
-          <p>Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime.</p>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Bucură-te de viață pentru totdeauna!</strong><span>Lecția 24 · Secțiunea 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
+          <p>Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW&nbsp;Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Urmăriți lecțiile exacte în „Bucurați-vă de viață pentru totdeauna!” pentru fiecare elev</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Construit nativ pentru iOS și iPadOS cu Dynamic Island și OLED Dark Mode</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Înlocuitor complet modern pentru aplicațiile vechi ServicePlanner și MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Căutări frecvente despre serviciul pe teren:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Căutări frecvente despre serviciul pe teren:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Martorii lui Iehova lucrarea de predicare</span>
             <span class="seo-tag">raport de serviciu pe teren JW iPhone</span>
             <span class="seo-tag">pionier regular (50 de ore)</span>
@@ -657,7 +833,7 @@
             <span class="seo-tag">an de serviciu (septembrie–august) 2026–2027</span>
             <span class="seo-tag">teritorii personale și vizite ulterioare</span>
             <span class="seo-tag">studii biblice („Bucură-te pentru totdeauna de viață!”)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -667,12 +843,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Părerile vestitorilor și pionierilor</h2>
-          <p>Ce spun frații și surorile care folosesc JW Ministry în lucrarea de predicare.</p>
+          <p>Ce spun frații și surorile care folosesc JW&nbsp;Ministry în lucrarea de predicare.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Însumarea automată a orelor planificate lunare în Calendar împreună cu orele raportate efectiv este o schimbare pentru a-mi menține programul de 50 de ore.”</p><div class="review-author">Alex, pionier obișnuit</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Temporizatorul de activitate live a ecranului de blocare și conversia cu 1 glisare de la planurile din Calendar la intrările de raport fac urmărirea fără efort de 15 și 30 de ore. Curat, rapid și 100% privat.”</p><div class="review-author">Sarah, pionier auxiliar</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Generatorul blocului de locuințe și căutarea instantanee în notele din teritoriu mi-au înlocuit toate fișele de hârtie. Mementourile pentru vizitele de întoarcere mă ajută să nu ratez niciodată o urmărire.”</p><div class="review-author">David, Editorul Congregației</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Întrerupeți mișcarea" data-play="▶ Reluați mișcarea" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Întrerupeți mișcarea</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Schimbător de joc pentru pionieri</div><p class="rev-pro-body">Dacă orele planificate lunare sunt însumate automat împreună cu orele raportate efectiv, îmi menține programul de 50 de ore pe drumul cel bun.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Grădina spirituală și obiceiuri</div><p class="rev-pro-body">Bifarea zilnică a textului și a citirii Bibliei cu link-uri JW Library cu o singură atingere face ca rutinele spirituale zilnice să fie simple.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Curat, rapid și privat</div><p class="rev-pro-body">Ecran de blocare Temporizatorul de activitate în direct și conversia cu 1 glisare de la planurile Calendar la intrările de raport funcționează fără probleme.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">S-au înlocuit toate foile de hârtie</div><p class="rev-pro-body">Generatorul de apartamente și monitorul perioadei de păstrare a teritoriului cu curățarea notei cu o singură atingere sunt geniale.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Schimbător de joc pentru pionieri</div><p class="rev-pro-body">Dacă orele planificate lunare sunt însumate automat împreună cu orele raportate efectiv, îmi menține programul de 50 de ore pe drumul cel bun.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Grădina spirituală și obiceiuri</div><p class="rev-pro-body">Bifarea zilnică a textului și a citirii Bibliei cu link-uri JW Library cu o singură atingere face ca rutinele spirituale zilnice să fie simple.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Curat, rapid și privat</div><p class="rev-pro-body">Ecran de blocare Temporizatorul de activitate în direct și conversia cu 1 glisare de la planurile Calendar la intrările de raport funcționează fără probleme.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">S-au înlocuit toate foile de hârtie</div><p class="rev-pro-body">Generatorul de apartamente și monitorul perioadei de păstrare a teritoriului cu curățarea notei cu o singură atingere sunt geniale.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Harta termică de 365 de zile este minunată</div><p class="rev-pro-body">Prezentare generală a anului de serviciu din v2.2/2.3 arată ca o aplicație nativă Apple și motivează cu adevărat consecvența.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero reclame, 100% offline</div><p class="rev-pro-body">Fără înscriere, fără abonamente, funcționează în subsoluri fără semnal și se restaurează în câteva secunde prin iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Orele de credit făcute corect</div><p class="rev-pro-body">În cele din urmă, o aplicație care include ore de credit în totalurile anuale de pionier și le listează în mod curat atunci când exportați rapoarte.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Minunat pe iPad</div><p class="rev-pro-body">Revizuirea programului meu de citire a Bibliei și a sarcinilor mele pe iPad seara se simte calmă și fără efort.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Harta termică de 365 de zile este minunată</div><p class="rev-pro-body">Prezentare generală a anului de serviciu din v2.2/2.3 arată ca o aplicație nativă Apple și motivează cu adevărat consecvența.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero reclame, 100% offline</div><p class="rev-pro-body">Fără înscriere, fără abonamente, funcționează în subsoluri fără semnal și se restaurează în câteva secunde prin iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Orele de credit făcute corect</div><p class="rev-pro-body">În cele din urmă, o aplicație care include ore de credit în totalurile anuale de pionier și le listează în mod curat atunci când exportați rapoarte.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Minunat pe iPad</div><p class="rev-pro-body">Revizuirea programului meu de citire a Bibliei și a sarcinilor mele pe iPad seara se simte calmă și fără efort.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -718,6 +902,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -728,48 +939,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Proiect independent fără reclame</span>
-            <h2>Susține dezvoltarea JW Ministry</h2>
-            <p>JW Ministry este 100% gratuită, fără reclame sau abonamente. Dacă aplicația îți este utilă în lucrare, poți susține viitoarele actualizări iOS și licența anuală Apple Developer:</p>
+            <h2>Susține dezvoltarea JW&nbsp;Ministry</h2>
+            <p>JW&nbsp;Ministry este 100% gratuită, fără reclame sau abonamente. Dacă aplicația îți este utilă în lucrare, poți susține viitoarele actualizări iOS și licența anuală Apple Developer:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Susține cu cardul (Internațional)</h3>
               <p>Donație rapidă prin Boosty sau Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Susține pe Boosty</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Susține pe Patreon</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Criptomonede direct (0% comision)</h3>
-              <p>Transfer direct în portofelul dezvoltatorului:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (doar rețeaua TRC-20 / TRON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Copiat!" onclick="copyWalletText('usdt-addr', this)">Copiază</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Alte metode de plată (Crypto · 0% comision)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Transfer direct în portofelul dezvoltatorului:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (doar rețeaua TRC-20 / TRON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Copiat!" onclick="copyWalletText('usdt-addr', this)">Copiază</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (rețea TON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Copiat!" onclick="copyWalletText('ton-addr', this)">Copiază</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (rețea TON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Copiat!" onclick="copyWalletText('ton-addr', this)">Copiază</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -782,31 +998,69 @@
           <h2>Întrebări frecvente (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Cum completează JW Ministry JW Library pentru Martorii lui Iehova?</summary><p>În timp ce JW Library este folosită pentru a citi Biblia, publicațiile și întrunirile congregației, JW Ministry este conceput special pentru a vă urmări activitatea personală de teren: înregistrarea orelor de raportare a serviciului de teren, planificarea programului de pionier obișnuit sau auxiliar (15, 30, 50 sau 100 de ore), gestionarea înregistrărilor personale pe teritoriu și urmărirea studenților Bibliei.</p></details>
+          <details class="faq-item"><summary>Cum completează JW&nbsp;Ministry JW Library pentru Martorii lui Iehova?</summary><p>În timp ce JW Library este folosită pentru a citi Biblia, publicațiile și întrunirile congregației, JW&nbsp;Ministry este conceput special pentru a vă urmări activitatea personală de teren: înregistrarea orelor de raportare a serviciului de teren, planificarea programului de pionier obișnuit sau auxiliar (15, 30, 50 sau 100 de ore), gestionarea înregistrărilor personale pe teritoriu și urmărirea studenților Bibliei.</p></details>
           <details class="faq-item"><summary>Unde sunt stocate înregistrările mele de minister și notele de teritoriu?</summary><p>Exclusiv pe dispozitivul dvs. (iPhone sau iPad). Aplicația nu are baze de date externe sau server cloud, asigurând confidențialitatea completă a notelor și adreselor dumneavoastră personale.</p></details>
           <details class="faq-item"><summary>Cum îmi transfer datele pe un nou iPhone sau iPad?</summary><p>Deschideți fila Setări și atingeți pictograma Încărcare în cloud din colțul din dreapta sus pentru a exporta un fișier de rezervă complet (inclusiv fotografiile din teritoriu) pe iCloud Drive sau AirDrop. Pe noul dispozitiv, atingeți pictograma Descărcare în cloud pentru a restabili totul dintr-o singură atingere.</p></details>
           <details class="faq-item"><summary>Cum funcționează mementourile automate ale vizitelor de întoarcere?</summary><p>În Setări → Notificări, activați „Amintiți despre vizitele de întoarcere la adrese” și setați intervalul (de exemplu, 3 zile). Dacă nu ați înregistrat o vizită ulterioară la o adresă în acea perioadă, aplicația vă va reaminti ușor.</p></details>
           <details class="faq-item"><summary>Aplicația acceptă Anul de serviciu septembrie-august?</summary><p>Da! Atât fila Raport, cât și rezumatul Calendar calculează orele lunare și anuale pe parcursul anului oficial de serviciu septembrie-august, inclusiv orele rămase pentru atingerea obiectivului anual de pionier.</p></details>
-          <details class="faq-item"><summary>Este JW Ministry un înlocuitor bun pentru ServicePlanner sau MyTime pe iPhone?</summary><p>Da! JW Ministry este întreținut activ pentru cele mai recente versiuni iOS și iPadOS, cu activități live pe ecranul de blocare și pe Dynamic Island, widget-uri interactive de pe ecranul de pornire, un generator de blocuri, urmărirea calendarului planificat vs. real și backup-uri iCloud Drive cu o singură atingere.</p></details>
+          <details class="faq-item"><summary>Este JW&nbsp;Ministry un înlocuitor bun pentru ServicePlanner sau MyTime pe iPhone?</summary><p>Da! JW&nbsp;Ministry este întreținut activ pentru cele mai recente versiuni iOS și iPadOS, cu activități live pe ecranul de blocare și pe Dynamic Island, widget-uri interactive de pe ecranul de pornire, un generator de blocuri, urmărirea calendarului planificat vs. real și backup-uri iCloud Drive cu o singură atingere.</p></details>
           <details class="faq-item"><summary>Funcționează aplicația complet offline în timpul slujirii din ușă în ușă?</summary><p>Absolut. Toate cronometrele, hărțile teritoriilor, înregistrările apartamentelor și notele studenților Bibliei funcționează 100% offline, fără a necesita date mobile sau Wi-Fi.</p></details>
           <details class="faq-item"><summary>Pot converti un eveniment planificat de minister din Calendar într-o intrare de raport?</summary><p>Da. Pur și simplu glisați pe orice sesiune de minister planificată din Calendar și atingeți „Pentru a raporta” — durata este înregistrată automat în raportul dvs. lunar și dedusă din orele planificate rămase.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Ministerul tău, pe drumul cel bun.</h2>
+            <p>Descărcați JW&nbsp;Ministry gratuit pentru iPhone, iPad și iPhone Duo. Suportă iOS 16 și versiuni ulterioare.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Descarcă din App Store</a>
+            </div>
+            <div class="final-cta-meta">Gratuit pentru totdeauna · Fără reclame · Peste 35 de limbi · 100% privat</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Scanează pentru a descărca</span>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/ro/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Programul de citire a Bibliei →</a>
-      <a href="/ro/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Calculator de program Pioneer →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/ro/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Programul de citire a Bibliei</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/ro/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Calculator de program Pioneer</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Politica de confidențialitate</a>
+        <a href="../privacy-policy.html">Politica de confidențialitate</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">Suport GitHub</a>
         <a href="mailto:jwministry.app@outlook.com">Contactează dezvoltatorul (jwministry.app@outlook.com)</a>
       </div>
@@ -816,9 +1070,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone și iPad • Gratuit</div>
       </div>
     </div>

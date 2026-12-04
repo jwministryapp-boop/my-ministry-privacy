@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehova, tanui, szolgálat, jelentés, terület, úttörő, órák, biblia, tanulmányozás, újralátogatás, naptár, időzítő, tervező, jegyzetek",
   "nav_screens": "Képernyők",
   "nav_features": "Funkciók",
-  "nav_languages": "35+ Nyelv",
+  "nav_languages": "60+ Nyelv",
   "nav_privacy": "Adatvédelem",
   "nav_donate": "Támogatás",
   "nav_faq": "GYIK",
-  "badge": "iPhone és iPad • 2.0.1-as verzió • 35+ Nyelv",
+  "badge": "iPhone és iPad • 2.3-as verzió • 60+ Nyelv",
   "hero_title": "Szolgálat, jelentés, úttörő órák, területek és Bibliaolvasás",
   "hero_sub": "Ingyenes, 100%-ban privát alkalmazás Jehova Tanúinak iPhone-ra és iPadre: időzítő widgetekkel, havi jelentés, úttörő naptár, területkártyák, újralátogatások, bibliatanulmányozások, szellemi szokások és Bibliaolvasási ütemterv.",
   "cta_appstore": "Letöltés az App Store-ból",
   "cta_donate": "Fejlesztő támogatása",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Interfész nyelvei",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline és privát adatok",
@@ -208,7 +208,7 @@
     "Funkció",
     "Papír jegyzetek",
     "Régebbi appok",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -248,7 +248,7 @@
       "Offline és azonnali visszaállítás"
     ],
     [
-      "Natív támogatás a legújabb iOS, iPad, OLED sötét mód és 35+ nyelvek számára",
+      "Natív támogatás a legújabb iOS, iPad, OLED sötét mód és 60+ nyelvek számára",
       "—",
       "Megszakított",
       "Modern SwiftUI architektúra"
@@ -384,11 +384,11 @@
     "Teljes optimalizálás a legújabb iOS és iPadOS kiadásokhoz, valamint továbbfejlesztett biztonsági mentési védelem az eszközön."
   ],
   "bible_page": {
-    "title": "5 bibliaolvasási ütemterv és szellemi szokások követője | JW Ministry",
-    "desc": "Kényelmes napi bibliaolvasási terv iPhone-ra és iPadre: mind a 66 könyv, 5 változat (klasszikus, időrendi stb.), befejezési előrejelzés és JW Library-integráció.",
+    "title": "6 bibliaolvasási ütemterv és szellemi szokások követője | JW Ministry",
+    "desc": "Kényelmes napi bibliaolvasási terv iPhone-ra és iPadre: mind a 66 könyv, 6 változat (klasszikus, időrendi stb.), befejezési előrejelzés és JW Library-integráció.",
     "h1": "5 bibliaolvasási ütemterv és szellemi szokások követője",
-    "intro": "Kényelmes napi bibliaolvasási terv iPhone-ra és iPadre: mind a 66 könyv, 5 változat (klasszikus, időrendi stb.), befejezési előrejelzés és JW Library-integráció.",
-    "routes_title": "5 beépített bibliaolvasási terv",
+    "intro": "Kényelmes napi bibliaolvasási terv iPhone-ra és iPadre: mind a 66 könyv, 6 változat (klasszikus, időrendi stb.), befejezési előrejelzés és JW Library-integráció.",
+    "routes_title": "6 beépített bibliaolvasási terv",
     "s1_t": "66 Könyvek Interaktív rács",
     "s1_d": "Tekintse meg a fejezeteket, és kövesse nyomon a haladást a Héber és a Keresztény Görög Iratokban.",
     "s2_t": "Napi spirituális szokások",
@@ -413,6 +413,10 @@
       [
         "5. A legrövidebb első",
         "A legrövidebb könyvektől a leghosszabbakig a haladás gyors érzékeléséhez."
+      ],
+      [
+        "6. Egész Biblia egy év alatt",
+        "Olvassa el a teljes Bibliát 365 nap alatt – napi 3–4 fejezetben, egyértelmű napi előrehaladáskövetővel."
       ]
     ]
   },
@@ -434,5 +438,127 @@
     "unit_h": "h",
     "cta_app": "Pályarend a JW Ministry",
     "cta_bible": "Bibliaolvasási ütemterv"
+  },
+  "wn_title_23": "A 2.3-as verzió újdonságai (2.1–2.2-vel együtt)",
+  "wn_items_23": [
+    "<strong>iOS 16+ támogatás és „Saját feladatok”:</strong> ismét több eszközön elérhető; A kezdőképernyőn legfeljebb 3 soron következő feladat látható (hétközép, hétvége, plusz az új «Egyéb» kategória a személyes feladatokhoz), és az időzítő tabletták (+ / −) azonnal érvényesek.",
+    "<strong>Szolgáltatási év áttekintése (365 napos hőtérkép):</strong> interaktív 365 napos tevékenységi hőtérkép részletes éves minisztériumi összefoglalóval.",
+    "<strong>«Jóváírási órák» és tiszta megjelenítői export:</strong> nyomon követheti a jóváírási órákat, amelyek szerepelnek az úttörő éves összesítésben, és külön szerepelnek a jelentések exportálásában, valamint tiszta jelentésformátum a megjelenítők számára.",
+    "<strong>Területtartási perióduskövető:</strong> automatikus 2 hetes visszatérési emlékeztető és egy koppintásos jegyzettisztítás (a címek és a „Ne hívj” jelzések megőrzése mellett).",
+    "<strong>Interaktív „Spiritual Garden” & Awards:</strong> Növelje kertjét, szerezzen díjakat a célok következetes eléréséért, és állítson be intelligens emlékeztetőket spirituális szokásokhoz és naptári tervekhez.",
+    "<strong>Továbbfejlesztett bibliatanulmányozói és JW-könyvtári hivatkozás:</strong> egyedi havi hallgatói szám, gyors szerkesztés/eltávolítás közvetlenül a jelentésből, valamint automatikus App Store-átirányítás, ha a JW Library nincs telepítve."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Egyéb fizetési módok (kriptográfia · 0% díj)",
+    "hm_kicker": "Újdonság a v2.2-ben – v2.3 • Interaktív előnézet",
+    "hm_title": "Az egész szolgálati év egy pillantásra.",
+    "hm_sub": "A 365 napos szolgáltatási év áttekintése hőtérkép mutatja a napi ütemet, a hitelórákat és az éves úttörő egyenleget. Mutasson rá vagy koppintson bármelyik napon:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Szolgáltatási év Összesen",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktív napok",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Cél előtt",
+    "hm_hint": "Vigye rá az egérmutatót vagy koppintson bármelyik nappali négyzetre az ellenőrzéshez",
+    "hm_less": "Kevesebbet",
+    "hm_more": "Többet",
+    "cta_h2": "A minisztériumod jó úton halad.",
+    "cta_p": "Töltse le ingyenesen a JW Ministry-t iPhone, iPad és iPhone Duo készülékekre. Támogatja az iOS 16 és újabb verzióit.",
+    "cta_meta": "Örökre ingyenes · Nincsenek hirdetések · Több mint 35 nyelv · 100%-ban privát",
+    "cta_qr_lbl": "Beolvasás a letöltéshez",
+    "bento_head_t": "A legapróbb részletekig megtervezve.",
+    "bento_head_s": "A JW Ministry 2.3 csúcspontjai – gyors, nyugodt és átgondoltan Apple-eszközökhöz készült.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Szolgáltatási év áttekintése",
+        "Interaktív 365 napos aktivitási hőtérkép",
+        "Egy pillantással megtekintheti a teljes szolgálati évet, kiegészítve a hitelórákkal és az úttörő éves összegekkel."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Szélesebb körű támogatás",
+        "iPhone, iPad és iPhone Duo",
+        "Újra több eszközön elérhető a natív Dynamic Island funkcióval, az Élő tevékenységekkel és az összehajtható elrendezésekkel."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Interfész nyelvei",
+        "Valóban globális lokalizáció",
+        "Majdnem kétszer annyi nyelv, mint az alternatívák. A widgetek és figyelmeztetések automatikusan megfelelnek az eszköznek."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Eszközön és offline állapotban",
+        "Tervezés szerint privát",
+        "Nincsenek fiókok, nincsenek külső szerverek, nulla nyomkövető. 1-koppintson a JSON + Fotók biztonsági mentése az iCloud Drive-ra."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Örökre. Zero Ads.",
+        "Nincs előfizetés vagy fizetőfal",
+        "Minden funkció – Spirituális Kert, Feladataim és Bibliaolvasási ütemterv – 100%-ban ingyenes."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Játékváltó úttörőknek",
+        "Ha a havi tervezett órákat automatikusan összesítik a ténylegesen jelentett óráimmal együtt, az 50 órás ütemezésem rendben marad.",
+        "Alex · App Store"
+      ],
+      [
+        "Spirituális kert és szokások",
+        "A napi szövegek és a bibliaolvasás ellenőrzése a JW Library hivatkozásaival egy koppintással megkönnyíti a napi lelki rutinokat.",
+        "Sarah · App Store"
+      ],
+      [
+        "Tiszta, gyors és privát",
+        "A Lezárási képernyő Élő tevékenység időzítője és a naptári tervekből a jelentésbejegyzésekbe történő 1 simításos átalakítás zökkenőmentesen működik.",
+        "Hannah · App Store"
+      ],
+      [
+        "Cserélve minden papírlapot",
+        "A lakásgenerátor és a területtartási perióduskövető egyérintéses jegyzettisztítással zseniális.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "A 365 napos hőtérkép fantasztikus",
+        "A 2.2/2.3-as verzió szolgáltatási évének áttekintése natív Apple-alkalmazásnak tűnik, és valóban ösztönzi a következetességet.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nulla hirdetés, 100%-ban offline",
+        "Nincs regisztráció, nincs előfizetés, alagsorokban működik jel nélkül, és másodpercek alatt visszaáll az iCloud Drive-on keresztül.",
+        "Rachel · App Store"
+      ],
+      [
+        "A hitelórák rendben vannak",
+        "Végre egy alkalmazás, amely úttörő éves összesítésben tartalmazza a hitelórákat, és egyértelműen felsorolja azokat a jelentések exportálásakor.",
+        "Nathan · App Store"
+      ],
+      [
+        "Gyönyörű iPaden",
+        "A Bibliaolvasási ütemterv és a Feladataim esti áttekintése iPaden nyugodt és könnyed érzés.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Mozgás szüneteltetése",
+    "play_lbl": "▶ Indítsa újra a mozgást",
+    "pi_lbl1": "Tényleges: 50 óra / 50 óra",
+    "pi_lbl2": "Szerviz Év: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Jelentés benyújtása",
+    "pi_terr": "A-8 terület · 1. épület",
+    "pi_study_b": "Élvezze az életet örökké!",
+    "pi_study_t": "24. lecke · 3. rész"
   }
 }

@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "zh-cn",
+  "og_locale": "zh_CN",
+  "name": "简体中文",
+  "flag": "🇨🇳",
+  "title": "JW Ministry — 耶和华见证人应用程序：现场服务、报告和领土",
+  "description": "适用于 iPhone 和 iPad 的免费耶和华见证人应用程序：现场服务计时器、月度报告、先驱时间、日历、圣经阅读时间表、属灵习惯和领地。",
+  "keywords": "JW事工、耶和华、见证人、外勤服务、报告、计时器、先驱、时间、圣经、学习、日历、回访、领地、属灵习惯、圣经阅读时间表、小部件、计划表、笔记",
+  "nav_screens": "应用程序屏幕",
+  "nav_features": "所有功能",
+  "nav_languages": "60+ 语言",
+  "nav_privacy": "隐私",
+  "nav_donate": "支持项目",
+  "nav_faq": "常见问题解答",
+  "badge": "适用于 iPhone 和 iPad • 版本 2.3 • 超过 35 种语言",
+  "hero_title": "外勤服务、先驱时间、地区和圣经阅读",
+  "hero_sub": "iPhone 和 iPad 上耶和华见证人的免费、100% 私人应用程序：带小部件的实时服务计时器、月度报告、先驱日历、挨家挨户的地区、回访、圣经研究、属灵习惯和 66 本书的圣经阅读时间表。",
+  "cta_appstore": "在应用商店下载",
+  "cta_donate": "支持开发者",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "界面语言",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "离线和私人数据",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "原生 SwiftUI 设计",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "免费，无需订阅",
+  "screens_title": "探索 JW Ministry 的每个屏幕",
+  "screens_sub": "应用程序的实际屏幕截图。浏览所有 8 个屏幕 — 从实时事工计时器和圣经学生列表到先驱者日历目标、领地卡和 OLED 暗模式。",
+  "shots": [
+    [
+      "1.jpg",
+      "1. 开始选项卡和实时计时器",
+      "跟踪您的事工时间精确到秒 (08:04:08)。一键暂停、保存到报告或重置。在会议期间增加圣经研究，附加特定的圣经学生（例如，亚历克斯），写会议笔记（地区编号，同伴），并查看今天花费的总时间。"
+    ],
+    [
+      "1-1.jpg",
+      "精神习惯和进步戒指",
+      "跟踪每日、每周和每月的灵性习惯（每日文本、圣经阅读、会议准备、家庭崇拜），直接在 JW 图书馆中打开每日文本，并添加自定义习惯。"
+    ],
+    [
+      "1-2.jpg",
+      "圣经阅读时间表",
+      "所有 66 本圣经书籍的交互式网格，具有 5 种阅读路线（经典、时间顺序、福音书优先、平衡、最短优先）、完成日期预测和 JW 图书馆中的一键阅读。"
+    ],
+    [
+      "2.jpg",
+      "2. 圣经学生经理",
+      "保留一份有条理的圣经学生名单。记录确切的研究出版物、课程和部分（例如：“永远享受生活！，第 24 课，第 3 部分”）并在几秒钟内添加新学生。"
+    ],
+    [
+      "3.jpg",
+      "3. 服务年报及月报",
+      "在服务年份（2025-2026、2026-2027）之间切换，监控总服务年份时间和剩余时间，每月查看详细的会话日志、学习计数、学生标签，并在第一天分享您的月度报告。"
+    ],
+    [
+      "4.jpg",
+      "4. 先锋日历和目标进度",
+      "查看您当前的角色（常规先驱 – 50 小时、辅助 15/30 小时或发布者）和个人每月目标（例如 55 小时）。可视化进度条显示本月完成的小时数、每月剩余小时数以及完整服务年度余额以及每日计划。"
+    ],
+    [
+      "5.jpg",
+      "5. 领地卡和上门日志",
+      "附上领土地图或建筑物的照片（例如领土 A-8）、过滤地址，并记录每次访问的日期、访问状态（“首次访问”、“不在家”、“拒绝”）以及门口注释（例如“无对讲机”）。"
+    ],
+    [
+      "6.jpg",
+      "6. 灵活设置&云备份",
+      "通过顶部云按钮导出或导入完整的 JSON 备份。配置您的服务角色、自定义每月工作时间目标、9 月至 8 月的服务年份、每月 1 日 20:00 的报告提醒以及 N 天后的回访通知。"
+    ],
+    [
+      "7.jpg",
+      "7. True Black OLED 深色模式（定时器）",
+      "专为夜间见证时的舒适度和 OLED iPhone 的省电而设计。高对比度的紫色装饰使控件在任何光线下都保持清晰。"
+    ],
+    [
+      "8.jpg",
+      "8. OLED 深色模式（设置和目标）",
+      "每个屏幕、工作表和小部件都无缝适应 iOS 系统的浅色和深色外观。"
+    ]
+  ],
+  "feat_sec_title": "有组织的事工所需的一切",
+  "feat_sec_sub": "专门围绕传道员、辅助先驱、正规先驱和特别先驱的真实工作流程而建立。",
+  "features": [
+    [
+      "⏱️",
+      "智能计时器、小部件和现场活动",
+      "从应用程序、主屏幕小部件或锁定屏幕启动您的事工计时器。即使您的 iPhone 已锁定，您的活动计时器也会在动态岛和锁定屏幕上保持可见。"
+    ],
+    [
+      "📚",
+      "圣经研究与出版进展",
+      "将圣经研究直接链接到您的每日报告条目。跟踪“永远享受生活！”中每个学生的姓名和当前课程或任何其他学习援助。"
+    ],
+    [
+      "📊",
+      "服务角色和个人时间目标",
+      "支持出版商、辅助先锋（15 或 30 小时）、常规先锋（50 小时）、特别先锋/传教士（90 / 100 小时），以及自定义的“个人目标”覆盖（例如，55 小时/月）。"
+    ],
+    [
+      "🗓️",
+      "服务年份（九月至八月）和日历",
+      "在日历中规划事工会议、定期安排和家庭敬拜。比较计划时间与实际时间，通过滑动将计划的会议转换为报告条目，并跟踪您的年度先锋目标。"
+    ],
+    [
+      "🗺️",
+      "领土、公寓和访问提醒",
+      "为领地、多层公寓楼和私人住宅创建卡片。附上地图照片、颜色代码卡、按地址或居民姓名搜索，并接收回访的自动提醒。"
+    ],
+    [
+      "🔒",
+      "100% 设备上隐私和完整备份",
+      "无需注册，无需帐户，无需外部服务器，零分析。所有记录和领土照片都保存在您的 iPhone/iPad 本地，并可即时备份导出并恢复到 iCloud 驱动器或文件。"
+    ]
+  ],
+  "lang_sec_title": "完全本地化为 35 多种语言",
+  "lang_sec_sub": "应用程序界面、小部件和通知会自动匹配您的设备语言：",
+  "donate_badge": "独立且无广告的项目",
+  "donate_title": "支持JW事工的发展",
+  "donate_sub": "JW Ministry 由独立开发者创建和维护，供个人使用。没有广告，没有付费等级，也没有订阅。如果该应用程序让您的事工变得更加轻松，您可以支持未来的 iOS 更新和 Apple 开发者许可证续订：",
+  "card_fiat_title": "卡支持（全球）",
+  "card_fiat_desc": "通过 Boosty 或 Patreon 来自任何国家/地区的快速一次性提示或每月支持：",
+  "btn_boosty": "支持 Boosty（卡/Apple Pay）",
+  "btn_patreon": "对 Patreon 的支持",
+  "card_crypto_title": "直接加密货币转账（0% 平台费用）",
+  "card_crypto_desc": "即时直接转账至开发者钱包：",
+  "usdt_label": "USDT（仅限 TRC-20 / TRON 网络）：",
+  "ton_label": "TON / USDT（TON 网络）：",
+  "copy_btn": "复制",
+  "copied_msg": "复制了！",
+  "crypto_warn": "对于USDT（TRC-20），仅通过TRON网络发送资产。",
+  "faq_title": "常见问题解答",
+  "faqs": [
+    [
+      "JW Ministry 如何补充耶和华见证人 JW 图书馆？",
+      "JW Library 用于阅读圣经、出版物和会众聚会，而 JW Ministry 则专为跟踪您的个人传道事工而设计：记录传道服务报告时间、规划您的常规或辅助先驱时间表（15、30、50 或 100 小时）、管理个人领地记录以及跟踪圣经学生。"
+    ],
+    [
+      "我的事工记录和领土记录存储在哪里？",
+      "仅限您的设备（iPhone 或 iPad）。该应用程序没有外部数据库或云服务器，确保您的个人笔记和地址完全保密。"
+    ],
+    [
+      "如何将数据传输到新的 iPhone 或 iPad？",
+      "打开“设置”选项卡，然后点击右上角的“云上传”图标，将完整备份文件（包括领土照片）导出到 iCloud Drive 或 AirDrop。在您的新设备上，点击云下载图标即可一键恢复所有内容。"
+    ],
+    [
+      "自动回访提醒如何运作？",
+      "在“设置”→“通知”中，启用“提醒回访地址”并设置间隔（例如 3 天）。如果您在此期间没有记录对某个地址的后续访问，该应用程序会轻轻提醒您。"
+    ],
+    [
+      "该应用程序是否支持 9 月至 8 月服务年？",
+      "是的！ “报告”选项卡和“日历摘要”都会计算官方 9 月至 8 月服务年度的每月和每年工作时间，包括实现年度先锋目标的剩余时间。"
+    ],
+    [
+      "JW Ministry 是 iPhone 上 ServicePlanner 或 MyTime 的良好替代品吗？",
+      "是的！ JW Ministry 积极维护最新的 iOS 和 iPadOS 版本，包括锁屏和动态岛上的实时活动、交互式主屏幕小部件、公寓楼生成器、计划与实际日历跟踪以及一键式 iCloud Drive 备份。"
+    ],
+    [
+      "在挨家挨户传道期间，该应用程序是否可以完全离线工作？",
+      "绝对地。所有计时器、领土地图、公寓记录和圣经学生笔记均可 100% 离线工作，无需移动数据或 Wi-Fi。"
+    ],
+    [
+      "我可以将日历中计划的事工活动转换为报告条目吗？",
+      "是的。只需在日历中滑动任何计划的事工会议，然后点击“报告”，持续时间就会自动记录在您的月度报告中，并从您剩余的计划时间中扣除。"
+    ],
+    [
+      "JW Ministry 是否包含与 JW 图书馆集成的圣经阅读时间表？",
+      "是的！在“开始”屏幕上的“习惯”选项卡下，您可以获得交互式 66 本书圣经阅读时间表，其中包含 5 种阅读路线（经典、时间顺序、福音书优先、平衡混合、最短优先）、完成日期预测以及一键“在 JW 图书馆中阅读”链接，以获取下一个未读章节和每日文本。"
+    ],
+    [
+      "精神习惯追踪器如何工作？",
+      "它可以让您通过视觉进度环和对自定义习惯的支持来检查每日、每周和每月的精神习惯（每日文本、圣经阅读、会议准备、个人学习、家庭崇拜、JW 广播和报告提交）。"
+    ]
+  ],
+  "footer_privacy": "隐私政策",
+  "footer_issues": "GitHub 支持与反馈",
+  "footer_contact": "联系开发商",
+  "seo_sec_title": "专为耶和华见证人外勤服务和先驱事工而建",
+  "seo_sec_sub": "JW事工如何帮助传道员、辅助先驱、正规先驱和特别先驱安排他们的服务年。",
+  "seo_pillars": [
+    [
+      "常规和特殊先锋（50、90 和 100 小时/600 小时服务年）",
+      "担任正规先驱需要跟踪每月服务 50 小时的目标和 9 月至 8 月服务年度 600 小时的目标。 JW Ministry 自动计算您完成的事工时间、每月剩余余额以及全年服务进度。设置自定义个人每月目标（例如 55 小时），在日历中安排事工日，并将计划时间与实际报告时间进行比较。"
+    ],
+    [
+      "辅助先驱（15 和 30 小时）和会众传道员",
+      "参加特别活动、环务监督探访或阵亡将士纪念季节，担任辅助先驱？在几秒钟内将您的角色切换为辅助先锋（15 小时或 30 小时）。会众传道员可以记录每日事工会议、跟踪圣经学习，并在每月 1 日 20:00 启用自动通知，这样您就永远不会忘记提交外勤服务报告。"
+    ],
+    [
+      "挨家挨户领地、公寓生成器和回访",
+      "用有组织的数字领地卡代替纸质卡片。附上领土地图照片、具有 10 种时尚颜色的颜色代码卡，并按入口和楼层一键生成整个多层公寓楼。记录“首次访问”、“不在家”或“拒绝”状态，通过街道地址或居民姓名搜索所有地区，并在需要回访时收到自动提醒。"
+    ],
+    [
+      "圣经学生的进步和现代 iOS 旧版应用程序的替代",
+      "保留圣经学生的详细名册以及他们当前的研究出版物（例如“永远享受生活！”）、课程编号和章节。将学生直接添加到您的计时器会话中，以便您每月的学习计数始终准确。 JW Ministry 采用 SwiftUI 原生构建，适用于最新的 iPhone 和 iPad 型号，是 ServicePlanner、MyTime、NW Publisher、My Service & Bible、Field Service Assistant 和 Ministry Assistant 等已停产应用程序的理想现代替代品。"
+    ]
+  ],
+  "seo_tags_title": "JW Ministry 涵盖的热门现场服务搜索：",
+  "seo_tags": [
+    "耶和华见证人外勤服务应用程序",
+    "耶和华见证人外勤服务报告",
+    "耶和华见证人先驱时间",
+    "jw正规先驱时间和时间表",
+    "jw辅助先驱15和30小时",
+    "jw特别先驱时间追踪器",
+    "耶和华见证人服务年 2026",
+    "jw 和服务年度计划",
+    "jw 现场服务报告应用程序免费下载",
+    "jw 地区经理应用程序 iOS",
+    "服务规划师 jw 和我的时间 jw 替代方案",
+    "jw圣经阅读时间表应用程序",
+    "每日圣经阅读追踪器 iPhone",
+    "jw 精神习惯和例行追踪器",
+    "按时间顺序的圣经阅读计划 iOS"
+  ],
+  "qr_scan_title": "使用 iPhone / iPad 扫描",
+  "qr_scan_sub": "将相机对准 App Store 打开",
+  "shot_lang_label": "屏幕截图上的界面语言：",
+  "comp_title": "为什么出版商和先驱转向 JW Ministry",
+  "comp_sub": "现场服务跟踪、先锋调度和区域管理的并排比较。",
+  "comp_headers": [
+    "特征",
+    "纸质笔记本",
+    "旧版应用程序",
+    "JW部2.3"
+  ],
+  "comp_rows": [
+    [
+      "锁屏和动态岛上的实时事工计时器",
+      "否",
+      "否",
+      "是（现场活动）"
+    ],
+    [
+      "先锋目标计算器（15、30、50、100 小时）和 600 小时服务年",
+      "手动计算",
+      "部分",
+      "自动+自定义目标"
+    ],
+    [
+      "计划日历与实际日历以及滑动到报告的转换",
+      "否",
+      "否",
+      "内置 1 次滑动工作流程"
+    ],
+    [
+      "公寓楼生成器 + 领土照片和 10 个颜色标签",
+      "纸条",
+      "仅文本",
+      "完整的视觉卡+搜索"
+    ],
+    [
+      "回访提醒和第一个月报告通知",
+      "否",
+      "基础",
+      "智能 iOS 通知"
+    ],
+    [
+      "100% 设备内隐私和带照片的完整 iCloud 驱动器备份",
+      "容易丢失",
+      "在新的 iOS 上经常崩溃",
+      "离线和即时恢复"
+    ],
+    [
+      "对最新 iOS、iPad、OLED 深色模式和 35 种以上语言的本机支持",
+      "—",
+      "停产",
+      "现代 SwiftUI 架构"
+    ]
+  ],
+  "filter_all": "全部 (10)",
+  "filter_light": "光 (8)",
+  "filter_dark": "黑暗 (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "2.0.1 版本的新增功能",
+  "wn_items": [
+    "“开始”选项卡上的新精神习惯跟踪器：每日/每周/每月进度环、自定义习惯、家庭敬拜的婚姻状况设置以及 5 日紧急报告提醒。",
+    "圣经阅读时间表：5 条阅读路线、所有 66 本书的章节跟踪、完成日期预测以及一键“在 JW 图书馆阅读”链接。",
+    "日历和小部件中的双重目标跟踪：在双重进度环中查看您的角色要求（例如 30 小时/50 小时）和额外的个人每月目标。",
+    "对可折叠 iPhone Duo 屏幕和 iPadOS 的完全自适应布局支持。",
+    "在“设置”中添加了“共享应用程序”和“应用程序网站”链接。"
+  ],
+  "howto_name": "如何在 iPhone 上跟踪现场服务时间和先锋时间表",
+  "howto_steps": [
+    [
+      "设定您的服务角色和每月目标",
+      "在“设置”中选择“发布者”、“辅助先锋”（15/30 小时）或“常规先锋”（50 小时），或设置自定义每月小时目标。"
+    ],
+    [
+      "运行日历中的实时计时器或时间表",
+      "在锁定屏幕和动态岛上跟踪现场事工，或将预定的日历事件直接刷入您的报告。"
+    ],
+    [
+      "伐木领地和圣经研究",
+      "记录挨家挨户的访问、公寓状况，并向圣经学生介绍他们当前的课程。"
+    ],
+    [
+      "分享您的每月现场服务报告",
+      "在本月 1 日，打开“报告”选项卡以查看并分享您已完成的时间和圣经学习。"
+    ]
+  ],
+  "nav_comp": "比较",
+  "sticky_sub": "iPhone 和 iPad • 免费",
+  "feature_badges": [
+    "时间跟踪 • 现场活动",
+    "圣经研究 • 课程进度",
+    "服务角色 • 15 / 30 / 50 / 100 小时",
+    "服务年份 • 计划与实际",
+    "区域日志 • 搜索和警报",
+    "设备上的隐私 • iCloud 备份"
+  ],
+  "pillar_badges": [
+    "正规及特别先锋事工",
+    "辅助先锋和出版商",
+    "挨家挨户和个人领地",
+    "圣经研究和现代 iOS 设计"
+  ],
+  "pillar_Checklists": [
+    [
+      "自动每月 50 小时和 9 月至 8 月服务年度 600 小时跟踪",
+      "自定义每月小时目标覆盖（例如，每月 55 小时）",
+      "双进度条比较计划时间与报告时间"
+    ],
+    [
+      "一键切换至 15 小时或 30 小时辅助先锋目标",
+      "即时月度报告格式化并在第一天共享",
+      "每月1日20:00温柔提醒通知"
+    ],
+    [
+      "多层公寓生成器（按入口和楼层）",
+      "领土地图照片、10 种颜色主题和即时居民/地址搜索",
+      "在您选择的天数后自动回访提醒"
+    ],
+    [
+      "跟踪“永远享受生活！”中的确切课程对于每个学生",
+      "专为 iOS 和 iPadOS 原生构建，具有动态岛和 OLED 深色模式",
+      "完全现代化地替代旧版 ServicePlanner 和 MyTime 应用程序"
+    ]
+  ],
+  "rev_title": "深受全球出版商和先驱者的喜爱",
+  "rev_sub": "来自弟兄姐妹在日常传道中使用JW事工的真实反馈。",
+  "reviews": [
+    [
+      "亚历克斯，常规先锋",
+      "将每月计划的时间与我实际报告的时间一起自动汇总到日历中，可以改变游戏规则，让我的 50 小时计划保持在正轨上。"
+    ],
+    [
+      "莎拉，辅助先锋",
+      "锁屏实时活动计时器和从日历计划到报告条目的一键转换使跟踪 15 和 30 小时变得毫不费力。干净、快速且 100% 私密。"
+    ],
+    [
+      "大卫，会众出版商",
+      "公寓楼生成器和跨地区即时搜索笔记取代了我所有的纸条。回访提醒帮助我不错过任何后续行动。"
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "日历中自动显示每月计划总小时数，并带有计划与实际双进度条。",
+    "只需一键滑动即可将任何预定的日历事工会议直接转换为每月报告条目。",
+    "按地区内的街道地址或居民姓名进行即时搜索，以及地区卡的 10 种颜色主题。",
+    "“报告”选项卡中支持即将到来的服务年（2026-2027），并提供时尚的年度余额摘要。",
+    "针对最新 iOS 和 iPadOS 版本进行全面优化，并增强设备上的备份保护。"
+  ],
+  "bible_page": {
+    "title": "6 个圣经阅读时间表计划和精神习惯追踪器 | JW事工",
+    "desc": "适用于 iPhone 和 iPad 的便捷每日圣经阅读计划：全部 66 本书、6 个计划（经典、时间顺序等）、完成预测和 JW 图书馆集成。",
+    "h1": "圣经阅读时间表和精神习惯追踪器",
+    "intro": "跟踪所有 66 本圣经书籍的每一章，从 6 个阅读计划中进行选择，查看预计完成日期，并直接在 JW Library 中打开下一个未读章节或每日文本。",
+    "routes_title": "6 个内置圣经阅读计划",
+    "s1_t": "66 本书互动网格",
+    "s1_d": "检查希伯来语和基督教希腊语圣经的章节并跟踪进度。",
+    "s2_t": "日常精神习惯",
+    "s2_d": "日、周、月的进度环以及 JW 图书馆中的一键每日文本。",
+    "routes": [
+      [
+        "1. 经典",
+        "从创世记到启示录——按顺序阅读整本圣经。"
+      ],
+      [
+        "2.时间顺序",
+        "书籍按照历史事件和写作的顺序排列。"
+      ],
+      [
+        "3. 福音第一",
+        "从《希腊语经卷》开始，然后转向《希伯来语经卷》。"
+      ],
+      [
+        "4. 平衡的组合",
+        "交替播放历史、诗歌和福音书，满足日常多样化需求。"
+      ],
+      [
+        "5. 最短优先",
+        "从最短的书到最长的书，以获得快速的进步感。"
+      ],
+      [
+        "6. 一年读完整本圣经",
+        "365 天读完整本圣经——每天 3-4 章，并有清晰的每日进度跟踪器。"
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioneer 时间表计算器（15、30、50 和 600 小时）| JW事工",
+    "desc": "耶和华见证人的免费在线先驱时间计算器。计算每周和每天的外勤服务时间表，包括 15 小时、30 小时辅助先驱或 50 小时正规先驱（服务年 600 小时）。",
+    "h1": "先锋时间表计算器",
+    "intro": "将您的现场服务时间规划为 15 小时或 30 小时辅助先锋、50 小时常规先锋（每个服务年 600 小时）或自定义目标。",
+    "label_goal": "每月目标",
+    "opt_15": "辅助先锋 — 15 小时/月",
+    "opt_30": "辅助先锋 — 30 小时/月",
+    "opt_50": "普通先锋 — 50 小时/月",
+    "opt_90": "特别先锋 — 90 小时/月",
+    "opt_100": "特别先锋 — 100 小时/月",
+    "label_days": "每周事工天数",
+    "res_week": "每周小时数",
+    "res_day": "每个事工日的小时数",
+    "res_year": "每服务年",
+    "unit_h": "小时",
+    "cta_app": "JW Ministry 的轨道时间表",
+    "cta_bible": "圣经阅读时间表"
+  },
+  "wn_title_23": "版本 2.3 中的新增功能（包括 2.1–2.2）",
+  "wn_items_23": [
+    "iOS 16+ 支持和“我的作业”：再次在更多设备上可用；主屏幕最多显示 3 个即将进行的任务（周中、周末，以及用于个人任务的新“其他”类别），并且定时药丸（+/-）立即应用。",
+    "服务年度概览（365 天热图）：交互式 365 天活动热图，包含详细的年度事工摘要。",
+    "《学分》和干净的出版商导出：跟踪先驱年度总计中包含的学分并在报告导出中单独列出，以及为出版商提供干净的报告格式。",
+    "领土持有期跟踪器：自动 2 周返回提醒和一键式注释清理（同时保留地址和“请勿致电”标记）。",
+    "互动式“精神花园”和奖励：种植您的花园，因持续实现目标而获得奖励，并为精神习惯和日历计划设置智能提醒。",
+    "改进的《圣经学生》和 JW 图书馆链接：每月独特的学生人数、直接从报告中快速编辑/删除以及在未安装 JW 图书馆的情况下自动进行 App Store 重定向。"
+  ],
+  "v23_ui": {
+    "other_pay_title": "其他支付方式（加密·0%费用）",
+    "hm_kicker": "v2.2 – v2.3 中的新增功能 • 交互式预览",
+    "hm_title": "您的整个服务年，一目了然。",
+    "hm_sub": "365 天服务年度概览热图显示您的每日进度、学时和年度先驱余额。悬停或点击任意一天：",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "服务年总计",
+    "hm_s2_v": "231",
+    "hm_s2_l": "活跃天数",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "领先目标",
+    "hm_hint": "将鼠标悬停或点击任意日期方块即可进行检查",
+    "hm_less": "少",
+    "hm_more": "更多",
+    "cta_h2": "你的事工正步入正轨。",
+    "cta_p": "免费下载适用于 iPhone、iPad 和 iPhone Duo 的 JW Ministry。支持 iOS 16 及更高版本。",
+    "cta_meta": "永久免费 · 无广告 · 35 种以上语言 · 100% 私密",
+    "cta_qr_lbl": "扫描下载",
+    "bento_head_t": "设计到最小的细节。",
+    "bento_head_s": "JW Ministry 2.3 的亮点 — 快速、平静、专为 Apple 设备精心打造。",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "服务年度概览",
+        "交互式 365 天活动热图",
+        "一目了然地查看您全年的服务情况，包括学分和先锋年度总计。"
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "更广泛的支持",
+        "iPhone、iPad 和 iPhone 双核",
+        "通过原生动态岛、实时活动和可折叠布局，再次在更多设备上可用。"
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "界面语言",
+        "真正的全球本地化",
+        "几乎是替代语言的两倍。小部件和警报会自动匹配您的设备。"
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "设备上和离线",
+        "私人设计",
+        "没有帐户，没有外部服务器，零跟踪器。一键将 JSON + 照片备份到 iCloud Drive。"
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "永远。零广告。",
+        "没有订阅或付费专区",
+        "每个功能——精神花园、我的作业和圣经阅读时间表——都是 100% 免费的。"
+      ]
+    ],
+    "rev_row1": [
+      [
+        "先驱者的游戏规则改变者",
+        "将每月计划的时间与我实际报告的时间自动合计，使我的 50 小时计划保持在正轨上。",
+        "Alex · App Store"
+      ],
+      [
+        "精神花园与习惯",
+        "Checking off Daily Text and Bible reading with 1-tap JW Library links makes daily spiritual routines effortless.",
+        "Sarah · App Store"
+      ],
+      [
+        "Clean, fast & private",
+        "Lock Screen Live Activity timer and 1-swipe conversion from Calendar plans to Report entries work seamlessly.",
+        "Hannah · App Store"
+      ],
+      [
+        "Replaced all paper slips",
+        "The apartment generator and territory holding period tracker with one-tap note cleanup are brilliant.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-day heatmap is awesome",
+        "The Service Year Overview in v2.2/2.3 looks like a native Apple app and really motivates consistency.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero ads, 100% offline",
+        "No sign-up, no subscriptions, works in basements with no signal, and restores in seconds via iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Credit hours done right",
+        "Finally an app that includes Credit Hours in pioneer yearly totals and lists them cleanly when exporting reports.",
+        "Nathan · App Store"
+      ],
+      [
+        "Gorgeous on iPad",
+        "Reviewing my Bible reading schedule and My Assignments on iPad in the evening feels calm and effortless.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pause motion",
+    "play_lbl": "▶ Resume motion",
+    "pi_lbl1": "Actual: 50 h / 50 h",
+    "pi_lbl2": "Service Year: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1st · 20:00 — Submit Report",
+    "pi_terr": "Territory A-8 · Building 1",
+    "pi_study_b": "Enjoy Life Forever!",
+    "pi_study_t": "Lesson 24 · Section 3"
+  }
+}

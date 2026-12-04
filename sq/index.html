@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="sq" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="sq_AL" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Aplikacioni falas i Dëshmitarëve të Jehovait për iPhone dhe iPad: kohëmatës i shërbimit në terren, raporti mujor, orët e pionierit, kalendar, orari i leximit të Biblës, zakonet dhe territoret shpirtërore.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Albanian/1.jpg",
       "https://jwministry.org/screenshots/Albanian/1-1.jpg",
@@ -299,8 +353,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -308,9 +362,9 @@
           <a href="#screens">Ekranet e aplikacioneve</a>
           <a href="#features">Të gjitha veçoritë</a>
           <a href="#comparison">Krahasimi</a>
-          <a href="#languages">35+ gjuhë</a>
+          <a href="#languages">60+ gjuhë</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Privatësia</a>
+          <a href="../privacy-policy.html">Privatësia</a>
           <a href="#donate" class="nav-donate-pill">Projekti Mbështetës</a>
         </nav>
 
@@ -320,7 +374,8 @@
             <span>Shqip</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -356,6 +411,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -371,19 +453,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Ekranet e aplikacioneve</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Të gjitha veçoritë</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Krahasimi</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ gjuhë</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ gjuhë</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Privatësia</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privatësia</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Projekti Mbështetës</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">E disponueshme për iPhone dhe iPad • Versioni 2.0.1 • 35+ gjuhë</span>
+          <span class="badge">E disponueshme për iPhone dhe iPad • Versioni 2.3 • 60+ gjuhë</span>
           <h1>Shërbimi në terren, Orari i Pionierit, Territoret dhe Leximi i Biblës</h1>
           <p class="lead">Aplikacion falas, 100% privat për Dëshmitarët e Jehovait në iPhone dhe iPad: kohëmatës shërbimi i drejtpërdrejtë me miniaplikacione, raporte mujore, kalendar pionierësh, territore shtëpi më shtëpi, rivizita, studime biblike, zakone shpirtërore dhe një orar leximi i Biblës me 66 libra.</p>
           <div class="cta-row">
@@ -394,23 +477,32 @@
               Mbështetni Zhvilluesin
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Albanian/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Albanian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Albanian/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Albanian/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Albanian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Albanian/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Gjuhët e ndërfaqes</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Gjuhët e ndërfaqes</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Të dhëna jashtë linje dhe private</div></div>
           <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Dizajni vendas SwiftUI</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Falas, pa abonime</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Drejtoje kamerën për t'u hapur në App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Drejtoje kamerën për t'u hapur në App Store</div>
@@ -423,13 +515,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Eksploroni çdo ekran të JW Ministry</h2>
+          <h2>Eksploroni çdo ekran të JW&nbsp;Ministry</h2>
           <p>Pamjet aktuale të ekranit nga aplikacioni. Shfletoni të 8 ekranet - nga kohëmatësi i shërbimit të drejtpërdrejtë dhe lista e studentëve të Biblës deri te qëllimet pioniere të kalendarit, kartat e territorit dhe modaliteti i errët OLED.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Gjuha e ndërfaqes në pamjet e ekranit:</span>
               <strong id="active-shot-lang-name">Shqip</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Albanian/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -443,94 +547,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Albanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Filloni Tab & Live Timer — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Albanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Filloni Tab & Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Filloni Tab & Live Timer</h3><p>Ndiqni kohën tuaj të shërbimit deri në të dytën (08:04:08). Ndalo, ruaj për të raportuar ose rivendos me një trokitje. Shtoni studimet e Biblës gjatë sesionit, bashkëngjitni studentë të veçantë të Biblës (p.sh., Alex), shkruani shënimet e sesionit (numri i territorit, shoqëruesi) dhe shikoni kohën totale të kaluar sot.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Albanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Zakonet shpirtërore dhe Unazat e Përparimit — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Albanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Zakonet shpirtërore dhe Unazat e Përparimit — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Zakonet shpirtërore dhe Unazat e Përparimit</h3><p>Gjurmoni zakonet shpirtërore ditore, javore dhe mujore (Teksti ditor, leximi i Biblës, përgatitja e mbledhjeve, Adhurimi Familjar), hapni Tekstin Ditor direkt në JW Library dhe shtoni zakone të personalizuara.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Albanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Orari i leximit të Biblës — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Albanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Orari i leximit të Biblës — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Orari i leximit të Biblës</h3><p>Rrjeti ndërveprues i të 66 librave të Biblës me 5 rrugë leximi (klasike, kronologjike, Ungjijtë e parë, balancuar, më e shkurtra e para), parashikimi i datës së përfundimit dhe leximi me 1 prekje në JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Albanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Menaxher i Studentëve të Biblës — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Albanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Menaxher i Studentëve të Biblës — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Menaxher i Studentëve të Biblës</h3><p>Mbani një listë të organizuar të studentëve tuaj të Biblës. Regjistroni botimin, mësimin dhe pjesën e saktë të studimit (për shembull: 'Gëzojeni jetën përgjithmonë!, mësimi 24, pjesa 3') dhe shtoni studentë të rinj në sekonda.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Albanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Raportet mujore dhe viti i shërbimit — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Albanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Raportet mujore dhe viti i shërbimit — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Raportet mujore dhe viti i shërbimit</h3><p>Kaloni midis viteve të shërbimit (2025–2026, 2026–2027), monitoroni orët totale të vitit të shërbimit dhe orët e mbetura, rishikoni çdo muaj me regjistrat e detajuar të sesioneve, numërimin e studimeve, etiketat e studentëve dhe ndani raportin tuaj mujor në datën 1.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Albanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendari Pioneer & Progresi i Objektivit — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Albanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendari Pioneer & Progresi i Objektivit — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Kalendari Pioneer & Progresi i Objektivit</h3><p>Shihni rolin tuaj aktual (Pioner i rregullt – 50 orë, Ndihmës 15/30 orë ose Botues) dhe objektivin personal mujor (p.sh., 55 orë). Shiriti vizual i progresit tregon orët e përfunduara këtë muaj, orët e mbetura mujore dhe bilancin e plotë të vitit të shërbimit, së bashku me orarin tuaj ditor.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Albanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartat e territorit dhe regjistri derë më derë — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Albanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartat e territorit dhe regjistri derë më derë — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Kartat e territorit dhe regjistri derë më derë</h3><p>Bashkangjit fotografi të hartave të territorit ose ndërtesave (p.sh., Territori A-8), filtro adresat dhe regjistro çdo vizitë me datën, statusin e vizitës ("Vizita e parë", "Jo në shtëpi", "Refuzimi") dhe shënimet e hyrjes si "Nuk ka interfon".</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Albanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Albanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike</h3><p>Eksportoni ose importoni kopje rezervë të plotë JSON përmes butonave të sipërm të resë kompjuterike. Konfiguro rolin tënd të shërbimit, objektivin e personalizuar të orës mujore, vitin e shërbimit shtator-gusht, rikujtuesit e raportit të 1-rë të muajit në orën 20:00 dhe njoftimet e vizitës së kthimit pas N ditësh.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Albanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Modaliteti i errët OLED i vërtetë i zi (Timer) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Albanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Modaliteti i errët OLED i vërtetë i zi (Timer) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. Modaliteti i errët OLED i vërtetë i zi (Timer)</h3><p>Projektuar për rehati gjatë dëshmisë në mbrëmje dhe kursim të baterisë në iPhone OLED. Thekset vjollce me kontrast të lartë i mbajnë kontrollet të qarta në çdo ndriçim.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Albanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Modaliteti i errët OLED (Cilësimet dhe objektivat) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Albanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Modaliteti i errët OLED (Cilësimet dhe objektivat) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. Modaliteti i errët OLED (Cilësimet dhe objektivat)</h3><p>Çdo ekran, fletë dhe miniaplikacion përshtatet pa probleme me paraqitjet e lehta dhe të errëta të sistemit iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Projektuar deri në detajet më të vogla.</h2>
+          <p>Pikat kryesore të JW&nbsp;Ministry 2.3 — i shpejtë, i qetë dhe i krijuar me mend për pajisjet Apple.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Përmbledhje e Vitit të Shërbimit</span><div class="ab-big-num">365</div></div><div><h3>Harta e nxehtësisë interaktive 365-ditore e aktivitetit</h3><p>Shihni të gjithë vitin tuaj të shërbimit me një shikim, i plotësuar me Orët e Kreditit dhe totalet vjetore pioniere.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Mbështetje më e gjerë</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad dhe iPhone Duo</h3><p>I disponueshëm përsëri në më shumë pajisje me "Ishullin dinamik" vendas, "Aktivitetet e drejtpërdrejta" dhe paraqitjet e palosshme.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Gjuhët e ndërfaqes</span><div class="ab-big-num">60+</div></div><div><h3>Lokalizimi i vërtetë global</h3><p>Pothuajse dy herë më shumë gjuhë se sa alternativa. Miniaplikacionet dhe sinjalizimet përputhen automatikisht me pajisjen tuaj.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Në pajisje dhe jashtë linje</span><div class="ab-big-num">100%</div></div><div><h3>Privat sipas dizajnit</h3><p>Asnjë llogari, pa serverë të jashtëm, zero gjurmues. 1-trokitje e lehtë JSON + Rezervimi i fotografive në iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Përgjithmonë. Zero reklama.</span><div class="ab-big-num">Free</div></div><div><h3>Nuk ka abonime ose mure pagese</h3><p>Çdo veçori - Kopshti Shpirtëror, Detyrat e Mia dhe Orari i Leximit të Biblës - është 100% falas.</p></div></article></div>
       </div>
     </section>
 
@@ -593,22 +707,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Çfarë ka të re në versionin 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Çfarë ka të re në versionin 2.3 (përfshirë 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Mbështetje për iOS 16+ dhe «Detyrat e mia»:</strong> ofrohet sërish në më shumë pajisje; Ekrani bazë tregon deri në 3 detyra të ardhshme (mesjavë, fundjavë, plus kategorinë e re «Të tjera» për detyrat personale) dhe pilulat e kohëmatësit (+ / −) zbatohen menjëherë.</li>
+            <li><strong>Përmbledhje e Vitit të Shërbimit (Hartë Nxehtësie 365-ditore):</strong> Harta e ngrohjes interaktive 365-ditore e aktivitetit me një përmbledhje të detajuar vjetore të ministrisë.</li>
+            <li><strong>«Ora e kreditit» dhe Eksporti i pastër i botuesve:</strong> gjurmoni orët e kreditit të përfshira në totalet vjetore pioniere dhe të listuara veçmas në eksportet e raporteve, plus një format raporti të pastër për Publishers.</li>
+            <li><strong>Gjurmuesi i periudhës së mbajtjes së territorit:</strong> rikujtues automatik 2-javor i kthimit dhe pastrim me një trokitje të shënimeve (duke mbajtur adresat dhe shenjat "Mos telefono").</li>
+            <li><strong>«Kopshti shpirtëror» dhe çmimet interaktive:</strong> rriteni kopshtin tuaj, fitoni çmime për arritjen e qëllimeve të vazhdueshme dhe vendosni rikujtues të zgjuar për zakonet shpirtërore dhe planet kalendarike.</li>
+            <li><strong>Lidhja e Përmirësuar e Studentëve të Biblës dhe e JW Library:</strong> numër unik mujor i studentëve, modifikim/hiq i shpejtë direkt nga raporti dhe ridrejtim automatik i App Store nëse JW Library nuk është i instaluar.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Gjurmuesi i ri i zakoneve shpirtërore në skedën "Fillimi": Unazat e përparimit ditor/javor/mujor, zakone të personalizuara, përcaktimi i statusit martesor për Adhurimin Familjar dhe një kujtesë urgjente e raportit në datën 5.</li>
             <li>Orari i leximit të Biblës: 5 rrugë leximi, gjurmimi i kapitujve në të 66 librat, parashikimi i datës së përfundimit dhe 1-trokitje e lidhjeve 'Lexo në JW Library'.</li>
             <li>Gjurmimi i qëllimeve të dyfishta në "Kalendari dhe miniaplikacionet": shikoni kërkesën tuaj për rol (p.sh., 30 orë / 50 orë) dhe një objektiv shtesë mujor personal në një unazë progresi të dyfishtë.</li>
             <li>Mbështetje e plotë e strukturës përshtatëse për ekranet e palosshme të iPhone Duo dhe iPadOS.</li>
             <li>U shtuan lidhjet "Share aplikacionin" dhe "Uebsajtin e aplikacionit" te "Cilësimet".</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Totali i orëve të planifikuara mujore automatike në Kalendar me një shirit të dyfishtë të progresit të planifikuar dhe aktual.</li>
             <li>Konvertimi 1-rrëshqitës i çdo sesioni të planifikuar të ministrisë së Kalendarit drejtpërdrejt në një hyrje mujore të Raportit.</li>
             <li>Kërkim i menjëhershëm sipas adresës së rrugës ose emrit të banorit nëpër territore, plus 10 tema me ngjyra për kartat e territorit.</li>
@@ -619,14 +742,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">E re në v2.2 – v2.3 • Paraafishimi interaktiv</span>
+              <h2>I gjithë viti juaj i shërbimit, me një shikim.</h2>
+              <p>Harta e nxehtësisë e Përmbledhjes së Vitit të Shërbimit 365-ditor tregon ritmin tuaj ditor, orët e kreditit dhe bilancin vjetor të pionierëve. Zhvendos ose trokit çdo ditë:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Totali i Vitit të Shërbimit</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Ditë aktive</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Përpara golit</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Lërini pezull ose trokitni lehtë mbi çdo katror për të inspektuar</span>
+            <span class="heatmap-legend">Më pak <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Më shumë</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Pse botuesit dhe pionierët kalojnë në JW Ministry</h2>
+          <h2>Pse botuesit dhe pionierët kalojnë në JW&nbsp;Ministry</h2>
           <p>Krahasimi krah për krah për gjurmimin e shërbimit në terren, planifikimin e pionierëve dhe menaxhimin e territorit.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Veçori</th><th class="">Fletore letre</th><th class="">Aplikacionet e trashëgimisë</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Kohëmatësi i drejtpërdrejtë i ministrisë në ekranin e kyçjes dhe Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Po (Aktivitete të drejtpërdrejta)</td></tr><tr><td class="">Llogaritësi i objektivave të Pioneer (15, 30, 50, 100 orë) dhe 600 orë Viti i shërbimit</td><td class="">Llogaritja manuale</td><td class="">I pjesshëm</td><td class="highlight-col">Automatik + Qëllimi i personalizuar</td></tr><tr><td class="">Konvertimi i planifikuar kundrejt kalendarit aktual dhe rrëshqitjes për të raportuar</td><td class="">No</td><td class="">No</td><td class="highlight-col">Rrjedha e punës e integruar me 1 rrëshqitje</td></tr><tr><td class="">Gjenerator i Ndërtesës së Apartamentit + Fotografitë e territorit dhe 10 etiketa me ngjyra</td><td class="">Rrëshqitjet e letrës</td><td class="">Vetëm tekst</td><td class="highlight-col">Kartat e plota vizuale + kërkimi</td></tr><tr><td class="">Rikujtuesit e vizitës së kthimit dhe njoftimi i raportit të muajit të parë</td><td class="">No</td><td class="">bazë</td><td class="highlight-col">Njoftimet inteligjente iOS</td></tr><tr><td class="">100% privatësi në pajisje dhe rezervim i plotë i iCloud Drive me fotografi</td><td class="">Lehtë për tu humbur</td><td class="">Shpesh prishet në iOS të ri</td><td class="highlight-col">Rivendosja jashtë linje dhe e menjëhershme</td></tr><tr><td class="">Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 35+ gjuhë</td><td class="">—</td><td class="">Ndërprerë</td><td class="highlight-col">Arkitektura moderne SwiftUI</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Veçori</th><th class="">Fletore letre</th><th class="">Aplikacionet e trashëgimisë</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Kohëmatësi i drejtpërdrejtë i ministrisë në ekranin e kyçjes dhe Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Po (Aktivitete të drejtpërdrejta)</td></tr><tr><td class="">Llogaritësi i objektivave të Pioneer (15, 30, 50, 100 orë) dhe 600 orë Viti i shërbimit</td><td class="">Llogaritja manuale</td><td class="">I pjesshëm</td><td class="highlight-col">Automatik + Qëllimi i personalizuar</td></tr><tr><td class="">Konvertimi i planifikuar kundrejt kalendarit aktual dhe rrëshqitjes për të raportuar</td><td class="">No</td><td class="">No</td><td class="highlight-col">Rrjedha e punës e integruar me 1 rrëshqitje</td></tr><tr><td class="">Gjenerator i Ndërtesës së Apartamentit + Fotografitë e territorit dhe 10 etiketa me ngjyra</td><td class="">Rrëshqitjet e letrës</td><td class="">Vetëm tekst</td><td class="highlight-col">Kartat e plota vizuale + kërkimi</td></tr><tr><td class="">Rikujtuesit e vizitës së kthimit dhe njoftimi i raportit të muajit të parë</td><td class="">No</td><td class="">bazë</td><td class="highlight-col">Njoftimet inteligjente iOS</td></tr><tr><td class="">100% privatësi në pajisje dhe rezervim i plotë i iCloud Drive me fotografi</td><td class="">Lehtë për tu humbur</td><td class="">Shpesh prishet në iOS të ri</td><td class="highlight-col">Rivendosja jashtë linje dhe e menjëhershme</td></tr><tr><td class="">Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 60+ gjuhë</td><td class="">—</td><td class="">Ndërprerë</td><td class="highlight-col">Arkitektura moderne SwiftUI</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -635,37 +784,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Ndërtuar për Shërbimin në Terren dhe Shërbimin e Pionierëve të Dëshmitarëve të Jehovait</h2>
-          <p>Si i ndihmon JW Ministry lajmëtarët, pionierët ndihmës, pionierët e rregullt dhe pionierët specialë të organizojnë vitin e tyre të shërbimit.</p>
+          <p>Si i ndihmon JW&nbsp;Ministry lajmëtarët, pionierët ndihmës, pionierët e rregullt dhe pionierët specialë të organizojnë vitin e tyre të shërbimit.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Shërbimi i rregullt dhe i pionierit special</span>
           <h3>Pionierë të rregullt dhe specialë (50, 90 dhe 100 orë / vit shërbimi 600 orë)</h3>
-          <p>Të shërbesh si pionier i rregullt kërkon të mbash gjurmët e objektivit mujor 50 orësh dhe objektivit të vitit të shërbimit 600 orësh për muajin shtator-gusht. JW Ministry llogarit automatikisht orët e kryera të shërbimit, bilancin e mbetur mujor dhe progresin e plotë të vitit të shërbimit. Vendosni një objektiv personal mujor personal (p.sh., 55 orë), planifikoni ditët e shërbimit në Kalendar dhe krahasoni orët tuaja të planifikuara me kohën tuaj aktuale të raportuar.</p>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Aktuale: 50 orë / 50 orë</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Viti i Shërbimit: 604 / 600 h</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
+          <p>Të shërbesh si pionier i rregullt kërkon të mbash gjurmët e objektivit mujor 50 orësh dhe objektivit të vitit të shërbimit 600 orësh për muajin shtator-gusht. JW&nbsp;Ministry llogarit automatikisht orët e kryera të shërbimit, bilancin e mbetur mujor dhe progresin e plotë të vitit të shërbimit. Vendosni një objektiv personal mujor personal (p.sh., 55 orë), planifikoni ditët e shërbimit në Kalendar dhe krahasoni orët tuaja të planifikuara me kohën tuaj aktuale të raportuar.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Gjurmimi automatik i vitit të shërbimit 50 orë mujor dhe 600 orë shtator-gusht</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Anulimi i personalizuar i objektivit të orës (p.sh., 55 orë/muaj)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Shiriti i dyfishtë i përparimit që krahason orët e planifikuara me orët e raportuara</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Pionierët dhe Botuesit Ndihmës</span>
           <h3>Pionierët Ndihmës (15 dhe 30 orë) dhe Botuesit e Kongregacionit</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1 · 20:00 — Paraqisni raportin</span></div>
+          </div>
           <p>Të bashkohesh në një fushatë speciale, në një vizitë të mbikëqyrësit qarkor ose në sezonin e Përkujtimit si pionier ndihmës? Kaloni rolin tuaj në Pionier ndihmës (15 orë ose 30 orë) në sekonda. Lajmëtarët e kongregacionit mund të regjistrojnë seancat ditore të shërbimit, të ndjekin studimet biblike dhe të mundësojnë një njoftim automatik në datën 1 të çdo muaji në orën 20:00, në mënyrë që të mos harroni kurrë të paraqisni raportin tuaj të shërbimit në fushë.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Kaloni me një trokitje në objektivat e Pioneer ndihmës për 15 orë ose 30 orë</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Formatimi dhe ndarja e menjëhershme e raportit mujor në datën 1</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Njoftim i butë përkujtues në datën 1 të çdo muaji në orën 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Shtëpi më shtëpi dhe territore personale</span>
           <h3>Territoret shtëpi më shtëpi, gjenerues apartamentesh dhe vizita të kthimit</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Territori A-8 · Ndërtesa 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Zëvendësoni fletët e letrës me karta të organizuara të territorit dixhital. Bashkangjit fotografi të hartave të territorit, karta me kod ngjyrash me 10 ngjyra elegant dhe gjenero ndërtesa të tëra apartamentesh shumëkatëshe sipas hyrjeve dhe dyshemeve me një prekje. Regjistroni statuset 'Vizita e parë', 'Jo në shtëpi' ose 'Refuzim', kërkoni në të gjitha territoret sipas adresës së rrugës ose emrit të banorit dhe merrni alarme rikujtuese automatike kur është koha për të bërë një vizitë kthimi.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Gjenerator apartamentesh shumëkatëshe sipas hyrjeve dhe kateve</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Fotot e hartës së territorit, 10 tema me ngjyra dhe kërkimi i menjëhershëm i banorit/adresës</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Përkujtues të automatizuar të vizitave të kthimit pas numrit të ditëve të zgjedhura</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Studime Biblike dhe Dizajn Modern i iOS</span>
           <h3>Përparimi i studentëve të Biblës dhe Zëvendësimi modern i iOS për aplikacionet e vjetra</h3>
-          <p>Mbani një listë të detajuar të studentëve tuaj të Biblës së bashku me botimin e tyre aktual të studimit (si p.sh. 'Gëzojeni jetën përgjithmonë!'), numrin e mësimit dhe seksionin. Bashkangjitni studentët drejtpërdrejt në seancën tuaj të kohëmatësit në mënyrë që numri i studimeve mujore të jetë gjithmonë i saktë. I krijuar në mënyrë origjinale me SwiftUI për modelet më të fundit të iPhone dhe iPad, JW Ministry është alternativa moderne ideale ndaj aplikacioneve të ndërprera si ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant dhe Ministry Assistant.</p>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Shijoje jetën përgjithmonë!</strong><span>Mësimi 24 · Seksioni 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
+          <p>Mbani një listë të detajuar të studentëve tuaj të Biblës së bashku me botimin e tyre aktual të studimit (si p.sh. 'Gëzojeni jetën përgjithmonë!'), numrin e mësimit dhe seksionin. Bashkangjitni studentët drejtpërdrejt në seancën tuaj të kohëmatësit në mënyrë që numri i studimeve mujore të jetë gjithmonë i saktë. I krijuar në mënyrë origjinale me SwiftUI për modelet më të fundit të iPhone dhe iPad, JW&nbsp;Ministry është alternativa moderne ideale ndaj aplikacioneve të ndërprera si ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant dhe Ministry Assistant.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Ndiqni mësimet e sakta në "Gëzojeni jetën përgjithmonë!" për çdo student</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Ndërtuar në mënyrë origjinale për iOS dhe iPadOS me Dynamic Island dhe modalitetin e errët OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Zëvendësim i plotë modern për aplikacionet e vjetra ServicePlanner & MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Kërkimet popullore të shërbimit në terren të mbuluara nga JW Ministry:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Kërkimet popullore të shërbimit në terren të mbuluara nga JW&nbsp;Ministry:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">aplikacioni i shërbimit të dëshmitarit të Jehovait</span>
             <span class="seo-tag">raportin e shërbimit në terren të dëshmitarëve të Jehovait</span>
             <span class="seo-tag">orët e pionierëve të dëshmitarëve të Jehovait</span>
@@ -676,7 +852,7 @@
             <span class="seo-tag">jw & planifikues i vitit të shërbimit</span>
             <span class="seo-tag">jw aplikacioni i raportit të shërbimit në terren shkarkohet falas</span>
             <span class="seo-tag">jw aplikacioni i menaxherit të territorit për iOS</span>
-            <span class="seo-tag">planifikues JW Ministry & koha ime jw alternativë</span>
+            <span class="seo-tag">planifikues JW&nbsp;Ministry & koha ime jw alternativë</span>
             <span class="seo-tag">jw aplikacioni i orarit të leximit të Biblës</span>
             <span class="seo-tag">gjurmuesi i përditshëm i leximit të Biblës iPhone</span>
             <span class="seo-tag">jw zakonet shpirtërore dhe gjurmuesi rutinë</span>
@@ -690,12 +866,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Pëlqyer nga Publishers & Pioneers Worldwide</h2>
-          <p>Reagime të vërteta nga vëllezërit dhe motrat që përdorin JW Ministry në shërbimin e tyre të përditshëm në terren.</p>
+          <p>Reagime të vërteta nga vëllezërit dhe motrat që përdorin JW&nbsp;Ministry në shërbimin e tyre të përditshëm në terren.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Të kesh orët e planifikuara mujore të totalit automatikisht në Kalendar së bashku me orët e mia aktuale të raportuara është një ndryshim i lojës për të mbajtur orarin tim 50-orësh në rrugën e duhur.”</p><div class="review-author">Alex, Pionier i rregullt</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Kohëmatësi i aktivitetit të drejtpërdrejtë të kyçjes së ekranit dhe konvertimi me 1 rrëshqitje nga planet e "Kalendarit" për të raportuar hyrjet e bëjnë gjurmimin 15 dhe 30 orë të lehtë. E pastër, e shpejtë dhe 100% private.”</p><div class="review-author">Sara, Pionierja Ndihmëse</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Gjeneratori i ndërtesës së apartamenteve dhe kërkimi i menjëhershëm i shënimeve të territorit zëvendësuan të gjitha fletët e mia. Përkujtuesit e vizitës së kthimit më ndihmojnë të mos humbas kurrë një vazhdim.”</p><div class="review-author">David, Botues i Kongregacionit</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Ndalo lëvizjen" data-play="▶ Rifilloni lëvizjen" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Ndalo lëvizjen</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Ndryshues i lojës për pionierët</div><p class="rev-pro-body">Të kesh orët e planifikuara mujore të përmbledhura automatikisht së bashku me orët e mia aktuale të raportuara, e mban orarin tim 50-orësh në rrugën e duhur.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kopshti shpirtëror dhe zakonet</div><p class="rev-pro-body">Kontrollimi i tekstit ditor dhe leximit të Biblës me lidhjet e JW Library me 1 trokitje i bën të lehta rutinat e përditshme shpirtërore.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">E pastër, e shpejtë dhe private</div><p class="rev-pro-body">Kohëmatësi i kyçjes së "Aktivitetit të drejtpërdrejtë të ekranit" dhe konvertimi me 1 rrëshqitje nga planet e "Kalendarit" për të raportuar hyrjet funksionojnë pa probleme.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zëvendësoi të gjitha fletët e letrës</div><p class="rev-pro-body">Gjeneratori i apartamentit dhe gjurmuesi i periudhës së mbajtjes së territorit me pastrimin e shënimeve me një trokitje janë të shkëlqyera.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Ndryshues i lojës për pionierët</div><p class="rev-pro-body">Të kesh orët e planifikuara mujore të përmbledhura automatikisht së bashku me orët e mia aktuale të raportuara, e mban orarin tim 50-orësh në rrugën e duhur.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kopshti shpirtëror dhe zakonet</div><p class="rev-pro-body">Kontrollimi i tekstit ditor dhe leximit të Biblës me lidhjet e JW Library me 1 trokitje i bën të lehta rutinat e përditshme shpirtërore.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">E pastër, e shpejtë dhe private</div><p class="rev-pro-body">Kohëmatësi i kyçjes së "Aktivitetit të drejtpërdrejtë të ekranit" dhe konvertimi me 1 rrëshqitje nga planet e "Kalendarit" për të raportuar hyrjet funksionojnë pa probleme.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zëvendësoi të gjitha fletët e letrës</div><p class="rev-pro-body">Gjeneratori i apartamentit dhe gjurmuesi i periudhës së mbajtjes së territorit me pastrimin e shënimeve me një trokitje janë të shkëlqyera.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Harta e nxehtësisë 365-ditore është e mrekullueshme</div><p class="rev-pro-body">Përmbledhja e Vitit të Shërbimit në v2.2/2.3 duket si një aplikacion origjinal i Apple dhe vërtet motivon qëndrueshmërinë.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero reklama, 100% offline</div><p class="rev-pro-body">Asnjë regjistrim, pa abonime, funksionon në bodrume pa sinjal dhe restaurohet në sekonda nëpërmjet iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Orari i kredisë është bërë siç duhet</div><p class="rev-pro-body">Më në fund një aplikacion që përfshin Orët e Kreditit në totalet vjetore pioniere dhe i rendit ato në mënyrë të pastër kur eksporton raporte.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">E mrekullueshme në iPad</div><p class="rev-pro-body">Rishikimi i orarit tim të leximit të Biblës dhe Detyrat e Mia në iPad në mbrëmje ndihet i qetë dhe pa mundim.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Harta e nxehtësisë 365-ditore është e mrekullueshme</div><p class="rev-pro-body">Përmbledhja e Vitit të Shërbimit në v2.2/2.3 duket si një aplikacion origjinal i Apple dhe vërtet motivon qëndrueshmërinë.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero reklama, 100% offline</div><p class="rev-pro-body">Asnjë regjistrim, pa abonime, funksionon në bodrume pa sinjal dhe restaurohet në sekonda nëpërmjet iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Orari i kredisë është bërë siç duhet</div><p class="rev-pro-body">Më në fund një aplikacion që përfshin Orët e Kreditit në totalet vjetore pioniere dhe i rendit ato në mënyrë të pastër kur eksporton raporte.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">E mrekullueshme në iPad</div><p class="rev-pro-body">Rishikimi i orarit tim të leximit të Biblës dhe Detyrat e Mia në iPad në mbrëmje ndihet i qetë dhe pa mundim.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -703,7 +887,7 @@
     <section id="languages">
       <div class="container">
         <div class="loc-box">
-          <h2>Lokalizuar plotësisht në 35+ gjuhë</h2>
+          <h2>Lokalizuar plotësisht në 60+ gjuhë</h2>
           <p style="color: var(--muted); margin-top: 6px;">Ndërfaqja e aplikacionit, miniaplikacionet dhe njoftimet përputhen automatikisht me gjuhën e pajisjes suaj:</p>
           <div class="loc-cloud">
             <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'English', this)" title="Preview English screenshots">English</span>
@@ -741,6 +925,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -751,48 +962,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Projekt i pavarur dhe pa reklama</span>
-            <h2>Mbështetni zhvillimin e JW Ministry</h2>
-            <p>JW Ministry është krijuar dhe mirëmbahet nga një zhvillues i pavarur për përdorim personal. Nuk ka reklama, nuk ka nivele të paguara dhe nuk ka abonime. Nëse aplikacioni e bën më të lehtë shërbimin tuaj, mund të mbështesni përditësimet e ardhshme të iOS dhe rinovimin e licencës së Zhvilluesit të Apple:</p>
+            <h2>Mbështetni zhvillimin e JW&nbsp;Ministry</h2>
+            <p>JW&nbsp;Ministry është krijuar dhe mirëmbahet nga një zhvillues i pavarur për përdorim personal. Nuk ka reklama, nuk ka nivele të paguara dhe nuk ka abonime. Nëse aplikacioni e bën më të lehtë shërbimin tuaj, mund të mbështesni përditësimet e ardhshme të iOS dhe rinovimin e licencës së Zhvilluesit të Apple:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Mbështetje me kartë (në mbarë botën)</h3>
               <p>Këshillë e shpejtë një herë ose mbështetje mujore nga çdo vend nëpërmjet Boosty ose Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Mbështetje në Boosty (Cards / Apple Pay)</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Mbështetje në Patreon</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Transferimi i drejtpërdrejtë i kriptove (0% tarifë për platformën)</h3>
-              <p>Transferimi i menjëhershëm direkt në portofolin e zhvilluesit:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (vetëm Rrjeti TRC-20 / TRON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="E kopjuar!" onclick="copyWalletText('usdt-addr', this)">Kopjo</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Mënyra të tjera pagese (Crypto · 0% tarifë)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Transferimi i menjëhershëm direkt në portofolin e zhvilluesit:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (vetëm Rrjeti TRC-20 / TRON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="E kopjuar!" onclick="copyWalletText('usdt-addr', this)">Kopjo</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (Rrjeti TON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="E kopjuar!" onclick="copyWalletText('ton-addr', this)">Kopjo</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (Rrjeti TON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="E kopjuar!" onclick="copyWalletText('ton-addr', this)">Kopjo</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -805,33 +1021,71 @@
           <h2>Pyetjet e bëra më shpesh</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Si e plotëson JW Library JW Library për Dëshmitarët e Jehovait?</summary><p>Ndërsa JW Library përdoret për të lexuar Biblën, botimet dhe mbledhjet e kongregacionit, JW Ministry është krijuar me qëllim për të gjurmuar shërbimin tuaj personal: regjistrimin e orëve të raportit të shërbimit në terren, planifikimin e programit tuaj të rregullt ose të pionierit ndihmës (15, 30, 50 ose 100 orë), menaxhimin e të dhënave personale të territorit dhe gjurmimin e studentëve të Biblës.</p></details>
+          <details class="faq-item"><summary>Si e plotëson JW Library JW Library për Dëshmitarët e Jehovait?</summary><p>Ndërsa JW Library përdoret për të lexuar Biblën, botimet dhe mbledhjet e kongregacionit, JW&nbsp;Ministry është krijuar me qëllim për të gjurmuar shërbimin tuaj personal: regjistrimin e orëve të raportit të shërbimit në terren, planifikimin e programit tuaj të rregullt ose të pionierit ndihmës (15, 30, 50 ose 100 orë), menaxhimin e të dhënave personale të territorit dhe gjurmimin e studentëve të Biblës.</p></details>
           <details class="faq-item"><summary>Ku ruhen të dhënat e mia të shërbimit dhe shënimet e territorit?</summary><p>Ekskluzivisht në pajisjen tuaj (iPhone ose iPad). Aplikacioni nuk ka bazë të dhënash të jashtme ose server cloud, duke siguruar konfidencialitet të plotë të shënimeve dhe adresave tuaja personale.</p></details>
           <details class="faq-item"><summary>Si t'i transferoj të dhënat e mia në një iPhone ose iPad të ri?</summary><p>Hapni skedën "Cilësimet" dhe trokitni lehtë mbi ikonën "Ngarkimi në renë kompjuterike" në këndin e sipërm djathtas për të eksportuar një skedar rezervë të plotë (duke përfshirë fotot e territorit) në iCloud Drive ose AirDrop. Në pajisjen tuaj të re, trokitni lehtë mbi ikonën e shkarkimit në renë kompjuterike për të rivendosur gjithçka me një prekje.</p></details>
           <details class="faq-item"><summary>Si funksionojnë përkujtuesit automatikë të vizitës së kthimit?</summary><p>Te Cilësimet → Njoftimet, aktivizoni "Kujto për vizitat e kthimit në adresa" dhe cakto intervalin (për shembull, 3 ditë). Nëse nuk keni regjistruar një vizitë vijuese në një adresë brenda asaj periudhe, aplikacioni do t'ju kujtojë butësisht.</p></details>
           <details class="faq-item"><summary>A e mbështet aplikacioni Vitin e Shërbimit Shtator-Gusht?</summary><p>po! Si skeda "Raport" dhe përmbledhja e "Kalendarit" llogaritin orët mujore dhe vjetore përgjatë vitit zyrtar të shërbimit shtator-gusht, duke përfshirë orët e mbetura drejt objektivit tuaj vjetor të pionierit.</p></details>
-          <details class="faq-item"><summary>A është JW Ministry një zëvendësim i mirë për ServicePlanner ose MyTime në iPhone?</summary><p>po! JW Ministry mirëmbahet në mënyrë aktive për versionet më të fundit të iOS dhe iPadOS, duke shfaqur "Aktivitete të drejtpërdrejta në ekranin e kyçjes" dhe "Ishulli dinamik", miniaplikacione interaktive të ekranit bazë, një gjenerues i ndërtesave të banimit, gjurmimi i kalendarit të planifikuar dhe aktual dhe kopje rezervë të iCloud Drive me 1 trokitje.</p></details>
+          <details class="faq-item"><summary>A është JW&nbsp;Ministry një zëvendësim i mirë për ServicePlanner ose MyTime në iPhone?</summary><p>po! JW&nbsp;Ministry mirëmbahet në mënyrë aktive për versionet më të fundit të iOS dhe iPadOS, duke shfaqur "Aktivitete të drejtpërdrejta në ekranin e kyçjes" dhe "Ishulli dinamik", miniaplikacione interaktive të ekranit bazë, një gjenerues i ndërtesave të banimit, gjurmimi i kalendarit të planifikuar dhe aktual dhe kopje rezervë të iCloud Drive me 1 trokitje.</p></details>
           <details class="faq-item"><summary>A funksionon aplikacioni plotësisht jashtë linje gjatë shërbimit derë më derë?</summary><p>Absolutisht. Të gjithë kohëmatësit, hartat e territorit, regjistrimet e apartamenteve dhe shënimet e studentëve të Biblës funksionojnë 100% jashtë linje pa kërkuar të dhëna celulare ose Wi-Fi.</p></details>
           <details class="faq-item"><summary>A mund ta shndërroj një ngjarje të planifikuar të ministrisë në Kalendar në një hyrje Raporti?</summary><p>po. Thjesht rrëshqitni shpejt në çdo seancë të planifikuar të ministrisë në Kalendar dhe trokitni lehtë mbi "Për të raportuar" - kohëzgjatja regjistrohet automatikisht në raportin tuaj mujor dhe zbritet nga orët e mbetura të planifikuara.</p></details>
-          <details class="faq-item"><summary>A përfshin JW Ministry një program leximi të Biblës të integruar me JW Library?</summary><p>po! Nën skedën Zakonet në ekranin e fillimit, ju merrni një orar interaktiv të leximit të Biblës me 66 libra me 5 rrugë leximi (klasike, kronologjike, Ungjijtë e parë, Përzierje e ekuilibruar, më e shkurtra e para), një parashikim për datën e përfundimit dhe 1-trokitje e lidhjeve "Lexo në JW Library" për kapitullin tjetër të palexuar T ditor.</p></details>
+          <details class="faq-item"><summary>A përfshin JW&nbsp;Ministry një program leximi të Biblës të integruar me JW Library?</summary><p>po! Nën skedën Zakonet në ekranin e fillimit, ju merrni një orar interaktiv të leximit të Biblës me 66 libra me 5 rrugë leximi (klasike, kronologjike, Ungjijtë e parë, Përzierje e ekuilibruar, më e shkurtra e para), një parashikim për datën e përfundimit dhe 1-trokitje e lidhjeve "Lexo në JW Library" për kapitullin tjetër të palexuar T ditor.</p></details>
           <details class="faq-item"><summary>Si funksionon gjurmuesi i zakoneve shpirtërore?</summary><p>Kjo ju lejon të kontrolloni zakonet shpirtërore ditore, javore dhe mujore (Teksti ditor, leximi i Biblës, përgatitja e mbledhjeve, Studimi Personal, Adhurimi Familjar, Transmetimi JW dhe paraqitja e raporteve) me unazat e përparimit vizual dhe mbështetje për zakonet e zakonshme.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Ministria juaj, në rrugën e duhur.</h2>
+            <p>Shkarkoni JW&nbsp;Ministry falas për iPhone, iPad dhe iPhone Duo. Mbështet iOS 16 dhe më vonë.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Shkarkoni në App Store</a>
+            </div>
+            <div class="final-cta-meta">Pa pagesë përgjithmonë · Pa reklama · 60+ gjuhë · 100% private</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Skanoni për të shkarkuar</span>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/sq/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Orari i leximit të Biblës →</a>
-      <a href="/sq/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Llogaritësi i orarit të Pioneer →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/sq/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Orari i leximit të Biblës</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/sq/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Llogaritësi i orarit të Pioneer</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Politika e privatësisë</a>
+        <a href="../privacy-policy.html">Politika e privatësisë</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">Mbështetje dhe komente për GitHub</a>
         <a href="mailto:jwministry.app@outlook.com">Kontaktoni Zhvilluesin (jwministry.app@outlook.com)</a>
       </div>
@@ -841,9 +1095,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone & iPad • Falas</div>
       </div>
     </div>

@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "ms",
+  "og_locale": "ms_MY",
+  "name": "Bahasa Melayu",
+  "flag": "🇲🇾",
+  "title": "JW Ministry — Aplikasi untuk Saksi-Saksi Yehuwa: Perkhidmatan Lapangan, Laporan & Wilayah",
+  "description": "Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone & iPad: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah.",
+  "keywords": "Kementerian JW, jehovah, saksi, dinas lapangan, laporan, pemasa, perintis, jam, Alkitab, belajar, kalendar, lawatan kembali, wilayah, tabiat rohani, jadual membaca Alkitab, widget, perancang, nota",
+  "nav_screens": "Skrin Apl",
+  "nav_features": "Semua Ciri",
+  "nav_languages": "60+ Bahasa",
+  "nav_privacy": "Privasi",
+  "nav_donate": "Projek Sokongan",
+  "nav_faq": "Soalan Lazim",
+  "badge": "Tersedia untuk iPhone & iPad • Versi 2.3 • 60+ Bahasa",
+  "hero_title": "Perkhidmatan Lapangan, Waktu Perintis, Wilayah & Pembacaan Bible",
+  "hero_sub": "Apl peribadi 100% percuma untuk Saksi-Saksi Yehuwa di iPhone dan iPad: pemasa perkhidmatan secara langsung dengan widget, laporan bulanan, kalendar perintis, wilayah dari rumah ke rumah, lawatan kembali, pembelajaran Bible, tabiat rohani dan jadual membaca Bible 66 buku.",
+  "cta_appstore": "Muat turun di App Store",
+  "cta_donate": "Sokong Pembangun",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Bahasa Antara Muka",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Data Luar Talian & Peribadi",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Reka Bentuk SwiftUI Asli",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Percuma, Tiada Langganan",
+  "screens_title": "Terokai Setiap Skrin Pelayanan JW",
+  "screens_sub": "Tangkapan skrin sebenar daripada apl. Semak imbas kesemua 8 skrin — daripada pemasa kementerian secara langsung dan senarai pelajar Bible untuk merintis matlamat kalendar, kad wilayah dan mod gelap OLED.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Tab Mula & Pemasa Langsung",
+      "Jejaki masa kementerian anda hingga ke detik (08:04:08). Jeda, simpan untuk melaporkan atau tetapkan semula dalam satu ketikan. Tambah pelajaran Bible semasa sesi, lampirkan pelajar Bible tertentu (cth., Alex), tulis nota sesi (nombor wilayah, teman), dan lihat jumlah masa yang dihabiskan hari ini."
+    ],
+    [
+      "1-1.jpg",
+      "Tabiat Rohani & Kemajuan Cincin",
+      "Jejaki tabiat rohani harian, mingguan, dan bulanan (Teks Harian, bacaan Bible, persediaan mesyuarat, Ibadah Keluarga), buka Teks Harian terus di Perpustakaan JW, dan tambahkan tabiat tersuai."
+    ],
+    [
+      "1-2.jpg",
+      "Jadual Pembacaan Bible",
+      "Grid interaktif semua 66 buku Bible dengan 5 laluan bacaan (Klasik, Kronologi, Injil Didahulukan, Seimbang, Terpendek Didahulukan), ramalan tarikh siap, dan bacaan 1 ketik di Perpustakaan JW."
+    ],
+    [
+      "2.jpg",
+      "2. Pengurus Pelajar Bible",
+      "Simpan senarai pelajar Bible anda yang teratur. Catatkan penerbitan kajian, pelajaran dan bahagian yang tepat (contohnya: 'Nikmati Kehidupan Selamanya!, pelajaran 24, bahagian 3') dan tambah pelajar baharu dalam beberapa saat."
+    ],
+    [
+      "3.jpg",
+      "3. Laporan Tahun Perkhidmatan & Bulanan",
+      "Beralih antara tahun perkhidmatan (2025–2026, 2026–2027), pantau jumlah jam perkhidmatan tahun dan baki jam, semak setiap bulan dengan log sesi terperinci, kiraan kajian, tag pelajar dan kongsi laporan bulanan anda pada 1hb."
+    ],
+    [
+      "4.jpg",
+      "4. Kalendar Perintis & Kemajuan Matlamat",
+      "Lihat peranan semasa anda (Perintis tetap – 50 j, Auxiliary 15/30 h, atau Penerbit) dan sasaran bulanan peribadi (cth., 55 h). Bar kemajuan visual menunjukkan jam disiapkan bulan ini, baki jam bulanan dan baki tahun perkhidmatan penuh bersama jadual harian anda."
+    ],
+    [
+      "5.jpg",
+      "5. Kad Wilayah & Log Pintu ke Pintu",
+      "Lampirkan foto peta wilayah atau bangunan (cth. Wilayah A-8), alamat penapis dan log setiap lawatan dengan tarikh, status lawatan ('Lawatan pertama', 'Tiada di rumah', 'Penolakan') dan nota pintu seperti 'Tiada interkom'."
+    ],
+    [
+      "6.jpg",
+      "6. Tetapan Fleksibel & Sandaran Awan",
+      "Eksport atau import sandaran JSON penuh melalui butang awan teratas. Konfigurasikan peranan perkhidmatan anda, sasaran jam bulanan tersuai, tahun perkhidmatan September–Ogos, peringatan laporan 1 bulan pada jam 20:00 dan pemberitahuan lawatan balik selepas N hari."
+    ],
+    [
+      "7.jpg",
+      "7. Mod Gelap OLED Hitam Benar (Pemasa)",
+      "Direka bentuk untuk keselesaan semasa menyaksikan malam dan penjimatan bateri pada iPhone OLED. Aksen ungu kontras tinggi memastikan kawalan jelas dalam sebarang pencahayaan."
+    ],
+    [
+      "8.jpg",
+      "8. Mod Gelap OLED (Tetapan & Matlamat)",
+      "Setiap skrin, helaian dan widget menyesuaikan diri dengan lancar pada sistem iOS penampilan Terang dan Gelap."
+    ]
+  ],
+  "feat_sec_title": "Semua yang Anda Perlukan untuk Kementerian Tersusun",
+  "feat_sec_sub": "Dibina secara khusus mengikut aliran kerja sebenar penyiar, perintis tambahan, perintis tetap dan perintis khas.",
+  "features": [
+    [
+      "⏱️",
+      "Pemasa Pintar, Widget & Aktiviti Langsung",
+      "Mulakan pemasa kementerian anda daripada apl, widget Skrin Utama atau Skrin Kunci. Pemasa aktif anda kekal kelihatan pada Pulau Dinamik dan Skrin Kunci walaupun semasa iPhone anda dikunci."
+    ],
+    [
+      "📚",
+      "Kajian Bible & Kemajuan Penerbitan",
+      "Pautkan pengajian Bible terus kepada entri laporan harian anda. Jejaki nama setiap pelajar dan pelajaran semasa dalam 'Nikmati Kehidupan Selamanya!' atau sebarang bantuan belajar yang lain."
+    ],
+    [
+      "📊",
+      "Peranan Perkhidmatan & Sasaran Waktu Peribadi",
+      "Menyokong Penerbit, Perintis Bantu (15 atau 30 jam), Perintis Tetap (50 jam), Perintis Khas / Mubaligh (90 / 100 jam), serta penggantian 'Sasaran peribadi' tersuai (mis., 55 jam/bulan)."
+    ],
+    [
+      "🗓️",
+      "Tahun Perkhidmatan (Sept–Ogos) & Kalendar",
+      "Rancang perjumpaan penyebaran, jadual berulang, dan Ibadat Keluarga dalam Kalendar. Bandingkan waktu yang dirancang berbanding waktu sebenar, tukar sesi yang dirancang kepada entri laporan dengan leretan dan jejak matlamat perintis tahunan anda."
+    ],
+    [
+      "🗺️",
+      "Peringatan Wilayah, Pangsapuri & Lawatan",
+      "Cipta kad untuk wilayah, bangunan pangsapuri berbilang tingkat dan rumah persendirian. Lampirkan foto peta, kad kod warna, cari mengikut alamat atau nama penduduk dan terima peringatan automatik untuk membuat lawatan balik."
+    ],
+    [
+      "🔒",
+      "100% Privasi Pada Peranti & Sandaran Penuh",
+      "Tiada pendaftaran, tiada akaun, tiada pelayan luaran dan analisis sifar. Semua rekod dan foto wilayah kekal setempat pada iPhone/iPad anda, dengan eksport sandaran segera & pulihkan ke iCloud Drive atau Files."
+    ]
+  ],
+  "lang_sec_title": "Disetempatkan sepenuhnya ke dalam 60+ Bahasa",
+  "lang_sec_sub": "Antara muka apl, widget dan pemberitahuan secara automatik sepadan dengan bahasa peranti anda:",
+  "donate_badge": "Projek Bebas & Tanpa Iklan",
+  "donate_title": "Sokong Pembangunan Kementerian JW",
+  "donate_sub": "JW Ministry dicipta dan diselenggara oleh pembangun bebas untuk kegunaan peribadi. Tiada iklan, tiada peringkat berbayar dan tiada langganan. Jika apl memudahkan perkhidmatan anda, anda boleh menyokong kemas kini iOS masa hadapan dan pembaharuan lesen Pembangun Apple:",
+  "card_fiat_title": "Sokongan melalui Kad (Seluruh Dunia)",
+  "card_fiat_desc": "Petua sekali sahaja atau sokongan bulanan dari mana-mana negara melalui Boosty atau Patreon:",
+  "btn_boosty": "Sokongan pada Boosty (Kad / Apple Pay)",
+  "btn_patreon": "Sokongan pada Patreon",
+  "card_crypto_title": "Pemindahan Kripto Langsung (0% Yuran Platform)",
+  "card_crypto_desc": "Pemindahan segera terus ke dompet pembangun:",
+  "usdt_label": "USDT (Rangkaian TRC-20 / TRON sahaja):",
+  "ton_label": "TON / USDT (Rangkaian TON):",
+  "copy_btn": "salin",
+  "copied_msg": "disalin!",
+  "crypto_warn": "Untuk USDT (TRC-20), hantar aset melalui rangkaian TRON sahaja.",
+  "faq_title": "Soalan Lazim",
+  "faqs": [
+    [
+      "Bagaimanakah Kementerian JW melengkapkan Perpustakaan JW untuk Saksi-Saksi Yehuwa?",
+      "Walaupun JW Library digunakan untuk membaca Bible, penerbitan, dan perjumpaan sidang, JW Ministry dibina khusus untuk menjejaki kerja penyebaran peribadi anda: mencatat waktu laporan perkhidmatan penyebaran, merancang jadual perintis biasa atau perintis tambahan anda (15, 30, 50, atau 100 jam), mengurus rekod wilayah peribadi, dan mengesan pelajar Bible."
+    ],
+    [
+      "Di manakah rekod kementerian dan nota wilayah saya disimpan?",
+      "Eksklusif pada peranti anda (iPhone atau iPad). Aplikasi ini tidak mempunyai pangkalan data luaran atau pelayan awan, memastikan kerahsiaan lengkap nota dan alamat peribadi anda."
+    ],
+    [
+      "Bagaimanakah cara saya memindahkan data saya ke iPhone atau iPad baharu?",
+      "Buka tab Tetapan dan ketik ikon Muat Naik Awan di penjuru kanan sebelah atas untuk mengeksport fail sandaran penuh (termasuk foto wilayah) ke iCloud Drive atau AirDrop. Pada peranti baharu anda, ketik ikon Muat Turun Awan untuk memulihkan semuanya dalam satu ketikan."
+    ],
+    [
+      "Bagaimanakah peringatan lawatan balik automatik berfungsi?",
+      "Dalam Tetapan → Pemberitahuan, dayakan 'Ingatkan tentang lawatan balik ke alamat' dan tetapkan selang waktu (contohnya, 3 hari). Jika anda belum melog lawatan susulan ke alamat dalam tempoh itu, apl itu akan mengingatkan anda dengan perlahan."
+    ],
+    [
+      "Adakah apl menyokong Tahun Perkhidmatan September–Ogos?",
+      "Ya! Kedua-dua tab Laporan dan ringkasan Kalendar mengira jam bulanan dan tahunan sepanjang tahun perkhidmatan rasmi September–Ogos, termasuk baki jam ke arah matlamat perintis tahunan anda."
+    ],
+    [
+      "Adakah JW Ministry merupakan pengganti yang baik untuk ServicePlanner atau MyTime pada iPhone?",
+      "Ya! JW Ministry diselenggara secara aktif untuk keluaran iOS dan iPadOS terkini, menampilkan Aktiviti Langsung pada Skrin Kunci dan Pulau Dinamik, widget Skrin Utama interaktif, penjana bangunan pangsapuri, Penjejakan kalendar Terancang lwn. Sebenar dan sandaran iCloud Drive 1 ketik."
+    ],
+    [
+      "Adakah aplikasi berfungsi sepenuhnya di luar talian semasa kementerian dari rumah ke rumah?",
+      "betul-betul. Semua pemasa, peta wilayah, rekod pangsapuri dan nota pelajar Bible berfungsi 100% di luar talian tanpa memerlukan data mudah alih atau Wi-Fi."
+    ],
+    [
+      "Bolehkah saya menukar acara kementerian yang dirancang dalam Kalendar kepada entri Laporan?",
+      "ya. Hanya leret pada mana-mana sesi kementerian yang dirancang dalam Kalendar dan ketik 'Untuk Melaporkan' — tempoh dilog masuk secara automatik dalam laporan bulanan anda dan ditolak daripada baki waktu yang dirancang anda."
+    ],
+    [
+      "Adakah Pelayanan JW menyertakan Jadual Membaca Bible yang disepadukan dengan Perpustakaan JW?",
+      "Ya! Di bawah tab Tabiat pada skrin Mula, anda mendapat Jadual Pembacaan Alkitab 66 buku interaktif dengan 5 laluan bacaan (Klasik, Kronologi, Injil Didahulukan, Campuran Seimbang, Terpendek Didahulukan), ramalan tarikh siap, dan 1 ketik pautan 'Baca di Perpustakaan JW' untuk bab yang belum dibaca dan Teks Harian seterusnya."
+    ],
+    [
+      "Bagaimanakah penjejak Tabiat Rohani berfungsi?",
+      "Ia membolehkan anda menyemak tabiat rohani harian, mingguan, dan bulanan (Teks Harian, bacaan Bible, persediaan mesyuarat, Pembelajaran Peribadi, Ibadah Keluarga, Penyiaran JW, dan penyerahan laporan) dengan cincin kemajuan visual dan sokongan untuk tabiat tersuai."
+    ]
+  ],
+  "footer_privacy": "Dasar Privasi",
+  "footer_issues": "Sokongan & Maklum Balas GitHub",
+  "footer_contact": "Hubungi Pembangun",
+  "seo_sec_title": "Dibina untuk Perkhidmatan Lapangan & Pelayanan Perintis Saksi-Saksi Yehuwa",
+  "seo_sec_sub": "Bagaimana JW Ministry membantu penyiar, perintis tambahan, perintis tetap, dan perintis khas mengatur tahun perkhidmatan mereka.",
+  "seo_pillars": [
+    [
+      "Perintis Biasa & Khas (50, 90 & 100 Jam / Tahun Perkhidmatan 600 Jam)",
+      "Berkhidmat sebagai perintis tetap memerlukan menjejaki kedua-dua sasaran bulanan 50 jam anda dan matlamat tahun perkhidmatan September–Ogos 600 jam anda. JW Ministry secara automatik mengira waktu perkhidmatan anda yang lengkap, baki bulanan yang tinggal, dan kemajuan tahun perkhidmatan penuh. Tetapkan matlamat bulanan peribadi tersuai (cth., 55 jam), jadualkan hari kementerian dalam Kalendar dan bandingkan waktu yang dirancang dengan masa yang dilaporkan sebenar anda."
+    ],
+    [
+      "Perintis Bantu (15 & 30 Jam) dan Penerbit Sidang",
+      "Menyertai kempen khas, lawatan penyelia litar, atau musim Peringatan sebagai perintis bantuan? Tukar peranan anda kepada Auxiliary Pioneer (15 h atau 30 h) dalam beberapa saat. Penyiar sidang boleh mencatatkan sesi penyebaran harian, menjejaki pembelajaran Bible, dan mengaktifkan pemberitahuan automatik pada 1 haribulan setiap bulan pada pukul 20:00 supaya anda tidak pernah lupa untuk menyerahkan laporan kerja penyebaran anda."
+    ],
+    [
+      "Wilayah Rumah Ke Rumah, Penjana Pangsapuri & Lawatan Balik",
+      "Gantikan slip kertas dengan kad wilayah digital yang teratur. Lampirkan foto peta wilayah, kad kod warna dengan 10 warna bergaya dan jana keseluruhan bangunan pangsapuri berbilang tingkat di pintu masuk dan lantai dalam satu ketikan. Rekod status 'Lawatan pertama', 'Tiada di rumah' atau 'Penolakan', cari merentasi semua wilayah mengikut alamat jalan atau nama penduduk dan terima peringatan automatik apabila tiba masanya untuk membuat lawatan balas."
+    ],
+    [
+      "Kemajuan Pelajar Bible & Penggantian iOS Moden untuk Apl Warisan",
+      "Kekalkan senarai terperinci pelajar Bible anda bersama dengan penerbitan pengajian semasa mereka (seperti 'Nikmati Kehidupan Selamanya!'), nombor pelajaran, dan bahagian. Lampirkan pelajar terus ke sesi pemasa anda supaya kiraan pengajian bulanan anda sentiasa tepat. Dibina secara asli dengan SwiftUI untuk model iPhone dan iPad terbaharu, JW Ministry ialah alternatif moden yang ideal untuk apl yang dihentikan seperti ServicePlanner, MyTime, NW Publisher, My Service & Bible, Pembantu Khidmat Lapangan dan Pembantu Kementerian."
+    ]
+  ],
+  "seo_tags_title": "Carian Perkhidmatan Lapangan yang Popular Dilindungi oleh JW Ministry:",
+  "seo_tags": [
+    "aplikasi pelayanan lapangan saksi Yehuwa",
+    "laporan dinas lapangan saksi-saksi Yehuwa",
+    "waktu perintis saksi Yehuwa",
+    "jw waktu & jadual perintis tetap",
+    "jw perintis tambahan 15 & 30 jam",
+    "jw penjejak waktu perintis khas",
+    "Saksi-Saksi Yehuwa tahun pelayanan 2026",
+    "jw & perancang tahun perkhidmatan",
+    "muat turun aplikasi laporan khidmat lapangan jw percuma",
+    "apl pengurus wilayah jw iOS",
+    "perancang perkhidmatan jw & alternatif jw masa saya",
+    "jw apl jadual membaca Bible",
+    "penjejak bacaan Alkitab harian iPhone",
+    "jw tabiat rohani & penjejak rutin",
+    "pelan bacaan bible kronologi iOS"
+  ],
+  "qr_scan_title": "Imbas dengan iPhone / iPad",
+  "qr_scan_sub": "Halakan kamera anda untuk dibuka di App Store",
+  "shot_lang_label": "Bahasa antara muka pada tangkapan skrin:",
+  "comp_title": "Mengapa Penerbit & Perintis Bertukar kepada JW Ministry",
+  "comp_sub": "Perbandingan sebelah menyebelah untuk penjejakan khidmat lapangan, penjadualan perintis, dan pengurusan wilayah.",
+  "comp_headers": [
+    "Ciri",
+    "Buku Nota Kertas",
+    "Apl Warisan",
+    "JW Kementerian 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Pemasa Kementerian Langsung pada Skrin Kunci & Pulau Dinamik",
+      "Tidak",
+      "Tidak",
+      "Ya (Aktiviti Langsung)"
+    ],
+    [
+      "Kalkulator Matlamat Perintis (15, 30, 50, 100j) & 600j Tahun Perkhidmatan",
+      "Pengiraan manual",
+      "separa",
+      "Automatik + Matlamat Tersuai"
+    ],
+    [
+      "Dirancang lwn. Kalendar Sebenar & Penukaran Leret ke Laporan",
+      "Tidak",
+      "Tidak",
+      "Aliran Kerja 1 Leret Terbina dalam"
+    ],
+    [
+      "Penjana Bangunan Pangsapuri + Foto Wilayah & 10 Tag Warna",
+      "Slip kertas",
+      "Teks sahaja",
+      "Kad Visual Penuh + Carian"
+    ],
+    [
+      "Peringatan Lawatan Balik & Pemberitahuan Laporan Bulan Pertama",
+      "Tidak",
+      "asas",
+      "Pemberitahuan iOS Pintar"
+    ],
+    [
+      "100% Privasi Pada Peranti & Sandaran Penuh Drive iCloud dengan Foto",
+      "Mudah hilang",
+      "Selalunya rosak pada iOS baharu",
+      "Luar Talian & Pemulihan Segera"
+    ],
+    [
+      "Sokongan Asli untuk iOS Terkini, iPad, Mod Gelap OLED & 60+ Bahasa",
+      "—",
+      "Dihentikan",
+      "Seni Bina SwiftUI Moden"
+    ]
+  ],
+  "filter_all": "Semua (10)",
+  "filter_light": "Cahaya (8)",
+  "filter_dark": "Gelap (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Apa yang Baharu dalam Versi 2.0.1",
+  "wn_items": [
+    "Penjejak Tabiat Rohani baharu pada tab Mula: Deringan kemajuan Harian/Mingguan/Bulanan, tabiat tersuai, tetapan Status Perkahwinan untuk Ibadah Keluarga dan peringatan laporan segera pada 5hb.",
+    "Jadual Pembacaan Bible: 5 laluan bacaan, penjejakan bab merentas semua 66 buku, ramalan tarikh siap, dan 1 ketik pautan 'Baca di Perpustakaan JW'.",
+    "Penjejakan Dwi Matlamat dalam Kalendar & Widget: lihat kedua-dua keperluan peranan anda (cth., 30 j / 50 j) dan sasaran bulanan peribadi tambahan dalam gelang dwi kemajuan.",
+    "Sokongan susun atur penyesuaian penuh untuk skrin iPhone Duo dan iPadOS boleh lipat.",
+    "Menambahkan pautan 'Kongsi Apl' dan 'Tapak Web Apl' dalam Tetapan."
+  ],
+  "howto_name": "Cara Mengesan Waktu Perkhidmatan Lapangan & Jadual Perintis pada iPhone",
+  "howto_steps": [
+    [
+      "Tetapkan peranan perkhidmatan anda dan sasaran bulanan",
+      "Pilih Penerbit, Auxiliary Pioneer (15/30 h), atau Regular Pioneer (50 h) dalam Tetapan, atau tetapkan sasaran jam bulanan tersuai."
+    ],
+    [
+      "Jalankan pemasa atau jadual secara langsung dalam Kalendar",
+      "Jejaki pelayanan lapangan pada Skrin Kunci & Pulau Dinamik, atau leret acara Kalendar yang dijadualkan terus ke dalam Laporan anda."
+    ],
+    [
+      "Log wilayah dan kajian Bible",
+      "Catat lawatan dari rumah ke rumah, status pangsapuri, dan lampirkan pelajar Bible dengan pelajaran semasa mereka."
+    ],
+    [
+      "Kongsi laporan perkhidmatan penyebaran bulanan anda",
+      "Pada 1 haribulan, buka tab Laporan untuk menyemak dan berkongsi waktu lengkap dan pembelajaran Bible anda."
+    ]
+  ],
+  "nav_comp": "Perbandingan",
+  "sticky_sub": "iPhone & iPad • Percuma",
+  "feature_badges": [
+    "Penjejakan Masa • Aktiviti Langsung",
+    "Pengajian Bible • Kemajuan Pelajaran",
+    "Peranan Perkhidmatan • 15 / 30 / 50 / 100 h",
+    "Tahun Perkhidmatan • Pelan lwn. Sebenar",
+    "Log Wilayah • Carian & Makluman",
+    "Privasi Pada Peranti • Sandaran iCloud"
+  ],
+  "pillar_badges": [
+    "Kementerian Perintis Tetap & Khas",
+    "Perintis Bantu & Penerbit",
+    "Rumah ke Rumah & Wilayah Peribadi",
+    "Pengajian Alkitab & Reka Bentuk iOS Moden"
+  ],
+  "pillar_Checklists": [
+    [
+      "Penjejakan 50 jam bulanan & 600 jam September–Ogos automatik tahun perkhidmatan",
+      "Pembatalan sasaran jam bulanan tersuai (mis., 55 j/bulan)",
+      "Bar kemajuan dwi membandingkan jam yang dijadualkan berbanding jam yang dilaporkan"
+    ],
+    [
+      "Tukar satu ketik kepada matlamat Auxiliary Pioneer 15 jam atau 30 jam",
+      "Pemformatan dan perkongsian laporan bulanan segera pada 1hb",
+      "Pemberitahuan peringatan lembut pada 1hb setiap bulan pada jam 20:00"
+    ],
+    [
+      "Penjana pangsapuri berbilang tingkat dengan pintu masuk dan lantai",
+      "Foto peta wilayah, 10 tema warna & carian penduduk/alamat segera",
+      "Peringatan lawatan balik automatik selepas bilangan hari pilihan anda"
+    ],
+    [
+      "Jejaki pelajaran yang tepat dalam 'Nikmati Kehidupan Selamanya!' bagi setiap pelajar",
+      "Dibina secara asli untuk iOS & iPadOS dengan Dynamic Island & Mod Gelap OLED",
+      "Penggantian moden yang lengkap untuk apl ServicePlanner & MyTime legasi"
+    ]
+  ],
+  "rev_title": "Digemari oleh Penerbit & Perintis Seluruh Dunia",
+  "rev_sub": "Maklum balas sebenar daripada saudara-saudari yang menggunakan JW Ministry dalam perkhidmatan penyebaran harian mereka.",
+  "reviews": [
+    [
+      "Alex, Perintis Tetap",
+      "Mempunyai waktu rancangan bulanan yang dijumlahkan secara automatik dalam Kalendar bersama-sama waktu yang dilaporkan sebenar saya adalah pengubah permainan untuk memastikan jadual 50 jam saya berada di landasan yang betul."
+    ],
+    [
+      "Sarah, Perintis Auxiliary",
+      "Pemasa Aktiviti Langsung Skrin Kunci dan penukaran 1-leret daripada Kalendar merancang untuk Melaporkan entri menjadikan penjejakan 15 dan 30 jam menjadi mudah. Bersih, pantas dan 100% peribadi."
+    ],
+    [
+      "David, Penerbit Jemaah",
+      "Penjana bangunan apartmen dan carian segera merentas wilayah menggantikan semua slip kertas saya. Peringatan lawatan balas membantu saya tidak terlepas tindakan susulan."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Jumlah jam terancang bulanan automatik dalam Kalendar dengan dua bar kemajuan Terancang lwn. Sebenar.",
+    "1-leret penukaran mana-mana sesi kementerian Kalendar yang dijadualkan terus ke dalam entri Laporan bulanan.",
+    "Carian segera mengikut alamat jalan atau nama penduduk di seluruh Wilayah, serta 10 tema warna untuk kad wilayah.",
+    "Sokongan Tahun Perkhidmatan Akan Datang (2026–2027) dalam tab Laporan dengan ringkasan baki tahunan yang kemas.",
+    "Pengoptimuman penuh untuk keluaran iOS & iPadOS terkini dan perlindungan sandaran pada peranti yang dipertingkatkan."
+  ],
+  "bible_page": {
+    "title": "6 Pelan Jadual Pembacaan Bible & Penjejak Tabiat Rohani | Kementerian JW",
+    "desc": "Jadual bacaan Bible harian yang mudah untuk iPhone & iPad: kesemua 66 buku, 6 pelan (Klasik, Kronologi dan banyak lagi), ramalan penyiapan dan integrasi Perpustakaan JW.",
+    "h1": "Jadual Pembacaan Bible & Penjejak Tabiat Rohani",
+    "intro": "Jejaki setiap bab dalam kesemua 66 buku Bible, pilih daripada 6 rancangan bacaan, lihat anggaran tarikh anda siap, dan buka terus bab yang belum dibaca atau Teks Harian di JW Library.",
+    "routes_title": "6 Rancangan Pembacaan Bible Terbina dalam",
+    "s1_t": "66 Buku Grid Interaktif",
+    "s1_d": "Semak bab dan jejak kemajuan merentas Kitab Ibrani dan Yunani Kristian.",
+    "s2_t": "Tabiat Rohani Harian",
+    "s2_d": "Kemajuan berdering untuk Hari, Minggu, dan Bulan ditambah 1 ketik Teks Harian dalam Perpustakaan JW.",
+    "routes": [
+      [
+        "1. Klasik",
+        "Dari Kejadian hingga Wahyu — pembacaan berurutan seluruh Alkitab."
+      ],
+      [
+        "2. Kronologi",
+        "Buku yang disusun mengikut urutan peristiwa sejarah dan penulisan."
+      ],
+      [
+        "3. Injil Didahulukan",
+        "Mulakan dengan Kitab Yunani Kristian, kemudian beralih ke Kitab Ibrani."
+      ],
+      [
+        "4. Campuran Seimbang",
+        "Sejarah, puisi, dan Injil bergantian untuk variasi harian."
+      ],
+      [
+        "5. Terpendek Pertama",
+        "Dari buku terpendek hinggalah yang terpanjang untuk rasa cepat kemajuan."
+      ],
+      [
+        "6. Seluruh Alkitab dalam Setahun",
+        "Baca keseluruhan Alkitab dalam 365 hari — 3–4 bab sehari dengan penjejak kemajuan harian yang jelas."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Kalkulator Jadual Perintis (15, 30, 50 & 600 Jam) | Kementerian JW",
+    "desc": "Kalkulator jam perintis dalam talian percuma untuk Saksi-Saksi Yehuwa. Kira jadual kerja penyebaran mingguan dan harian anda untuk perintis biasa 15j, 30j atau 50j perintis biasa (600j tahun perkhidmatan).",
+    "h1": "Kalkulator Jadual Perintis",
+    "intro": "Rancang waktu perkhidmatan lapangan anda untuk 15j atau 30j Perintis Bantu, 50j Perintis Tetap (600 jam setiap tahun perkhidmatan), atau matlamat tersuai.",
+    "label_goal": "Matlamat bulanan",
+    "opt_15": "Perintis Bantu — 15 j/bln",
+    "opt_30": "Perintis Bantu — 30 j/bln",
+    "opt_50": "Perintis Tetap — 50 j/bln",
+    "opt_90": "Perintis Khas — 90 j/bln",
+    "opt_100": "Perintis Khas — 100 j/bln",
+    "label_days": "Hari kementerian setiap minggu",
+    "res_week": "Jam setiap minggu",
+    "res_day": "Jam setiap hari kementerian",
+    "res_year": "Setiap tahun perkhidmatan",
+    "unit_h": "h",
+    "cta_app": "Jadual Trek dalam JW Ministry",
+    "cta_bible": "Jadual Pembacaan Bible"
+  },
+  "wn_title_23": "Apa yang Baharu dalam Versi 2.3 (termasuk. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Sokongan iOS 16+ & «Tugas Saya»:</strong> tersedia pada lebih banyak peranti lagi; Skrin utama menunjukkan sehingga 3 tugasan akan datang (pertengahan minggu, hujung minggu, serta kategori «Lain» baharu untuk tugasan peribadi) dan pil pemasa (+ / −) dikenakan serta-merta.",
+    "<strong>Gambaran Keseluruhan Tahun Perkhidmatan (Peta Haba 365 Hari):</strong> peta haba aktiviti 365 hari interaktif dengan ringkasan kementerian tahunan yang terperinci.",
+    "<strong>«Jam Kredit» & Eksport Penerbit Bersih:</strong> jejak jam kredit yang disertakan dalam jumlah tahunan perintis dan disenaraikan secara berasingan dalam eksport laporan, serta format laporan bersih untuk Penerbit.",
+    "<strong>Penjejak Tempoh Pegangan Wilayah:</strong> peringatan pemulangan 2 minggu automatik dan pembersihan nota satu ketik (sambil menyimpan alamat dan tanda «Jangan panggil»).",
+    "<strong>«Taman Rohani» & Anugerah Interaktif:</strong> kembangkan taman anda, dapatkan anugerah untuk mencapai matlamat secara konsisten, dan tetapkan peringatan pintar untuk tabiat rohani dan rancangan kalendar.",
+    "<strong>Pautan Pelajar Bible & Perpustakaan JW yang Diperbaiki:</strong> kiraan pelajar bulanan yang unik, edit/alih keluar pantas terus daripada laporan, dan ubah hala App Store automatik jika JW Library tidak dipasang."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Kaedah pembayaran lain (Crypto · yuran 0%)",
+    "hm_kicker": "Baharu dalam v2.2 – v2.3 • Pratonton Interaktif",
+    "hm_title": "Seluruh tahun perkhidmatan anda, sekilas pandang.",
+    "hm_sub": "Peta haba Gambaran Keseluruhan Tahun Perkhidmatan 365 hari menunjukkan kadar harian anda, Waktu Kredit dan baki perintis tahunan. Tuding atau ketik mana-mana hari:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Jumlah Tahun Perkhidmatan",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Hari Aktif",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Mendahului Matlamat",
+    "hm_hint": "Tuding atau ketik mana-mana petak hari untuk memeriksa",
+    "hm_less": "Kurang",
+    "hm_more": "Lagi",
+    "cta_h2": "Kementerian anda, di landasan yang betul.",
+    "cta_p": "Muat turun JW Ministry percuma untuk iPhone, iPad dan iPhone Duo. Menyokong iOS 16 dan lebih baru.",
+    "cta_meta": "Percuma selamanya · Tiada iklan · 60+ bahasa · 100% peribadi",
+    "cta_qr_lbl": "Imbas untuk memuat turun",
+    "bento_head_t": "Direka hingga ke perincian terkecil.",
+    "bento_head_s": "Sorotan JW Ministry 2.3 — pantas, tenang dan direka dengan teliti untuk peranti Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Gambaran Keseluruhan Tahun Perkhidmatan",
+        "Peta haba aktiviti 365 hari interaktif",
+        "Lihat sepanjang tahun perkhidmatan anda sepintas lalu, lengkap dengan Waktu Kredit dan jumlah tahunan perintis."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Sokongan Lebih Luas",
+        "iPhone, iPad & iPhone Duo",
+        "Tersedia pada lebih banyak peranti lagi dengan Pulau Dinamik asli, Aktiviti Langsung dan reka letak boleh lipat."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Bahasa Antara Muka",
+        "Penyetempatan yang benar-benar global",
+        "Hampir dua kali lebih banyak bahasa daripada bahasa alternatif. Widget dan makluman sepadan dengan peranti anda secara automatik."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Dalam Peranti & Luar Talian",
+        "Persendirian mengikut reka bentuk",
+        "Tiada akaun, tiada pelayan luaran, sifar penjejak. 1-ketik sandaran JSON + Foto ke iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Selamanya. Iklan Sifar.",
+        "Tiada langganan atau paywall",
+        "Setiap ciri — Taman Rohani, Tugasan Saya dan Jadual Pembacaan Bible — adalah 100% percuma."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Pengubah permainan untuk perintis",
+        "Mempunyai waktu rancangan bulanan dijumlahkan secara automatik bersama-sama waktu yang dilaporkan sebenar saya memastikan jadual 50 jam saya berada di landasan yang betul.",
+        "Alex · App Store"
+      ],
+      [
+        "Taman Rohani & Tabiat",
+        "Memeriksa Teks Harian dan bacaan Bible dengan pautan JW Library 1-tap menjadikan rutin rohani harian menjadi lebih mudah.",
+        "Sarah · App Store"
+      ],
+      [
+        "Bersih, cepat & peribadi",
+        "Pemasa Aktiviti Langsung Skrin Kunci dan penukaran 1-leret daripada rancangan Kalendar untuk Melaporkan entri berfungsi dengan lancar.",
+        "Hannah · App Store"
+      ],
+      [
+        "Menggantikan semua slip kertas",
+        "Penjana apartmen dan penjejak tempoh pegangan wilayah dengan pembersihan nota sekali sentuh adalah cemerlang.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Peta haba 365 hari adalah hebat",
+        "Gambaran Keseluruhan Tahun Perkhidmatan dalam v2.2/2.3 kelihatan seperti apl Apple asli dan benar-benar memotivasikan konsistensi.",
+        "Daniel · App Store"
+      ],
+      [
+        "Sifar iklan, 100% di luar talian",
+        "Tiada pendaftaran, tiada langganan, berfungsi di ruang bawah tanah tanpa isyarat dan dipulihkan dalam beberapa saat melalui iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Waktu kredit dilakukan dengan betul",
+        "Akhir sekali, apl yang menyertakan Waktu Kredit dalam jumlah tahunan perintis dan menyenaraikannya dengan bersih apabila mengeksport laporan.",
+        "Nathan · App Store"
+      ],
+      [
+        "Cantik pada iPad",
+        "Menyemak jadual bacaan Bible saya dan Tugasan Saya pada iPad pada waktu petang berasa tenang dan mudah.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Jeda gerakan",
+    "play_lbl": "▶ Sambung semula gerakan",
+    "pi_lbl1": "Sebenar: 50 j / 50 j",
+    "pi_lbl2": "Tahun Perkhidmatan: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1hb · 20:00 — Hantar Laporan",
+    "pi_terr": "Wilayah A-8 · Bangunan 1",
+    "pi_study_b": "Nikmati Kehidupan Selamanya!",
+    "pi_study_t": "Pelajaran 24 · Bahagian 3"
+  }
+}

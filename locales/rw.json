@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, Yehova, umutangabuhamya, umurimo wo mu murima, raporo, igihe, umupayiniya, amasaha, bibiliya, kwiga, ikirangaminsi, gusura, uturere, ingeso zumwuka, gahunda yo gusoma bibiliya, widget, umuteguro, inyandiko",
   "nav_screens": "Mugaragaza",
   "nav_features": "Ibiranga byose",
-  "nav_languages": "Indimi 35+",
+  "nav_languages": "Indimi 60+",
   "nav_privacy": "Amabanga",
   "nav_donate": "Umushinga",
   "nav_faq": "Ibibazo",
-  "badge": "Iraboneka kuri iPhone & iPad • Version 2.0.1 • 35+ Indimi",
+  "badge": "Iraboneka kuri iPhone & iPad • Version 2.3 • 60+ Indimi",
   "hero_title": "Serivisi yo mu murima, Amasaha yubupayiniya, Intara & Gusoma Bibiliya",
   "hero_sub": "Ubuntu, porogaramu 100% yigenga kubatangabuhamya ba Yehova kuri iPhone na iPad: igihe cya serivisi kizima hamwe na widgets, raporo ya buri kwezi, ikirangaminsi cyabapayiniya, uturere ku nzu, gusura, kwiga Bibiliya, ingeso zumwuka, hamwe na gahunda yo gusoma Bibiliya y'ibitabo 66.",
   "cta_appstore": "Kuramo App Store",
   "cta_donate": "Shyigikira Iterambere",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Indimi",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline & Amakuru yihariye",
@@ -114,7 +114,7 @@
       "Nta kwiyandikisha, nta konti, nta seriveri yo hanze, na analyse zeru. Amafoto yose hamwe nubutaka byamafoto biguma kumurongo kuri iPhone / iPad yawe, hamwe no guhita usubiza hanze no kugarura iCloud Drive cyangwa Fayili."
     ]
   ],
-  "lang_sec_title": "Byuzuye Byuzuye Indimi 35+",
+  "lang_sec_title": "Byuzuye Byuzuye Indimi 60+",
   "lang_sec_sub": "Imigaragarire ya porogaramu, widgets, hamwe no kumenyesha bihita bihuza ururimi rwibikoresho byawe:",
   "donate_badge": "Yigenga & Ad-Umushinga Umushinga",
   "donate_title": "Shigikira Iterambere rya JW Ministry",
@@ -223,7 +223,7 @@
     "Ikiranga",
     "Ikaye",
     "Porogaramu Umurage",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -263,7 +263,7 @@
       "Offline & Ako kanya Kugarura"
     ],
     [
-      "Inkunga kavukire ya iOS igezweho, iPad, OLED Dark Mode & 35+ Indimi",
+      "Inkunga kavukire ya iOS igezweho, iPad, OLED Dark Mode & 60+ Indimi",
       "—",
       "Yahagaritswe",
       "Ubwubatsi bugezweho bwa SwiftUI"
@@ -399,11 +399,11 @@
     "Gutezimbere byuzuye kuri iOS & iPadOS iheruka gusohora kandi byongerewe ibikoresho kurinda ibikoresho."
   ],
   "bible_page": {
-    "title": "Gahunda yo Gusoma Bibiliya 5 Gahunda & Ingeso Yumwuka Mukurikirana | JW Ministry",
-    "desc": "Gahunda yo gusoma Bibiliya ya buri munsi ya iPhone & iPad: ibitabo 66 byose, gahunda 5 (Classic, Chronologie, nibindi), iteganyagihe rirangira, hamwe na JW Library.",
+    "title": "Gahunda yo Gusoma Bibiliya 6 Gahunda & Ingeso Yumwuka Mukurikirana | JW Ministry",
+    "desc": "Gahunda yo gusoma Bibiliya ya buri munsi ya iPhone & iPad: ibitabo 66 byose, gahunda 6 (Classic, Chronologie, nibindi), iteganyagihe rirangira, hamwe na JW Library.",
     "h1": "Gahunda yo Gusoma Bibiliya & Ingeso Yumwuka",
-    "intro": "Kurikirana buri gice mubitabo 66 byose bya Bibiliya, hitamo muri gahunda 5 yo gusoma, reba itariki yawe yo kurangiriraho, hanyuma ufungure igice gikurikira kidasomwe cyangwa inyandiko ya buri munsi mubitabo bya JW.",
-    "routes_title": "5 Yubatswe muri Gahunda yo Gusoma Bibiliya",
+    "intro": "Kurikirana buri gice mubitabo 66 byose bya Bibiliya, hitamo muri gahunda 6 yo gusoma, reba itariki yawe yo kurangiriraho, hanyuma ufungure igice gikurikira kidasomwe cyangwa inyandiko ya buri munsi mubitabo bya JW.",
+    "routes_title": "6 Yubatswe muri Gahunda yo Gusoma Bibiliya",
     "s1_t": "66 Ibitabo bikorana",
     "s1_d": "Reba ibice hanyuma ukurikirane iterambere mu Byanditswe bya Giheburayo na Gikristo.",
     "s2_t": "Ingeso Yumwuka Yumunsi",
@@ -428,6 +428,10 @@
       [
         "5. Bugufi Bwa mbere",
         "Kuva mubitabo bigufi kugeza birebire kugirango byihute byiterambere."
+      ],
+      [
+        "6. Bibiliya yose mu mwaka",
+        "Soma Bibiliya yose muminsi 365 - ibice 3-4 kumunsi hamwe numurongo ugaragara witerambere."
       ]
     ]
   },
@@ -449,5 +453,127 @@
     "unit_h": "h",
     "cta_app": "Kurikirana Gahunda muri JW Ministry",
     "cta_bible": "Gahunda yo Gusoma Bibiliya"
+  },
+  "wn_title_23": "Niki gishya muri verisiyo 2.3 (inc. 2.1-22.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Inkunga & «Inshingano zanjye»:</strong> iraboneka kubindi bikoresho byongeye; Home home yerekana imirimo igera kuri 3 igiye kuza (midweek, weekend, wongeyeho icyiciro gishya «Ibindi» kubikorwa byumuntu ku giti cye), hamwe n'ibinini byigihe (+ / -) bisaba ako kanya.",
+    "<strong>Umwaka wa Serivisi Incamake (365-Umunsi Heatmap):</strong> guhuza ibikorwa byiminsi 365 yubushyuhe hamwe nincamake yumurimo wa buri mwaka.",
+    "<strong>«Amasaha y'inguzanyo» & Isuku yo gusohora ibicuruzwa byoherejwe:</strong> gukurikirana amasaha y'inguzanyo yashyizwe mubikorwa byabapayiniya buri mwaka kandi byashyizwe ku rutonde bitandukanye mubyoherezwa muri raporo, hiyongereyeho na raporo isukuye kubatangaza.",
+    "<strong>Intara Ifata Igihe Cyakurikiranwe:</strong> byikora ibyumweru 2 byibutsa kugaruka hamwe no gusukura inoti imwe (mugihe ubika aderesi na \"Ntuhamagare\").",
+    "<strong>Interactive «Ubusitani bwo mu mwuka» & Ibihembo:</strong> gukura umurima wawe, kubona ibihembo kubwo guhora ugera ku ntego, no gushyiraho ibyibutsa byubwenge kumico yumwuka na gahunda ya kalendari.",
+    "<strong>Kunoza Abanyeshuri ba Bibiliya & JW Isomero Ihuza:</strong> kubara kwabanyeshuri kwihariye buri kwezi, guhindura byihuse / kuvanaho neza muri raporo, hamwe nububiko bwa App Store bwikora niba Isomero rya JW ridashyizweho."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Ubundi buryo bwo kwishyura (Crypto · 0% amafaranga)",
+    "hm_kicker": "Gishya muri v2.2 - v2.3 • Imikoreshereze yimbere",
+    "hm_title": "Umwaka wa serivisi wawe wose, urebye.",
+    "hm_sub": "Umunsi wiminsi 365 yumwaka Serivisi yerekana ubushyuhe bwerekana umuvuduko wawe wa buri munsi, Amasaha yinguzanyo, hamwe nuburinganire bwa buri mwaka. Hisha cyangwa ukande umunsi uwo ari wo wose:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Umwaka wa serivisi",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Iminsi Ifatika",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Imbere y'Intego",
+    "hm_hint": "Hisha cyangwa ukande umunsi uwo ariwo wose kugirango ugenzure",
+    "hm_less": "Bike",
+    "hm_more": "Ibindi",
+    "cta_h2": "Umurimo wawe, uri munzira.",
+    "cta_p": "Kuramo Minisiteri ya JW kubuntu kuri iPhone, iPad, na iPhone Duo. Shyigikira iOS 16 hanyuma.",
+    "cta_meta": "Ubuntu ubuziraherezo · Nta matangazo · Indimi 60+ · 100% wenyine",
+    "cta_qr_lbl": "Sikana gukuramo",
+    "bento_head_t": "Byashizweho kugeza kumurongo muto.",
+    "bento_head_s": "Ibintu byingenzi byaranze Minisiteri ya JW 2.3 - byihuse, bituje, kandi byakozwe neza kubikoresho bya Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Incamake yumwaka wa serivisi",
+        "Gukorana iminsi 365 yibikorwa ubushyuhe",
+        "Reba umwaka wawe wose wumurimo urebye, wuzuye hamwe namasaha yinguzanyo hamwe nabapayiniya buri mwaka."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Inkunga yagutse",
+        "iPhone, iPad & iPhone Duo",
+        "Kuboneka kubikoresho byinshi byongeye hamwe na Dynamic Island kavukire, Ibikorwa bya Live, hamwe nuburyo bugaragara."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Indimi",
+        "Mubyukuri kwisi yose",
+        "Indimi hafi ebyiri nkizindi nzira. Widgets hamwe nibimenyesha bihuza igikoresho cyawe mu buryo bwikora."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Kuri-Igikoresho & Offline",
+        "Wenyine kubishushanyo mbonera",
+        "Nta konti, nta seriveri yo hanze, abakurikirana zeru. 1-kanda JSON + Amafoto asubire kuri iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Iteka ryose. Amatangazo ya Zeru.",
+        "Nta kwiyandikisha cyangwa kwishyura",
+        "Ikintu cyose - Ubusitani bwUmwuka, Inshingano zanjye, na Gahunda yo Gusoma Bibiliya - ni ubuntu 100%."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Guhindura umukino kubapayiniya",
+        "Kugira amasaha ateganijwe buri kwezi ahita yuzuza hamwe namasaha yanjye yatangajwe bituma gahunda yanjye yamasaha 50 ikurikirana.",
+        "Alex · App Store"
+      ],
+      [
+        "Ubusitani bwo mu mwuka & Ingeso",
+        "Kugenzura inyandiko ya buri munsi no gusoma Bibiliya hamwe na kanda 1 ya JW Isomero ituma gahunda zumwuka za buri munsi zitagira imbaraga.",
+        "Sarah · App Store"
+      ],
+      [
+        "Isuku, byihuse & wenyine",
+        "Funga Mugaragaza Live Igikorwa cyigihe hamwe na 1-guhanagura kuva kuri Kalendari gahunda yo Gutangaza ibyanditswe bikora nta nkomyi.",
+        "Hannah · App Store"
+      ],
+      [
+        "Yasimbuye impapuro zose",
+        "Imashini itanga amazu hamwe nubutaka bufite igihe gikurikirana hamwe na kanda imwe isukuye ni nziza.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Ubushyuhe bwiminsi 365 nibyiza",
+        "Incamake yumwaka wa serivisi muri v2.2 / 2.3 isa na porogaramu ya Apple kavukire kandi rwose itera guhuzagurika.",
+        "Daniel · App Store"
+      ],
+      [
+        "Amatangazo ya zeru, 100% kumurongo",
+        "Nta kwiyandikisha, nta kwiyandikisha, gukora mu nsi yo hasi nta kimenyetso, kandi igarura mu masegonda ukoresheje iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Amasaha y'inguzanyo yakozwe neza",
+        "Hanyuma, porogaramu ikubiyemo Amasaha y'inguzanyo mu bapayiniya buri mwaka kandi ikayashyira ku rutonde neza iyo yohereza raporo.",
+        "Nathan · App Store"
+      ],
+      [
+        "Nibyiza kuri iPad",
+        "Gusubiramo gahunda yanjye yo gusoma Bibiliya hamwe n'inshingano zanjye kuri iPad nimugoroba numva utuje kandi nta mbaraga.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "Kuruhuka",
+    "play_lbl": "Ongera ukomeze",
+    "pi_lbl1": "Mubyukuri: 50 h / 50 h",
+    "pi_lbl2": "Umwaka wa serivisi: 604/600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1st · 20:00 - Tanga Raporo",
+    "pi_terr": "Ifasi A-8 · Inyubako 1",
+    "pi_study_b": "Ishimire ubuzima Iteka!",
+    "pi_study_t": "Isomo rya 24 · Igice cya 3"
   }
 }

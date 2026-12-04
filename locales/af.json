@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehovah, getuienis, velddiens, verslag, tydhouer, pionier, ure, bybel, studie, kalender, herbesoek, gebiede, geestelike gewoontes, bybelleesrooster, legstuk, beplanner, notas",
   "nav_screens": "App skerms",
   "nav_features": "Alle kenmerke",
-  "nav_languages": "35+ tale",
+  "nav_languages": "60+ tale",
   "nav_privacy": "Privaatheid",
   "nav_donate": "Ondersteuningsprojek",
   "nav_faq": "Gereelde vrae",
-  "badge": "Beskikbaar vir iPhone en iPad • Weergawe 2.0.1 • 35+ tale",
+  "badge": "Beskikbaar vir iPhone en iPad • Weergawe 2.3 • 60+ tale",
   "hero_title": "Velddiens, Pionier-ure, Gebiede en Bybellees",
   "hero_sub": "Gratis, 100% privaat toepassing vir Jehovah se Getuies op iPhone en iPad: regstreekse dienstydhouer met legstukke, maandelikse verslag, pionierkalender, huis-tot-huis-gebiede, herbesoeke, Bybelstudies, geestelike gewoontes en 'n Bybelleesskedule van 66 boeke.",
   "cta_appstore": "Laai af op die App Store",
   "cta_donate": "Ondersteun die ontwikkelaar",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Interface Tale",
   "stat_2_val": "100%",
   "stat_2_lbl": "Vanlyn en privaat data",
@@ -114,7 +114,7 @@
       "Geen registrasie, geen rekeninge, geen eksterne bedieners en geen ontledings nie. Alle rekords en gebiedfoto's bly plaaslik op jou iPhone/iPad, met onmiddellike rugsteunuitvoer en herstel na iCloud Drive of lêers."
     ]
   ],
-  "lang_sec_title": "Ten volle gelokaliseer in 35+ tale",
+  "lang_sec_title": "Ten volle gelokaliseer in 60+ tale",
   "lang_sec_sub": "Die app-koppelvlak, legstukke en kennisgewings pas outomaties by jou toesteltaal:",
   "donate_badge": "Onafhanklike en advertensievrye projek",
   "donate_title": "Ondersteun die ontwikkeling van JW Ministry",
@@ -223,7 +223,7 @@
     "Kenmerk",
     "Papier notaboek",
     "Ouderwetse toepassings",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -263,7 +263,7 @@
       "Vanlyn en onmiddellike herstel"
     ],
     [
-      "Inheemse ondersteuning vir die nuutste iOS, iPad, OLED Dark Mode en 35+ tale",
+      "Inheemse ondersteuning vir die nuutste iOS, iPad, OLED Dark Mode en 60+ tale",
       "—",
       "Gestop",
       "Moderne SwiftUI-argitektuur"
@@ -399,11 +399,11 @@
     "Volledige optimalisering vir die nuutste iOS- en iPadOS-vrystellings en verbeterde rugsteunbeskerming op die toestel."
   ],
   "bible_page": {
-    "title": "5 Bybelleesskedule-planne en geestelike gewoontes Tracker | JW Ministry",
-    "desc": "Gerieflike daaglikse Bybelleesskedule vir iPhone en iPad: al 66 boeke, 5 planne (Klassiek, Chronologies en meer), voltooiingsvoorspelling en JW Library-integrasie.",
+    "title": "6 Bybelleesskedule-planne en geestelike gewoontes Tracker | JW Ministry",
+    "desc": "Gerieflike daaglikse Bybelleesskedule vir iPhone en iPad: al 66 boeke, 6 planne (Klassiek, Chronologies en meer), voltooiingsvoorspelling en JW Library-integrasie.",
     "h1": "Bybelleesskedule en geestelike gewoontes-spoorsnyer",
-    "intro": "Volg elke hoofstuk oor al 66 Bybelboeke, kies uit 5 leesplanne, sien jou geskatte voltooiingsdatum, en maak die volgende ongeleesde hoofstuk of Daaglikse teks direk in JW Library oop.",
-    "routes_title": "5 Ingeboude Bybelleesplanne",
+    "intro": "Volg elke hoofstuk oor al 66 Bybelboeke, kies uit 6 leesplanne, sien jou geskatte voltooiingsdatum, en maak die volgende ongeleesde hoofstuk of Daaglikse teks direk in JW Library oop.",
+    "routes_title": "6 Ingeboude Bybelleesplanne",
     "s1_t": "66 boeke interaktiewe rooster",
     "s1_d": "Merk hoofstukke af en hou vordering oor Hebreeuse en Christelike Griekse Geskrifte na.",
     "s2_t": "Daaglikse geestelike gewoontes",
@@ -428,6 +428,10 @@
       [
         "5. Kortste Eerste",
         "Van die kortste boeke tot die langste vir 'n vinnige gevoel van vordering."
+      ],
+      [
+        "6. Hele Bybel in 'n jaar",
+        "Lees die hele Bybel in 365 dae - 3–4 hoofstukke per dag met 'n duidelike daaglikse vorderingsmonitor."
       ]
     ]
   },
@@ -449,5 +453,127 @@
     "unit_h": "h",
     "cta_app": "Baanrooster in JW Ministry",
     "cta_bible": "Bybelleesrooster"
+  },
+  "wn_title_23": "Wat is nuut in weergawe 2.3 (insluitend 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Ondersteuning & «My Opdragte»:</strong> weer beskikbaar op meer toestelle; Tuisskerm wys tot 3 komende opdragte (midweek, naweek, plus nuwe «Ander»-kategorie vir persoonlike take), en timerpille (+ / −) is onmiddellik van toepassing.",
+    "<strong>Diensjaaroorsig (365-dae hittekaart):</strong> interaktiewe 365-dae aktiwiteithittekaart met 'n gedetailleerde jaarlikse bedieningsopsomming.",
+    "<strong>«Kredieture» & Skoon Uitgewer Uitvoer:</strong> Volg kredieture wat ingesluit is by jaarlikse pionierstotale en afsonderlik in verslaguitvoere gelys, plus 'n skoon verslagformaat vir Uitgewers.",
+    "<strong>Territory Holding Period Tracker:</strong> outomatiese 2-week-terugstuurherinnering en een-tik-nootopruiming (terwyl adresse en «Moenie bel nie»-merke gehou word).",
+    "<strong>Interaktiewe «Geestelike Tuin» & Toekennings:</strong> groei jou tuin, verdien toekennings vir die konsekwente bereiking van doelwitte, en stel slim aanmanings vir geestelike gewoontes en kalenderplanne.",
+    "<strong>Verbeterde Bybelstudente en JW-biblioteekskakel:</strong> unieke maandelikse studentetelling, vinnige wysiging/verwydering direk uit die verslag, en outomatiese App Store-herleiding as JW Library nie geïnstalleer is nie."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Ander betaalmetodes (Crypto · 0% fooi)",
+    "hm_kicker": "Nuut in v2.2 – v2.3 • Interaktiewe voorskou",
+    "hm_title": "Jou hele diensjaar, in 'n oogopslag.",
+    "hm_sub": "Die 365-dae Diensjaar-oorsig-hittekaart wys jou daaglikse pas, kredieture en jaarlikse pioniersbalans. Beweeg of tik enige dag:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Diensjaar Totaal",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktiewe dae",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Voor doel",
+    "hm_hint": "Beweeg of tik enige dagvierkant om te inspekteer",
+    "hm_less": "Minder",
+    "hm_more": "Meer",
+    "cta_h2": "Jou bediening, op koers.",
+    "cta_p": "Laai JW Ministry gratis af vir iPhone, iPad en iPhone Duo. Ondersteun iOS 16 en later.",
+    "cta_meta": "Vir ewig gratis · Geen advertensies · 60+ tale · 100% privaat",
+    "cta_qr_lbl": "Skandeer om af te laai",
+    "bento_head_t": "Ontwerp tot in die kleinste detail.",
+    "bento_head_s": "Die hoogtepunte van JW Ministry 2.3 - vinnig, kalm en bedagsaam gemaak vir Apple-toestelle.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Diensjaaroorsig",
+        "Interaktiewe 365-dae aktiwiteit hittekaart",
+        "Sien jou hele jaar van diens in 'n oogopslag, kompleet met kredieture en jaarlikse pionierstotale."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Breër ondersteuning",
+        "iPhone, iPad en iPhone Duo",
+        "Weer beskikbaar op meer toestelle met inheemse Dynamic Island, Live Activities, en opvoubare uitlegte."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Interface Tale",
+        "Werklik globale lokalisering",
+        "Byna twee keer soveel tale as alternatiewe. Legstukke en waarskuwings pas outomaties by jou toestel."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Op-toestel en vanlyn",
+        "Privaat deur ontwerp",
+        "Geen rekeninge, geen eksterne bedieners, geen spoorsnyers nie. 1-tik JSON + Foto's-rugsteun na iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Vir altyd. Geen advertensies nie.",
+        "Geen intekeninge of betaalmure nie",
+        "Elke kenmerk - Geestelike Tuin, My Opdragte en Bybelleesskedule - is 100% gratis."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Speletjiewisselaar vir pioniers",
+        "Deur maandelikse beplande ure outomaties saam met my werklike gerapporteerde ure te hê, hou my 50-uur-skedule op koers.",
+        "Alex · App Store"
+      ],
+      [
+        "Geestelike Tuin & Gewoontes",
+        "Deur Daaglikse teks en Bybellees af te merk met 1-tik JW Library skakels maak daaglikse geestelike roetines moeiteloos.",
+        "Sarah · App Store"
+      ],
+      [
+        "Skoon, vinnig en privaat",
+        "Sluitskerm regstreekse aktiwiteit-tydteller en 1-swiep-omskakeling vanaf kalenderplanne om inskrywings aan te meld, werk naatloos.",
+        "Hannah · App Store"
+      ],
+      [
+        "Alle papierstrokies vervang",
+        "Die woonstel kragopwekker en gebied hou periode spoorsnyer met een-tik noot skoonmaak is briljant.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dae hittekaart is wonderlik",
+        "Die diensjaaroorsig in v2.2/2.3 lyk soos 'n inheemse Apple-toepassing en motiveer werklik konsekwentheid.",
+        "Daniel · App Store"
+      ],
+      [
+        "Geen advertensies nie, 100% vanlyn",
+        "Geen aanmelding, geen intekeninge, werk in kelders sonder sein, en herstel binne sekondes via iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Krediet-ure reg gedoen",
+        "Laastens 'n toepassing wat kredieture in jaarlikse pionierstotale insluit en dit netjies lys wanneer verslae uitgevoer word.",
+        "Nathan · App Store"
+      ],
+      [
+        "Pragtig op iPad",
+        "Om my Bybelleesskedule en My Opdragte saans op iPad te hersien voel kalm en moeiteloos.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pouse beweging",
+    "play_lbl": "▶ Hervat beweging",
+    "pi_lbl1": "Werklik: 50 uur / 50 uur",
+    "pi_lbl2": "Diensjaar: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1ste · 20:00 — Dien Verslag in",
+    "pi_terr": "Gebied A-8 · Gebou 1",
+    "pi_study_b": "Geniet die lewe vir altyd!",
+    "pi_study_t": "Les 24 · Afdeling 3"
   }
 }

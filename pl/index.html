@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pl_PL" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Darmowa aplikacja Świadków Jehowy na iPhone i iPad: stoper, sprawozdanie, godziny pioniera, kalendarz, plan czytania Biblii, zwyczaje duchowe, tereny i studia biblijne.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Polish/1.jpg",
       "https://jwministry.org/screenshots/Polish/1-1.jpg",
@@ -251,8 +305,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -260,9 +314,9 @@
           <a href="#screens">Zrzuty ekranu</a>
           <a href="#features">Funkcje</a>
           <a href="#comparison">Porównanie</a>
-          <a href="#languages">35+ języków</a>
+          <a href="#languages">60+ języków</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Prywatność</a>
+          <a href="../privacy-policy.html">Prywatność</a>
           <a href="#donate" class="nav-donate-pill">Wesprzyj</a>
         </nav>
 
@@ -272,7 +326,8 @@
             <span>Polski</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -308,6 +363,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -323,19 +405,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Zrzuty ekranu</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Funkcje</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Porównanie</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ języków</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ języków</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Prywatność</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Prywatność</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Wesprzyj</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Dostępne na iPhone i iPad • Wersja 2.0.1 • 35+ języków</span>
+          <span class="badge">Dostępne na iPhone i iPad • Wersja 2.3 • 60+ języków</span>
           <h1>Służba, sprawozdanie, pionier, tereny i plan czytania Biblii</h1>
           <p class="lead">Darmowa, w 100% prywatna aplikacja Świadków Jehowy na iPhone i iPad: stoper z widżetami, sprawozdanie miesięczne, kalendarz pioniera, karty terenów, odwiedziny ponowne, studia biblijne, zwyczaje duchowe i plan czytania Biblii.</p>
           <div class="cta-row">
@@ -346,23 +429,32 @@
               Wesprzyj twórcę
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Polish/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Polish/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Polish/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Polish/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Polish/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Polish/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Języków interfejsu</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Języków interfejsu</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Lokalnie i prywatnie</div></div>
           <div class="stat-box"><div class="stat-val">iPhone i iPad</div><div class="stat-lbl">Natywny styl iOS</div></div>
           <div class="stat-box"><div class="stat-val">0 Reklam</div><div class="stat-lbl">Całkowicie za darmo</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Zeskanuj aparatem, aby pobrać z App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Zeskanuj aparatem, aby pobrać z App Store</div>
@@ -375,13 +467,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Poznaj każdy ekran aplikacji JW Ministry</h2>
+          <h2>Poznaj każdy ekran aplikacji JW&nbsp;Ministry</h2>
           <p>Prawdziwe zrzuty ekranu w języku polskim — od minutnika służby i listy studiów biblijnych po kalendarz pioniera, tereny i tryb ciemny OLED.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Język interfejsu na zrzutach ekranu:</span>
               <strong id="active-shot-lang-name">Polski</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Polish/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -395,94 +499,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Polish/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Zakładka Start i minutnik służby — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Polish/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Zakładka Start i minutnik służby — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Zakładka Start i minutnik służby</h3><p>Mierz czas służby co do sekundy, dodawaj studia biblijne, przypisuj zainteresowanych i zapisuj notatki z terenu.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Polish/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Zwyczaje duchowe i pierścienie postępu — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Polish/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Zwyczaje duchowe i pierścienie postępu — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Zwyczaje duchowe i pierścienie postępu</h3><p>Śledź codzienne, cotygodniowe i comiesięczne zwyczaje (tekst dzienny, czytanie Biblii, przygotowanie do zebrań, wielbienie w gronie rodziny), otwieraj tekst dzienny w JW Library i dodawaj własne zwyczaje.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Polish/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Plan czytania Biblii — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Polish/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Plan czytania Biblii — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Plan czytania Biblii</h3><p>Interaktywna siatka wszystkich 66 ksiąg biblijnych z 5 planami czytania (Klasyczny, Chronologiczny, Najpierw Ewangelie, Zrównoważony, Najpierw krótkie), prognozą ukończenia i przejściem do JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Polish/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Lista zainteresowanych (Studia biblijne) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Polish/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Lista zainteresowanych (Studia biblijne) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Lista zainteresowanych (Studia biblijne)</h3><p>Zapisuj każdego zainteresowanego wraz z publikacją, lekcją i punktem (np. „Już zawsze ciesz się życiem!, lekcja 24”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Polish/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Sprawozdanie miesięczne i rok służbowy — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Polish/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Sprawozdanie miesięczne i rok służbowy — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Sprawozdanie miesięczne i rok służbowy</h3><p>Przełączaj lata służbowe (2025–2026, 2026–2027), sprawdzaj sumę godzin w roku służbowym i udostępniaj sprawozdanie 1. dnia miesiąca.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Polish/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendarz i cel godzin pioniera — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Polish/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendarz i cel godzin pioniera — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Kalendarz i cel godzin pioniera</h3><p>Wybierz przywilej (Pionier stały – 50 godz., Pomocniczy – 15/30 godz. lub Głosiciel) oraz osobisty cel miesięczny z paskiem postępu.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Polish/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Karty terenów i zapiski od domu do domu — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Polish/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Karty terenów i zapiski od domu do domu — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Karty terenów i zapiski od domu do domu</h3><p>Dodawaj zdjęcia mapy terenu, filtruj adresy i notuj każdą wizytę („Pierwsza wizyta”, „Nieobecny”, „Odmowa”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Polish/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Ustawienia, przypomnienia i kopia iCloud — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Polish/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Ustawienia, przypomnienia i kopia iCloud — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Ustawienia, przypomnienia i kopia iCloud</h3><p>Eksportuj i importuj pełne kopie zapasowe, włącz przypomnienie 1. dnia miesiąca o 20:00 oraz powiadomienia o odwiedzinach ponownych.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Polish/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Tryb ciemny OLED (Minutnik) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Polish/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Tryb ciemny OLED (Minutnik) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. Tryb ciemny OLED (Minutnik)</h3><p>Komfortowy ciemny motyw do głoszenia wieczorem i oszczędzania baterii.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Polish/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Tryb ciemny OLED (Ustawienia) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Polish/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Tryb ciemny OLED (Ustawienia) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. Tryb ciemny OLED (Ustawienia)</h3><p>Pełne dopasowanie do jasnego i ciemnego motywu systemu iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Zaprojektowane w najmniejszym szczególe.</h2>
+          <p>Najważniejsze cechy JW&nbsp;Ministry 2.3 — szybkie, spokojne i starannie zaprojektowane dla urządzeń Apple.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Przegląd roku służbowego</span><div class="ab-big-num">365</div></div><div><h3>Interaktywna 365-dniowa mapa cieplna aktywności</h3><p>Zobacz w skrócie cały rok pracy, wraz z godzinami kredytowymi i pionierskimi rocznymi sumami.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Szersze wsparcie</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad i iPhone Duo</h3><p>Dostępne ponownie na większej liczbie urządzeń z natywną wyspą Dynamic Island, aktywnościami na żywo i składanymi układami.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Języki interfejsu</span><div class="ab-big-num">60+</div></div><div><h3>Prawdziwie globalna lokalizacja</h3><p>Prawie dwa razy więcej języków niż alternatyw. Widżety i alerty automatycznie dopasowują się do Twojego urządzenia.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Na urządzeniu i offline</span><div class="ab-big-num">100%</div></div><div><h3>Prywatny z założenia</h3><p>Żadnych kont, żadnych zewnętrznych serwerów, zero trackerów. Kopia zapasowa JSON + Zdjęcia jednym dotknięciem na iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Na zawsze. Zero reklam.</span><div class="ab-big-num">Free</div></div><div><h3>Żadnych subskrypcji i paywallów</h3><p>Każda funkcja — Ogród duchowy, Moje zadania i Harmonogram czytania Biblii — jest w 100% bezpłatna.</p></div></article></div>
       </div>
     </section>
 
@@ -545,22 +659,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Co nowego w wersji 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Co nowego w wersji 2.3 (w tym 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Wsparcie iOS 16+ i «Moje zadania»:</strong> ponownie dostępne na większej liczbie urządzeń; Na ekranie głównym wyświetlane są maksymalnie 3 nadchodzące zadania (w środku tygodnia, w weekend oraz nowa kategoria „Inne” dla zadań osobistych), a pigułki licznika czasu (+ / -) działają natychmiast.</li>
+            <li><strong>Przegląd roku służbowego (365-dniowa mapa cieplna):</strong> interaktywna 365-dniowa mapa cieplna działań ze szczegółowym rocznym podsumowaniem służby.</li>
+            <li><strong>«Godziny kredytowe» i czysty eksport wydawców:</strong> śledź godziny kredytowe uwzględnione w rocznych sumach pionierskich i wymienione osobno w eksportach raportów, a także przejrzysty format raportu dla wydawców.</li>
+            <li><strong>Śledzenie okresu posiadania terytorium:</strong> automatyczne przypomnienie o powrocie po 2 tygodniach i czyszczenie notatek jednym dotknięciem (przy zachowaniu adresów i znaków „Nie dzwoń”).</li>
+            <li><strong>Interaktywny «Ogród Duchowy» i nagrody:</strong> rozwijaj swój ogród, zdobywaj nagrody za konsekwentne osiąganie celów i ustawiaj inteligentne przypomnienia o duchowych nawykach i planach kalendarzowych.</li>
+            <li><strong>Ulepszone łącze Badaczy Pisma Świętego i JW Library:</strong> unikalna miesięczna liczba uczniów, szybka edycja/usuwanie bezpośrednio z raportu i automatyczne przekierowanie do App Store, jeśli JW Library nie jest zainstalowana.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Nowa sekcja „Zwyczaje duchowe” w zakładce Start: pierścienie postępu (Dzień / Tydzień / Miesiąc), własne zwyczaje, opcja stanu cywilnego dla wielbienia w gronie rodziny i pilne przypomnienie 5. dnia miesiąca.</li>
             <li>Plan czytania Biblii: 5 tras czytania, oznaczanie rozdziałów wszystkich 66 ksiąg, prognoza daty ukończenia i przycisk „Czytaj w JW Library”.</li>
             <li>Podwójny cel w Kalendarzu i widżetach: jednoczesny podgląd wymogu pionierskiego (30 lub 50 godz.) oraz dodatkowego celu osobistego.</li>
             <li>Pełne dostosowanie interfejsu do składanego ekranu iPhone Duo i iPadOS.</li>
             <li>Dodano przyciski „Udostępnij aplikację” oraz „Strona aplikacji” w Ustawieniach.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Automatyczna suma zaplanowanych godzin w miesiącu w Kalendarzu oraz podwójny pasek Plan vs. Rzeczywistość.</li>
             <li>Zamiana zaplanowanego spotkania z Kalendarza we wpis Sprawozdania jednym przesunięciem palca.</li>
             <li>Błyskawiczne wyszukiwanie po adresie lub imieniu we wszystkich terenach oraz 10 kolorów kart terenów.</li>
@@ -571,14 +694,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Nowość w wersji 2.2 – v2.3 • Interaktywny podgląd</span>
+              <h2>Cały rok służby w skrócie.</h2>
+              <p>Mapa cieplna przeglądu roku służbowego na 365 dni pokazuje Twoje dzienne tempo, godziny kredytowania i roczny bilans pioniera. Najedź kursorem lub dotknij dowolnego dnia:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Całkowity rok służby</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Aktywne dni</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Przed bramką</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Najedź kursorem lub dotknij dowolnego kwadratu dnia, aby sprawdzić</span>
+            <span class="heatmap-legend">Mniej <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Więcej</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Dlaczego głosiciele i pionierzy wybierają JW Ministry</h2>
+          <h2>Dlaczego głosiciele i pionierzy wybierają JW&nbsp;Ministry</h2>
           <p>Porównanie możliwości przy planowaniu służby, prowadzeniu terenów i wysyłaniu sprawozdania.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Funkcja</th><th class="">Notatnik papierowy</th><th class="">Starsze aplikacje</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Minutnik na żywo na ekranie blokady i Dynamic Island</td><td class="">Nie</td><td class="">Nie</td><td class="highlight-col">Tak (Live Activities)</td></tr><tr><td class="">Kalkulator godzin pioniera (15, 30, 50 godz.) i roku służbowego (600 godz.)</td><td class="">Ręcznie</td><td class="">Częściowo</td><td class="highlight-col">Automatycznie + własny cel</td></tr><tr><td class="">Porównanie Plan vs. Czas w Kalendarzu i przesunięcie do Sprawozdania</td><td class="">Nie</td><td class="">Nie</td><td class="highlight-col">Jednym gestem</td></tr><tr><td class="">Generator bloków mieszkalnych + zdjęcia map i 10 kolorów</td><td class="">Kartki papieru</td><td class="">Tylko tekst</td><td class="highlight-col">Wizualne karty + wyszukiwarka</td></tr><tr><td class="">Przypomnienia o odwiedzinach ponownych i sprawozdaniu 1. dnia miesiąca</td><td class="">Nie</td><td class="">Rzadko</td><td class="highlight-col">Powiadomienia iOS</td></tr><tr><td class="">100% prywatności offline i pełna kopia zapasowa ze zdjęciami w iCloud</td><td class="">Łatwo zgubić</td><td class="">Błędy przy zmianie telefonu</td><td class="highlight-col">100% Offline i bezpiecznie</td></tr><tr><td class="">Wsparcie dla nowego iOS, iPada, trybu OLED i ponad 35 języków</td><td class="">—</td><td class="">Brak aktualizacji</td><td class="highlight-col">Natywny SwiftUI</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Funkcja</th><th class="">Notatnik papierowy</th><th class="">Starsze aplikacje</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Minutnik na żywo na ekranie blokady i Dynamic Island</td><td class="">Nie</td><td class="">Nie</td><td class="highlight-col">Tak (Live Activities)</td></tr><tr><td class="">Kalkulator godzin pioniera (15, 30, 50 godz.) i roku służbowego (600 godz.)</td><td class="">Ręcznie</td><td class="">Częściowo</td><td class="highlight-col">Automatycznie + własny cel</td></tr><tr><td class="">Porównanie Plan vs. Czas w Kalendarzu i przesunięcie do Sprawozdania</td><td class="">Nie</td><td class="">Nie</td><td class="highlight-col">Jednym gestem</td></tr><tr><td class="">Generator bloków mieszkalnych + zdjęcia map i 10 kolorów</td><td class="">Kartki papieru</td><td class="">Tylko tekst</td><td class="highlight-col">Wizualne karty + wyszukiwarka</td></tr><tr><td class="">Przypomnienia o odwiedzinach ponownych i sprawozdaniu 1. dnia miesiąca</td><td class="">Nie</td><td class="">Rzadko</td><td class="highlight-col">Powiadomienia iOS</td></tr><tr><td class="">100% prywatności offline i pełna kopia zapasowa ze zdjęciami w iCloud</td><td class="">Łatwo zgubić</td><td class="">Błędy przy zmianie telefonu</td><td class="highlight-col">100% Offline i bezpiecznie</td></tr><tr><td class="">Wsparcie dla nowego iOS, iPada, trybu OLED i ponad 35 języków</td><td class="">—</td><td class="">Brak aktualizacji</td><td class="highlight-col">Natywny SwiftUI</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -587,37 +736,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Stworzona do służby kaznodziejskiej i pionierskiej Świadków Jehowy</h2>
-          <p>Jak JW Ministry pomaga głosicielom, pionierom pomocniczym i stałym przez cały rok służbowy.</p>
+          <p>Jak JW&nbsp;Ministry pomaga głosicielom, pionierom pomocniczym i stałym przez cały rok służbowy.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Pionier stały i specjalny</span>
           <h3>Dla pionierów stałych i specjalnych (50, 90 i 100 godz. / 600 godz. rocznie)</h3>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Rzeczywisty: 50 godz. / 50 godz</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Rok serwisowy: 604 / 600 godz</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
           <p>Śledź miesięczny cel 50 godzin oraz roczny cel 600 godzin w roku służbowym od września do sierpnia. Ustaw własny cel miesięczny (np. 55 godz.) i porównuj w Kalendarzu godziny zaplanowane z faktycznie spędzonymi w służbie.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatyczny bilans 50 godz. miesięcznie i 600 godz. w roku służbowym</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Osobisty cel miesięczny (np. 55 godz.)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Podwójny pasek postępu: planowane vs. zgłoszone godziny</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Pionier pomocniczy i głosiciele</span>
           <h3>Dla pionierów pomocniczych (15 i 30 godz.) oraz głosicieli</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1. · 20:00 — Prześlij raport</span></div>
+          </div>
           <p>Podczas kampanii specjalnych, wizyty nadzorcy obwodu lub okresu Pamiątki przełącz rolę na Pioniera pomocniczego (15 lub 30 godz.). Automatyczne przypomnienie 1. dnia miesiąca o 20:00 pomoże Ci pamiętać o sprawozdaniu.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Szybki wybór celu 15 lub 30 godzin</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Udostępnianie gotowego sprawozdania jednym dotknięciem</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Przypomnienie 1. dnia każdego miesiąca o 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Od domu do domu i tereny osobiste</span>
           <h3>Tereny od domu do domu, bloki mieszkalne i odwiedziny ponowne</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Terytorium A-8 · Budynek 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Twórz cyfrowe karty terenów ze zdjęciem mapy, 10 kolorami i generatorem mieszkań według klatek i pięter. Zapisuj status „Pierwsza wizyta”, „Nieobecny” lub „Odmowa” i korzystaj z wyszukiwarki adresów.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Generator mieszkań według klatek schodowych i pięter</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Zdjęcia map terenów, 10 kolorów i szybkie wyszukiwanie</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatyczne przypomnienia o odwiedzinach ponownych</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Studia biblijne i ekosystem iOS</span>
           <h3>Postępy studiów biblijnych i nowoczesny następca starszych aplikacji</h3>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Ciesz się życiem na zawsze!</strong><span>Lekcja 24 · Sekcja 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
           <p>Zapisuj postępy każdego zainteresowanego w podręczniku „Już zawsze ciesz się życiem!”. Jako natywna aplikacja iOS i iPadOS z widżetami i Dynamic Island stanowi idealną alternatywę dla ServicePlanner czy MyTime.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Śledzenie lekcji w książce „Już zawsze ciesz się życiem!”</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Natywna obsługa widżetów, Dynamic Island i trybu OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Nowoczesny zamiennik aplikacji ServicePlanner i MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Popularne wyszukiwania związane ze służbą kaznodziejską:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Popularne wyszukiwania związane ze służbą kaznodziejską:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Świadków Jehowy służba kaznodziejska</span>
             <span class="seo-tag">sprawozdanie ze służby polowej JW iPhone</span>
             <span class="seo-tag">pionier stały (50 godz.)</span>
@@ -625,7 +801,7 @@
             <span class="seo-tag">rok służbowy (wrzesień–sierpień) 2026–2027</span>
             <span class="seo-tag">tereny osobiste i odwiedziny ponowne</span>
             <span class="seo-tag">studia biblijne („Już zawsze ciesz się życiem!”)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -635,12 +811,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Opinie głosicieli i pionierów</h2>
-          <p>Co mówią bracia i siostry korzystający z JW Ministry w codziennej służbie.</p>
+          <p>Co mówią bracia i siostry korzystający z JW&nbsp;Ministry w codziennej służbie.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Podsumowanie zaplanowanych godzin w Kalendarzu zestawione z faktycznym czasem bardzo ułatwia trzymanie się planu 50 godzin miesięcznie.”</p><div class="review-author">Piotr, pionier stały</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Minutnik na ekranie blokady i zamiana planu z Kalendarza we wpis sprawozdania jednym ruchem palca działają rewelacyjnie.”</p><div class="review-author">Anna, pionierka pomocnicza</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Generator klatek i mieszkań oraz wyszukiwarka po nazwisku lub adresie w terenach zastąpiły wszystkie moje papierowe notatki.”</p><div class="review-author">Michał, głosiciel</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Wstrzymaj ruch" data-play="▶ Wznów ruch" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Wstrzymaj ruch</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zmiana zasad gry dla pionierów</div><p class="rev-pro-body">Dzięki automatycznemu sumowaniu miesięcznych zaplanowanych godzin do faktycznie zgłoszonych godzin mój 50-godzinny harmonogram jest realizowany zgodnie z planem.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Duchowy ogród i nawyki</div><p class="rev-pro-body">Sprawdzanie codziennego tekstu i czytania Biblii za pomocą łączy JW Library jednym dotknięciem sprawia, że codzienne czynności duchowe nie wymagają wysiłku.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Czysto, szybko i prywatnie</div><p class="rev-pro-body">Timer aktywności na ekranie blokady i konwersja jednym przesunięciem z planów Kalendarza na wpisy w raportach działają bezproblemowo.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Wymieniono wszystkie kartki papieru</div><p class="rev-pro-body">Generator mieszkań i moduł śledzenia okresu zajmowanego terytorium z funkcją czyszczenia notatek jednym dotknięciem są genialne.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zmiana zasad gry dla pionierów</div><p class="rev-pro-body">Dzięki automatycznemu sumowaniu miesięcznych zaplanowanych godzin do faktycznie zgłoszonych godzin mój 50-godzinny harmonogram jest realizowany zgodnie z planem.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Duchowy ogród i nawyki</div><p class="rev-pro-body">Sprawdzanie codziennego tekstu i czytania Biblii za pomocą łączy JW Library jednym dotknięciem sprawia, że codzienne czynności duchowe nie wymagają wysiłku.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Czysto, szybko i prywatnie</div><p class="rev-pro-body">Timer aktywności na ekranie blokady i konwersja jednym przesunięciem z planów Kalendarza na wpisy w raportach działają bezproblemowo.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Wymieniono wszystkie kartki papieru</div><p class="rev-pro-body">Generator mieszkań i moduł śledzenia okresu zajmowanego terytorium z funkcją czyszczenia notatek jednym dotknięciem są genialne.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dniowa mapa cieplna jest niesamowita</div><p class="rev-pro-body">Przegląd roku serwisowego w wersji 2.2/2.3 wygląda jak natywna aplikacja Apple i naprawdę motywuje do konsekwencji.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero reklam, 100% offline</div><p class="rev-pro-body">Bez rejestracji, bez subskrypcji, działa w piwnicach bez sygnału i przywraca w ciągu kilku sekund za pośrednictwem iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Godziny kredytowe wykonane prawidłowo</div><p class="rev-pro-body">Wreszcie aplikacja, która uwzględnia godziny kredytowe w pionierskich rocznych sumach i wyświetla je w przejrzysty sposób podczas eksportowania raportów.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Wspaniale na iPadzie</div><p class="rev-pro-body">Przeglądanie harmonogramu czytania Biblii i Moich zadań na iPadzie wieczorem daje poczucie spokoju i braku wysiłku.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dniowa mapa cieplna jest niesamowita</div><p class="rev-pro-body">Przegląd roku serwisowego w wersji 2.2/2.3 wygląda jak natywna aplikacja Apple i naprawdę motywuje do konsekwencji.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero reklam, 100% offline</div><p class="rev-pro-body">Bez rejestracji, bez subskrypcji, działa w piwnicach bez sygnału i przywraca w ciągu kilku sekund za pośrednictwem iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Godziny kredytowe wykonane prawidłowo</div><p class="rev-pro-body">Wreszcie aplikacja, która uwzględnia godziny kredytowe w pionierskich rocznych sumach i wyświetla je w przejrzysty sposób podczas eksportowania raportów.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Wspaniale na iPadzie</div><p class="rev-pro-body">Przeglądanie harmonogramu czytania Biblii i Moich zadań na iPadzie wieczorem daje poczucie spokoju i braku wysiłku.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -686,6 +870,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -696,48 +907,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Niezależny projekt bez reklam i subskrypcji</span>
-            <h2>Wesprzyj rozwój aplikacji JW Ministry</h2>
-            <p>JW Ministry jest całkowicie darmowa, bez reklam i płatnych subskrypcji. Jeśli aplikacja pomaga Ci w służbie, możesz wesprzeć przyszłe aktualizacje iOS oraz roczną licencję Apple Developer:</p>
+            <h2>Wesprzyj rozwój aplikacji JW&nbsp;Ministry</h2>
+            <p>JW&nbsp;Ministry jest całkowicie darmowa, bez reklam i płatnych subskrypcji. Jeśli aplikacja pomaga Ci w służbie, możesz wesprzeć przyszłe aktualizacje iOS oraz roczną licencję Apple Developer:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Wsparcie kartą (Cały świat)</h3>
               <p>Szybkie wsparcie przez Boosty lub Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Wesprzyj na Boosty</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Wesprzyj na Patreon</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Kryptowaluty bezpośrednio (0% prowizji)</h3>
-              <p>Bezpośredni przelew na portfel twórcy:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (tylko sieć TRC-20 / TRON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Skopiowano!" onclick="copyWalletText('usdt-addr', this)">Kopiuj</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Inne metody płatności (Krypto · 0% opłaty)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Bezpośredni przelew na portfel twórcy:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (tylko sieć TRC-20 / TRON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Skopiowano!" onclick="copyWalletText('usdt-addr', this)">Kopiuj</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (sieć TON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Skopiowano!" onclick="copyWalletText('ton-addr', this)">Kopiuj</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (sieć TON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Skopiowano!" onclick="copyWalletText('ton-addr', this)">Kopiuj</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -750,27 +966,65 @@
           <h2>Często zadawane pytania (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Jak JW Ministry uzupełnia aplikację JW Library?</summary><p>Podczas gdy JW Library służy do czytania Biblii, publikacji i korzystania z zebrań, JW Ministry służy do organizacji osobistej służby kaznodziejskiej: mierzenia czasu, planowania godzin pioniera (15, 30, 50 godz.), prowadzenia kart terenów i studiów biblijnych.</p></details>
+          <details class="faq-item"><summary>Jak JW&nbsp;Ministry uzupełnia aplikację JW Library?</summary><p>Podczas gdy JW Library służy do czytania Biblii, publikacji i korzystania z zebrań, JW&nbsp;Ministry służy do organizacji osobistej służby kaznodziejskiej: mierzenia czasu, planowania godzin pioniera (15, 30, 50 godz.), prowadzenia kart terenów i studiów biblijnych.</p></details>
           <details class="faq-item"><summary>Gdzie są przechowywane moje sprawozdania i notatki z terenów?</summary><p>Wyłącznie lokalnie w pamięci Twojego iPhone'a lub iPada. Żadne dane nie są wysyłane na zewnętrzne serwery.</p></details>
           <details class="faq-item"><summary>Jak przenieść dane na nowego iPhone'a?</summary><p>W zakładce Ustawienia dotknij ikony chmury ze strzałką w górę, aby wyeksportować pełną kopię zapasową do iCloud Drive, a na nowym urządzeniu wczytaj ją jednym dotknięciem.</p></details>
           <details class="faq-item"><summary>Czy aplikacja działa bez internetu podczas głoszenia?</summary><p>Tak, aplikacja działa w 100% offline bez dostępu do sieci komórkowej czy Wi-Fi.</p></details>
         </div>
       </div>
     </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Twoja służba jest na właściwej drodze.</h2>
+            <p>Pobierz JW&nbsp;Ministry bezpłatnie na iPhone'a, iPada i iPhone'a Duo. Obsługuje iOS 16 i nowsze wersje.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Pobierz w App Store</a>
+            </div>
+            <div class="final-cta-meta">Zawsze za darmo · Brak reklam · Ponad 35 języków · 100% prywatności</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Zeskanuj, aby pobrać</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/pl/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Harmonogram czytania Biblii →</a>
-      <a href="/pl/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Kalkulator harmonogramu Pioneera →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/pl/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Harmonogram czytania Biblii</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/pl/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Kalkulator harmonogramu Pioneera</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Polityka prywatności</a>
+        <a href="../privacy-policy.html">Polityka prywatności</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">Wsparcie GitHub</a>
         <a href="mailto:jwministry.app@outlook.com">Kontakt z twórcą (jwministry.app@outlook.com)</a>
       </div>
@@ -780,9 +1034,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone i iPad • Za darmo</div>
       </div>
     </div>

@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "sw",
+  "og_locale": "sw_KE",
+  "name": "Kiswahili",
+  "flag": "🇰🇪",
+  "title": "JW Ministry — Programu ya Mashahidi wa Yehova: Utumishi wa Shambani, Ripoti na Maeneo",
+  "description": "Programu isiyolipishwa ya Mashahidi wa Yehova kwa iPhone na iPad: kipima muda cha utumishi wa shambani, ripoti ya mwezi, saa za mapainia, kalenda, ratiba ya usomaji wa Biblia, mazoea na maeneo ya kiroho.",
+  "keywords": "JW Ministry, Yehova, shahidi, utumishi wa shambani, ripoti, kihesabu muda, painia, saa, Biblia, funzo, kalenda, ziara ya kurudia, maeneo, mazoea ya kiroho, ratiba ya kusoma Biblia, wijeti, mpangaji, maelezo",
+  "nav_screens": "Skrini za Programu",
+  "nav_features": "Vipengele vyote",
+  "nav_languages": "60+ Lugha",
+  "nav_privacy": "Faragha",
+  "nav_donate": "Mradi wa Msaada",
+  "nav_faq": "Maswali Yanayoulizwa Mara kwa Mara",
+  "badge": "Inapatikana kwa iPhone na iPad • Toleo la 2.3 • Lugha 60+",
+  "hero_title": "Utumishi wa shambani, Saa za Upainia, Maeneo na Usomaji wa Biblia",
+  "hero_sub": "Programu ya faragha ya 100% ya Mashahidi wa Yehova kwenye iPhone na iPad: kipima saa cha utumishi cha moja kwa moja kilicho na wijeti, ripoti ya mwezi, kalenda ya mapainia, maeneo ya nyumba kwa nyumba, ziara za kurudia, mafunzo ya Biblia, mazoea ya kiroho, na ratiba ya kusoma Biblia yenye vitabu 66.",
+  "cta_appstore": "Pakua kwenye App Store",
+  "cta_donate": "Saidia Msanidi Programu",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Lugha za Kiolesura",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Data ya Nje ya Mtandao na ya Kibinafsi",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Muundo wa Asili wa SwiftUI",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Bila Malipo, Hakuna Usajili",
+  "screens_title": "Gundua Kila Skrini ya Huduma ya JW",
+  "screens_sub": "Picha halisi za skrini kutoka kwa programu. Vinjari skrini zote 8 - kutoka kwa kipima muda cha huduma ya moja kwa moja na orodha ya wanafunzi wa Biblia hadi malengo ya kalenda, kadi za maeneo na hali ya giza ya OLED.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Anzisha Kichupo na Kipima Muda cha Moja kwa Moja",
+      "Fuatilia muda wa huduma yako hadi ya pili (08:04:08). Sitisha, hifadhi ili kuripoti au weka upya kwa kugonga mara moja. Ongeza mafunzo ya Biblia wakati wa kipindi, ambatisha wanafunzi hususa wa Biblia (k.m., Alex), andika maelezo ya kipindi (namba ya eneo, mwenzi), na uone jumla ya muda unaotumiwa leo."
+    ],
+    [
+      "1-1.jpg",
+      "Mazoea ya Kiroho & Pete za Maendeleo",
+      "Fuatilia mazoea ya kiroho ya kila siku, kila juma, na kila mwezi ( Andiko la Kila Siku, usomaji wa Biblia, matayarisho ya mikutano, Ibada ya Familia), fungua Andiko la Kila Siku moja kwa moja katika JW Library, na uongeze mazoea."
+    ],
+    [
+      "1-2.jpg",
+      "Ratiba ya Kusoma Biblia",
+      "Gridi ya mwingiliano ya vitabu vyote 66 vya Biblia vilivyo na njia 5 za kusoma (Zaidi, Matukio ya Wakati, Injili Kwanza, Inayosawazisha, Fupi Zaidi Kwanza), utabiri wa tarehe za kukamilika, na usomaji mara 1 katika JW Library."
+    ],
+    [
+      "2.jpg",
+      "2. Meneja wa Wanafunzi wa Biblia",
+      "Weka orodha iliyopangwa ya wanafunzi wako wa Biblia. Rekodi kichapo hususa cha funzo, somo, na sehemu (kwa mfano: 'Furahia Maisha Milele!, somo la 24, sehemu ya 3') na uongeze wanafunzi wapya kwa sekunde."
+    ],
+    [
+      "3.jpg",
+      "3. Mwaka wa Huduma & Ripoti za Kila Mwezi",
+      "Badili kati ya miaka ya huduma (2025–2026, 2026–2027), fuatilia jumla ya saa za mwaka wa huduma na saa zilizosalia, kagua kila mwezi ukitumia kumbukumbu za kina za vipindi, hesabu za masomo, lebo za wanafunzi na ushiriki ripoti yako ya kila mwezi tarehe 1."
+    ],
+    [
+      "4.jpg",
+      "4. Kalenda ya Waanzilishi & Maendeleo ya Lengo",
+      "Tazama jukumu lako la sasa (Painia wa kawaida - 50 h, Msaidizi 15/30 h, au Mchapishaji) na lengo la kibinafsi la kila mwezi (k.m., 55 h). Upau wa maendeleo unaoonekana huonyesha saa zilizokamilishwa mwezi huu, saa zilizosalia za kila mwezi, na salio la mwaka wa huduma kamili pamoja na ratiba yako ya kila siku."
+    ],
+    [
+      "5.jpg",
+      "5. Kadi za Wilaya na Kumbukumbu ya Mlango kwa Mlango",
+      "Ambatanisha picha za ramani za maeneo au majengo (k.m., Territory A-8), anwani za vichujio, na uweke kumbukumbu za kila ziara ukitumia tarehe, hali ya kutembelewa ('Ziara ya kwanza', 'Hayupo nyumbani', 'Kukataa'), na madokezo ya mlangoni kama vile 'Hakuna intercom'."
+    ],
+    [
+      "6.jpg",
+      "6. Mipangilio Inayobadilika & Hifadhi Nakala ya Wingu",
+      "Hamisha au leta nakala kamili za JSON kupitia vitufe vya juu vya wingu. Sanidi jukumu lako la huduma, lengo la saa maalum la kila mwezi, mwaka wa huduma wa Septemba-Agosti, vikumbusho vya ripoti ya 1 ya mwezi saa 20:00, na arifa za ziara ya kurudia baada ya siku N."
+    ],
+    [
+      "7.jpg",
+      "7. Hali ya Kweli Nyeusi ya OLED (Kipima saa)",
+      "Imeundwa kwa ajili ya faraja wakati wa kushuhudia jioni na kuokoa betri kwenye iPhone za OLED. Lafudhi za zambarau zenye utofauti wa hali ya juu huweka vidhibiti wazi katika mwanga wowote."
+    ],
+    [
+      "8.jpg",
+      "8. Hali ya Giza ya OLED (Mipangilio na Malengo)",
+      "Kila skrini, laha na wijeti hubadilika kwa urahisi kwa mfumo wa iOS Mionekano ya Mwanga na Giza."
+    ]
+  ],
+  "feat_sec_title": "Kila Kitu Unachohitaji kwa Huduma Iliyopangwa",
+  "feat_sec_sub": "Imejengwa hasa kulingana na mtiririko halisi wa wahubiri, mapainia wasaidizi, mapainia wa kawaida, na mapainia wa pekee.",
+  "features": [
+    [
+      "⏱️",
+      "Kipima Muda Mahiri, Wijeti na Shughuli za Moja kwa Moja",
+      "Anzisha kipima muda cha huduma yako kutoka kwa programu, wijeti ya Skrini ya Nyumbani, au Funga Skrini. Kipima muda chako amilifu kitaendelea kuonekana kwenye Kisiwa Kinachobadilika na Kifunga Skrini hata wakati iPhone yako imefungwa."
+    ],
+    [
+      "📚",
+      "Mafunzo ya Biblia na Maendeleo ya Uchapishaji",
+      "Unganisha masomo ya Biblia moja kwa moja na maingizo yako ya kila siku ya ripoti. Fuatilia jina la kila mwanafunzi na somo la sasa katika 'Furahia Maisha Milele!' au msaada mwingine wowote wa masomo."
+    ],
+    [
+      "📊",
+      "Majukumu ya Huduma & Malengo ya Saa ya Kibinafsi",
+      "Inatumika kwa Mchapishaji, Painia Msaidizi (saa 15 au 30), Painia wa Kawaida (saa 50), Painia Maalum / Mmishonari (saa 90 / 100), pamoja na ubatilishaji wa 'Lengo la Kibinafsi' (k.m., saa 55/mwezi)."
+    ],
+    [
+      "🗓️",
+      "Mwaka wa Huduma (Septemba-Agosti) na Kalenda",
+      "Panga mikutano ya huduma, ratiba za kurudia-rudia, na Ibada ya Familia katika Kalenda. Linganisha iliyopangwa dhidi ya saa halisi, badilisha vipindi vilivyopangwa kuwa maingizo ya ripoti kwa kutelezesha kidole, na ufuatilie lengo lako la kila mwaka la upainia."
+    ],
+    [
+      "🗺️",
+      "Maeneo, Ghorofa na Vikumbusho vya Tembelea",
+      "Unda kadi za maeneo, majengo ya ghorofa ya ghorofa nyingi, na nyumba za kibinafsi. Ambatisha picha za ramani, kadi za misimbo ya rangi, tafuta kwa anwani au jina la mkazi na upokee vikumbusho kiotomatiki vya kufanya ziara za kurudia."
+    ],
+    [
+      "🔒",
+      "Faragha ya 100% Kwenye Kifaa na Hifadhi Nakala Kamili",
+      "Hakuna usajili, hakuna akaunti, hakuna seva za nje, na takwimu sifuri. Rekodi zote na picha za maeneo hukaa ndani ya iPhone/iPad yako, na uhamishaji wa papo hapo na urejeshe kwenye Hifadhi ya iCloud au Faili."
+    ]
+  ],
+  "lang_sec_title": "Imejanibishwa Kabisa katika Lugha 60+",
+  "lang_sec_sub": "Kiolesura cha programu, wijeti na arifa zinalingana kiotomatiki lugha ya kifaa chako:",
+  "donate_badge": "Mradi Unaojitegemea na Usio na Matangazo",
+  "donate_title": "Saidia Maendeleo ya Wizara ya JW",
+  "donate_sub": "JW Ministry inaundwa na kudumishwa na msanidi huru kwa matumizi ya kibinafsi. Hakuna matangazo, hakuna viwango vya malipo, na hakuna usajili. Iwapo programu imerahisisha huduma yako, unaweza kuauni masasisho ya baadaye ya iOS na usasishaji wa leseni ya Msanidi Programu wa Apple:",
+  "card_fiat_title": "Usaidizi wa Kadi (Duniani kote)",
+  "card_fiat_desc": "Kidokezo cha mara moja au usaidizi wa kila mwezi kutoka nchi yoyote kupitia Boosty au Patreon:",
+  "btn_boosty": "Usaidizi kwenye Boosty (Kadi / Apple Pay)",
+  "btn_patreon": "Msaada kwa Patreon",
+  "card_crypto_title": "Uhamisho wa Moja kwa Moja wa Crypto (Ada ya 0% ya Jukwaa)",
+  "card_crypto_desc": "Uhamisho wa moja kwa moja kwa pochi ya msanidi programu:",
+  "usdt_label": "USDT (TRC-20 / TRON Network pekee):",
+  "ton_label": "TON / USDT (Mtandao wa TON):",
+  "copy_btn": "Nakili",
+  "copied_msg": "Imenakiliwa!",
+  "crypto_warn": "Kwa USDT (TRC-20), tuma mali kupitia mtandao wa TRON pekee.",
+  "faq_title": "Maswali Yanayoulizwa Mara Kwa Mara",
+  "faqs": [
+    [
+      "JW Ministry inakamilishaje JW Library kwa ajili ya Mashahidi wa Yehova?",
+      "Ingawa JW Library inatumiwa kusoma Biblia, vichapo, na mikutano ya kutaniko, Huduma ya JW imekusudiwa kufuatilia utumishi wako wa shambani: kuandika saa za ripoti ya utumishi wa shambani, kupanga ratiba yako ya upainia wa kawaida au msaidizi (saa 15, 30, 50, au 100), kusimamia rekodi za eneo la kibinafsi, na kufuatilia wanafunzi wa Biblia."
+    ],
+    [
+      "Rekodi zangu za huduma na maelezo ya eneo huhifadhiwa wapi?",
+      "Pekee kwenye kifaa chako (iPhone au iPad). Programu haina hifadhidata ya nje au seva ya wingu, inahakikisha usiri kamili wa madokezo na anwani zako za kibinafsi."
+    ],
+    [
+      "Je, ninawezaje kuhamisha data yangu kwa iPhone au iPad mpya?",
+      "Fungua kichupo cha Mipangilio na uguse aikoni ya Upakiaji wa Wingu kwenye kona ya juu kulia ili kuhamisha faili kamili ya chelezo (pamoja na picha za eneo) kwenye Hifadhi ya iCloud au AirDrop. Kwenye kifaa chako kipya, gusa aikoni ya Upakuaji wa Wingu ili kurejesha kila kitu kwa kugusa mara moja."
+    ],
+    [
+      "Vikumbusho vya ziara za kurudia kiotomatiki hufanyaje kazi?",
+      "Katika Mipangilio → Arifa, washa 'Kumbusha kuhusu ziara za kurudia kwa anwani' na uweke muda (kwa mfano, siku 3). Ikiwa hujaingia kwenye ziara ya kufuatilia kwa anwani ndani ya kipindi hicho, programu itakukumbusha kwa upole."
+    ],
+    [
+      "Je, programu hii inasaidia Mwaka wa Utumishi wa Septemba-Agosti?",
+      "Ndiyo! Kichupo cha Ripoti na muhtasari wa Kalenda huhesabu saa za kila mwezi na za kila mwaka katika mwaka rasmi wa utumishi wa Septemba-Agosti, kutia ndani saa zinazobaki kuelekea mradi wako wa upainia wa kila mwaka."
+    ],
+    [
+      "Je, JW Ministry ni mbadala mzuri wa ServicePlanner au MyTime kwenye iPhone?",
+      "Ndiyo! JW Ministry inadumishwa kikamilifu kwa matoleo mapya zaidi ya iOS na iPadOS, yanayoangazia Shughuli za Moja kwa Moja kwenye Kifungio cha Skrini na Kisiwa Kinachobadilika, wijeti wasilianifu za Skrini ya Nyumbani, jenereta ya jengo la ghorofa, Ufuatiliaji Uliopangwa dhidi ya kalenda Halisi, na gusa mara 1 nakala rudufu za Hifadhi ya iCloud."
+    ],
+    [
+      "Je, programu inafanya kazi nje ya mtandao kabisa wakati wa huduma ya nyumba kwa nyumba?",
+      "Kabisa. Vipima muda, ramani za maeneo, rekodi za ghorofa na madokezo ya wanafunzi wa Biblia hufanya kazi 100% nje ya mtandao bila kuhitaji data ya mtandao wa simu au Wi-Fi."
+    ],
+    [
+      "Je, ninaweza kubadilisha tukio la huduma lililopangwa katika Kalenda kuwa ingizo la Ripoti?",
+      "Ndiyo. Telezesha kidole kwa urahisi kwenye kipindi chochote cha huduma kilichopangwa katika Kalenda na ugonge 'Kuripoti' - muda huwekwa kiotomatiki katika ripoti yako ya kila mwezi na kukatwa kutoka kwa saa zako zilizosalia zilizopangwa."
+    ],
+    [
+      "Je, JW Ministry ina Ratiba ya Kusoma Biblia iliyounganishwa na JW Library?",
+      "Ndiyo! Chini ya kichupo cha Mazoea kwenye skrini ya Anza, unapata Ratiba shirikishi ya Kusoma Biblia ya vitabu 66 yenye njia 5 za kusoma (Kaida, Kronolojia, Injili Kwanza, Mchanganyiko Uliosawazishwa, Fupi Zaidi Kwanza), utabiri wa tarehe ya kukamilishwa, na viungo vya 'Soma katika JW Library' mara 1 kwa sura inayofuata ambayo haijasomwa na Maandishi ya Kila Siku."
+    ],
+    [
+      "Mfuatiliaji wa Tabia za Kiroho hufanyaje kazi?",
+      "Inakuwezesha kuacha mazoea ya kiroho ya kila siku, kila juma, na kila mwezi (Andiko la Kila Siku, usomaji wa Biblia, kutayarisha mikutano, Funzo la Kibinafsi, Ibada ya Familia, JW Broadcasting, na uwasilishaji wa ripoti) kwa kuona maendeleo na kuunga mkono mazoea fulani."
+    ]
+  ],
+  "footer_privacy": "Sera ya Faragha",
+  "footer_issues": "Usaidizi wa GitHub & Maoni",
+  "footer_contact": "Wasiliana na Msanidi Programu",
+  "seo_sec_title": "Imejengwa kwa Ajili ya Huduma ya Shambani na Huduma ya Upainia kwa Mashahidi wa Yehova",
+  "seo_sec_sub": "Jinsi Huduma ya JW inavyosaidia wahubiri, mapainia wasaidizi, mapainia wa kawaida, na mapainia wa pekee kupanga mwaka wao wa utumishi.",
+  "seo_pillars": [
+    [
+      "Mapainia wa Kawaida na Maalum (Saa 50, 90 & 100 / Mwaka wa Huduma wa Saa 600)",
+      "Ili kutumikia ukiwa painia wa kawaida huhitaji kufuatilia mradi wako wa kila mwezi wa saa 50 na mradi wako wa saa 600 wa mwaka wa utumishi wa Septemba-Agosti. Huduma ya JW huhesabu kiotomatiki saa zako za huduma zilizokamilishwa, salio la kila mwezi linalosalia, na maendeleo kamili ya mwaka wa utumishi. Weka lengo maalum la kibinafsi la kila mwezi (k.m., saa 55), ratibu siku za huduma katika Kalenda, na ulinganishe saa zako ulizopanga dhidi ya muda halisi ulioripotiwa."
+    ],
+    [
+      "Mapainia Wasaidizi (Saa 15 & 30) na Wahubiri wa Kutaniko",
+      "Je, unajiunga na kampeni ya pekee, ziara ya mwangalizi wa mzunguko, au majira ya Ukumbusho ukiwa painia msaidizi? Badilisha jukumu lako hadi Upainia Msaidizi (saa 15 au 30) kwa sekunde. Wahubiri wa kutaniko wanaweza kuandikisha vipindi vya huduma ya kila siku, kufuatilia mafunzo ya Biblia, na kuwasha arifa kiotomatiki tarehe 1 ya kila mwezi saa 20:00 ili usisahau kamwe kutoa ripoti yako ya utumishi wa shambani."
+    ],
+    [
+      "Maeneo ya Nyumba kwa Nyumba, Jenereta ya Ghorofa & Ziara za Kurudi",
+      "Badilisha karatasi na kadi zilizopangwa za eneo la kidijitali. Ambatanisha picha za ramani za maeneo, kadi za misimbo ya rangi zilizo na rangi 10 maridadi, na utengeneze majengo yote ya ghorofa ya ghorofa nyingi kwa viingilio na sakafu kwa kugonga mara moja. Rekodi 'Ziara ya kwanza', 'Hayupo nyumbani', au hali ya 'Kukataa', tafuta katika maeneo yote ukitumia anwani ya mtaani au jina la mkazi, na upokee vikumbusho kiotomatiki wakati wa kurudia unapowadia."
+    ],
+    [
+      "Maendeleo ya Mwanafunzi wa Biblia na Ubadilishaji wa iOS wa Kisasa kwa Programu za Urithi",
+      "Dumisha orodha ya kina ya wanafunzi wako wa Biblia pamoja na kichapo chao cha sasa cha funzo (kama vile 'Furahia Milele Maisha!'), nambari ya somo, na sehemu. Ambatanisha wanafunzi moja kwa moja kwenye kipindi chako cha kipima muda ili hesabu yako ya kila mwezi ya masomo iwe sahihi kila wakati. Imeundwa asili kwa SwiftUI kwa miundo ya hivi punde zaidi ya iPhone na iPad, JW Ministry ndiyo mbadala bora ya kisasa kwa programu ambazo hazitumiwi tena kama vile ServicePlanner, MyTime, NW Publisher, Huduma Yangu na Biblia, Msaidizi wa Huduma ya Uga na Msaidizi wa Wizara."
+    ]
+  ],
+  "seo_tags_title": "Utafutaji Maarufu wa Utumishi wa Shambani Unaotolewa na Huduma ya JW:",
+  "seo_tags": [
+    "programu ya utumishi wa shambani ya Yehova",
+    "ripoti ya utumishi wa shambani ya mashahidi wa Yehova",
+    "saa za upainia wa ushahidi wa yehova",
+    "jw saa na ratiba ya mapainia wa kawaida",
+    "jw fanya upainia msaidizi saa 15 na 30",
+    "Kifuatiliaji cha saa za painia wa pekee",
+    "mwaka wa utumishi wa mashahidi wa Yehova 2026",
+    "jw & mpangaji wa mwaka wa utumishi",
+    "Pakua programu ya ripoti ya utumishi wa shambani ya jw bila malipo",
+    "programu ya msimamizi wa eneo la jw iOS",
+    "mpangaji wa huduma jw & mbadala wangu wa wakati wa jw",
+    "programu ya ratiba ya kusoma biblia ya jw",
+    "kifuatilia usomaji wa biblia kila siku iPhone",
+    "jw mazoea ya kiroho & kifuatiliaji cha kawaida",
+    "mpango wa usomaji wa biblia wa mpangilio wa iOS"
+  ],
+  "qr_scan_title": "Changanua kwa iPhone/iPad",
+  "qr_scan_sub": "Elekeza kamera yako ili ifungue kwenye App Store",
+  "shot_lang_label": "Lugha ya kiolesura kwenye picha za skrini:",
+  "comp_title": "Kwa Nini Wahubiri na Mapainia Wabadili kutumia Huduma ya JW",
+  "comp_sub": "Kulinganisha kando kwa ufuatiliaji wa utumishi wa shambani, kupanga ratiba ya mapainia, na usimamizi wa eneo.",
+  "comp_headers": [
+    "Kipengele",
+    "Daftari la karatasi",
+    "Programu za Urithi",
+    "Huduma ya JW 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Kipima Muda cha Huduma ya Moja kwa Moja kwenye Skrini iliyofungwa na Kisiwa chenye Nguvu",
+      "Hapana",
+      "Hapana",
+      "Ndiyo (Shughuli za Moja kwa Moja)"
+    ],
+    [
+      "Kikokotoo cha Malengo ya Pioneer (15, 30, 50, 100h) & 600h Mwaka wa Utumishi",
+      "Hesabu ya Mwongozo",
+      "Sehemu",
+      "Otomatiki + Lengo Maalum"
+    ],
+    [
+      "Imepangwa dhidi ya Kalenda Halisi & Ugeuzaji wa Telezesha kidole ili-Uripoti",
+      "Hapana",
+      "Hapana",
+      "Mtiririko wa Kazi Umejengwa ndani-1-Swipe"
+    ],
+    [
+      "Jenereta ya Jengo la Ghorofa + Picha za Wilaya & Lebo 10 za Rangi",
+      "Vipu vya karatasi",
+      "Maandishi pekee",
+      "Kadi Kamili za Visual + Tafuta"
+    ],
+    [
+      "Vikumbusho vya Ziara ya Kurudi na Arifa ya Ripoti ya 1 ya Mwezi",
+      "Hapana",
+      "Msingi",
+      "Arifa Mahiri za iOS"
+    ],
+    [
+      "Faragha ya 100% Kwenye Kifaa na Nakala Kamili ya Hifadhi ya iCloud yenye Picha",
+      "Rahisi kupoteza",
+      "Mara nyingi huvunjika kwenye iOS mpya",
+      "Urejeshaji wa Nje ya Mtandao na Papo hapo"
+    ],
+    [
+      "Usaidizi Asilia wa iOS wa Hivi Punde, iPad, Hali ya Giza ya OLED na Lugha 60+",
+      "—",
+      "Imekomeshwa",
+      "Usanifu wa kisasa wa SwiftUI"
+    ]
+  ],
+  "filter_all": "Wote (10)",
+  "filter_light": "Mwanga (8)",
+  "filter_dark": "Giza (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Nini Kipya katika Toleo la 2.0.1",
+  "wn_items": [
+    "Kifuatiliaji Kipya cha Mazoea ya Kiroho kwenye kichupo cha Anza: Milio ya maendeleo ya Kila siku/Wiki/Kila mwezi, desturi, mpangilio wa Hali ya Ndoa kwa Ibada ya Familia na kikumbusho cha dharura cha ripoti tarehe 5.",
+    "Ratiba ya Usomaji wa Biblia: Njia 5 za kusoma, kufuatilia sura katika vitabu vyote 66, utabiri wa tarehe ya kukamilishwa, na gusa mara 1 viungo vya 'Soma katika JW Library'.",
+    "Ufuatiliaji wa Malengo Mawili katika Kalenda na Wijeti: tazama hitaji lako la jukumu (k.m., 30 h / 50 h) na lengo la ziada la kibinafsi la kila mwezi katika pete ya maendeleo ya pande mbili.",
+    "Usaidizi kamili wa mpangilio unaobadilika kwa skrini zinazoweza kukunjwa za iPhone Duo na iPadOS.",
+    "Imeongeza viungo vya 'Shiriki Programu' na 'Tovuti ya Programu' katika Mipangilio."
+  ],
+  "howto_name": "Jinsi ya Kufuatilia Saa za Huduma ya Uga na Ratiba ya Waanzilishi kwenye iPhone",
+  "howto_steps": [
+    [
+      "Weka jukumu lako la huduma na lengo la kila mwezi",
+      "Chagua Mchapishaji, Painia Msaidizi (saa 15/30), au Painia wa Kawaida (saa 50) katika Mipangilio, au weka lengo maalum la kila mwezi."
+    ],
+    [
+      "Endesha kipima muda cha moja kwa moja au ratiba katika Kalenda",
+      "Fuatilia huduma ya shambani kwenye Kifungio cha Skrini na Kisiwa chenye Nguvu, au telezesha kidole matukio ya Kalenda moja kwa moja kwenye Ripoti yako."
+    ],
+    [
+      "Maeneo ya kumbukumbu na mafunzo ya Biblia",
+      "Rekodi ziara za nyumba kwa nyumba, hadhi za ghorofa, na uambatanishe na wanafunzi wa Biblia pamoja na somo lao la sasa."
+    ],
+    [
+      "Shiriki ripoti yako ya kila mwezi ya utumishi wa shambani",
+      "Tarehe 1 ya mwezi, fungua kichupo cha Ripoti ili kukagua na kushiriki saa zako zilizokamilishwa na mafunzo ya Biblia."
+    ]
+  ],
+  "nav_comp": "Kulinganisha",
+  "sticky_sub": "iPhone na iPad • Bila malipo",
+  "feature_badges": [
+    "Ufuatiliaji wa Wakati • Shughuli za Moja kwa Moja",
+    "Mafunzo ya Biblia • Maendeleo ya Somo",
+    "Majukumu ya Huduma • 15 / 30 / 50 / 100 h",
+    "Mwaka wa Huduma • Mpango dhidi ya Halisi",
+    "Kumbukumbu ya Eneo • Tafuta na Arifa",
+    "Faragha Kwenye Kifaa • Hifadhi Nakala ya iCloud"
+  ],
+  "pillar_badges": [
+    "Wizara ya Upainia wa Kawaida na Maalum",
+    "Mapainia Wasaidizi na Wachapishaji",
+    "Nyumba kwa Nyumba na Maeneo ya Kibinafsi",
+    "Mafunzo ya Biblia na Usanifu wa Kisasa wa iOS"
+  ],
+  "pillar_Checklists": [
+    [
+      "Ufuatiliaji wa kiotomatiki wa saa 50 kila mwezi na saa 600 mwaka wa huduma wa Septemba-Agosti",
+      "Ubatilishaji wa lengo maalum la kila mwezi (k.m., 55 h/mwezi)",
+      "Upau wa maendeleo mara mbili ukilinganisha na saa zilizoratibiwa"
+    ],
+    [
+      "Badilisha kwa kugonga mara moja hadi malengo ya Upainia Msaidizi wa saa 15 au h",
+      "Uumbizaji na kushiriki ripoti ya kila mwezi ya papo hapo tarehe 1",
+      "Arifa ya ukumbusho mpole tarehe 1 ya kila mwezi saa 20:00"
+    ],
+    [
+      "Jenereta ya ghorofa ya ghorofa nyingi kwa kuingilia na sakafu",
+      "Picha za ramani ya eneo, mandhari 10 za rangi & utafutaji wa papo hapo wa mkazi/anwani",
+      "Vikumbusho vya kurudi otomatiki baada ya nambari uliyochagua ya siku"
+    ],
+    [
+      "Fuatilia masomo hususa katika 'Furahia Maisha Milele!' kwa kila mwanafunzi",
+      "Imeundwa asili kwa ajili ya iOS na iPadOS kwa kutumia Kisiwa cha Dynamic na Hali ya Giza ya OLED",
+      "Kamilisha ubadilishaji wa kisasa wa programu zilizopitwa na wakati za ServicePlanner na MyTime"
+    ]
+  ],
+  "rev_title": "Inapendwa na Wachapishaji & Mapainia Ulimwenguni Pote",
+  "rev_sub": "Maoni ya kweli kutoka kwa akina ndugu na dada wanaotumia Huduma ya JW katika utumishi wao wa shambani wa kila siku.",
+  "reviews": [
+    [
+      "Alex, Painia wa Kawaida",
+      "Kuwa na saa zilizopangwa za kila mwezi kujumlishwa kiotomatiki katika Kalenda pamoja na saa zangu halisi zilizoripotiwa ni kibadilishaji cha mchezo kwa kuweka ratiba yangu ya saa 50 sawa."
+    ],
+    [
+      "Sarah, Painia Msaidizi",
+      "Kipima muda cha Shughuli ya Kufunga Skrini na ubadilishaji wa kutelezesha kidole mara 1 kutoka kwa mipango ya Kalenda hadi Ripoti ya maingizo hurahisisha ufuatiliaji wa saa 15 na 30. Safi, haraka, na faragha 100%."
+    ],
+    [
+      "David, Mchapishaji wa Kutaniko",
+      "Jenereta ya jengo la ghorofa na utafutaji wa papo hapo kwenye noti za eneo zilichukua nafasi ya karatasi zangu zote. Vikumbusho vya ziara ya kurudi hunisaidia kamwe nisikose ufuatiliaji."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Jumla ya saa zilizopangwa kiotomatiki za kila mwezi katika Kalenda yenye upau wa maendeleo uliopangwa mara mbili dhidi ya Halisi.",
+    "Kutelezesha kidole mara 1 kwa kipindi chochote cha huduma ya Kalenda iliyoratibiwa moja kwa moja kuwa ingizo la kila mwezi la Ripoti.",
+    "Utafutaji wa papo hapo kwa anwani ya mtaani au jina la mkazi katika Wilaya zote, pamoja na mandhari 10 ya rangi ya kadi za maeneo.",
+    "Usaidizi wa Mwaka ujao wa Huduma (2026–2027) katika kichupo cha Ripoti chenye muhtasari maridadi wa salio la kila mwaka.",
+    "Uboreshaji kamili wa matoleo mapya zaidi ya iOS na iPadOS na ulinzi ulioimarishwa wa kuhifadhi nakala kwenye kifaa."
+  ],
+  "bible_page": {
+    "title": "Mipango 6 ya Ratiba ya Kusoma Biblia & Kifuatiliaji cha Tabia za Kiroho | Huduma ya JW",
+    "desc": "Ratiba inayofaa ya usomaji wa Biblia wa kila siku wa iPhone na iPad: vitabu vyote 66, mipango 6 (ya Zamani, ya Kipindi cha Wakati, na zaidi), utabiri wa kukamilika, na muunganisho wa JW Library.",
+    "h1": "Ratiba ya Kusoma Biblia & Kifuatiliaji cha Tabia za Kiroho",
+    "intro": "Fuatilia kila sura kwenye vitabu vyote 66 vya Biblia, chagua kati ya mipango 6 ya usomaji, ona tarehe iliyokadiriwa kwamba utamaliza, na ufungue sura inayofuata ambayo haijasomwa au Andiko la Kila Siku moja kwa moja katika JW Library.",
+    "routes_title": "Mipango 6 Iliyojengwa Ndani ya Usomaji wa Biblia",
+    "s1_t": "66 Vitabu Interactive Gridi",
+    "s1_d": "Angalia sura na ufuatilie maendeleo katika Maandiko ya Kiebrania na Kigiriki ya Kikristo.",
+    "s2_t": "Mazoea ya Kiroho ya Kila Siku",
+    "s2_d": "Maendeleo yanaonekana kwa Siku, Wiki, na Mwezi pamoja na Maandishi ya Kila Siku mara 1 katika JW Library.",
+    "routes": [
+      [
+        "1. Classic",
+        "Kutoka Mwanzo hadi Ufunuo - usomaji wa mfululizo wa Biblia nzima."
+      ],
+      [
+        "2. Kronolojia",
+        "Vitabu vilivyopangwa kwa mpangilio wa matukio ya kihistoria na maandishi."
+      ],
+      [
+        "3. Injili Kwanza",
+        "Anza na Maandiko ya Kigiriki ya Kikristo, kisha nenda kwenye Maandiko ya Kiebrania."
+      ],
+      [
+        "4. Mchanganyiko wa Usawa",
+        "Historia, mashairi, na Injili zinazopishana za kila siku."
+      ],
+      [
+        "5. Mfupi Kwanza",
+        "Kutoka kwa vitabu vifupi zaidi hadi virefu zaidi kwa hisia ya haraka ya maendeleo."
+      ],
+      [
+        "6. Biblia Nzima kwa Mwaka",
+        "Soma Biblia nzima katika siku 365 — sura 3–4 kwa siku ukiwa na kifuatiliaji cha maendeleo cha kila siku."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Kikokotoo cha Ratiba ya Waanzilishi (Saa 15, 30, 50 & 600) | Huduma ya JW",
+    "desc": "Kikokotoo cha bure cha saa za upainia mtandaoni kwa Mashahidi wa Yehova. Piga hesabu ratiba yako ya utumishi wa shambani ya kila juma na ya kila siku kwa saa 15, painia msaidizi wa saa 30 au 50 (mwaka wa utumishi wa 600).",
+    "h1": "Kikokotoo cha Ratiba ya Waanzilishi",
+    "intro": "Panga saa zako za utumishi wa shambani kwa ajili ya Upainia Msaidizi wa saa 15 au 30, Painia wa Kawaida wa Saa 50 (saa 600 kwa mwaka wa utumishi), au mradi fulani maalum.",
+    "label_goal": "Lengo la mwezi",
+    "opt_15": "Painia Msaidizi - 15 h/moz",
+    "opt_30": "Painia Msaidizi - 30 h/moz",
+    "opt_50": "Painia wa Kawaida - 50 h/moz",
+    "opt_90": "Painia Maalum - 90 h/moz",
+    "opt_100": "Pioneer Maalum - 100 h/moz",
+    "label_days": "Siku za huduma kwa wiki",
+    "res_week": "Saa kwa wiki",
+    "res_day": "Masaa kwa siku ya huduma",
+    "res_year": "Kwa mwaka wa huduma",
+    "unit_h": "h",
+    "cta_app": "Orodha ya Ratiba katika JW Ministry",
+    "cta_bible": "Ratiba ya Kusoma Biblia"
+  },
+  "wn_title_23": "Nini Kipya katika Toleo la 2.3 (pamoja na 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Usaidizi wa iOS 16+ & «Kazi Zangu»:</strong> inapatikana kwenye vifaa zaidi tena; Skrini ya kwanza inaonyesha hadi kazi 3 zijazo (katikati ya wiki, wikendi, pamoja na kitengo kipya cha \"Nyingine\" kwa kazi za kibinafsi), na vidonge vya kipima muda (+ / -) vitatumika mara moja.",
+    "<strong>Muhtasari wa Mwaka wa Huduma (Ramani ya joto ya Siku 365):</strong> ramani shirikishi ya shughuli za siku 365 na muhtasari wa kina wa kila mwaka wa huduma.",
+    "<strong>«Saa za Kulipa» & Usafirishaji Safi wa Mchapishaji:</strong> fuatilia saa za mkopo zilizojumuishwa katika jumla ya mwaka wa utangulizi na zilizoorodheshwa kando katika utumaji wa ripoti, pamoja na muundo safi wa ripoti kwa Wachapishaji.",
+    "<strong>Kifuatiliaji cha Kipindi cha Umiliki wa Eneo:</strong> kikumbusho kiotomatiki cha kurudi kwa wiki 2 na usafishaji wa dokezo kwa kugusa mara moja (huku ukiweka anwani na alama za \"Usipige simu\".",
+    "<strong>\"Bustani ya Kiroho\" na Tuzo Zinazoingiliana:</strong> kukuza bustani yako, pata tuzo kwa kufikia malengo mara kwa mara, na uweke vikumbusho mahiri kwa tabia za kiroho na mipango ya kalenda.",
+    "<strong>Wanafunzi wa Biblia na Kiungo cha JW Library Kilichoboreshwa:</strong> hesabu ya kipekee ya wanafunzi wa kila mwezi, hariri/ondoa haraka kutoka kwenye ripoti, na uelekeze upya App Store kiotomatiki ikiwa JW Library haijasakinishwa."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Njia zingine za malipo (Crypto · 0% ada)",
+    "hm_kicker": "Mpya katika v2.2 – v2.3 • Muhtasari wa Maingiliano",
+    "hm_title": "Mwaka wako wote wa huduma, kwa muhtasari.",
+    "hm_sub": "Muhtasari wa Muhtasari wa Mwaka wa Huduma wa siku 365 unaonyesha kasi yako ya kila siku, Saa za Mikopo na salio la kila mwaka la waanzilishi. Elea au gusa siku yoyote:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Jumla ya Mwaka wa Huduma",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Siku Amilifu",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Mbele ya Goli",
+    "hm_hint": "Elea au uguse mraba wa siku yoyote ili ukague",
+    "hm_less": "Chini",
+    "hm_more": "Zaidi",
+    "cta_h2": "Huduma yako iko kwenye mstari.",
+    "cta_p": "Pakua JW Ministry bila malipo kwa iPhone, iPad, na iPhone Duo. Inaauni iOS 16 na matoleo mapya zaidi.",
+    "cta_meta": "Bila malipo milele · Hakuna matangazo · Lugha 60+ · faragha 100%.",
+    "cta_qr_lbl": "Changanua ili kupakua",
+    "bento_head_t": "Imeundwa kwa maelezo madogo kabisa.",
+    "bento_head_s": "Vivutio vya JW Ministry 2.3 - haraka, utulivu, na iliyoundwa kwa uangalifu kwa vifaa vya Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Muhtasari wa Mwaka wa Huduma",
+        "Ramani ya joto inayoingiliana ya siku 365",
+        "Tazama mwaka wako wote wa huduma kwa muhtasari, kamilifu na Saa za Mikopo na jumla ya mwaka wa utangulizi."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Msaada mpana zaidi",
+        "iPhone, iPad na iPhone Duo",
+        "Inapatikana kwenye vifaa zaidi tena kwa kutumia Kisiwa asilia cha Dynamic, Shughuli za Moja kwa Moja na miundo inayoweza kukunjwa."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Lugha za Kiolesura",
+        "Ujanibishaji wa kimataifa kweli",
+        "Karibu lugha nyingi zaidi ya mara mbili ya lugha mbadala. Wijeti na arifa zinalingana na kifaa chako kiotomatiki."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Kwenye Kifaa na Nje ya Mtandao",
+        "Binafsi kwa muundo",
+        "Hakuna akaunti, hakuna seva za nje, vifuatiliaji sifuri. Gusa mara 1 nakala rudufu ya JSON + Picha kwenye Hifadhi ya iCloud."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Milele. Matangazo Sifuri.",
+        "Hakuna usajili au ukuta wa malipo",
+        "Kila kipengele - Bustani ya Kiroho, Kazi Zangu, na Ratiba ya Kusoma Biblia - ni 100% bila malipo."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Kubadilisha mchezo kwa waanzilishi",
+        "Baada ya saa zilizopangwa za kila mwezi kujumlishwa kiotomatiki pamoja na saa zangu halisi zilizoripotiwa huweka ratiba yangu ya saa 50 ikiendelea.",
+        "Alex · App Store"
+      ],
+      [
+        "Bustani ya Kiroho na Mazoea",
+        "Kuangalia Maandishi ya Kila Siku na usomaji wa Biblia kwa kugusa 1-bomba viungo vya JW Library hufanya mambo ya kiroho ya kila siku kuwa magumu.",
+        "Sarah · App Store"
+      ],
+      [
+        "Safi, haraka na faragha",
+        "Kipima muda cha Shughuli ya Kufunga Skrini na ubadilishaji wa kutelezesha kidole mara 1 kutoka kwa mipango ya Kalenda ili Kuripoti maingizo hufanya kazi kwa urahisi.",
+        "Hannah · App Store"
+      ],
+      [
+        "Ilibadilisha slips zote za karatasi",
+        "Jenereta ya ghorofa na kifuatiliaji cha muda cha eneo kilicho na usafishaji wa dokezo moja ni nzuri.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Ramani ya joto ya siku 365 ni nzuri",
+        "Muhtasari wa Mwaka wa Huduma katika v2.2/2.3 inaonekana kama programu asili ya Apple na huhamasisha uthabiti.",
+        "Daniel · App Store"
+      ],
+      [
+        "Sifuri matangazo, 100% nje ya mtandao",
+        "Hakuna kujisajili, hakuna usajili, hufanya kazi katika vyumba vya chini bila mawimbi na hurejeshwa kwa sekunde chache kupitia Hifadhi ya iCloud.",
+        "Rachel · App Store"
+      ],
+      [
+        "Saa za mkopo zimefanywa sawa",
+        "Hatimaye programu inayojumuisha Saa za Mikopo katika jumla ya utangulizi wa kila mwaka na kuziorodhesha kwa usafi wakati wa kuhamisha ripoti.",
+        "Nathan · App Store"
+      ],
+      [
+        "Mrembo kwenye iPad",
+        "Kukagua ratiba yangu ya usomaji wa Biblia na Migawo Yangu kwenye iPad jioni huhisi utulivu na bila juhudi.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Sitisha mwendo",
+    "play_lbl": "▶ Rejesha mwendo",
+    "pi_lbl1": "Halisi: 50 h / 50 h",
+    "pi_lbl2": "Mwaka wa Utumishi: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "Tarehe 1 · 20:00 - Wasilisha Ripoti",
+    "pi_terr": "Eneo A-8 · Jengo 1",
+    "pi_study_b": "Furahia Maisha Milele!",
+    "pi_study_t": "Somo la 24 · Sehemu ya 3"
+  }
+}

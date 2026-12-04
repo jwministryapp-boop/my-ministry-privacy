@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "uz",
+  "og_locale": "uz_UZ",
+  "name": "Oʻzbekcha",
+  "flag": "🇺🇿",
+  "title": "JW vazirligi — Iegova guvohlari uchun ilova: dala xizmati, hisobot va hududlar",
+  "description": "iPhone va iPad uchun bepul Yahovaning Shohidlari ilovasi: dala xizmati taymer, oylik hisobot, kashshoflik soatlari, taqvim, Muqaddas Kitobni o‘qish jadvali, ruhiy odatlar va hududlar.",
+  "keywords": "JW vazirligi, Yahova, guvoh, va'zgo'ylik xizmati, hisobot, taymer, kashshof, soatlar, Injil, tadqiq, kalendar, takroriy tashrif, hududlar, ma'naviy odatlar, Injil o'qish jadvali, vidjet, rejalashtiruvchi, eslatmalar",
+  "nav_screens": "Ilova ekranlari",
+  "nav_features": "Barcha xususiyatlar",
+  "nav_languages": "60+ tillar",
+  "nav_privacy": "Maxfiylik",
+  "nav_donate": "Qo'llab-quvvatlash loyihasi",
+  "nav_faq": "Tez-tez so'raladigan savollar",
+  "badge": "iPhone va iPad uchun mavjud • Versiya 2.3 • 60+ tillar",
+  "hero_title": "Dala xizmati, kashshoflik soatlari, hududlar va Muqaddas Kitobni o'qish",
+  "hero_sub": "iPhone va iPad’dagi Iegova Shohidlari uchun bepul, 100% shaxsiy ilova: vidjetlar bilan jonli xizmat taymer, oylik hisobot, kashshoflar taqvimi, uyma-uy hududlar, takroriy tashriflar, Muqaddas Kitob tadqiqlari, ruhiy odatlar va 66 kitobdan iborat Muqaddas Kitob o‘qish jadvali.",
+  "cta_appstore": "App Store-da yuklab oling",
+  "cta_donate": "Dasturchini qo'llab-quvvatlash",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Interfeys tillari",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Oflayn va shaxsiy maʼlumotlar",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Mahalliy SwiftUI dizayni",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Bepul, obunalarsiz",
+  "screens_title": "JW vazirligining har bir ekranini o'rganing",
+  "screens_sub": "Ilovadan haqiqiy skrinshotlar. Barcha 8 ta ekranni ko'rib chiqing - jonli xizmat taymeridan va Muqaddas Kitobni o'rganuvchilar ro'yxatidan tortib kashshof taqvim maqsadlari, hudud kartalari va OLED qorong'u rejimigacha.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Yorliq va jonli taymerni ishga tushirish",
+      "Xizmat vaqtingizni ikkinchisiga qadar kuzatib boring (08:04:08). Bir marta bosish orqali pauza qiling, hisobotga saqlang yoki qayta oʻrnating. Mashg'ulot davomida Muqaddas Kitob tadqiqlarini oshiring, Muqaddas Kitob tadqiqotlarini qo'shing (masalan, Aleks), sessiya qaydlarini yozing (hudud raqami, hamroh) va bugungi kunda o'tkazilgan umumiy vaqtni ko'ring."
+    ],
+    [
+      "1-1.jpg",
+      "Ruhiy odatlar va taraqqiyot halqalari",
+      "Kundalik, haftalik va oylik maʼnaviy odatlarni kuzatib boring (Kundalik matn, Muqaddas Kitobni oʻqish, yigʻilishga tayyorgarlik, oilaviy topinish), kundalik matnni toʻgʻridan-toʻgʻri JW Library’da oching va odatiy odatlarni qoʻshing."
+    ],
+    [
+      "1-2.jpg",
+      "Injil o'qish jadvali",
+      "5 ta oʻqish yoʻnalishlari (Klassik, Xronologik, Injillar birinchi, Balanslangan, Eng qisqa birinchi), yakunlanish sanasi prognozi va JW Library’da 1 marta bosish orqali oʻqishga ega boʻlgan barcha 66 Injil kitoblarining interaktiv tarmogʻi."
+    ],
+    [
+      "2.jpg",
+      "2. Muqaddas Kitob tadqiqotchilari menejeri",
+      "Muqaddas Kitobni o'rganayotganlarning tartibli ro'yxatini saqlang. Aniq oʻrganish nashri, darsi va boʻlimini yozib oling (masalan: “Hayotdan abadiy zavqlaning!, 24-dars, 3-boʻlim”) va bir necha soniya ichida yangi talabalarni qoʻshing."
+    ],
+    [
+      "3.jpg",
+      "3. Xizmat yili va oylik hisobotlar",
+      "Xizmat yillari (2025–2026, 2026–2027) oʻrtasida almashing, jami xizmat yili soatlari va qolgan soatlarni kuzatib boring, har oy batafsil sessiya jurnallari, oʻqishlar soni, talaba teglari bilan koʻrib chiqing va oylik hisobotingizni 1-kunida baham koʻring."
+    ],
+    [
+      "4.jpg",
+      "4. Pioneer Calendar & Goal Progress",
+      "Joriy rolingizni (muntazam kashshof – 50 soat, yordamchi 15/30 soat yoki nashriyotchi) va shaxsiy oylik maqsadingizni (masalan, 55 soat) koʻring. Vizual rivojlanish panelida kunlik jadvalingiz bilan birga shu oyda bajarilgan soatlar, qolgan oylik soatlar va toʻliq xizmat yili balansi koʻrsatiladi."
+    ],
+    [
+      "5.jpg",
+      "5. Territory Cards & Door-to-Door jurnali",
+      "Hudud xaritalari yoki binolarning fotosuratlarini (masalan, A-8 hududi), manzillarni filtrlang va har bir tashrifni sana, tashrif holati (“Birinchi tashrif”, “Uyda emas”, “Rad etish”) va “Interkom yo‘q” kabi eshiklar qaydlari bilan qayd qiling."
+    ],
+    [
+      "6.jpg",
+      "6. Moslashuvchan sozlamalar va bulutli zaxira",
+      "Yuqori bulutli tugmalar orqali toʻliq JSON zaxira nusxalarini eksport qiling yoki import qiling. Xizmat rolingizni, moslashtirilgan oylik ish soati maqsadini, sentyabr–avgust oylaridagi xizmat yili, oyning 1-si haqida 20:00 hisobot eslatmalarini va N kundan keyin tashrif bildirishnomalarini sozlang."
+    ],
+    [
+      "7.jpg",
+      "7. Haqiqiy qora OLED qorong‘u rejimi (taymer)",
+      "Kechki va'z qilish paytida qulaylik va OLED iPhone'larda batareya quvvatini tejash uchun mo'ljallangan. Yuqori kontrastli binafsha rang aksanlar har qanday yoritishda boshqaruvni aniq saqlaydi."
+    ],
+    [
+      "8.jpg",
+      "8. OLED qorong‘u rejimi (Sozlamalar va maqsadlar)",
+      "Har bir ekran, varaq va vidjet iOS tizimidagi yorug‘lik va qorong‘u ko‘rinishlarga muammosiz moslashadi."
+    ]
+  ],
+  "feat_sec_title": "Uyushtirilgan vazirlik uchun sizga kerak bo'lgan hamma narsa",
+  "feat_sec_sub": "Ayniqsa, noshirlar, yordamchi kashshoflar, doimiy kashshoflar va maxsus kashshoflarning haqiqiy ish oqimi atrofida qurilgan.",
+  "features": [
+    [
+      "⏱️",
+      "Smart taymer, vidjetlar va jonli harakatlar",
+      "Xizmat taymerini ilova, asosiy ekran vidjeti yoki ekranni qulflash orqali ishga tushiring. Sizning faol taymeringiz hatto iPhone qulflangan bo'lsa ham Dynamic Island va Lock Screen ekranida ko'rinib turadi."
+    ],
+    [
+      "📚",
+      "Muqaddas Kitobni o'rganish va nashr etish jarayoni",
+      "Muqaddas Kitob tadqiqlarini to'g'ridan-to'g'ri kundalik hisobot yozuvlaringiz bilan bog'lang. Har bir talabaning ismini va joriy darsini “Hayotdan abadiy rohatlaning!” mavzusida kuzatib boring. yoki boshqa o'quv yordami."
+    ],
+    [
+      "📊",
+      "Xizmat vazifalari va shaxsiy soat maqsadlari",
+      "Publisher, yordamchi kashshof (15 yoki 30 soat), muntazam kashshof (50 soat), maxsus kashshof / missioner (90/100 soat), shuningdek, maxsus “Shaxsiy maqsad”ni bekor qilishni (masalan, oyiga 55 soat) qo‘llab-quvvatlaydi."
+    ],
+    [
+      "🗓️",
+      "Xizmat yili (sentyabr-avgust) va kalendar",
+      "Taqvimdagi xizmat uchrashuvlarini, takroriy jadvallarni va oilaviy topinishni rejalashtiring. Rejalashtirilgan va haqiqiy ish soatlarini solishtiring, bir surish orqali rejalashtirilgan seanslarni hisobot yozuvlariga aylantiring va yillik kashshof maqsadingizni kuzatib boring."
+    ],
+    [
+      "🗺️",
+      "Hududlar, kvartiralar va tashriflar haqida eslatmalar",
+      "Hududlar, ko'p qavatli uylar va xususiy uylar uchun kartalar yarating. Xarita fotosuratlarini, rang-kod kartalarini qo'shing, manzil yoki rezident nomi bo'yicha qidiring va qayta tashrif buyurish uchun avtomatik eslatmalarni oling."
+    ],
+    [
+      "🔒",
+      "100% qurilmadagi maxfiylik va toʻliq zaxira nusxalari",
+      "Ro‘yxatdan o‘tish, hisob qaydnomalari, tashqi serverlar va tahlillar yo‘q. Barcha yozuvlar va hududdagi fotosuratlar iPhone/iPad-da saqlanadi, zahira nusxasi iCloud Drive yoki Files-ga darhol eksport qilinadi va tiklanadi."
+    ]
+  ],
+  "lang_sec_title": "60+ tilda toʻliq mahalliylashtirilgan",
+  "lang_sec_sub": "Ilova interfeysi, vidjetlar va bildirishnomalar qurilmangiz tiliga avtomatik mos keladi:",
+  "donate_badge": "Mustaqil va reklamasiz loyiha",
+  "donate_title": "JW vazirligini rivojlantirishni qo'llab-quvvatlash",
+  "donate_sub": "JW vazirligi shaxsiy foydalanish uchun mustaqil dasturchi tomonidan yaratiladi va yuritiladi. Hech qanday reklama, pullik darajalar va obunalar yo'q. Agar ilova sizning xizmatingizni osonlashtirsa, kelajakda iOS yangilanishlarini va Apple Developer litsenziyasini yangilashni qo'llab-quvvatlashingiz mumkin:",
+  "card_fiat_title": "Karta orqali qo'llab-quvvatlash (dunyo bo'ylab)",
+  "card_fiat_desc": "Boosty yoki Patreon orqali istalgan mamlakatdan tez bir martalik maslahat yoki oylik yordam:",
+  "btn_boosty": "Boosty-da qo'llab-quvvatlash (kartalar / Apple Pay)",
+  "btn_patreon": "Patreon-da qo'llab-quvvatlash",
+  "card_crypto_title": "Toʻgʻridan-toʻgʻri kripto transferi (0% platforma toʻlovi)",
+  "card_crypto_desc": "To'g'ridan-to'g'ri ishlab chiquvchining hamyoniga darhol o'tkazish:",
+  "usdt_label": "USDT (faqat TRC-20 / TRON tarmog'i):",
+  "ton_label": "TON / USDT (TON tarmog'i):",
+  "copy_btn": "Nusxalash",
+  "copied_msg": "Ko‘chirildi!",
+  "crypto_warn": "USDT (TRC-20) uchun aktivlarni faqat TRON tarmog'i orqali yuboring.",
+  "faq_title": "Tez-tez so'raladigan savollar",
+  "faqs": [
+    [
+      "JW vazirligi JW Library-ni Yahovaning Shohidlari uchun qanday qilib to‘ldiradi?",
+      "JW Library Muqaddas Kitob, adabiyotlar va jamoat uchrashuvlarini o‘qish uchun foydalanilsa-da, JW vazirligi shaxsiy xizmat xizmatingizni kuzatish uchun mo‘ljallangan: vazirlik xizmati hisoboti soatlarini qayd qilish, muntazam yoki yordamchi kashshoflar jadvalini rejalashtirish (15, 30, 50 yoki 100 soat), shaxsiy hudud yozuvlarini boshqarish va Muqaddas Kitob tadqiq qiluvchilarni kuzatish."
+    ],
+    [
+      "Mening vazirlik va hududiy yozuvlarim qayerda saqlanadi?",
+      "Faqat qurilmangizda (iPhone yoki iPad). Ilovada tashqi ma'lumotlar bazasi yoki bulut serveri yo'q, bu sizning shaxsiy qaydlaringiz va manzillaringizning to'liq maxfiyligini ta'minlaydi."
+    ],
+    [
+      "Ma'lumotlarimni yangi iPhone yoki iPad-ga qanday o'tkazishim mumkin?",
+      "Sozlamalar yorlig'ini oching va to'liq zaxira faylni (shu jumladan hududdagi fotosuratlarni) iCloud Drive yoki AirDrop-ga eksport qilish uchun yuqori o'ng burchakdagi bulutli yuklash belgisini bosing. Yangi qurilmangizda hammasini bir marta bosish bilan tiklash uchun “Cloud Download” belgisiga teging."
+    ],
+    [
+      "Avtomatik qayta tashrif haqida eslatmalar qanday ishlaydi?",
+      "Sozlamalar → Bildirishnomalarda “Manzillarga qayta tashriflar haqida eslatish”ni yoqing va intervalni o‘rnating (masalan, 3 kun). Agar siz ushbu muddat ichida manzilga keyingi tashrifni qayd qilmagan bo'lsangiz, ilova sizga muloyimlik bilan eslatib turadi."
+    ],
+    [
+      "Ilova sentyabr-avgust oylarida xizmat ko'rsatish yilini qo'llab-quvvatlaydimi?",
+      "Ha! Hisobot sahifasi ham, Taqvim xulosasi ham rasmiy xizmat yilidagi oylik va yillik soatlarni, shu jumladan yillik kashshoflik maqsadingizga erishish uchun qolgan soatlarni hisoblab chiqadi."
+    ],
+    [
+      "JW vazirligi iPhone-da ServicePlanner yoki MyTime-ning o'rnini bosadimi?",
+      "Ha! JW vazirligi eng soʻnggi iOS va iPadOS versiyalari uchun faol taʼminlanadi, ularda Qulflangan ekran va Dinamik orolda jonli harakatlar, interaktiv uy ekrani vidjetlari, turar-joy qurilishi generatori, Rejalashtirilgan va haqiqiy taqvim kuzatuvi va bir marta bosish orqali iCloud Drive zaxira nusxalari mavjud."
+    ],
+    [
+      "Uyma-uy xizmat paytida ilova butunlay oflayn rejimda ishlaydimi?",
+      "Mutlaqo. Barcha taymerlar, hudud xaritalari, kvartira yozuvlari va Muqaddas Kitobni o'rganish uchun eslatmalar mobil ma'lumot yoki Wi-Fi-ni talab qilmasdan 100% oflayn rejimda ishlaydi."
+    ],
+    [
+      "Taqvimdagi rejalashtirilgan vazirlik tadbirini Hisobot yozuviga aylantira olamanmi?",
+      "Ha. Taqvimdagi har qanday rejalashtirilgan vazirlik sessiyasiga suring va “Hisobot qilish” tugmasini bosing — muddat avtomatik ravishda oylik hisobotingizga kiritiladi va qolgan rejalashtirilgan soatlaringizdan yechib olinadi."
+    ],
+    [
+      "JW vazirligi JW Library bilan birlashtirilgan Muqaddas Kitobni o'qish jadvalini o'z ichiga oladimi?",
+      "Ha! Bosh ekrandagi “Odatlar” yorlig‘i ostida siz 5 ta o‘qish marshruti (klassik, xronologik, birinchi Injil, muvozanatli aralash, eng qisqa birinchi), yakunlanish sanasi prognozi va “JW Library’da o‘qing” havolasi va keyingi kunlik o‘qilgan matn uchun bir marta bosish orqali 66 ta kitobdan iborat Injil o‘qish jadvalini olasiz."
+    ],
+    [
+      "Ruhiy odatlar kuzatuvchisi qanday ishlaydi?",
+      "Bu sizga kundalik, haftalik va oylik maʼnaviy odatlarni (kundalik matn, Muqaddas Kitobni oʻqish, yigʻilishga tayyorgarlik, Shaxsiy taʼlim, Oilaviy topinish, JW eshittirish va hisobotlarni topshirish) vizual rivojlanish qoʻngʻiroqlari va odatiy odatlarni qoʻllab-quvvatlash orqali tekshirish imkonini beradi."
+    ]
+  ],
+  "footer_privacy": "Maxfiylik siyosati",
+  "footer_issues": "GitHub qo'llab-quvvatlash va fikr-mulohaza",
+  "footer_contact": "Dasturchiga murojaat qiling",
+  "seo_sec_title": "Yahovaning Shohidlari dala xizmati va kashshoflar xizmati uchun qurilgan",
+  "seo_sec_sub": "JW vazirligi va'zgo'ylarga, ko'makchi kashshoflarga, doimiy kashshoflarga va maxsus kashshoflarga xizmat yillarini tashkil etishda qanday yordam beradi.",
+  "seo_pillars": [
+    [
+      "Doimiy va maxsus kashshoflar (50, 90 va 100 soat / 600 soatlik xizmat yili)",
+      "Doimiy kashshof sifatida xizmat qilish uchun 50 soatlik oylik maqsadingiz va sentyabr–avgust oylaridagi 600 soatlik xizmat yilidagi maqsadingizni kuzatib borishingiz kerak. JW Vazirligi sizning bajargan xizmat vaqtingizni, oylik qoldig'ini va to'liq xizmat yilidagi yutuqlaringizni avtomatik ravishda hisoblab chiqadi. Shaxsiy shaxsiy oylik maqsadni (masalan, 55 soat) belgilang, Taqvimdagi xizmat kunlarini belgilang va rejalashtirilgan soatlaringizni haqiqiy hisobot vaqtingiz bilan solishtiring."
+    ],
+    [
+      "Yordamchi kashshoflar (15 va 30 soat) va jamoat va'zgo'ylari",
+      "Yordamchi kashshof sifatida maxsus kampaniyaga, tuman noziri tashrifiga yoki Qutlug' Kechlik mavsumiga qo'shilasizmi? Rolingizni bir soniya ichida yordamchi kashshofga (15 yoki 30 soat) o'zgartiring. Jamoat va'zgo'ylari har oyning 1-sanasida soat 20:00 da va'zgo'ylik xizmatining kundalik mashg'ulotlariga kirishlari, Muqaddas Kitob tadqiqini kuzatishlari va avtomatik bildirishnomani yoqishlari mumkin, shunda siz va'zgo'ylik xizmati hisobotini topshirishni hech qachon unutmaysiz."
+    ],
+    [
+      "Uyma-uy hududlar, kvartira generatori va qaytish tashriflari",
+      "Qog'oz varaqlarini uyushgan raqamli hudud kartalari bilan almashtiring. Hudud xaritalarining fotosuratlarini, 10 ta zamonaviy rangdagi rang kodli kartalarini biriktiring va bir marta bosish orqali kirish va qavatlar bo'yicha butun ko'p qavatli uylarni yarating. “Birinchi tashrif”, “Uyda emas” yoki “Rad” holatini yozib oling, barcha hududlarni ko‘cha manzili yoki istiqomat qiluvchi ismi bo‘yicha qidiring va qayta tashrif buyurish vaqti kelganida avtomatik eslatmalarni oling."
+    ],
+    [
+      "Bibliya talabalari taraqqiyoti va eski ilovalar uchun zamonaviy iOS almashtirish",
+      "Muqaddas Kitob tadqiq qiluvchilaringizning batafsil ro‘yxatini hamda ularning joriy tadqiq qilish nashri (“Abadiy hayotdan bahramand bo‘ling!” kabi), dars raqami va bo‘limini saqlang. Oylik oʻqishlar soni har doim toʻgʻri boʻlishi uchun talabalarni bevosita taymer seansiga biriktiring. Eng soʻnggi iPhone va iPad modellari uchun SwiftUI yordamida yaratilgan JW vazirligi toʻxtatilgan ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant va Vazirlik yordamchisi kabi toʻxtatilgan ilovalarga ideal zamonaviy alternativ hisoblanadi."
+    ]
+  ],
+  "seo_tags_title": "JW vazirligi qamrab olgan mashhur dala xizmati qidiruvlari:",
+  "seo_tags": [
+    "Yahova guvohlari dala xizmati ilovasi",
+    "Yahova guvohlarining va'zgo'ylik xizmati hisoboti",
+    "Yahovaning Shohidi kashshoflik soatlari",
+    "jw muntazam kashshoflik soatlari va jadvali",
+    "jw yordamchi kashshof 15 va 30 soat",
+    "jw maxsus kashshoflik soatlarini kuzatuvchi",
+    "Yahovaning Shohidlari xizmat yili 2026",
+    "jw va xizmat yilini rejalashtiruvchi",
+    "jw dala xizmati hisoboti ilovasini bepul yuklab oling",
+    "jw hudud boshqaruvchisi ilovasi iOS",
+    "xizmatni rejalashtiruvchi jw va mening vaqtim jw muqobil",
+    "jw Injil o'qish jadvali ilovasi",
+    "kundalik Injil o'qish kuzatuvchisi iPhone",
+    "jw ruhiy odatlar va muntazam kuzatuvchi",
+    "Xronologik Injil o'qish rejasi iOS"
+  ],
+  "qr_scan_title": "iPhone / iPad yordamida skanerlash",
+  "qr_scan_sub": "App Store'da ochish uchun kamerangizni yo'naltiring",
+  "shot_lang_label": "Skrinshotlardagi interfeys tili:",
+  "comp_title": "Nega noshirlar va kashshoflar JW vazirligiga o'tishadi?",
+  "comp_sub": "Dala xizmatini kuzatish, kashshoflarni rejalashtirish va hududni boshqarish uchun yonma-yon taqqoslash.",
+  "comp_headers": [
+    "Xususiyat",
+    "Qog'oz daftar",
+    "Eski ilovalar",
+    "JW vazirligi 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Qulflangan ekran va Dinamik orolda jonli vazirlik taymer",
+      "Yo'q",
+      "Yo'q",
+      "Ha (Jonli harakatlar)"
+    ],
+    [
+      "Pioneer Goal Calculator (15, 30, 50, 100 soat) va 600 soatlik xizmat yili",
+      "Qo'lda hisoblash",
+      "Qisman",
+      "Avtomatik + Shaxsiy maqsad"
+    ],
+    [
+      "Rejalashtirilgan va haqiqiy taqvim va hisobotga surish",
+      "Yo'q",
+      "Yo'q",
+      "Oʻrnatilgan 1 marta surish ish jarayoni"
+    ],
+    [
+      "Turar-joy qurilishi generatori + hudud rasmlari va 10 ta rangli teglar",
+      "Qog'oz varaqlari",
+      "Faqat matn",
+      "To'liq vizual kartalar + qidiruv"
+    ],
+    [
+      "Qayta tashrif haqida eslatmalar va oyning birinchi hisoboti haqida bildirishnoma",
+      "Yo'q",
+      "Asosiy",
+      "Smart iOS bildirishnomalari"
+    ],
+    [
+      "100% qurilmadagi maxfiylik va fotosuratlar bilan toʻliq iCloud Drive zaxiralash",
+      "Yo'qotish oson",
+      "Ko'pincha yangi iOS-da buziladi",
+      "Oflayn va tezkor tiklash"
+    ],
+    [
+      "Eng yangi iOS, iPad, OLED Dark Mode va 60+ tillar uchun mahalliy yordam",
+      "—",
+      "To'xtatilgan",
+      "Zamonaviy SwiftUI arxitekturasi"
+    ]
+  ],
+  "filter_all": "Hammasi (10)",
+  "filter_light": "Engil (8)",
+  "filter_dark": "Toʻq (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "2.0.1 versiyasida nima yangiliklar",
+  "wn_items": [
+    "Boshlash sahifasida yangi ma'naviy odatlar kuzatuvchisi: Kundalik/Haftalik/Oylik rivojlanish halqalari, odatiy odatlar, Oilaviy topinish uchun oilaviy ahvol sozlamalari va 5-kuni shoshilinch hisobot eslatmasi.",
+    "Muqaddas Kitobni o'qish jadvali: 5 ta o'qish marshruti, barcha 66 kitob bo'yicha boblarni kuzatish, tugallanish sanasi prognozi va \"JW Library'da o'qing\" havolasini bir marta bosish.",
+    "Taqvim va vidjetlarda ikkilamchi maqsadni kuzatish: oʻz rolingizga boʻlgan talabni (masalan, 30 soat / 50 soat) va qoʻshimcha shaxsiy oylik maqsadni qoʻshaloq taraqqiyot halqasida koʻring.",
+    "Buklanadigan iPhone Duo ekranlari va iPadOS uchun moslashtirilgan tartibni to'liq qo'llab-quvvatlash.",
+    "Sozlamalarda “Ilovani almashish” va “Ilova veb-sayti” havolalari qo‘shildi."
+  ],
+  "howto_name": "IPhone-da dala xizmati soatlari va kashshoflar jadvalini qanday kuzatish mumkin",
+  "howto_steps": [
+    [
+      "Xizmat rolingizni va oylik maqsadingizni belgilang",
+      "Sozlamalardan Publisher, yordamchi kashshof (15/30 soat) yoki Muntazam kashshof (50 soat) ni tanlang yoki maxsus oylik ish soatini belgilang."
+    ],
+    [
+      "Taqvimdagi jonli taymer yoki jadvalni ishga tushiring",
+      "Qulflangan ekran va dinamik orolda soha vazirligini kuzatib boring yoki rejalashtirilgan Taqvim voqealarini bevosita Hisobotingizga suring."
+    ],
+    [
+      "Jurnal hududlari va Bibliya tadqiqotlari",
+      "Uyma-uy tashriflarni, kvartiralarning holatini yozib oling va Muqaddas Kitob tadqiq qiluvchilarni joriy darsiga ilova qiling."
+    ],
+    [
+      "Oylik dala xizmati hisobotini baham ko'ring",
+      "Oyning 1-kunida tugallangan soatlar va Muqaddas Kitob tadqiqlarini koʻrib chiqish va baham koʻrish uchun Hisobot yorligʻini oching."
+    ]
+  ],
+  "nav_comp": "Taqqoslash",
+  "sticky_sub": "iPhone va iPad • Bepul",
+  "feature_badges": [
+    "Vaqtni kuzatish • Jonli harakatlar",
+    "Muqaddas Kitob tadqiqlari • Darsning borishi",
+    "Xizmat rollari • 15/30/50/100 soat",
+    "Xizmat yili • Reja va haqiqiy",
+    "Hudud jurnali • Qidiruv va ogohlantirishlar",
+    "Qurilmadagi Maxfiylik • iCloud Zaxiralash"
+  ],
+  "pillar_badges": [
+    "Doimiy va maxsus kashshoflar xizmati",
+    "Yordamchi kashshoflar va noshirlar",
+    "Uyma-uy va shaxsiy hududlar",
+    "Injil tadqiqotlari va zamonaviy iOS dizayni"
+  ],
+  "pillar_Checklists": [
+    [
+      "Avtomatik 50 soatlik oylik va 600 soatlik sentyabr-avgust oylari xizmat yilini kuzatish",
+      "Maxsus oylik soat maqsadini bekor qilish (masalan, oyiga 55 soat)",
+      "Rejalashtirilgan va xabar qilingan soatlarni taqqoslashda ikki tomonlama harakat paneli"
+    ],
+    [
+      "Bir marta bosish orqali 15 soat yoki 30 soatlik yordamchi kashshof maqsadlariga oʻtish",
+      "Bir lahzada oylik hisobotni formatlash va 1-da almashish",
+      "Har oyning 1-kuni soat 20:00 da yumshoq eslatma"
+    ],
+    [
+      "Kirish va qavatlar bo'yicha ko'p qavatli kvartira generatori",
+      "Hudud xaritasi fotosuratlari, 10 ta rangli mavzular va tezkor rezident/manzil qidirish",
+      "Siz tanlagan kunlar sonidan so'ng avtomatik qayta tashrif eslatmalari"
+    ],
+    [
+      "\"Hayotdan abadiy zavqlaning!\" bo'limida aniq darslarni kuzatib boring. har bir talaba uchun",
+      "Dynamic Island va OLED Dark Mode bilan iOS va iPadOS uchun original tarzda yaratilgan",
+      "Eski ServicePlanner va MyTime ilovalarini to'liq zamonaviy almashtirish"
+    ]
+  ],
+  "rev_title": "Dunyo bo'ylab nashriyotlar va kashshoflar tomonidan sevilgan",
+  "rev_sub": "Kundalik va'zgo'ylik xizmatida JW vazirligidan foydalangan birodarlar va opa-singillarning haqiqiy fikrlari.",
+  "reviews": [
+    [
+      "Aleks, doimiy kashshof",
+      "Oylik rejalashtirilgan ish soatlarining taqvimga avtomatik ravishda hisoblangan haqiqiy soatlarim bilan bir qatorda kiritilishi mening 50 soatlik jadvalimni to‘g‘ri yo‘lga qo‘yishga yordam beradi."
+    ],
+    [
+      "Sara, yordamchi kashshof",
+      "Lock Screen Live Activity taymer va Taqvim rejalaridan Hisobot yozuvlariga 1 marta surish 15 va 30 soatlik kuzatuvni osonlashtiradi. Toza, tez va 100% shaxsiy."
+    ],
+    [
+      "Devid, Jamoat nashriyoti",
+      "Turar-joy qurilishi generatori va hudud bo'ylab tezkor qidiruv barcha qog'ozlarimni almashtirdi. Qayta tashrif haqida eslatmalar hech qachon kuzatuvni o'tkazib yubormaslikka yordam beradi."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Taqvimdagi avtomatik oylik rejalashtirilgan soatlar jami, ikkita Rejalashtirilgan va Haqiqiy rivojlanish paneli bilan.",
+    "Har qanday rejalashtirilgan kalendar vazirlik sessiyasini to'g'ridan-to'g'ri oylik Hisobot yozuviga aylantirish.",
+    "Hududlar boʻylab koʻcha manzili yoki aholi nomi boʻyicha tezkor qidiruv, shuningdek, hudud kartalari uchun 10 ta rangli mavzu.",
+    "Kelgusi xizmat yili (2026–2027) yillik balans xulosasi bilan Hisobot ko‘rinishida qo‘llab-quvvatlanadi.",
+    "Eng so'nggi iOS va iPadOS relizlari uchun to'liq optimallashtirish va qurilmada zaxiradan himoyalanish kuchaytirilgan."
+  ],
+  "bible_page": {
+    "title": "6 Muqaddas Kitobni o'qish jadvali rejalari va ma'naviy odatlarni kuzatuvchi | JW vazirligi",
+    "desc": "iPhone va iPad uchun qulay kundalik Muqaddas Kitob o'qish jadvali: barcha 66 ta kitob, 6 ta reja (Klassik, Xronologik va boshqalar), yakunlanish prognozi va JW Library integratsiyasi.",
+    "h1": "Injil o'qish jadvali va ruhiy odatlarni kuzatuvchisi",
+    "intro": "Muqaddas Kitobning 66 ta kitobidagi har bir bobni kuzatib boring, 6 ta o‘qish rejasidan birini tanlang, yakunlashning taxminiy sanasini ko‘ring va keyingi o‘qilmagan bobni yoki Kunlik matnni bevosita JW Library’da oching.",
+    "routes_title": "6 ta oʻrnatilgan Injil oʻqish rejalari",
+    "s1_t": "66 kitoblar interaktiv tarmoq",
+    "s1_d": "Ibroniy va yunoncha Muqaddas Yozuvlardagi boblarni tekshiring va taraqqiyotni kuzatib boring.",
+    "s2_t": "Kundalik ma'naviy odatlar",
+    "s2_d": "Kun, hafta va oy uchun jaranglar, shuningdek JW Library-da 1 marta bosish kundalik matn.",
+    "routes": [
+      [
+        "1. Klassik",
+        "Ibtidodan Vahiy kitobigacha - butun Bibliyani ketma-ket o'qish."
+      ],
+      [
+        "2. Xronologik",
+        "Kitoblar tarixiy voqealar va yozuvlar tartibida joylashtirilgan."
+      ],
+      [
+        "3. Avval Xushxabar",
+        "Yunon Yozuvlaridan boshlang, keyin Ibroniy Yozuvlariga o'ting."
+      ],
+      [
+        "4. Balanslangan aralash",
+        "Kundalik xilma-xillik uchun muqobil tarix, she'riyat va Xushxabar."
+      ],
+      [
+        "5. Eng qisqasi Birinchi",
+        "Tez taraqqiyot hissi uchun eng qisqa kitoblardan eng uzun kitobgacha."
+      ],
+      [
+        "6. Bir yilda butun Injil",
+        "To'liq Bibliyani 365 kun ichida o'qing - kuniga 3-4 bobni aniq kunlik taraqqiyot kuzatuvchisi bilan."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioner jadvali kalkulyatori (15, 30, 50 va 600 soat) | JW vazirligi",
+    "desc": "Iegova Shohidlari uchun bepul onlayn kashshoflik soatlari kalkulyatori. 15 soat, 30 soat yordamchi yoki 50 soat doimiy kashshoflik (600 soat xizmat yili) uchun haftalik va kunlik va'zgo'ylik xizmati jadvalingizni hisoblang.",
+    "h1": "Pioner jadvali kalkulyatori",
+    "intro": "15 yoki 30 soatlik yordamchi kashshof, 50 soatlik doimiy kashshoflik (xizmat yiliga 600 soat) yoki maxsus maqsad uchun xizmat vaqtingizni rejalashtiring.",
+    "label_goal": "Oylik maqsad",
+    "opt_15": "Yordamchi kashshof - oyiga 15 soat",
+    "opt_30": "Yordamchi kashshof - oyiga 30 soat",
+    "opt_50": "Muntazam kashshof - oyiga 50 soat",
+    "opt_90": "Maxsus kashshof - oyiga 90 soat",
+    "opt_100": "Maxsus kashshof - oyiga 100 soat",
+    "label_days": "Haftada vazirlik kunlari",
+    "res_week": "Haftada soatlar",
+    "res_day": "Vazirlik kuniga soatlar",
+    "res_year": "Xizmat yili uchun",
+    "unit_h": "h",
+    "cta_app": "JW vazirligida kuzatuv jadvali",
+    "cta_bible": "Injil o'qish jadvali"
+  },
+  "wn_title_23": "2.3-versiyadagi yangiliklar (2.1–2.2-ni o'z ichiga oladi)",
+  "wn_items_23": [
+    "<strong>iOS 16+ qo'llab-quvvatlash va \"Mening topshiriqlarim\":</strong> yana boshqa qurilmalarda mavjud; Bosh ekranda 3 tagacha bo‘lajak topshiriq (hafta o‘rtasi, dam olish kunlari va shaxsiy vazifalar uchun yangi “Boshqa” toifasi) ko‘rsatiladi va taymer tabletkalari (+/−) darhol qo‘llaniladi.",
+    "<strong>Xizmat yiliga umumiy nuqtai (365 kunlik issiqlik xaritasi):</strong> vazirlikning yillik qisqacha mazmuni bilan interaktiv 365 kunlik faoliyat issiqlik xaritasi.",
+    "<strong>“Kredit soatlari” va nashriyotlarni eksport qilish:</strong> yillik kashshoflar yig‘indisiga kiritilgan va hisobot eksportida alohida ko‘rsatilgan kredit soatlarini kuzatib boring, shuningdek, nashriyotchilar uchun toza hisobot formati.",
+    "<strong>Hududni ushlab turish davri kuzatuvchisi:</strong> 2 haftalik avtomatik eslatma va eslatmani bir marta bosish bilan tozalash (manzillar va \"Qo'ng'iroq qilmang\" belgilarini saqlab turganda).",
+    "<strong>Interaktiv “Ma’naviyat bog‘i” va mukofotlar:</strong> bog‘ingizni ko‘paytiring, maqsadlarga izchil erishganingiz uchun mukofotlar oling, ruhiy odatlar va taqvim rejalari uchun aqlli eslatmalarni o‘rnating.",
+    "<strong>Yaxshilangan Muqaddas Kitob Tadqiqotchilari va JW Library Link:</strong> noyob oylik talabalar soni, hisobotdan tezkor tahrirlash/o‘chirish va JW Library o‘rnatilmagan bo‘lsa, App Store’ni avtomatik yo‘naltirish."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Boshqa toʻlov usullari (Kripto · 0% toʻlov)",
+    "hm_kicker": "v2.2 – v2.3 da yangilik • Interaktiv oldindan ko'rish",
+    "hm_title": "Sizning butun xizmat yilingiz, bir qarashda.",
+    "hm_sub": "365 kunlik Xizmat yiliga umumiy nuqtai issiqlik xaritasi kunlik sur'at, kredit soatlari va yillik kashshof balansini ko'rsatadi. Istalgan kuni kursorni olib keling yoki bosing:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Jami xizmat yili",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Faol kunlar",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Maqsad oldidan",
+    "hm_hint": "Tekshirish uchun istalgan kun kvadratiga kursorni olib keling yoki teging",
+    "hm_less": "Kamroq",
+    "hm_more": "Batafsil",
+    "cta_h2": "Vazirligingiz yo'lda.",
+    "cta_p": "JW vazirligini iPhone, iPad va iPhone Duo uchun bepul yuklab oling. iOS 16 va undan keyingi versiyalarni qo'llab-quvvatlaydi.",
+    "cta_meta": "Abadiy bepul · Reklamasiz · 60+ til · 100% shaxsiy",
+    "cta_qr_lbl": "Yuklab olish uchun skanerlash",
+    "bento_head_t": "Eng kichik detallargacha ishlab chiqilgan.",
+    "bento_head_s": "JW vazirligi 2.3 ning asosiy jihatlari — Apple qurilmalari uchun tez, xotirjam va puxta ishlab chiqilgan.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Xizmat yiliga umumiy nuqtai",
+        "Interaktiv 365 kunlik faoliyat issiqlik xaritasi",
+        "Kredit soatlari va kashshof yillik jami bilan toʻliq xizmat yilingizni bir qarashda koʻring."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Kengroq qo'llab-quvvatlash",
+        "iPhone, iPad va iPhone Duo",
+        "Mahalliy Dynamic Island, Live Activities va yig‘iladigan maketlari bilan yana ko‘proq qurilmalarda mavjud."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Interfeys tillari",
+        "Haqiqatan ham global lokalizatsiya",
+        "Muqobil tillardan deyarli ikki barobar ko'p. Vidjetlar va ogohlantirishlar qurilmangizga avtomatik mos keladi."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Qurilmada va oflayn",
+        "Dizayn bo'yicha shaxsiy",
+        "Hisoblar yo'q, tashqi serverlar yo'q, kuzatuvchilar yo'q. 1-bosish orqali iCloud Drive-ga JSON + Rasmlar zaxira nusxasi."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Abadiy. Nol reklama.",
+        "Obunalar yoki toʻlovlar yoʻq",
+        "Har bir funksiya – “Ma’naviyat bog‘i”, “Mening topshiriqlarim” va “Injil o‘qish jadvali” – 100% bepul."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Kashshoflar uchun o'yin o'zgartiruvchi",
+        "Haqiqiy hisobot soatlari bilan bir qatorda oylik rejalashtirilgan soatlar avtomatik ravishda jamlanadi, bu mening 50 soatlik jadvalimni to'g'ri yo'lda tutadi.",
+        "Alex · App Store"
+      ],
+      [
+        "Ma'naviy bog' va odatlar",
+        "JW Library havolalari bilan bir marta bosish orqali kundalik matn va Muqaddas Kitobni o'qishni tekshirish kundalik ma'naviy ishlarni osonlashtiradi.",
+        "Sarah · App Store"
+      ],
+      [
+        "Toza, tez va shaxsiy",
+        "Lock Screen Live Activity taymer va Taqvim rejalaridan Hisobot yozuvlariga 1 marta surish muammosiz ishlaydi.",
+        "Hannah · App Store"
+      ],
+      [
+        "Barcha qog'oz varaqlari almashtirildi",
+        "Kvartira generatori va hududni ushlab turish davri kuzatuvchisi bir marta bosish bilan notalarni tozalaydi.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 kunlik issiqlik xaritasi ajoyib",
+        "v2.2/2.3-dagi Xizmat yiliga umumiy nuqtai Apple Apple ilovasiga o'xshaydi va haqiqatan ham izchillikni rag'batlantiradi.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nol reklama, 100% oflayn",
+        "Ro‘yxatdan o‘tish, obunalarsiz, podvallarda signalsiz ishlaydi va iCloud Drive orqali bir necha soniya ichida tiklanadi.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kredit soatlari to'g'ri bajarildi",
+        "Nihoyat, yillik kashshoflar soniga kredit soatlarini o'z ichiga olgan va hisobotlarni eksport qilishda ularni aniq ro'yxatga oladigan ilova.",
+        "Nathan · App Store"
+      ],
+      [
+        "IPadda ajoyib",
+        "Kechqurun iPadda Muqaddas Kitobni o'qish jadvalimni va Mening topshiriqlarimni ko'rib chiqish o'zini xotirjam va oson his qiladi.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Harakatni pauza qilish",
+    "play_lbl": "▶ Harakatni davom ettiring",
+    "pi_lbl1": "Haqiqiy: 50 soat / 50 soat",
+    "pi_lbl2": "Xizmat yili: 604/600 soat",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1-chi · 20:00 — Hisobotni topshirish",
+    "pi_terr": "A-8 hududi · 1-bino",
+    "pi_study_b": "Hayotdan abadiy rohatlaning!",
+    "pi_study_t": "24-dars · 3-bo‘lim"
+  }
+}

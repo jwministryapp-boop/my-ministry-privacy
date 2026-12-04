@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "ht",
+  "og_locale": "ht_HT",
+  "name": "Kreyòl ayisyen",
+  "flag": "🇭🇹",
+  "title": "JW Ministry — Aplikasyon pou Temwen Jewova yo: Predikasyon, rapò ak teritwa",
+  "description": "Aplikasyon Temwen Jewova gratis pou iPhone ak iPad: revèy sèvis predikasyon, rapò chak mwa, èdtan pyonye, kalandriye, orè lekti Labib, abitid espirityèl ak teritwa.",
+  "keywords": "JW Ministry, Jewova, temwen, predikasyon, rapò, revèy, pyonye, èdtan, bib, etid, kalandriye, retounen vizit, teritwa, abitid espirityèl, orè lekti Labib, widget, planifikatè, nòt",
+  "nav_screens": "Ekran aplikasyon yo",
+  "nav_features": "Tout Karakteristik",
+  "nav_languages": "60+ lang",
+  "nav_privacy": "Konfidansyalite",
+  "nav_donate": "Pwojè Sipò",
+  "nav_faq": "FAQ",
+  "badge": "Disponib pou iPhone & iPad • Version 2.3 • 60+ Lang",
+  "hero_title": "Sèvis Predikasyon, Orè Pyonye, Teritwa ak Lekti Labib",
+  "hero_sub": "Aplikasyon 100% prive gratis pou Temwen Jewova yo sou iPhone ak iPad: revèy sèvis an dirèk ak widgets, rapò chak mwa, kalandriye pyonye, teritwa kay an kay, vizit retounen, etid biblik, abitid espirityèl, ak yon orè pou lekti Labib 66 liv.",
+  "cta_appstore": "Telechaje sou App Store la",
+  "cta_donate": "Sipòte Developer la",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Lang entèfas",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Offline & Done Prive",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Natif SwiftUI Design",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Gratis, pa gen abònman",
+  "screens_title": "Eksplore chak ekran nan JW Ministry",
+  "screens_sub": "Ekran aktyèl soti nan aplikasyon an. Navige nan tout 8 ekran yo — soti nan revèy ministè an dirèk ak lis etidyan Labib ak objektif kalandriye pyonye, ​​kat teritwa, ak mòd OLED nwa.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Kòmanse Tab & Live Timer",
+      "Swiv tan ministè w jiska dezyèm lan (08:04:08). Pran yon poz, sove pou rapòte, oswa reset nan yon sèl tiyo. Ogmante etid Labib pandan sesyon an, tache etidyan Labib espesifik (pa egzanp, Alex), ekri nòt sesyon yo (nimewo teritwa, konpayon), epi gade total tan pase jodi a."
+    ],
+    [
+      "1-1.jpg",
+      "Abitid espirityèl ak bag pwogrè",
+      "Swiv abitid espirityèl chak jou, chak semèn, ak chak mwa (Tèks chak jou, lekti Labib, preparasyon reyinyon, Adorasyon an fanmi), ouvri Tèks chak jou a dirèkteman nan JW Library, epi ajoute abitid koutim."
+    ],
+    [
+      "1-2.jpg",
+      "Orè Lekti Bib la",
+      "Kadriyaj entèaktif tout 66 liv Labib ak 5 wout lekti (Klasik, Kwonolojik, Levanjil Premye, Balanse, Pi Kout Premye), previzyon dat fini, ak lekti 1-tap nan JW Library."
+    ],
+    [
+      "2.jpg",
+      "2. Manadjè Etidyan Labib",
+      "Kenbe yon lis òganize etidyan Labib ou yo. Ekri piblikasyon etid egzak la, leson, ak seksyon (pa egzanp: 'Jwi lavi pou tout tan!, leson 24, seksyon 3') epi ajoute nouvo elèv yo an segonn."
+    ],
+    [
+      "3.jpg",
+      "3. Ane sèvis ak rapò chak mwa",
+      "Chanje ant ane sèvis yo (2025–2026, 2026–2027), kontwole èdtan total ane sèvis yo ak èdtan ki rete yo, revize chak mwa ak jounal sesyon detaye, konte etid, tag elèv yo, epi pataje rapò chak mwa ou a sou 1ye a."
+    ],
+    [
+      "4.jpg",
+      "4. Pioneer Kalandriye & Pwogrè Objektif",
+      "Gade wòl ou ye kounye a (Pyonye regilye – 50 h, Oksilyè 15/30 h, oswa Editè) ak sib pèsonèl chak mwa (pa egzanp, 55 h). Ba vizyèl pwogrè montre èdtan yo fini mwa sa a, èdtan ki rete yo chak mwa, ak balans konplè ane sèvis ansanm ak orè chak jou ou."
+    ],
+    [
+      "5.jpg",
+      "5. Kat Teritwa ak Jounal Pòt-an-Pòt",
+      "Tache foto kat teritwa oswa bilding (pa egzanp, Teritwa A-8), filtre adrès, epi anrejistre chak vizit ak dat, estati vizit ('Premye vizit', 'Pa lakay', 'Refi'), ak nòt pòt tankou 'Pa gen entèrfon'."
+    ],
+    [
+      "6.jpg",
+      "6. Anviwònman fleksib & Sovgad nwaj",
+      "Ekspòte oswa enpòte sovgad JSON konplè atravè bouton nwaj yo. Konfigirasyon wòl sèvis ou, sib koutim chak mwa, ane sèvis septanm–out, rapèl rapò premye mwa a a 20:00, epi retounen vizit apre N jou."
+    ],
+    [
+      "7.jpg",
+      "7. Vrè Nwa OLED nwa mòd (revèy)",
+      "Ki fèt pou konfò pandan aswè temwen ak ekonomize batri sou iPhone OLED. Aksan koulè wouj violèt ki gen anpil kontras kenbe kontwòl klè nan nenpòt ki ekleraj."
+    ],
+    [
+      "8.jpg",
+      "8. OLED mòd nwa (anviwònman ak objektif)",
+      "Chak ekran, fèy, ak widget adapte san pwoblèm ak aparisyon limyè ak nwa sistèm iOS."
+    ]
+  ],
+  "feat_sec_title": "Tout sa ou bezwen pou ministè òganize",
+  "feat_sec_sub": "Konstwi espesyalman nan vrè travay pwoklamatè yo, pyonye oksilyè, pyonye pèmanan ak pyonye espesyal.",
+  "features": [
+    [
+      "⏱️",
+      "Revèy Smart, Widgets & Aktivite Live",
+      "Kòmanse revèy ministè ou a soti nan aplikasyon an, Widget Ekran Kay, oswa Lock Screen. Revèy aktif ou a rete vizib sou Dynamic Island ak ekran Lock menm lè iPhone ou fèmen."
+    ],
+    [
+      "📚",
+      "Etid Labib ak Pwogrè Piblikasyon",
+      "Relye etid biblik yo dirèkteman ak rapò chak jou ou yo. Swiv non chak elèv ak leson aktyèl la nan 'Jwi lavi pou tout tan!' oswa nenpòt lòt èd etid."
+    ],
+    [
+      "📊",
+      "Wòl Sèvis & Objektif Orè Pèsonèl",
+      "Sipòte Editè, Pyonye Oksilyè (15 oswa 30 èdtan), Pyonye Regilye (50 èdtan), Pyonye Espesyal / Misyonè (90 / 100 èdtan), plis yon 'Objektif Pèsonèl' personnalisé (pa egzanp, 55 èdtan / mwa)."
+    ],
+    [
+      "🗓️",
+      "Ane Sèvis (Sept–Out) & Kalandriye",
+      "Planifye reyinyon ministè yo, orè renouvlab, ak adorasyon an fanmi nan kalandriye a. Konpare lè planifye ak lè aktyèl yo, konvèti sesyon planifye yo an rapò ak yon glise, epi swiv objektif pyonye anyèl ou."
+    ],
+    [
+      "🗺️",
+      "Teritwa, Apatman & Vizite Rapèl",
+      "Kreye kat pou teritwa, bilding apatman ki gen plizyè etaj, ak kay prive. Tache foto kat jeyografik, kat koulè-kod, rechèch pa adrès oswa non rezidan, epi resevwa rapèl otomatik pou fè vizit retounen."
+    ],
+    [
+      "🔒",
+      "100% Konfidansyalite sou Aparèy & Sovgad konplè",
+      "Pa gen enskripsyon, pa gen kont, pa gen okenn sèvè ekstèn, ak zewo analytics. Tout dosye ak foto teritwa yo rete lokalman sou iPhone/iPad ou a, ak ekspòtasyon backup enstantane ak restore nan iCloud Drive oswa Files."
+    ]
+  ],
+  "lang_sec_title": "Konplètman lokalize nan plis pase 35 lang",
+  "lang_sec_sub": "Koòdone aplikasyon an, widgets, ak notifikasyon otomatikman matche ak lang aparèy ou an:",
+  "donate_badge": "Pwojè endepandan ak san piblisite",
+  "donate_title": "Sipòte Devlopman JW Ministry",
+  "donate_sub": "Se yon devlopè endepandan ki kreye epi konsève JW Ministry pou itilizasyon pèsonèl. Pa gen okenn anons, pa gen nivo peye, epi pa gen abònman. Si aplikasyon an rann ministè w pi fasil, ou ka sipòte mizajou iOS nan lavni ak renouvèlman lisans Apple Developer:",
+  "card_fiat_title": "Sipò pa kat (atravè lemond)",
+  "card_fiat_desc": "Konsèy rapid yon sèl fwa oswa sipò chak mwa nan nenpòt peyi atravè Boosty oswa Patreon:",
+  "btn_boosty": "Sipò sou Boosty (Kat / Apple Pay)",
+  "btn_patreon": "Sipò sou Patreon",
+  "card_crypto_title": "Transfè Crypto Dirèk (0% Frè Platfòm)",
+  "card_crypto_desc": "Transfè enstantane dirèkteman nan bous pwomotè a:",
+  "usdt_label": "USDT (TRC-20 / TRON Rezo sèlman):",
+  "ton_label": "TON / USDT (TON Rezo):",
+  "copy_btn": "Kopi",
+  "copied_msg": "Kopi!",
+  "crypto_warn": "Pou USDT (TRC-20), voye byen atravè rezo TRON sèlman.",
+  "faq_title": "Kesyon yo poze souvan",
+  "faqs": [
+    [
+      "Ki jan JW Ministry konplete Bibliyotèk JW pou Temwen Jewova yo?",
+      "Pandan ke JW Library yo itilize pou li Bib la, piblikasyon, ak reyinyon kongregasyon yo, JW Ministry fèt pou swiv ministè pèsonèl ou: anrejistre lè rapò sèvis predikasyon an, planifye orè regilye oswa pyonye oksilyè ou (15, 30, 50, oswa 100 èdtan), jere dosye pèsonèl teritwa, epi swiv etidyan Labib."
+    ],
+    [
+      "Ki kote dosye ministè mwen yo ak nòt teritwa mwen yo estoke?",
+      "Sèlman sou aparèy ou an (iPhone oswa iPad). Aplikasyon an pa gen okenn baz done ekstèn oswa sèvè nwaj, asire konfidansyalite konplè sou nòt pèsonèl ou ak adrès."
+    ],
+    [
+      "Kouman pou mwen transfere done mwen an nan yon nouvo iPhone oswa iPad?",
+      "Louvri tab Anviwònman an epi klike sou ikòn Cloud Upload ki nan kwen anlè dwat pou ekspòte yon dosye backup konplè (ki gen ladan foto teritwa) nan iCloud Drive oswa AirDrop. Sou nouvo aparèy ou a, tape ikòn Cloud Download la pou retabli tout bagay nan yon sèl tiyo."
+    ],
+    [
+      "Ki jan rapèl otomatik retounen vizit yo travay?",
+      "Nan Anviwònman → Notifikasyon, aktive 'Rale sou vizit retounen nan adrès' epi mete entèval la (pa egzanp, 3 jou). Si ou pa te konekte yon vizit swivi nan yon adrès nan peryòd sa a, app a pral raple ou dousman."
+    ],
+    [
+      "Èske aplikasyon an sipòte ane sèvis septanm-out la?",
+      "Wi! Tou de tab Rapò a ak rezime Kalandriye a kalkile èdtan chak mwa ak anyèl pandan ane sèvis ofisyèl septanm–out la, ki gen ladann èdtan ki rete yo pou objektif pyonye anyèl ou."
+    ],
+    [
+      "Èske JW Ministry yon bon ranplasman pou ServicePlanner oswa MyTime sou iPhone?",
+      "Wi! Ministè JW yo kenbe aktivman pou dènye iOS ak iPadOS yo, ki gen Aktivite Live sou ekran Lock ak Dynamic Island, widgets entèaktif Ekran Kay, yon jeneratè bilding apatman, Suivi kalandriye Planifye vs."
+    ],
+    [
+      "Èske aplikasyon an travay nèt sou entènèt pandan ministè pòt an pòt?",
+      "Absoliman. Tout kwonomèt, kat teritwa, dosye apatman, ak nòt etidyan Labib yo travay 100% offline san yo pa bezwen done mobil oswa Wi-Fi."
+    ],
+    [
+      "Èske mwen ka konvèti yon evènman ministè planifye nan Kalandriye a nan yon antre nan Rapò?",
+      "Wi. Senpleman glise sou nenpòt sesyon ministè te planifye nan Kalandriye a epi tape 'Pou Rapòte' — dire a otomatikman konekte nan rapò mansyèl ou a epi dedwi nan rès èdtan ou planifye."
+    ],
+    [
+      "Èske JW Ministry gen yon pwogram lekti Labib ki entegre ak JW Library?",
+      "Wi! Anba onglet Abitid nan ekran Kòmanse a, ou jwenn yon Orè Lekti Labib entèaktif 66 liv ak 5 wout lekti (Klasik, Kwonolojik, Levanjil Premye, Melanj ekilibre, Pi Kout Premye), yon previzyon dat fini, ak lyen 1-tap 'Li nan Bibliyotèk JW' pou pwochen chapit ki poko li ak Tèks chak jou."
+    ],
+    [
+      "Ki jan tracker abitid espirityèl la travay?",
+      "Li pèmèt ou tcheke abitid espirityèl chak jou, chak semèn, ak chak mwa (Tèks chak jou, lekti Labib, preparasyon reyinyon, etid pèsonèl, adorasyon an fanmi, difizyon JW, ak soumèt rapò) ak bag pwogrè vizyèl ak sipò pou abitid koutim."
+    ]
+  ],
+  "footer_privacy": "Règleman sou enfòmasyon prive",
+  "footer_issues": "Sipò ak Feedback GitHub",
+  "footer_contact": "Kontakte Developer",
+  "seo_sec_title": "Konstwi pou sèvis Temwen Jewova yo ak ministè pyonye",
+  "seo_sec_sub": "Ki jan JW Ministry ede pwoklamatè yo, pyonye oksilyè, pyonye pèmanan ak pyonye espesyal yo òganize ane sèvis yo.",
+  "seo_pillars": [
+    [
+      "Pyonye regilye ak espesyal (50, 90 & 100 èdtan / 600 èdtan sèvis ane)",
+      "Sèvi antanke pyonye pèmanan mande pou w suiv ni 50 èdtan w chak mwa ni objektif 600 èdtan w pou ane sèvis septanm-out. JW Ministry otomatikman kalkile lè w fin fè ministè yo, balans ki rete pa mwa yo ak pwogrè nan ane sèvis konplè w. Fikse yon objektif pèsonèl pèsonèl chak mwa (pa egzanp, 55 èdtan), pwograme jou ministè yo nan Kalandriye a, epi konpare lè ou planifye ak tan aktyèl ou rapòte."
+    ],
+    [
+      "Pyonye Oksilyè (15 & 30 èdtan) ak pwoklamatè kongregasyon yo",
+      "Si w patisipe nan yon kanpay espesyal, nan vizit siveyan sikonskripsyon oswa nan sezon Memoryal la kòm pyonye oksilyè? Chanje wòl ou nan Oksilyè Pyonye (15 h oswa 30 h) an segonn. Pwoklamatè kongregasyon yo ka konekte sesyon ministè chak jou yo, swiv etid biblik yo, epi aktive yon notifikasyon otomatik 1ye chak mwa a 20:00 pou w pa janm bliye soumèt rapò predikasyon w lan."
+    ],
+    [
+      "Teritwa kay an kay, dèlko apatman ak vizit retounen",
+      "Ranplase fichye papye ak kat teritwa dijital òganize. Tache foto kat teritwa yo, kat kòd koulè ak 10 koulè élégance, epi jenere tout bilding apatman ki gen plizyè etaj pa antre ak etaj nan yon sèl tiyo. Anrejistre estati 'Premye vizit', 'Pa lakay', oswa 'Refi', chèche atravè tout teritwa yo dapre adrès lari oswa non rezidan yo, epi resevwa rapèl otomatik lè li lè pou fè yon vizit."
+    ],
+    [
+      "Pwogrè Etidyan Labib ak Ranplasman iOS modèn pou Apps Legacy",
+      "Kenbe yon lis detaye etidyan Labib ou yo ansanm ak piblikasyon etid yo (tankou 'Jwi lavi pou toutan!'), nimewo leson, ak seksyon. Tache elèv yo dirèkteman nan sesyon revèy ou pou konte etid ou chak mwa toujou egzat. Konstwi natif natal ak SwiftUI pou dènye modèl iPhone ak iPad, JW Ministry se altènatif modèn ideyal pou aplikasyon yo sispann tankou ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant, ak Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "JW Ministry fè rechèch popilè nan sèvis tèritwa yo:",
+  "seo_tags": [
+    "aplikasyon predikasyon temwen Jewova",
+    "rapò predikasyon temwen Jewova yo",
+    "lè pyonye temwen Jewova yo",
+    "jw lè pyonye regilye yo ak orè",
+    "jw pyonye oksilyè 15 ak 30 èdtan",
+    "jw pyonye espesyal tan tracker",
+    "ane sèvis temwen Jewova yo 2026",
+    "jw ak planifikatè ane sèvis",
+    "telechaje aplikasyon pou rapò sèvis jw gratis",
+    "Jw Teritory Manager app iOS",
+    "service planner jw & my time jw alternative",
+    "Aplikasyon orè lekti biblik jw",
+    "chak jou lekti Bib tracker iPhone",
+    "jw abitid espirityèl ak swiv woutin",
+    "plan lekti bib kwonolojik iOS"
+  ],
+  "qr_scan_title": "Eskane ak iPhone / iPad",
+  "qr_scan_sub": "Lonje kamera w pou w ouvri nan App Store la",
+  "shot_lang_label": "Lang koòdone sou Ekran:",
+  "comp_title": "Poukisa Pwoklamatè ak Pyonye yo chanje nan JW Ministry",
+  "comp_sub": "Konparezon kòt a kòt pou swiv sèvis predikasyon, orè pyonye, ak jesyon teritwa.",
+  "comp_headers": [
+    "Karakteristik",
+    "Papye Kaye",
+    "Legacy Apps",
+    "JW Ministry 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Live Ministè Timer sou ekran fèmen ak zile dinamik",
+      "Non",
+      "Non",
+      "Wi (Aktivite Live)"
+    ],
+    [
+      "Pioneer Goal Calculator (15, 30, 50, 100h) & 600h Sèvis Ane",
+      "Manyèl kalkil",
+      "Pasyèl",
+      "Otomatik + Custom Objektif"
+    ],
+    [
+      "Kalandriye ki planifye ak aktyèl ak konvèsyon glise-a-rapò",
+      "Non",
+      "Non",
+      "1-Swipe Workflow entegre"
+    ],
+    [
+      "Dèlko bilding apatman + foto teritwa ak 10 Tags koulè",
+      "Papye glise",
+      "Tèks sèlman",
+      "Kat vizyèl konplè + Rechèch"
+    ],
+    [
+      "Rapèl Retounen Vizit ak Notifikasyon sou 1ye Mwa a",
+      "Non",
+      "Debaz",
+      "Notifikasyon Smart iOS"
+    ],
+    [
+      "100% Konfidansyalite sou Aparèy & Sovgad konplè iCloud Drive ak Foto",
+      "Fasil pèdi",
+      "Souvan kraze sou nouvo iOS",
+      "Offline & Enstant Restore"
+    ],
+    [
+      "Sipò natif natal pou dènye iOS, iPad, mòd nwa OLED ak plis pase 35 lang",
+      "—",
+      "Sispann",
+      "Achitekti SwiftUI modèn"
+    ]
+  ],
+  "filter_all": "Tout (10)",
+  "filter_light": "Limyè (8)",
+  "filter_dark": "nwa (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Ki sa ki nouvo nan vèsyon 2.0.1",
+  "wn_items": [
+    "Nouvo Tracker abitid espirityèl sou tab la Kòmanse: chak jou/semèn/chak mwa pwogrè bag, abitid koutim, anviwònman Eta Sivil la pou adorasyon an fanmi, ak yon rapèl ijan rapò sou 5yèm la.",
+    "Orè Lekti Bib la: 5 wout lekti, swiv chapit atravè tout 66 liv, previzyon dat fini, ak lyen 1-tap 'Li nan Bibliyotèk JW'.",
+    "Suivi Doub Objektif nan Kalandriye ak Widgets: gade tou de egzijans wòl ou (pa egzanp, 30 h / 50 h) ak yon lòt sib pèsonèl chak mwa nan yon bag pwogrè doub.",
+    "Sipò konplè adaptasyon pou ekran pliable iPhone Duo ak iPadOS.",
+    "Te ajoute lyen 'Share App' ak 'App Sit wèb' nan Anviwònman."
+  ],
+  "howto_name": "Ki jan yo swiv Orè Sèvis Field ak Orè Pioneer sou iPhone",
+  "howto_steps": [
+    [
+      "Mete wòl sèvis ou ak sib chak mwa",
+      "Chwazi Publisher, Oksilyary Pioneer (15/30 h), oswa Regular Pioneer (50 h) nan Anviwònman, oswa fikse yon sib koutim èdtan chak mwa."
+    ],
+    [
+      "Kouri revèy la ap viv oswa orè nan Kalandriye a",
+      "Swiv ministè jaden an sou ekran Lock & Dynamic Island, oswa glise evènman kalandriye pwograme yo dirèkteman nan Rapò ou a."
+    ],
+    [
+      "Log teritwa ak etid biblik",
+      "Anrejistre vizit kay an kay, eta apatman yo, epi atache etidyan Labib ak leson aktyèl yo."
+    ],
+    [
+      "Pataje rapò sèvis predikasyon w lan chak mwa",
+      "Jou 1ye mwa a, ouvri tab Rapò pou w revize epi pataje lè w fini ak etid biblik ou yo."
+    ]
+  ],
+  "nav_comp": "Konparezon",
+  "sticky_sub": "iPhone & iPad • Gratis",
+  "feature_badges": [
+    "Tan Tracking • Aktivite Live",
+    "Etid biblik • Pwogrè leson",
+    "Wòl Sèvis • 15 / 30 / 50 / 100 h",
+    "Ane Sèvis • Plan vs. Aktyèl",
+    "Log Teritwa • Rechèch ak Alèt",
+    "Konfidansyalite sou Aparèy • Sovgad iCloud"
+  ],
+  "pillar_badges": [
+    "Ministè pyonye regilye ak espesyal",
+    "Pyonye Oksilyè ak Piblikatè",
+    "Kay an Kay ak Teritwa Pèsonèl",
+    "Etid biblik ak modèn iOS konsepsyon"
+  ],
+  "pillar_Checklists": [
+    [
+      "Otomatik 50 h chak mwa & 600 h septanm-out ane sèvis swiv",
+      "Pèsonalize sib èdtan chak mwa (egzanp, 55 h / mwa)",
+      "Doub ba pwogrè konpare èdtan pwograme ak rapòte"
+    ],
+    [
+      "Yon sèl-tap chanje a 15 h oswa 30 h objektif Pyonye Oksilyè",
+      "Instant rapò chak mwa fòma ak pataje sou 1ye a",
+      "Notifikasyon rapèl dou sou 1ye nan chak mwa a 20:00"
+    ],
+    [
+      "Dèlko apatman plizyè etaj pa antre ak planche",
+      "Foto kat jeyografik teritwa, 10 tèm koulè ak rechèch enstantane rezidan/adrès",
+      "Rapèl otomatik retounen vizit apre kantite jou ou chwazi a"
+    ],
+    [
+      "Swiv leson egzak nan 'Jwi lavi pou tout tan!' pou chak elèv",
+      "Bati natif natal pou iOS & iPadOS ak Dynamic Island & OLED Dark Mode",
+      "Ranplasman modèn konplè pou eritaj aplikasyon ServicePlanner ak MyTime"
+    ]
+  ],
+  "rev_title": "Publishers & Pioneers atravè lemond renmen anpil",
+  "rev_sub": "Vrè repons frè ak sè k ap sèvi ak JW Ministry nan predikasyon chak jou.",
+  "reviews": [
+    [
+      "Alex, Pyonye regilye",
+      "Èske w gen èdtan yo te planifye chak mwa otomatikman totalize nan Kalandriye a ansanm ak èdtan aktyèl mwen rapòte se yon chanjman jwèt pou kenbe orè 50 èdtan mwen an sou track."
+    ],
+    [
+      "Sara, pyonye oksilyè",
+      "Revèy Aktivite Live Ekran Lock ak konvèsyon 1-glise soti nan plan Kalandriye pou rapòte antre fè swivi 15 ak 30 èdtan san efò. Netwaye, vit, ak 100% prive."
+    ],
+    [
+      "David, pwoklamatè kongregasyon an",
+      "Dèlko bilding apatman an ak rechèch enstantane atravè teritwa nòt ranplase tout fichye papye mwen yo. Rapèl vizit retounen ede m pa janm rate yon swivi."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Otomatik chak mwa te planifye-èdtan total nan Kalandriye a ak yon ba double pwogrè Planifye vs aktyèl.",
+    "1-glise konvèsyon nenpòt sesyon ministè Kalandriye pwograme dirèkteman nan yon antre nan rapò chak mwa.",
+    "Rechèch enstantane pa adrès lari oswa non rezidan atravè teritwa yo, plis 10 tèm koulè pou kat teritwa yo.",
+    "Sipò pou Ane Sèvis k ap vini an (2026–2027) nan onglet Rapò ak yon rezime balans anyèl dous.",
+    "Optimize konplè pou dènye iOS ak iPadOS yo ak pwoteksyon backup amelyore sou aparèy la."
+  ],
+  "bible_page": {
+    "title": "6 Orè Lekti Labib Plan & Tracker Abitid espirityèl | Ministè JW",
+    "desc": "Orè pou lekti Bib chak jou pou iPhone ak iPad: tout 66 liv, 6 plan (klasik, kwonolojik, ak plis), previzyon fini, ak entegrasyon JW Library.",
+    "h1": "Orè Lekti Bib la ak Tracker Abitid espirityèl",
+    "intro": "Swiv chak chapit nan tout 66 liv Bib la, chwazi nan 6 plan lekti, wè dat ou te estime ou fini, epi ouvri pwochen chapit ki poko li oswa Tèks chak jou dirèkteman nan JW Library.",
+    "routes_title": "6 Plan Lekti Labib entegre",
+    "s1_t": "66 Liv Interactive Grid",
+    "s1_d": "Tcheke chapit yo epi swiv pwogrè atravè Ekriti ebre ak kretyen grèk.",
+    "s2_t": "Abitid espirityèl chak jou",
+    "s2_d": "Pwogrè sonnen pou Jounen, Semèn ak Mwa ak 1-tape Tèks Chak jou nan JW Library.",
+    "routes": [
+      [
+        "1. Klasik",
+        "Soti nan Jenèz rive nan Revelasyon - lekti sekans tout Bib la."
+      ],
+      [
+        "2. Kwonolojik",
+        "Liv ranje nan lòd evènman istorik ak ekriti."
+      ],
+      [
+        "3. Levanjil Premye",
+        "Kòmanse ak Ekriti grèk kretyen yo, epi ale nan Ekriti ebre yo."
+      ],
+      [
+        "4. Melanj balanse",
+        "Altène istwa, pwezi, ak Levanjil pou varyete chak jou."
+      ],
+      [
+        "5. Ki pi kout Premye",
+        "Soti nan liv ki pi kout yo rive nan pi long lan pou yon sans rapid nan pwogrè."
+      ],
+      [
+        "6. Tout Bib nan yon ane",
+        "Li tout Bib la nan 365 jou — 3–4 chapit pa jou ak yon siy klè pwogrè chak jou."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioneer Schedule Calculator (15, 30, 50 & 600 èdtan) | Ministè JW",
+    "desc": "Kalkilatè èdtan pyonye gratis sou entènèt pou Temwen Jewova yo. Kalkile orè sèvis predikasyon w chak semèn ak chak jou pou 15h, 30h oksilyè oswa 50h pyonye pèmanan (600h ane sèvis).",
+    "h1": "Pioneer Kalkilatè Orè",
+    "intro": "Planifye èdtan sèvis predikasyon w lan pou 15h oswa 30h pyonye oksilyè, 50h pyonye regilye (600 èdtan pou chak ane sèvis), oswa yon objektif koutim.",
+    "label_goal": "Objektif chak mwa",
+    "opt_15": "Pyonye oksilyè - 15 h / mwa",
+    "opt_30": "Pyonye oksilyè - 30 h / mwa",
+    "opt_50": "Pioneer regilye - 50 h / mwa",
+    "opt_90": "Special Pioneer - 90 h/mo",
+    "opt_100": "Pyonye espesyal - 100 h/mo",
+    "label_days": "Ministè jou pa semèn",
+    "res_week": "Orè pa semèn",
+    "res_day": "Orè pou chak jou ministè",
+    "res_year": "Pou chak ane sèvis",
+    "unit_h": "h",
+    "cta_app": "Track Schedule nan JW Ministry",
+    "cta_bible": "Orè Lekti Bib la"
+  },
+  "wn_title_23": "Ki nouvo nan vèsyon 2.3 (enkli 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Sipò iOS 16+ ak «Devwa mwen yo»:</strong> disponib sou plis aparèy ankò; Ekran lakay montre jiska 3 devwa k ap vini yo (midweek, wikenn, plis nouvo kategori «Lòt» pou travay pèsonèl), ak grenn revèy (+ / -) aplike imedyatman.",
+    "<strong>Apèsi sou Ane Sèvis (Heatmap 365 jou):</strong> kat chalè entèaktif aktivite 365 jou ak yon rezime ministè detaye chak ane.",
+    "<strong>«Kredi Orè» & Ekspòtasyon Piblikatè Pwòp:</strong> swiv èdtan kredi ki enkli nan total chak ane pyonye yo epi lis separeman nan ekspòtasyon rapò, plis yon fòma rapò pwòp pou Piblikatè yo.",
+    "<strong>Tracker Peryòd Kenbe Teritwa:</strong> rapèl retounen otomatik 2 semèn ak netwayaj nòt yon sèl-tape (pandan w ap kenbe adrès ak mak «Pa rele»).",
+    "<strong>Entèaktif «Jaden espirityèl» ak rekonpans:</strong> grandi jaden ou, touche prim pou atenn objektif yo toujou, epi mete rapèl entelijan pou abitid espirityèl ak plan kalandriye.",
+    "<strong>Amelyore Etidyan Labib ak Lyen Bibliyotèk JW:</strong> konte inik elèv chak mwa, modifye/retire rapid nan rapò a, ak redireksyon otomatik App Store si JW Library pa enstale."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Lòt metòd peman (Crypto · 0% frè)",
+    "hm_kicker": "Nouvo nan v2.2 – v2.3 • Interactive Preview",
+    "hm_title": "Tout ane sèvis ou a, yon ti koutje sou.",
+    "hm_sub": "Map chalè 365 jou Apèsi Ane Sèvis la montre vitès ou chak jou, Orè Kredi, ak balans pyonye chak ane. Hover oswa tape nenpòt jou:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Sèvis Ane Total",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Jou aktif",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Devan objektif",
+    "hm_hint": "Hover oswa tape nenpòt kare jou pou enspekte",
+    "hm_less": "Mwens",
+    "hm_more": "Plis",
+    "cta_h2": "Ministè w, sou wout.",
+    "cta_p": "Telechaje JW Ministry gratis pou iPhone, iPad, ak iPhone Duo. Sipòte iOS 16 ak pita.",
+    "cta_meta": "Gratis pou tout tan · Pa gen piblisite · 60+ lang · 100% prive",
+    "cta_qr_lbl": "Eskane pou telechaje",
+    "bento_head_t": "Ki fèt nan pi piti detay.",
+    "bento_head_s": "Pwen esansyèl JW Ministry 2.3 — rapid, kalm, ak byen fabrike pou aparèy Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Apèsi sou ane sèvis la",
+        "Entèaktif aktivite 365-jou kat chalè",
+        "Gade tout ane sèvis ou a yon ti koutje sou, konplè ak Orè kredi ak total chak ane pyonye."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Pi laj sipò",
+        "iPhone, iPad & iPhone Duo",
+        "Disponib sou plis aparèy ankò ak natif natal Dynamic Island, Aktivite Live, ak layout pliable."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Lang entèfas",
+        "Vrèman lokalizasyon mondyal",
+        "Prèske de fwa plis lang ke altènativ yo. Widgets ak alèt matche ak aparèy ou an otomatikman."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Sou Aparèy & Offline",
+        "Prive pa konsepsyon",
+        "Pa gen kont, pa gen okenn serveurs ekstèn, zewo trackers. 1-tape JSON + Foto backup nan iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Pou tout tan. Zewo Ajoute.",
+        "Pa gen abònman oswa paywall",
+        "Chak karakteristik — Jaden Espirityèl, Devwa mwen yo, ak Orè Lekti Bib la — se 100% gratis."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Chanje jwèt pou pyonye yo",
+        "Èske w gen èdtan mansyèl planifye otomatikman totalize ansanm ak èdtan aktyèl mwen rapòte kenbe orè 50 èdtan mwen an sou track.",
+        "Alex · App Store"
+      ],
+      [
+        "Jaden espirityèl ak abitid",
+        "Lè w tcheke Tèks chak jou ak lekti Labib ak lyen JW Library 1-tap, fè woutin espirityèl chak jou san efò.",
+        "Sarah · App Store"
+      ],
+      [
+        "Netwaye, vit ak prive",
+        "Fèmen ekran revèy Aktivite Live ak konvèsyon 1-glise soti nan plan Kalandriye yo rapòte antre travay san pwoblèm.",
+        "Hannah · App Store"
+      ],
+      [
+        "Ranplase tout papye yo",
+        "Dèlko apatman an ak teritwa kenbe peryòd tracker ak netwayaj nòt yon sèl-tap se briyan.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-jou heatmap se awizom",
+        "Apèsi sou ane sèvis la nan v2.2/2.3 sanble ak yon app natif natal Apple e li vrèman motive konsistans.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zewo anons, 100% offline",
+        "Pa gen enskripsyon, pa gen abònman, travay nan sousòl ki pa gen okenn siyal, ak retabli nan kèk segonn atravè iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Orè kredi fè byen",
+        "Finalman, yon aplikasyon ki gen ladan Orè Kredi nan total chak ane pyonye epi lis yo pwòp lè yo ekspòte rapò.",
+        "Nathan · App Store"
+      ],
+      [
+        "Gorgeous sou iPad",
+        "Lè w revize orè lekti Bib mwen an ak devwa mwen sou iPad nan aswè a, sa santi w kalm epi san efò.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Fè yon poz mouvman",
+    "play_lbl": "▶ Rezime mouvman",
+    "pi_lbl1": "Aktyèl: 50 h / 50 h",
+    "pi_lbl2": "Ane sèvis: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1ye · 20:00 — Soumèt Rapò",
+    "pi_terr": "Teritwa A-8 · Bilding 1",
+    "pi_study_b": "Jwi lavi pou tout tan!",
+    "pi_study_t": "Leson 24 · Seksyon 3"
+  }
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Aplikasi gratis Saksi-Saksi Yehuwa untuk iPhone & iPad: timer dinas, laporan bulanan, jam perintis, kalender, jadwal baca Alkitab, kebiasaan rohani, kartu daerah & pelajar Alkitab.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Indonesian/1.jpg",
       "https://jwministry.org/screenshots/Indonesian/1-1.jpg",
@@ -251,8 +305,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -260,9 +314,9 @@
           <a href="#screens">Tangkapan Layar</a>
           <a href="#features">Fitur</a>
           <a href="#comparison">Perbandingan</a>
-          <a href="#languages">35+ Bahasa</a>
+          <a href="#languages">60+ Bahasa</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Privasi</a>
+          <a href="../privacy-policy.html">Privasi</a>
           <a href="#donate" class="nav-donate-pill">Dukung</a>
         </nav>
 
@@ -272,7 +326,8 @@
             <span>Bahasa Indonesia</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill active"><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -308,6 +363,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -323,19 +405,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Tangkapan Layar</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Fitur</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Perbandingan</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Bahasa</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Bahasa</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Privasi</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privasi</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Dukung</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Tersedia untuk iPhone & iPad • Versi 2.0.1 • 35+ Bahasa</span>
+          <span class="badge">Tersedia untuk iPhone & iPad • Versi 2.3 • 60+ Bahasa</span>
           <h1>Dinas lapangan, laporan, perintis, daerah & baca Alkitab</h1>
           <p class="lead">Aplikasi gratis dan pribadi Saksi-Saksi Yehuwa untuk iPhone & iPad: timer dengan widget, laporan bulanan, kalender perintis, kartu daerah, kunjungan kembali, pelajaran Alkitab, kebiasaan rohani, dan jadwal baca Alkitab.</p>
           <div class="cta-row">
@@ -346,23 +429,32 @@
               Dukung Pengembang
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Indonesian/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Indonesian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Indonesian/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Indonesian/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Indonesian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Indonesian/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Bahasa Antarmuka</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Bahasa Antarmuka</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Lokal & Pribadi</div></div>
           <div class="stat-box"><div class="stat-val">iPhone & iPad</div><div class="stat-lbl">Desain Asli iOS</div></div>
           <div class="stat-box"><div class="stat-val">0 Iklan</div><div class="stat-lbl">100% Gratis</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Pindai dengan kamera untuk membuka App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Pindai dengan kamera untuk membuka App Store</div>
@@ -375,13 +467,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Jelajahi Setiap Layar JW Ministry</h2>
+          <h2>Jelajahi Setiap Layar JW&nbsp;Ministry</h2>
           <p>Tangkapan layar asli dalam bahasa Indonesia — mulai dari timer dinas, daftar pelajar Alkitab, kalender perintis, kartu daerah, hingga mode gelap OLED.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Bahasa pada tangkapan layar:</span>
               <strong id="active-shot-lang-name">Bahasa Indonesia</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Indonesian/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -395,94 +499,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Indonesian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Tab Mulai & Timer Dinas — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Indonesian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Tab Mulai & Timer Dinas — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Tab Mulai & Timer Dinas</h3><p>Catat waktu dinas hingga hitungan detik, tambahkan pelajaran Alkitab, pilih pelajar, dan tulis catatan daerah.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Indonesian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Kebiasaan rohani & cincin progres — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Indonesian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Kebiasaan rohani & cincin progres — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Kebiasaan rohani & cincin progres</h3><p>Pantau kebiasaan harian, mingguan, dan bulanan (ayat harian, pembacaan Alkitab, persiapan perhimpunan, Ibadat Keluarga), buka ayat harian langsung di JW Library, dan tambahkan kebiasaan pribadi.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Indonesian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Jadwal Pembacaan Alkitab — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Indonesian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Jadwal Pembacaan Alkitab — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Jadwal Pembacaan Alkitab</h3><p>Kisi interaktif dari semua 66 buku Alkitab dengan 5 rute bacaan (Klasik, Kronologis, Injil dulu, Seimbang, Buku pendek dulu), perkiraan tanggal selesai, dan buka langsung di JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Indonesian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Pengelola Pelajar Alkitab — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Indonesian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Pengelola Pelajar Alkitab — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Pengelola Pelajar Alkitab</h3><p>Simpan setiap pelajar beserta publikasi, pelajaran, dan bagian saat ini (mis. ”Hidup Bahagia Selamanya!, pelajaran 24”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Indonesian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Laporan Bulanan & Tahun Dinas — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Indonesian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Laporan Bulanan & Tahun Dinas — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Laporan Bulanan & Tahun Dinas</h3><p>Beralih antar tahun dinas (2025–2026, 2026–2027), pantau total jam tahunan, dan bagikan laporan pada tanggal 1.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Indonesian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalender & Target Jam Perintis — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Indonesian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalender & Target Jam Perintis — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Kalender & Target Jam Perintis</h3><p>Pilih peran (Perintis biasa – 50 j, Ekstra – 15/30 j, atau Penyiar) atau atur target bulanan pribadi dengan bar progres.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Indonesian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartu Daerah & Dari Rumah ke Rumah — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Indonesian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartu Daerah & Dari Rumah ke Rumah — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Kartu Daerah & Dari Rumah ke Rumah</h3><p>Lampirkan foto peta daerah, filter alamat, dan catat setiap kunjungan (”Kunjungan pertama”, ”Tidak di rumah”, ”Menolak”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Indonesian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Pengaturan, Pengingat & Cadangan iCloud — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Indonesian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Pengaturan, Pengingat & Cadangan iCloud — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Pengaturan, Pengingat & Cadangan iCloud</h3><p>Ekspor dan impor cadangan lengkap, aktifkan pengingat laporan tanggal 1 pukul 20.00 dan notifikasi kunjungan kembali.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Indonesian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Mode Gelap OLED (Timer) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Indonesian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Mode Gelap OLED (Timer) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. Mode Gelap OLED (Timer)</h3><p>Tema gelap yang nyaman untuk kesaksian sore/malam dan hemat baterai.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Indonesian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Mode Gelap OLED (Pengaturan) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Indonesian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Mode Gelap OLED (Pengaturan) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. Mode Gelap OLED (Pengaturan)</h3><p>Menyesuaikan otomatis dengan tampilan terang dan gelap sistem iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Dirancang hingga ke detail terkecil.</h2>
+          <p>Hal-hal penting dari JW&nbsp;Ministry 2.3 — cepat, tenang, dan dirancang dengan cermat untuk perangkat Apple.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Ikhtisar Tahun Dinas</span><div class="ab-big-num">365</div></div><div><h3>Peta panas aktivitas interaktif 365 hari</h3><p>Lihat sekilas layanan Anda sepanjang tahun, lengkap dengan Jam Kredit dan total tahunan perintis.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Dukungan yang Lebih Luas</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad & iPhone Duo</h3><p>Tersedia lagi di lebih banyak perangkat dengan Pulau Dinamis asli, Aktivitas Langsung, dan tata letak yang dapat dilipat.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Bahasa Antarmuka</span><div class="ab-big-num">60+</div></div><div><h3>Lokalisasi yang benar-benar global</h3><p>Hampir dua kali lebih banyak bahasa alternatif. Widget dan peringatan cocok dengan perangkat Anda secara otomatis.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Di Perangkat & Offline</span><div class="ab-big-num">100%</div></div><div><h3>Pribadi berdasarkan desain</h3><p>Tidak ada akun, tidak ada server eksternal, tidak ada pelacak. 1-ketuk cadangan JSON + Foto ke iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Selamanya. Nol Iklan.</span><div class="ab-big-num">Free</div></div><div><h3>Tidak ada langganan atau paywall</h3><p>Setiap fitur — Taman Rohani, Tugas Saya, dan Jadwal Bacaan Alkitab — 100% gratis.</p></div></article></div>
       </div>
     </section>
 
@@ -545,22 +659,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Apa yang Baru di Versi 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Yang Baru di Versi 2.3 (termasuk 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Dukungan iOS 16+ & «Tugas Saya»:</strong> tersedia lagi di lebih banyak perangkat; Layar beranda menampilkan hingga 3 tugas yang akan datang (pertengahan minggu, akhir pekan, ditambah kategori baru «Lainnya» untuk tugas pribadi), dan pil pengatur waktu (+ / −) segera diterapkan.</li>
+            <li><strong>Ikhtisar Tahun Dinas (Peta Panas 365 Hari):</strong> peta panas aktivitas 365 hari yang interaktif dengan ringkasan pelayanan tahunan yang terperinci.</li>
+            <li><strong>«Jam Kredit» & Ekspor Penerbit Bersih:</strong> lacak jam kredit yang disertakan dalam total tahunan perintis dan dicantumkan secara terpisah dalam ekspor laporan, ditambah format laporan bersih untuk Penerbit.</li>
+            <li><strong>Pelacak Periode Penyimpanan Wilayah:</strong> pengingat pengembalian otomatis selama 2 minggu dan pembersihan catatan dengan satu ketukan (sambil menyimpan alamat dan tanda “Jangan menelepon”).</li>
+            <li><strong>«Taman Spiritual» & Penghargaan Interaktif:</strong> kembangkan taman Anda, dapatkan penghargaan karena mencapai tujuan secara konsisten, dan atur pengingat cerdas untuk kebiasaan spiritual dan rencana kalender.</li>
+            <li><strong>Tautan Siswa Alkitab & Perpustakaan JW yang Lebih Baik:</strong> penghitungan siswa bulanan yang unik, edit/hapus cepat langsung dari laporan, dan pengalihan App Store otomatis jika JW Library tidak diinstal.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Bagian baru «Kebiasaan Rohani» di tab Mulai: cincin progres (Hari / Minggu / Bulan), kebiasaan khusus, pengaturan status pernikahan untuk Ibadat Keluarga, dan pengingat mendesak pada tanggal 5.</li>
             <li>Jadwal Pembacaan Alkitab: 5 rute bacaan, pelacakan pasal untuk 66 buku, perkiraan selesai, dan tombol «Baca di JW Library».</li>
             <li>Target ganda di Kalender & widget: tampilkan target peran (30 atau 50 jam) sekaligus target pribadi bulanan dalam cincin ganda.</li>
             <li>Adaptasi antarmuka penuh untuk layar lipat iPhone Duo dan iPadOS.</li>
             <li>Tombol «Bagikan Aplikasi» dan «Situs Web» ditambahkan di Pengaturan.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Total otomatis jam yang direncanakan setiap bulan di Kalender dengan bar progres ganda (Rencana vs Aktual).</li>
             <li>Konversi jadwal dinas di Kalender langsung menjadi entri Laporan hanya dengan sekali geser.</li>
             <li>Pencarian instan berdasarkan alamat atau nama penghuni di semua daerah serta 10 warna kartu daerah.</li>
@@ -571,14 +694,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Baru di v2.2 – v2.3 • Pratinjau Interaktif</span>
+              <h2>Sekilas tentang seluruh tahun dinas Anda.</h2>
+              <p>Peta panas Ikhtisar Tahun Dinas 365 hari menunjukkan kecepatan harian, Jam Kredit, dan saldo perintis tahunan Anda. Arahkan kursor atau ketuk kapan saja:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Total Tahun Pelayanan</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Hari Aktif</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Menjelang Tujuan</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Arahkan kursor atau ketuk kotak hari mana pun untuk memeriksanya</span>
+            <span class="heatmap-legend">Kurang <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Lebih lanjut</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Mengapa Penyiar & Perintis Memilih JW Ministry</h2>
+          <h2>Mengapa Penyiar & Perintis Memilih JW&nbsp;Ministry</h2>
           <p>Perbandingan lengkap untuk laporan dinas lapangan, jadwal perintis, dan pengelolaan daerah.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Fitur</th><th class="">Catatan Kertas</th><th class="">Aplikasi Lama</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Timer langsung di Layar Kunci & Dynamic Island</td><td class="">Tidak</td><td class="">Tidak</td><td class="highlight-col">Ya (Live Activities)</td></tr><tr><td class="">Kalkulator jam perintis (15, 30, 50 j) & tahun dinas (600 j)</td><td class="">Manual</td><td class="">Sebagian</td><td class="highlight-col">Otomatis + Target pribadi</td></tr><tr><td class="">Perbandingan Rencana vs Aktual di Kalender & geser ke Laporan</td><td class="">Tidak</td><td class="">Tidak</td><td class="highlight-col">Sekali geser</td></tr><tr><td class="">Generator gedung apartemen + Foto daerah & 10 warna</td><td class="">Kertas</td><td class="">Hanya teks</td><td class="highlight-col">Kartu visual + Pencarian</td></tr><tr><td class="">Pengingat kunjungan kembali & laporan tanggal 1 setiap bulan</td><td class="">Tidak</td><td class="">Dasar</td><td class="highlight-col">Notifikasi pintar iOS</td></tr><tr><td class="">Privasi lokal 100% & cadangan lengkap dengan foto ke iCloud Drive</td><td class="">Mudah hilang</td><td class="">Gagal saat ganti iPhone</td><td class="highlight-col">100% Offline & aman</td></tr><tr><td class="">Dukungan asli untuk iOS terbaru, iPad, mode OLED & 35+ bahasa</td><td class="">—</td><td class="">Tidak diperbarui</td><td class="highlight-col">Desain asli SwiftUI</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Fitur</th><th class="">Catatan Kertas</th><th class="">Aplikasi Lama</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Timer langsung di Layar Kunci & Dynamic Island</td><td class="">Tidak</td><td class="">Tidak</td><td class="highlight-col">Ya (Live Activities)</td></tr><tr><td class="">Kalkulator jam perintis (15, 30, 50 j) & tahun dinas (600 j)</td><td class="">Manual</td><td class="">Sebagian</td><td class="highlight-col">Otomatis + Target pribadi</td></tr><tr><td class="">Perbandingan Rencana vs Aktual di Kalender & geser ke Laporan</td><td class="">Tidak</td><td class="">Tidak</td><td class="highlight-col">Sekali geser</td></tr><tr><td class="">Generator gedung apartemen + Foto daerah & 10 warna</td><td class="">Kertas</td><td class="">Hanya teks</td><td class="highlight-col">Kartu visual + Pencarian</td></tr><tr><td class="">Pengingat kunjungan kembali & laporan tanggal 1 setiap bulan</td><td class="">Tidak</td><td class="">Dasar</td><td class="highlight-col">Notifikasi pintar iOS</td></tr><tr><td class="">Privasi lokal 100% & cadangan lengkap dengan foto ke iCloud Drive</td><td class="">Mudah hilang</td><td class="">Gagal saat ganti iPhone</td><td class="highlight-col">100% Offline & aman</td></tr><tr><td class="">Dukungan asli untuk iOS terbaru, iPad, mode OLED & 60+ bahasa</td><td class="">—</td><td class="">Tidak diperbarui</td><td class="highlight-col">Desain asli SwiftUI</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -587,37 +736,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Dibuat untuk Dinas Lapangan & Perintis Saksi-Saksi Yehuwa</h2>
-          <p>Bagaimana JW Ministry membantu penyiar dan perintis sepanjang tahun dinas.</p>
+          <p>Bagaimana JW&nbsp;Ministry membantu penyiar dan perintis sepanjang tahun dinas.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Perintis Biasa & Istimewa</span>
           <h3>Perintis Biasa dan Istimewa (50, 90 & 100 jam / Tahun Dinas 600 jam)</h3>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Sebenarnya: 50 jam / 50 jam</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Tahun Pelayanan: 604/600 jam</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
           <p>Pantau target bulanan 50 jam dan target tahunan 600 jam (September–Agustus) secara otomatis. Atur target pribadi (mis. 55 jam) dan bandingkan jam rencana dengan jam aktual di Kalender.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Saldo otomatis 50 jam/bulan dan 600 jam tahun dinas</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Target jam bulanan khusus (mis. 55 jam)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Bar ganda: jam direncanakan vs jam dilaporkan</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Perintis Ekstra & Penyiar</span>
           <h3>Perintis Ekstra (15 & 30 jam) dan Penyiar Sidang</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1 · 20:00 — Kirim Laporan</span></div>
+          </div>
           <p>Saat kampanye khusus atau musim Peringatan, beralih ke Perintis Ekstra (15 atau 30 jam) dalam satu ketukan. Pengingat tanggal 1 pukul 20.00 membantu Anda menyerahkan laporan tepat waktu.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Beralih cepat ke target 15 atau 30 jam perintis ekstra</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Bagikan laporan bulanan dengan satu ketukan</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Pengingat otomatis tanggal 1 setiap bulan pukul 20.00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Dari Rumah ke Rumah & Daerah</span>
           <h3>Daerah Dari Rumah ke Rumah, Apartemen & Kunjungan Kembali</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Wilayah A-8 · Gedung 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Buat kartu daerah digital dengan foto peta, 10 warna, dan generator unit apartemen. Catat ”Tidak di rumah” dan cari cepat berdasarkan nama atau alamat.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Generator unit apartemen berdasarkan pintu masuk dan lantai</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Foto peta daerah, 10 warna, dan pencarian cepat</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Notifikasi pengingat kunjungan kembali otomatis</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Pelajaran Alkitab & iOS</span>
           <h3>Progres Pelajar Alkitab & Pengganti Modern ServicePlanner / MyTime</h3>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Nikmati Hidup Selamanya!</strong><span>Pelajaran 24 · Bagian 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
           <p>Catat pelajaran setiap siswa di buku ”Hidup Bahagia Selamanya!”. Dirancang khusus untuk iPhone dan iPad.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Pelacakan pelajaran ”Hidup Bahagia Selamanya!”</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Widget, Dynamic Island, dan mode gelap OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Pengganti modern untuk ServicePlanner dan MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Pencarian populer seputar dinas lapangan:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Pencarian populer seputar dinas lapangan:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Saksi-Saksi Yehuwa dinas lapangan</span>
             <span class="seo-tag">laporan dinas lapangan JW iPhone</span>
             <span class="seo-tag">perintis biasa (50 jam)</span>
@@ -625,7 +801,7 @@
             <span class="seo-tag">tahun dinas (September–Agustus) 2026–2027</span>
             <span class="seo-tag">daerah pribadi dan kunjungan kembali</span>
             <span class="seo-tag">pelajaran Alkitab (”Hidup Bahagia Selamanya!”)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -635,12 +811,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Ulasan Penyiar & Perintis</h2>
-          <p>Apa kata saudara-saudari yang menggunakan JW Ministry setiap hari dalam dinas.</p>
+          <p>Apa kata saudara-saudari yang menggunakan JW&nbsp;Ministry setiap hari dalam dinas.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Melihat total jam yang direncanakan di Kalender dibandingkan dengan jam aktual sangat membantu saya menjaga jadwal 50 jam setiap bulan.”</p><div class="review-author">Daniel, Perintis Biasa</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Timer di layar kunci dan fitur menggeser rencana Kalender langsung ke Laporan sangat praktis. Cepat, bersih, dan bebas iklan.”</p><div class="review-author">Sinta, Perintis Ekstra</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Generator apartemen dan pencarian nama di kartu daerah telah menggantikan semua catatan kertas saya.”</p><div class="review-author">Budi, Penyiar</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Jeda gerakan" data-play="▶ Lanjutkan gerakan" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Jeda gerakan</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Pengubah permainan bagi para pionir</div><p class="rev-pro-body">Memiliki jam bulanan yang direncanakan secara otomatis dijumlahkan bersama dengan jam aktual yang dilaporkan membuat jadwal 50 jam saya tetap pada jalurnya.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Taman & Kebiasaan Spiritual</div><p class="rev-pro-body">Memeriksa Teks Harian dan pembacaan Alkitab dengan 1 ketukan tautan JW Library membuat rutinitas rohani sehari-hari menjadi mudah.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Bersih, cepat & pribadi</div><p class="rev-pro-body">Pengatur waktu Aktivitas Langsung Layar Kunci dan konversi 1-gesek dari rencana Kalender ke entri Laporan berfungsi dengan lancar.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Mengganti semua slip kertas</div><p class="rev-pro-body">Generator apartemen dan pelacak periode penyimpanan wilayah dengan pembersihan catatan sekali ketuk sangat brilian.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Pengubah permainan bagi para pionir</div><p class="rev-pro-body">Memiliki jam bulanan yang direncanakan secara otomatis dijumlahkan bersama dengan jam aktual yang dilaporkan membuat jadwal 50 jam saya tetap pada jalurnya.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Taman & Kebiasaan Spiritual</div><p class="rev-pro-body">Memeriksa Teks Harian dan pembacaan Alkitab dengan 1 ketukan tautan JW Library membuat rutinitas rohani sehari-hari menjadi mudah.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Bersih, cepat & pribadi</div><p class="rev-pro-body">Pengatur waktu Aktivitas Langsung Layar Kunci dan konversi 1-gesek dari rencana Kalender ke entri Laporan berfungsi dengan lancar.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Mengganti semua slip kertas</div><p class="rev-pro-body">Generator apartemen dan pelacak periode penyimpanan wilayah dengan pembersihan catatan sekali ketuk sangat brilian.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Peta panas 365 hari sungguh luar biasa</div><p class="rev-pro-body">Ikhtisar Tahun Layanan di v2.2/2.3 terlihat seperti aplikasi asli Apple dan sangat memotivasi konsistensi.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Tanpa iklan, 100% offline</div><p class="rev-pro-body">Tanpa registrasi, tanpa berlangganan, bekerja di ruang bawah tanah tanpa sinyal, dan memulihkan dalam hitungan detik melalui iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Jam kredit dilakukan dengan benar</div><p class="rev-pro-body">Terakhir, sebuah aplikasi yang menyertakan Jam Kredit dalam total tahunan perintis dan mencantumkannya dengan rapi saat mengekspor laporan.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Cantik di iPad</div><p class="rev-pro-body">Meninjau jadwal pembacaan Alkitab dan Tugas Saya di iPad pada malam hari terasa tenang dan tanpa susah payah.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Peta panas 365 hari sungguh luar biasa</div><p class="rev-pro-body">Ikhtisar Tahun Layanan di v2.2/2.3 terlihat seperti aplikasi asli Apple dan sangat memotivasi konsistensi.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Tanpa iklan, 100% offline</div><p class="rev-pro-body">Tanpa registrasi, tanpa berlangganan, bekerja di ruang bawah tanah tanpa sinyal, dan memulihkan dalam hitungan detik melalui iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Jam kredit dilakukan dengan benar</div><p class="rev-pro-body">Terakhir, sebuah aplikasi yang menyertakan Jam Kredit dalam total tahunan perintis dan mencantumkannya dengan rapi saat mengekspor laporan.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Cantik di iPad</div><p class="rev-pro-body">Meninjau jadwal pembacaan Alkitab dan Tugas Saya di iPad pada malam hari terasa tenang dan tanpa susah payah.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -648,7 +832,7 @@
     <section id="languages">
       <div class="container">
         <div class="loc-box">
-          <h2>Diterjemahkan Lengkap ke 35+ Bahasa</h2>
+          <h2>Diterjemahkan Lengkap ke 60+ Bahasa</h2>
           <p style="color: var(--muted); margin-top: 6px;">Antarmuka aplikasi, widget, dan notifikasi otomatis mengikuti bahasa iPhone atau iPad Anda:</p>
           <div class="loc-cloud">
             <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'English', this)" title="Preview English screenshots">English</span>
@@ -686,6 +870,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -696,48 +907,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Proyek Independen Tanpa Iklan</span>
-            <h2>Dukung Pengembangan JW Ministry</h2>
-            <p>JW Ministry sepenuhnya gratis, tanpa iklan dan tanpa langganan. Jika aplikasi ini membantu dinas Anda, Anda dapat mendukung pembaruan iOS berikutnya dan lisensi tahunan Apple Developer:</p>
+            <h2>Dukung Pengembangan JW&nbsp;Ministry</h2>
+            <p>JW&nbsp;Ministry sepenuhnya gratis, tanpa iklan dan tanpa langganan. Jika aplikasi ini membantu dinas Anda, Anda dapat mendukung pembaruan iOS berikutnya dan lisensi tahunan Apple Developer:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Dukung via Kartu (Seluruh Dunia)</h3>
               <p>Dukungan cepat melalui Boosty atau Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Dukung di Boosty</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Dukung di Patreon</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Transfer Kripto Langsung (Biaya 0%)</h3>
-              <p>Langsung ke dompet pengembang:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (hanya jaringan TRC-20 / TRON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Disalin!" onclick="copyWalletText('usdt-addr', this)">Salin</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Metode pembayaran lainnya (Kripto · biaya 0%)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Langsung ke dompet pengembang:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (hanya jaringan TRC-20 / TRON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Disalin!" onclick="copyWalletText('usdt-addr', this)">Salin</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (jaringan TON):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Disalin!" onclick="copyWalletText('ton-addr', this)">Salin</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (jaringan TON):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Disalin!" onclick="copyWalletText('ton-addr', this)">Salin</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -750,27 +966,65 @@
           <h2>Pertanyaan Umum (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Bagaimana JW Ministry melengkapi aplikasi JW Library?</summary><p>Sementara JW Library digunakan untuk membaca Alkitab, publikasi, dan perhimpunan, JW Ministry dibuat khusus untuk mencatat dinas lapangan pribadi Anda: menghitung jam, mengatur jadwal perintis (15, 30, 50 j), mengelola kartu daerah, dan memantau pelajar Alkitab.</p></details>
+          <details class="faq-item"><summary>Bagaimana JW&nbsp;Ministry melengkapi aplikasi JW Library?</summary><p>Sementara JW Library digunakan untuk membaca Alkitab, publikasi, dan perhimpunan, JW&nbsp;Ministry dibuat khusus untuk mencatat dinas lapangan pribadi Anda: menghitung jam, mengatur jadwal perintis (15, 30, 50 j), mengelola kartu daerah, dan memantau pelajar Alkitab.</p></details>
           <details class="faq-item"><summary>Di mana laporan dan catatan daerah saya disimpan?</summary><p>100% disimpan secara lokal di memori iPhone atau iPad Anda. Tidak ada data yang dikirim ke server eksternal.</p></details>
           <details class="faq-item"><summary>Bagaimana cara memindahkan data ke iPhone baru?</summary><p>Di tab Pengaturan, ketuk ikon awan di kanan atas untuk mengekspor cadangan lengkap ke iCloud Drive, lalu pulihkan di perangkat baru Anda.</p></details>
           <details class="faq-item"><summary>Apakah aplikasi berfungsi tanpa internet saat berdinas?</summary><p>Ya, berfungsi 100% offline tanpa kuota data atau Wi-Fi.</p></details>
         </div>
       </div>
     </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Pelayanan Anda, berjalan sesuai rencana.</h2>
+            <p>Unduh JW&nbsp;Ministry gratis untuk iPhone, iPad, dan iPhone Duo. Mendukung iOS 16 dan lebih baru.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Unduh di App Store</a>
+            </div>
+            <div class="final-cta-meta">Gratis selamanya · Tanpa iklan · 60+ bahasa · 100% pribadi</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Pindai untuk mengunduh</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/id/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Jadwal Pembacaan Alkitab →</a>
-      <a href="/id/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Kalkulator Jadwal Perintis →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/id/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Jadwal Pembacaan Alkitab</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/id/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Kalkulator Jadwal Perintis</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Kebijakan Privasi</a>
+        <a href="../privacy-policy.html">Kebijakan Privasi</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">Dukungan GitHub</a>
         <a href="mailto:jwministry.app@outlook.com">Hubungi Pengembang (jwministry.app@outlook.com)</a>
       </div>
@@ -780,9 +1034,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone & iPad • Gratis</div>
       </div>
     </div>

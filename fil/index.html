@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fil">
+<html lang="fil" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fil_PH" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Filipino/1.jpg",
       "https://jwministry.org/screenshots/Filipino/1-1.jpg",
@@ -299,8 +353,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -308,9 +362,9 @@
           <a href="#screens">Mga Screen ng App</a>
           <a href="#features">Lahat ng Mga Tampok</a>
           <a href="#comparison">Paghahambing</a>
-          <a href="#languages">35+ Wika</a>
+          <a href="#languages">60+ Wika</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">Pagkapribado</a>
+          <a href="../privacy-policy.html">Pagkapribado</a>
           <a href="#donate" class="nav-donate-pill">Proyekto ng Suporta</a>
         </nav>
 
@@ -320,7 +374,8 @@
             <span>Filipino</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -356,6 +411,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -371,19 +453,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Mga Screen ng App</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Lahat ng Mga Tampok</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Paghahambing</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Wika</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Wika</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Pagkapribado</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Pagkapribado</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Proyekto ng Suporta</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Available para sa iPhone at iPad • Bersyon 2.0.1 • 35+ Wika</span>
+          <span class="badge">Available para sa iPhone at iPad • Bersyon 2.3 • 60+ Wika</span>
           <h1>Field Service, Pioneer Hours, Teritoryo at Pagbabasa ng Bibliya</h1>
           <p class="lead">Libre, 100% pribadong app para sa mga Saksi ni Jehova sa iPhone at iPad: live service timer na may mga widget, buwanang ulat, kalendaryo ng mga pioneer, mga teritoryo sa bahay-bahay, mga pagdalaw-muli, pag-aaral sa Bibliya, espirituwal na mga gawi, at 66-aklat na iskedyul ng pagbabasa ng Bibliya.</p>
           <div class="cta-row">
@@ -394,23 +477,32 @@
               Suportahan ang Developer
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Filipino/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Filipino/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Filipino/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Filipino/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Filipino/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Filipino/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Mga Wika sa Interface</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Mga Wika sa Interface</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Offline at Pribadong Data</div></div>
           <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Native SwiftUI Design</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Libre, Walang Subscription</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Ituro ang iyong camera para buksan sa App Store">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Ituro ang iyong camera para buksan sa App Store</div>
@@ -423,13 +515,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Galugarin ang Bawat Screen ng JW Ministry</h2>
+          <h2>Galugarin ang Bawat Screen ng JW&nbsp;Ministry</h2>
           <p>Mga aktwal na screenshot mula sa app. I-browse ang lahat ng 8 screen — mula sa live ministry timer at listahan ng mga Bible students hanggang sa pioneer ang mga layunin sa kalendaryo, territory card, at OLED dark mode.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Wika ng interface sa mga screenshot:</span>
               <strong id="active-shot-lang-name">Filipino</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Filipino/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -443,94 +547,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Filipino/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Simulan ang Tab at Live Timer — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Filipino/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Simulan ang Tab at Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Simulan ang Tab at Live Timer</h3><p>Subaybayan ang oras ng iyong ministeryo hanggang sa pangalawa (08:04:08). I-pause, i-save para mag-ulat, o i-reset sa isang tap. Dagdagan ang mga pag-aaral sa Bibliya sa panahon ng sesyon, ilakip ang mga partikular na estudyante sa Bibliya (hal., Alex), magsulat ng mga tala ng sesyon (numero ng teritoryo, kasama), at tingnan ang kabuuang oras na ginugol ngayon.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Filipino/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Mga Espirituwal na Gawi at Pag-unlad — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Filipino/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Mga Espirituwal na Gawi at Pag-unlad — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Mga Espirituwal na Gawi at Pag-unlad</h3><p>Subaybayan ang pang-araw-araw, lingguhan, at buwanang espirituwal na mga gawi (Araw-araw na Teksto, pagbabasa ng Bibliya, paghahanda sa pulong, Pampamilyang Pagsamba), buksan ang Pang-araw-araw na Teksto sa JW Library, at magdagdag ng mga custom na gawi.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Filipino/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Iskedyul sa Pagbasa ng Bibliya — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Filipino/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Iskedyul sa Pagbasa ng Bibliya — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Iskedyul sa Pagbasa ng Bibliya</h3><p>Interactive grid ng lahat ng 66 na aklat sa Bibliya na may 5 ruta ng pagbabasa (Classic, Chronological, Gospels First, Balanced, Shortest First), forecast ng petsa ng pagtatapos, at 1-tap na pagbabasa sa JW Library.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Filipino/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Tagapamahala ng mga Estudyante ng Bibliya — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Filipino/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Tagapamahala ng mga Estudyante ng Bibliya — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Tagapamahala ng mga Estudyante ng Bibliya</h3><p>Panatilihin ang isang organisadong listahan ng iyong mga estudyante sa Bibliya. Itala ang eksaktong pag-aaral na publikasyon, aralin, at seksyon (halimbawa: 'Enjoy Life Forever!, lesson 24, section 3') at magdagdag ng mga bagong estudyante sa ilang segundo.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Filipino/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Taon ng Serbisyo at Buwanang Ulat — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Filipino/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Taon ng Serbisyo at Buwanang Ulat — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Taon ng Serbisyo at Buwanang Ulat</h3><p>Lumipat sa pagitan ng mga taon ng serbisyo (2025–2026, 2026–2027), subaybayan ang kabuuang oras ng taon ng serbisyo at natitirang oras, suriin bawat buwan gamit ang mga detalyadong log ng session, mga bilang ng pag-aaral, mga tag ng mag-aaral, at ibahagi ang iyong buwanang ulat sa ika-1.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Filipino/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Pioneer Calendar at Pag-unlad ng Layunin — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Filipino/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Pioneer Calendar at Pag-unlad ng Layunin — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Pioneer Calendar at Pag-unlad ng Layunin</h3><p>Tingnan ang iyong kasalukuyang tungkulin (Regular pioneer – 50 h, Auxiliary 15/30 h, o Publisher) at personal na buwanang target (hal., 55 h). Ipinapakita ng visual progress bar ang mga oras na nakumpleto ngayong buwan, mga natitirang buwanang oras, at balanse sa buong taon ng serbisyo kasama ng iyong pang-araw-araw na iskedyul.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Filipino/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Mga Territory Card at Door-to-Door Log — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Filipino/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Mga Territory Card at Door-to-Door Log — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Mga Territory Card at Door-to-Door Log</h3><p>Maglakip ng mga larawan ng mga mapa o gusali ng teritoryo (hal., Teritoryo A-8), mga address ng filter, at i-log ang bawat pagbisita na may petsa, katayuan ng pagbisita ('Unang pagbisita', 'Wala sa bahay', 'Pagtanggi'), at mga tala sa pintuan tulad ng 'Walang intercom'.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Filipino/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Mga Flexible na Setting at Cloud Backup — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Filipino/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Mga Flexible na Setting at Cloud Backup — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Mga Flexible na Setting at Cloud Backup</h3><p>I-export o i-import ang buong JSON backup sa pamamagitan ng mga nangungunang cloud button. I-configure ang iyong tungkulin sa serbisyo, custom na buwanang target na oras, Setyembre–Agosto ng taon ng serbisyo, mga paalala sa 1st-of-the-month na ulat sa 20:00, at mga notification sa pagbalik-bisita pagkatapos ng N araw.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Filipino/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED Dark Mode (Timer) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Filipino/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED Dark Mode (Timer) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. True Black OLED Dark Mode (Timer)</h3><p>Idinisenyo para sa kaginhawahan sa panahon ng pagsaksi sa gabi at pagtitipid ng baterya sa mga OLED na iPhone. Ang mga high-contrast na purple accent ay nagpapanatiling malinaw ang mga kontrol sa anumang liwanag.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Filipino/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Dark Mode (Mga Setting at Layunin) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Filipino/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Dark Mode (Mga Setting at Layunin) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED Dark Mode (Mga Setting at Layunin)</h3><p>Ang bawat screen, sheet, at widget ay walang putol na umaangkop sa iOS system na Light at Dark appearances.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Dinisenyo hanggang sa pinakamaliit na detalye.</h2>
+          <p>Ang mga highlight ng JW&nbsp;Ministry 2.3 — mabilis, mahinahon, at maingat na ginawa para sa mga Apple device.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Pangkalahatang-ideya ng Taon ng Serbisyo</span><div class="ab-big-num">365</div></div><div><h3>Interactive na 365-araw na heatmap ng aktibidad</h3><p>Tingnan ang iyong buong taon ng paglilingkod sa isang sulyap, kumpleto sa Mga Oras ng Kredito at mga taunang kabuuan ng pioneer.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Mas malawak na Suporta</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad at iPhone Duo</h3><p>Available muli sa mas maraming device gamit ang native Dynamic Island, Mga Live na Aktibidad, at mga foldable na layout.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Mga Wika sa Interface</span><div class="ab-big-num">60+</div></div><div><h3>Tunay na global na lokalisasyon</h3><p>Halos doble ang dami ng mga wika kaysa sa mga alternatibo. Awtomatikong tumutugma ang mga widget at alerto sa iyong device.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">On-Device at Offline</span><div class="ab-big-num">100%</div></div><div><h3>Pribado ayon sa disenyo</h3><p>Walang mga account, walang mga panlabas na server, walang mga tagasubaybay. 1-tap ang JSON + Photos backup sa iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Magpakailanman. Zero Ads.</span><div class="ab-big-num">Free</div></div><div><h3>Walang mga subscription o paywall</h3><p>Bawat feature — Spiritual Garden, My Assignment, at Bible Reading Schedule — ay 100% libre.</p></div></article></div>
       </div>
     </section>
 
@@ -593,22 +707,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Ano ang Bago sa Bersyon 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Ano ang Bago sa Bersyon 2.3 (kasama ang 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Suporta sa iOS 16+ at «Aking Mga Assignment»:</strong> magagamit muli sa higit pang mga device; Ang home screen ay nagpapakita ng hanggang 3 paparating na takdang-aralin (kalagitnaan ng linggo, katapusan ng linggo, kasama ang bagong kategoryang «Iba pa» para sa mga personal na gawain), at ang mga timer pills (+ / −) ay nalalapat kaagad.</li>
+            <li><strong>Pangkalahatang-ideya ng Taon ng Serbisyo (365-Day Heatmap):</strong> interactive na 365-araw na heatmap ng aktibidad na may detalyadong taunang buod ng ministeryo.</li>
+            <li><strong>«Mga Oras ng Kredito» at Malinis na Pag-export ng Publisher:</strong> subaybayan ang mga oras ng kredito na kasama sa mga taunang kabuuan ng pioneer at nakalista nang hiwalay sa mga pag-export ng ulat, kasama ang malinis na format ng ulat para sa Mga Publisher.</li>
+            <li><strong>Tagasubaybay ng Panahon ng Paghawak ng Teritoryo:</strong> awtomatikong 2-linggong paalala sa pagbabalik at one-tap na paglilinis ng tala (habang pinapanatili ang mga address at mga markang «Huwag tumawag»).</li>
+            <li><strong>Interactive na «Spiritual Garden» at Mga Gantimpala:</strong> palaguin ang iyong hardin, kumita ng mga parangal para sa patuloy na pag-abot ng mga layunin, at magtakda ng matalinong mga paalala para sa mga espirituwal na gawi at mga plano sa kalendaryo.</li>
+            <li><strong>Pinahusay na Link ng mga Estudyante ng Bibliya at JW Library:</strong> natatanging buwanang bilang ng estudyante, mabilis na pag-edit/pag-alis mula mismo sa ulat, at awtomatikong pag-redirect ng App Store kung hindi naka-install ang JW Library.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Bagong Spiritual Habits tracker sa Start tab: Araw-araw/Lingguhan/Buwanang pag-usad, custom na gawi, Marital Status setting para sa Pampamilyang Pagsamba, at isang apurahang paalala sa ulat sa ika-5.</li>
             <li>Iskedyul sa Pagbasa ng Bibliya: 5 ruta ng pagbabasa, pagsubaybay sa kabanata sa lahat ng 66 na aklat, pagtataya sa petsa ng pagkakumpleto, at 1-tap na 'Basahin sa JW Library' na mga link.</li>
             <li>Pagsubaybay sa Dalawahang Layunin sa Kalendaryo at Mga Widget: tingnan pareho ang iyong kinakailangan sa tungkulin (hal., 30 h / 50 h) at karagdagang personal na buwanang target sa isang dual progress ring.</li>
             <li>Buong adaptive na suporta sa layout para sa mga foldable na iPhone Duo screen at iPadOS.</li>
             <li>Nagdagdag ng mga link na 'Ibahagi ang App' at 'Website ng App' sa Mga Setting.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Kabuuan ng mga awtomatikong buwanang nakaplanong oras sa Calendar na may dalawahang Planned vs. Actual progress bar.</li>
             <li>1-swipe na conversion ng anumang naka-iskedyul na sesyon ng ministeryo sa Kalendaryo nang direkta sa isang buwanang entry sa Ulat.</li>
             <li>Instant na paghahanap ayon sa address ng kalye o pangalan ng residente sa buong Teritoryo, kasama ang 10 kulay na tema para sa mga card ng teritoryo.</li>
@@ -619,14 +742,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Bago sa v2.2 – v2.3 • Interactive Preview</span>
+              <h2>Ang iyong buong taon ng paglilingkod, sa isang sulyap.</h2>
+              <p>Ipinapakita ng 365-araw na heatmap ng Pangkalahatang-ideya ng Taon ng Serbisyo ang iyong pang-araw-araw na bilis, Oras ng Kredito, at taunang balanse ng pioneer. Mag-hover o mag-tap anumang araw:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Kabuuan ng Taon ng Serbisyo</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Mga Aktibong Araw</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Nauna sa Layunin</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Mag-hover o i-tap ang anumang araw na parisukat upang siyasatin</span>
+            <span class="heatmap-legend">Mas kaunti <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Higit pa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Bakit Lumipat sa JW Ministry ang mga Publisher at Pioneer</h2>
+          <h2>Bakit Lumipat sa JW&nbsp;Ministry ang mga Publisher at Pioneer</h2>
           <p>Magkatabi na paghahambing para sa pagsubaybay sa paglilingkod sa larangan, pag-iiskedyul ng pioneer, at pamamahala sa teritoryo.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Tampok</th><th class="">Papel Notebook</th><th class="">Mga Legacy na App</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Live Ministry Timer sa Lock Screen at Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Oo (Mga Live na Aktibidad)</td></tr><tr><td class="">Pioneer Goal Calculator (15, 30, 50, 100h) at 600h Taon ng Serbisyo</td><td class="">Manu-manong pagkalkula</td><td class="">Bahagyang</td><td class="highlight-col">Awtomatiko + Custom na Layunin</td></tr><tr><td class="">Binalak kumpara sa Aktwal na Kalendaryo at I-swipe-to-Report na Conversion</td><td class="">No</td><td class="">No</td><td class="highlight-col">Built-in na 1-Swipe Workflow</td></tr><tr><td class="">Tagabuo ng Apartment Building + Mga Larawan ng Teritoryo at 10 Tag na Kulay</td><td class="">Mga slip ng papel</td><td class="">Text lang</td><td class="highlight-col">Mga Buong Visual Card + Paghahanap</td></tr><tr><td class="">Mga Paalala sa Return Visit at Notification ng 1st-of-the-Month na Ulat</td><td class="">No</td><td class="">Basic</td><td class="highlight-col">Mga Notification ng Smart iOS</td></tr><tr><td class="">100% On-Device Privacy at Buong iCloud Drive Backup na may Mga Larawan</td><td class="">Madaling mawala</td><td class="">Madalas masira sa bagong iOS</td><td class="highlight-col">Offline at Instant Restore</td></tr><tr><td class="">Native Support para sa Pinakabagong iOS, iPad, OLED Dark Mode at 35+ na Wika</td><td class="">—</td><td class="">Itinigil</td><td class="highlight-col">Modernong SwiftUI Architecture</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Tampok</th><th class="">Papel Notebook</th><th class="">Mga Legacy na App</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Live Ministry Timer sa Lock Screen at Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Oo (Mga Live na Aktibidad)</td></tr><tr><td class="">Pioneer Goal Calculator (15, 30, 50, 100h) at 600h Taon ng Serbisyo</td><td class="">Manu-manong pagkalkula</td><td class="">Bahagyang</td><td class="highlight-col">Awtomatiko + Custom na Layunin</td></tr><tr><td class="">Binalak kumpara sa Aktwal na Kalendaryo at I-swipe-to-Report na Conversion</td><td class="">No</td><td class="">No</td><td class="highlight-col">Built-in na 1-Swipe Workflow</td></tr><tr><td class="">Tagabuo ng Apartment Building + Mga Larawan ng Teritoryo at 10 Tag na Kulay</td><td class="">Mga slip ng papel</td><td class="">Text lang</td><td class="highlight-col">Mga Buong Visual Card + Paghahanap</td></tr><tr><td class="">Mga Paalala sa Return Visit at Notification ng 1st-of-the-Month na Ulat</td><td class="">No</td><td class="">Basic</td><td class="highlight-col">Mga Notification ng Smart iOS</td></tr><tr><td class="">100% On-Device Privacy at Buong iCloud Drive Backup na may Mga Larawan</td><td class="">Madaling mawala</td><td class="">Madalas masira sa bagong iOS</td><td class="highlight-col">Offline at Instant Restore</td></tr><tr><td class="">Native Support para sa Pinakabagong iOS, iPad, OLED Dark Mode at 60+ na Wika</td><td class="">—</td><td class="">Itinigil</td><td class="highlight-col">Modernong SwiftUI Architecture</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -635,37 +784,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Itinayo para sa Field Service at Pioneer Ministry ng mga Saksi ni Jehova</h2>
-          <p>Kung paano tinutulungan ng JW Ministry ang mga mamamahayag, auxiliary pioneer, regular pioneer, at special pioneer na ayusin ang kanilang taon ng paglilingkod.</p>
+          <p>Kung paano tinutulungan ng JW&nbsp;Ministry ang mga mamamahayag, auxiliary pioneer, regular pioneer, at special pioneer na ayusin ang kanilang taon ng paglilingkod.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Regular at Special Pioneer Ministry</span>
           <h3>Mga Regular at Special Pioneer (50, 90 at 100 Oras / 600-Oras na Taon ng Serbisyo)</h3>
-          <p>Ang paglilingkod bilang isang regular pioneer ay nangangailangan ng pagsubaybay kapuwa sa iyong 50-oras na buwanang target at sa iyong 600-oras na tunguhin sa Setyembre–Agosto taon ng paglilingkod. Awtomatikong kinakalkula ng JW Ministry ang iyong nakumpletong oras ng ministeryo, natitirang buwanang balanse, at buong taon ng paglilingkod. Magtakda ng pasadyang personal na buwanang layunin (hal., 55 oras), mag-iskedyul ng mga araw ng ministeryo sa Kalendaryo, at ihambing ang iyong mga nakaplanong oras sa iyong aktwal na naiulat na oras.</p>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Aktwal: 50 h / 50 h</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Taon ng Serbisyo: 604 / 600 h</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
+          <p>Ang paglilingkod bilang isang regular pioneer ay nangangailangan ng pagsubaybay kapuwa sa iyong 50-oras na buwanang target at sa iyong 600-oras na tunguhin sa Setyembre–Agosto taon ng paglilingkod. Awtomatikong kinakalkula ng JW&nbsp;Ministry ang iyong nakumpletong oras ng ministeryo, natitirang buwanang balanse, at buong taon ng paglilingkod. Magtakda ng pasadyang personal na buwanang layunin (hal., 55 oras), mag-iskedyul ng mga araw ng ministeryo sa Kalendaryo, at ihambing ang iyong mga nakaplanong oras sa iyong aktwal na naiulat na oras.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Awtomatikong 50 h buwan-buwan at 600 h Setyembre–Agosto pagsubaybay sa taon ng serbisyo</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Pasadyang buwanang pag-override sa target na oras (hal., 55 h/buwan)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dual progress bar na naghahambing ng mga nakaiskedyul kumpara sa mga naiulat na oras</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Mga Auxiliary Pioneer at Publisher</span>
           <h3>Auxiliary Pioneer (15 & 30 Oras) at Congregation Publishers</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1st · 20:00 — Isumite ang Ulat</span></div>
+          </div>
           <p>Sumali sa isang espesyal na kampanya, pagbisita ng tagapangasiwa ng sirkito, o panahon ng Memoryal bilang isang auxiliary pioneer? Ilipat ang iyong tungkulin sa Auxiliary Pioneer (15 h o 30 h) sa ilang segundo. Maaaring mag-log ang mga mamamahayag ng kongregasyon sa araw-araw na mga sesyon sa ministeryo, subaybayan ang mga pag-aaral sa Bibliya, at paganahin ang awtomatikong abiso sa ika-1 ng bawat buwan sa 20:00 upang hindi mo makalimutang isumite ang iyong ulat sa paglilingkod sa larangan.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>One-tap switch sa 15 h o 30 h Auxiliary Pioneer na mga layunin</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Instant na buwanang pag-format at pagbabahagi ng ulat sa ika-1</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Magiliw na paalala na abiso sa ika-1 ng bawat buwan sa 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Bahay-bahay at Personal na Teritoryo</span>
           <h3>Mga Bahay-Bahay na Teritoryo, Bumubuo ng Apartment, at Mga Pagbabalikang Pagbisita</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Teritoryo A-8 · Gusali 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Palitan ang mga papel na slip ng mga nakaayos na digital territory card. Maglakip ng mga larawan ng mga mapa ng teritoryo, mga color-code card na may 10 naka-istilong kulay, at bumuo ng buong multi-story na mga apartment building sa pamamagitan ng mga pasukan at sahig sa isang tap. Itala ang 'Unang pagbisita', 'Wala sa bahay', o 'Pagtanggi' na mga katayuan, maghanap sa lahat ng teritoryo sa pamamagitan ng address ng kalye o pangalan ng residente, at makatanggap ng mga awtomatikong paalala kapag oras na para magsagawa ng muling pagbisita.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Multi-story apartment generator sa pamamagitan ng mga pasukan at sahig</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Mga larawan sa mapa ng teritoryo, 10 tema ng kulay at paghahanap ng instant na residente/address</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Mga paalala ng awtomatikong pagbisita sa pagbalik pagkatapos ng iyong napiling bilang ng mga araw</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Mga Pag-aaral sa Bibliya at Modernong Disenyo ng iOS</span>
           <h3>Pag-unlad ng Estudyante ng Bibliya at Pagpapalit ng Modern iOS para sa Legacy Apps</h3>
-          <p>Panatilihin ang isang detalyadong listahan ng iyong mga estudyante sa Bibliya kasama ng kanilang kasalukuyang publikasyong pang-aaral (gaya ng 'Enjoy Life Forever!'), numero ng aralin, at seksyon. Direktang ilakip ang mga mag-aaral sa iyong sesyon ng timer para palaging tumpak ang iyong buwanang bilang ng pag-aaral. Gawing native gamit ang SwiftUI para sa pinakabagong mga modelo ng iPhone at iPad, ang JW Ministry ay ang perpektong modernong alternatibo sa mga itinigil na app tulad ng ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant, at Ministry Assistant.</p>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Tangkilikin ang Buhay Magpakailanman!</strong><span>Aralin 24 · Seksyon 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
+          <p>Panatilihin ang isang detalyadong listahan ng iyong mga estudyante sa Bibliya kasama ng kanilang kasalukuyang publikasyong pang-aaral (gaya ng 'Enjoy Life Forever!'), numero ng aralin, at seksyon. Direktang ilakip ang mga mag-aaral sa iyong sesyon ng timer para palaging tumpak ang iyong buwanang bilang ng pag-aaral. Gawing native gamit ang SwiftUI para sa pinakabagong mga modelo ng iPhone at iPad, ang JW&nbsp;Ministry ay ang perpektong modernong alternatibo sa mga itinigil na app tulad ng ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant, at Ministry Assistant.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Subaybayan ang mga eksaktong aralin sa 'Enjoy Life Forever!' para sa bawat mag-aaral</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Built native para sa iOS at iPadOS na may Dynamic Island at OLED Dark Mode</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Kumpletuhin ang modernong kapalit para sa legacy na ServicePlanner at MyTime app</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Mga Popular na Paghahanap sa Field Service na Sinasaklaw ng JW Ministry:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Mga Popular na Paghahanap sa Field Service na Sinasaklaw ng JW&nbsp;Ministry:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">app ng paglilingkod sa larangan ng saksi ni Jehova</span>
             <span class="seo-tag">ulat ng paglilingkod sa larangan ng mga saksi ni Jehova</span>
             <span class="seo-tag">mga oras ng pagpapayunir ng saksi ni Jehova</span>
@@ -690,12 +866,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Minamahal ng Mga Publisher at Pioneer sa Buong Mundo</h2>
-          <p>Tunay na feedback mula sa mga kapatid na gumagamit ng JW Ministry sa kanilang pang-araw-araw na paglilingkod sa larangan.</p>
+          <p>Tunay na feedback mula sa mga kapatid na gumagamit ng JW&nbsp;Ministry sa kanilang pang-araw-araw na paglilingkod sa larangan.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Ang pagkakaroon ng mga buwanang nakaplanong oras na awtomatikong sumama sa Kalendaryo kasama ng aking aktwal na naiulat na mga oras ay isang laro changer para sa pagpapanatili ng aking 50-oras na iskedyul sa track.”</p><div class="review-author">Alex, Regular Pioneer</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Ang Lock Screen Live Activity timer at 1-swipe na conversion mula sa Calendar ay nagpaplanong Mag-ulat ng mga entry ay ginagawang 15 at 30 oras na walang hirap ang pagsubaybay. Malinis, mabilis, at 100% pribado.”</p><div class="review-author">Sarah, Auxiliary Pioneer</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Pinalitan ng generator ng apartment building at instant search sa buong teritoryo ang lahat ng papel ko. Ang mga paalala sa pagbalik-bisita ay nakakatulong sa akin na hindi makaligtaan ang isang follow-up.”</p><div class="review-author">David, Tagapaglathala ng Kongregasyon</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ I-pause ang paggalaw" data-play="▶ Ipagpatuloy ang paggalaw" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ I-pause ang paggalaw</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Game changer para sa mga pioneer</div><p class="rev-pro-body">Ang pagkakaroon ng buwanang nakaplanong mga oras ay awtomatikong sumasama sa aking aktwal na naiulat na mga oras ay nagpapanatili sa aking 50-oras na iskedyul sa track.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Espirituwal na Hardin at Gawi</div><p class="rev-pro-body">Ang pag-check off ng Daily Text at pagbabasa ng Bibliya gamit ang 1-tap na mga link ng JW Library ay ginagawang madali ang pang-araw-araw na espirituwal na gawain.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Malinis, mabilis at pribado</div><p class="rev-pro-body">Ang timer ng Lock Screen Live na Aktibidad at 1-swipe na conversion mula sa mga plano ng Calendar upang Mag-ulat ng mga entry ay gumagana nang walang putol.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Pinalitan lahat ng papel slip</div><p class="rev-pro-body">Ang generator ng apartment at territory holding period tracker na may one-tap note cleanup ay napakatalino.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Game changer para sa mga pioneer</div><p class="rev-pro-body">Ang pagkakaroon ng buwanang nakaplanong mga oras ay awtomatikong sumasama sa aking aktwal na naiulat na mga oras ay nagpapanatili sa aking 50-oras na iskedyul sa track.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Espirituwal na Hardin at Gawi</div><p class="rev-pro-body">Ang pag-check off ng Daily Text at pagbabasa ng Bibliya gamit ang 1-tap na mga link ng JW Library ay ginagawang madali ang pang-araw-araw na espirituwal na gawain.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Malinis, mabilis at pribado</div><p class="rev-pro-body">Ang timer ng Lock Screen Live na Aktibidad at 1-swipe na conversion mula sa mga plano ng Calendar upang Mag-ulat ng mga entry ay gumagana nang walang putol.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Pinalitan lahat ng papel slip</div><p class="rev-pro-body">Ang generator ng apartment at territory holding period tracker na may one-tap note cleanup ay napakatalino.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Ang 365-araw na heatmap ay kahanga-hanga</div><p class="rev-pro-body">Ang Pangkalahatang-ideya ng Taon ng Serbisyo sa v2.2/2.3 ay mukhang isang katutubong Apple app at talagang nag-uudyok sa pagiging pare-pareho.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero ads, 100% offline</div><p class="rev-pro-body">Walang pag-sign up, walang subscription, gumagana sa mga basement na walang signal, at nagre-restore sa loob ng ilang segundo sa pamamagitan ng iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Ang mga oras ng kredito ay ginawa nang tama</div><p class="rev-pro-body">Panghuli, isang app na may kasamang Credit Hours sa mga pioneer na taunang kabuuan at malinis na inilista ang mga ito kapag nag-e-export ng mga ulat.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Napakarilag sa iPad</div><p class="rev-pro-body">Ang pagrepaso sa aking iskedyul ng pagbabasa ng Bibliya at Aking Mga Assignment sa iPad sa gabi ay parang kalmado at walang hirap.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Ang 365-araw na heatmap ay kahanga-hanga</div><p class="rev-pro-body">Ang Pangkalahatang-ideya ng Taon ng Serbisyo sa v2.2/2.3 ay mukhang isang katutubong Apple app at talagang nag-uudyok sa pagiging pare-pareho.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zero ads, 100% offline</div><p class="rev-pro-body">Walang pag-sign up, walang subscription, gumagana sa mga basement na walang signal, at nagre-restore sa loob ng ilang segundo sa pamamagitan ng iCloud Drive.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Ang mga oras ng kredito ay ginawa nang tama</div><p class="rev-pro-body">Panghuli, isang app na may kasamang Credit Hours sa mga pioneer na taunang kabuuan at malinis na inilista ang mga ito kapag nag-e-export ng mga ulat.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Napakarilag sa iPad</div><p class="rev-pro-body">Ang pagrepaso sa aking iskedyul ng pagbabasa ng Bibliya at Aking Mga Assignment sa iPad sa gabi ay parang kalmado at walang hirap.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -703,7 +887,7 @@
     <section id="languages">
       <div class="container">
         <div class="loc-box">
-          <h2>Ganap na Na-localize sa 35+ Wika</h2>
+          <h2>Ganap na Na-localize sa 60+ Wika</h2>
           <p style="color: var(--muted); margin-top: 6px;">Ang interface ng app, mga widget, at mga notification ay awtomatikong tumutugma sa wika ng iyong device:</p>
           <div class="loc-cloud">
             <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'English', this)" title="Preview English screenshots">English</span>
@@ -741,6 +925,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -751,48 +962,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Independent at Ad-Free na Proyekto</span>
-            <h2>Suportahan ang Pag-unlad ng JW Ministry</h2>
-            <p>Ang JW Ministry ay nilikha at pinananatili ng isang independiyenteng developer para sa personal na paggamit. Walang mga ad, walang bayad na tier, at walang mga subscription. Kung pinapadali ng app ang iyong ministeryo, maaari mong suportahan ang mga update sa iOS sa hinaharap at pag-renew ng lisensya ng Apple Developer:</p>
+            <h2>Suportahan ang Pag-unlad ng JW&nbsp;Ministry</h2>
+            <p>Ang JW&nbsp;Ministry ay nilikha at pinananatili ng isang independiyenteng developer para sa personal na paggamit. Walang mga ad, walang bayad na tier, at walang mga subscription. Kung pinapadali ng app ang iyong ministeryo, maaari mong suportahan ang mga update sa iOS sa hinaharap at pag-renew ng lisensya ng Apple Developer:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Suporta sa pamamagitan ng Card (Worldwide)</h3>
               <p>Mabilis na isang beses na tip o buwanang suporta mula sa anumang bansa sa pamamagitan ng Boosty o Patreon:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Suporta sa Boosty (Mga Card / Apple Pay)</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Suporta sa Patreon</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Direktang Paglipat ng Crypto (0% Bayad sa Platform)</h3>
-              <p>Agad na paglipat nang direkta sa wallet ng developer:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (TRC-20 / TRON Network lang):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Kinopya!" onclick="copyWalletText('usdt-addr', this)">Kopyahin</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Iba pang paraan ng pagbabayad (Crypto · 0% na bayad)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Agad na paglipat nang direkta sa wallet ng developer:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (TRC-20 / TRON Network lang):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Kinopya!" onclick="copyWalletText('usdt-addr', this)">Kopyahin</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (TON Network):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Kinopya!" onclick="copyWalletText('ton-addr', this)">Kopyahin</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (TON Network):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Kinopya!" onclick="copyWalletText('ton-addr', this)">Kopyahin</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -805,33 +1021,71 @@
           <h2>Mga Madalas Itanong</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Paano tinutulungan ng JW Ministry ang JW Library para sa mga Saksi ni Jehova?</summary><p>Bagaman ginagamit ang JW Library sa pagbabasa ng Bibliya, mga publikasyon, at mga pulong ng kongregasyon, ang JW Ministry ay sadyang binuo para sa pagsubaybay sa iyong personal na ministeryo sa larangan: pagtala ng mga oras ng ulat sa paglilingkod sa larangan, pagpaplano ng iyong iskedyul ng regular o auxiliary pioneer (15, 30, 50, o 100 oras), pamamahala ng mga personal na rekord ng teritoryo, at pagsubaybay sa mga estudyante sa Bibliya.</p></details>
+          <details class="faq-item"><summary>Paano tinutulungan ng JW&nbsp;Ministry ang JW Library para sa mga Saksi ni Jehova?</summary><p>Bagaman ginagamit ang JW Library sa pagbabasa ng Bibliya, mga publikasyon, at mga pulong ng kongregasyon, ang JW&nbsp;Ministry ay sadyang binuo para sa pagsubaybay sa iyong personal na ministeryo sa larangan: pagtala ng mga oras ng ulat sa paglilingkod sa larangan, pagpaplano ng iyong iskedyul ng regular o auxiliary pioneer (15, 30, 50, o 100 oras), pamamahala ng mga personal na rekord ng teritoryo, at pagsubaybay sa mga estudyante sa Bibliya.</p></details>
           <details class="faq-item"><summary>Saan nakaimbak ang aking mga tala sa ministeryo at mga tala sa teritoryo?</summary><p>Eksklusibo sa iyong device (iPhone o iPad). Ang app ay walang panlabas na database o cloud server, na tinitiyak ang kumpletong pagiging kumpidensyal ng iyong mga personal na tala at address.</p></details>
           <details class="faq-item"><summary>Paano ko ililipat ang aking data sa isang bagong iPhone o iPad?</summary><p>Buksan ang tab na Mga Setting at i-tap ang icon ng Cloud Upload sa kanang sulok sa itaas para mag-export ng buong backup na file (kabilang ang mga larawan sa teritoryo) sa iCloud Drive o AirDrop. Sa iyong bagong device, i-tap ang icon ng Cloud Download para i-restore ang lahat sa isang tap.</p></details>
           <details class="faq-item"><summary>Paano gumagana ang mga awtomatikong paalala sa pagbalik-bisita?</summary><p>Sa Mga Setting → Mga Notification, paganahin ang 'Ipaalala ang tungkol sa mga pagbisitang muli sa mga address' at itakda ang pagitan (halimbawa, 3 araw). Kung hindi ka pa nakakapag-log ng follow-up na pagbisita sa isang address sa loob ng panahong iyon, malumanay na ipapaalala sa iyo ng app.</p></details>
           <details class="faq-item"><summary>Sinusuportahan ba ng app ang Setyembre–Agosto ng Taon ng Serbisyo?</summary><p>Oo! Parehong kinakalkula ng tab na Ulat at buod ng Kalendaryo ang buwanan at taunang oras sa opisyal na taon ng paglilingkod noong Setyembre–Agosto, kasama ang mga natitirang oras patungo sa iyong taunang layunin sa pagpapayunir.</p></details>
-          <details class="faq-item"><summary>Ang JW Ministry ba ay isang magandang kapalit para sa ServicePlanner o MyTime sa iPhone?</summary><p>Oo! Aktibong pinapanatili ang JW Ministry para sa pinakabagong mga release ng iOS at iPadOS, na nagtatampok ng Mga Live na Aktibidad sa Lock Screen at Dynamic Island, mga interactive na widget ng Home Screen, generator ng gusali ng apartment, Planned vs. Aktwal na pagsubaybay sa kalendaryo, at 1-tap na mga backup ng iCloud Drive.</p></details>
+          <details class="faq-item"><summary>Ang JW&nbsp;Ministry ba ay isang magandang kapalit para sa ServicePlanner o MyTime sa iPhone?</summary><p>Oo! Aktibong pinapanatili ang JW&nbsp;Ministry para sa pinakabagong mga release ng iOS at iPadOS, na nagtatampok ng Mga Live na Aktibidad sa Lock Screen at Dynamic Island, mga interactive na widget ng Home Screen, generator ng gusali ng apartment, Planned vs. Aktwal na pagsubaybay sa kalendaryo, at 1-tap na mga backup ng iCloud Drive.</p></details>
           <details class="faq-item"><summary>Ganap bang gumagana ang app nang offline sa panahon ng ministeryo sa pintuan-bahay?</summary><p>Talagang. Lahat ng timer, mapa ng teritoryo, rekord ng apartment, at tala ng estudyante sa Bibliya ay gumagana nang 100% offline nang hindi nangangailangan ng mobile data o Wi-Fi.</p></details>
           <details class="faq-item"><summary>Maaari ko bang i-convert ang isang nakaplanong kaganapan sa ministeryo sa Kalendaryo sa isang ulat na entry?</summary><p>Oo. Mag-swipe lang sa anumang nakaplanong sesyon ng ministeryo sa Kalendaryo at i-tap ang 'Upang Mag-ulat' — ang tagal ay awtomatikong naka-log in sa iyong buwanang ulat at ibabawas sa iyong mga natitirang nakaplanong oras.</p></details>
-          <details class="faq-item"><summary>May kasama bang Bible Reading Schedule ang JW Ministry kasama ng JW Library?</summary><p>Oo! Sa ilalim ng tab na Mga Habit sa Start screen, makakakuha ka ng interactive na 66-aklat na Iskedyul sa Pagbasa ng Bibliya na may 5 ruta sa pagbabasa (Classic, Chronological, Gospels First, Balanced Mix, Shortest First), isang hula sa petsa ng pagtatapos, at 1-tap na 'Read in JW Library' na mga link para sa susunod na hindi pa nababasang chapter at Daily Text.</p></details>
+          <details class="faq-item"><summary>May kasama bang Bible Reading Schedule ang JW&nbsp;Ministry kasama ng JW Library?</summary><p>Oo! Sa ilalim ng tab na Mga Habit sa Start screen, makakakuha ka ng interactive na 66-aklat na Iskedyul sa Pagbasa ng Bibliya na may 5 ruta sa pagbabasa (Classic, Chronological, Gospels First, Balanced Mix, Shortest First), isang hula sa petsa ng pagtatapos, at 1-tap na 'Read in JW Library' na mga link para sa susunod na hindi pa nababasang chapter at Daily Text.</p></details>
           <details class="faq-item"><summary>Paano gumagana ang tagasubaybay ng Spiritual Habits?</summary><p>Hinahayaan ka nitong suriin ang pang-araw-araw, lingguhan, at buwanang espirituwal na mga gawi (Araw-araw na Teksto, pagbabasa ng Bibliya, paghahanda sa pulong, Personal na Pag-aaral, Pampamilyang Pagsamba, JW Broadcasting, at pagsusumite ng ulat) gamit ang visual progress ring at suporta para sa custom na mga gawi.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Ang iyong ministeryo, nasa landas.</h2>
+            <p>I-download ang JW&nbsp;Ministry nang libre para sa iPhone, iPad, at iPhone Duo. Sinusuportahan ang iOS 16 at mas bago.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> I-download sa App Store</a>
+            </div>
+            <div class="final-cta-meta">Libre magpakailanman · Walang mga ad · 60+ wika · 100% pribado</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>I-scan para mag-download</span>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/fil/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Iskedyul sa Pagbasa ng Bibliya →</a>
-      <a href="/fil/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Calculator ng Iskedyul ng Pioneer →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/fil/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Iskedyul sa Pagbasa ng Bibliya</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/fil/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Calculator ng Iskedyul ng Pioneer</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Patakaran sa Privacy</a>
+        <a href="../privacy-policy.html">Patakaran sa Privacy</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">Suporta at Feedback sa GitHub</a>
         <a href="mailto:jwministry.app@outlook.com">Makipag-ugnayan sa Developer (jwministry.app@outlook.com)</a>
       </div>
@@ -841,9 +1095,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone at iPad • Libre</div>
       </div>
     </div>

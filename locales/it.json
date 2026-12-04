@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, testimoni, geova, servizio di campo, territori, rapporto, pioniere, ore, bibbia, studio, visita ulteriore, calendario, timer, abitudini spirituali, widget, note",
   "nav_screens": "Schermate",
   "nav_features": "Funzioni",
-  "nav_languages": "35+ Lingue",
+  "nav_languages": "60+ Lingue",
   "nav_privacy": "Privacy",
   "nav_donate": "Sostieni",
   "nav_faq": "FAQ",
-  "badge": "Disponibile per iPhone e iPad • Versione 2.0.1 • 35+ Lingue",
+  "badge": "Disponibile per iPhone e iPad • Versione 2.3 • 60+ Lingue",
   "hero_title": "Servizio di campo, rapporto, pionieri, territori e lettura biblica",
   "hero_sub": "App gratuita e privata per Testimoni di Geova su iPhone e iPad: timer con widget, rapporto mensile, calendario del pioniere, territori personali, visite ulteriori, studi biblici, abitudini spirituali e programma di lettura della Bibbia.",
   "cta_appstore": "Scarica su App Store",
   "cta_donate": "Sostieni lo sviluppatore",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Lingue incluse",
   "stat_2_val": "100%",
   "stat_2_lbl": "Locale e privato",
@@ -192,7 +192,7 @@
     "Funzionalità",
     "Appunti cartacei",
     "Vecchie App",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -232,7 +232,7 @@
       "100% Offline e sicuro"
     ],
     [
-      "Supporto nativo per nuovo iOS, iPad, modalità OLED e 35+ lingue",
+      "Supporto nativo per nuovo iOS, iPad, modalità OLED e 60+ lingue",
       "—",
       "Non aggiornate",
       "Design nativo SwiftUI"
@@ -368,11 +368,11 @@
     "Piena compatibilità con le ultime versioni di iOS e iPadOS e protezione avanzata dei backup."
   ],
   "bible_page": {
-    "title": "5 piani di lettura della Bibbia e abitudini spirituali | JW Ministry",
-    "desc": "Comodo programma giornaliero di lettura della Bibbia per iPhone e iPad: tutti i 66 libri, 5 opzioni (classico, cronologico e altri), stima di fine e integrazione con JW Library.",
+    "title": "6 piani di lettura della Bibbia e abitudini spirituali | JW Ministry",
+    "desc": "Comodo programma giornaliero di lettura della Bibbia per iPhone e iPad: tutti i 66 libri, 6 opzioni (classico, cronologico e altri), stima di fine e integrazione con JW Library.",
     "h1": "Programma di lettura della Bibbia e abitudini spirituali",
-    "intro": "Segna ogni capitolo dei 66 libri biblici, scegli tra 5 piani di lettura, controlla la data stimata di completamento e apri il capitolo successivo o la scrittura del giorno in JW Library.",
-    "routes_title": "5 piani integrati di lettura della Bibbia",
+    "intro": "Segna ogni capitolo dei 66 libri biblici, scegli tra 6 piani di lettura, controlla la data stimata di completamento e apri il capitolo successivo o la scrittura del giorno in JW Library.",
+    "routes_title": "6 piani integrati di lettura della Bibbia",
     "s1_t": "Griglia interattiva di 66 libri",
     "s1_d": "Segna i capitoli e monitora i progressi in tutta la Bibbia.",
     "s2_t": "Abitudini spirituali",
@@ -397,6 +397,10 @@
       [
         "5. Prima i più brevi",
         "Dai libri più brevi ai più lunghi per un rapido senso di progresso."
+      ],
+      [
+        "6. Tutta la Bibbia in un anno",
+        "Leggi l'intera Bibbia in 365 giorni: 3-4 capitoli al giorno con un chiaro indicatore dei progressi giornalieri."
       ]
     ]
   },
@@ -418,5 +422,127 @@
     "unit_h": "h",
     "cta_app": "Tieni traccia del programma nel JW Ministry",
     "cta_bible": "Programma di lettura della Bibbia"
+  },
+  "wn_title_23": "Novità nella versione 2.3 (incl. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Supporto iOS 16+ e «I miei compiti»:</strong> nuovamente disponibile su più dispositivi; La schermata iniziale mostra fino a 3 compiti imminenti (infrasettimanali, fine settimana, più la nuova categoria «Altro» per le attività personali) e le pillole del timer (+ / −) si applicano immediatamente.",
+    "<strong>Panoramica dell'anno di servizio (mappa termica di 365 giorni):</strong> mappa termica interattiva delle attività di 365 giorni con un riepilogo ministeriale annuale dettagliato.",
+    "<strong>«Ore di credito» ed esportazione pulita degli editori:</strong> tieni traccia delle ore di credito incluse nei totali annuali dei pionieri ed elencate separatamente nelle esportazioni dei rapporti, oltre a un formato di rapporto pulito per gli editori.",
+    "<strong>Tracciatore del periodo di detenzione del territorio:</strong> promemoria automatico di restituzione di 2 settimane e pulizia delle note con un solo tocco (mantenendo gli indirizzi e i contrassegni «Non chiamare»).",
+    "<strong>«Giardino spirituale» interattivo e premi:</strong> coltiva il tuo giardino, guadagna premi per aver raggiunto costantemente gli obiettivi e imposta promemoria intelligenti per abitudini spirituali e piani di calendario.",
+    "<strong>Collegamento migliorato agli Studenti Biblici e alla Biblioteca JW:</strong> conteggio mensile unico degli studenti, modifica/rimozione rapida direttamente dal rapporto e reindirizzamento automatico all'App Store se la Biblioteca JW non è installata."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Altri metodi di pagamento (Cripto · Commissione 0%)",
+    "hm_kicker": "Novità nella v2.2 – v2.3 • Anteprima interattiva",
+    "hm_title": "L'intero anno di servizio in un colpo d'occhio.",
+    "hm_sub": "La mappa termica Panoramica dell'anno di servizio di 365 giorni mostra il ritmo giornaliero, le ore di credito e il saldo annuale dei pionieri. Passa il mouse o tocca un giorno qualsiasi:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Totale anni di servizio",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Giorni attivi",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "In vista dell'obiettivo",
+    "hm_hint": "Passa il mouse o tocca un quadrato del giorno per ispezionarlo",
+    "hm_less": "Meno",
+    "hm_more": "Di più",
+    "cta_h2": "Il tuo ministero, sulla buona strada.",
+    "cta_p": "Scarica JW Ministry gratuitamente per iPhone, iPad e iPhone Duo. Supporta iOS 16 e versioni successive.",
+    "cta_meta": "Gratis per sempre · Nessuna pubblicità · Oltre 35 lingue · 100% privato",
+    "cta_qr_lbl": "Scansiona per scaricare",
+    "bento_head_t": "Progettato nei minimi dettagli.",
+    "bento_head_s": "I punti salienti di JW Ministry 2.3: veloce, calmo e realizzato con cura per i dispositivi Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Panoramica dell'anno di servizio",
+        "Mappa termica interattiva delle attività di 365 giorni",
+        "Visualizza l'intero anno di servizio a colpo d'occhio, completo di ore di credito e totali annuali pionieristici."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Supporto più ampio",
+        "iPhone, iPad e iPhone Duo",
+        "Ancora disponibile su più dispositivi con isola dinamica nativa, attività live e layout pieghevoli."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Lingue dell'interfaccia",
+        "Localizzazione veramente globale",
+        "Quasi il doppio delle lingue rispetto alle alternative. Widget e avvisi si adattano automaticamente al tuo dispositivo."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Sul dispositivo e offline",
+        "Privato per progettazione",
+        "Nessun account, nessun server esterno, zero tracker. Backup JSON + foto con 1 tocco su iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Per sempre. Zero annunci.",
+        "Nessun abbonamento o paywall",
+        "Ogni funzionalità (Giardino spirituale, I miei compiti e Programma di lettura della Bibbia) è gratuita al 100%."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Punto di svolta per i pionieri",
+        "Il totale automatico delle ore pianificate mensili insieme alle ore effettive riportate mantiene il mio programma di 50 ore in linea.",
+        "Alex · App Store"
+      ],
+      [
+        "Giardino spirituale e abitudini",
+        "Spuntare la lettura del testo quotidiano e della Bibbia con i collegamenti della Biblioteca JW con un solo tocco semplifica le routine spirituali quotidiane.",
+        "Sarah · App Store"
+      ],
+      [
+        "Pulito, veloce e privato",
+        "Il timer delle attività in tempo reale della schermata di blocco e la conversione con un solo passaggio dai piani del calendario alle voci dei rapporti funzionano perfettamente.",
+        "Hannah · App Store"
+      ],
+      [
+        "Sostituiti tutti i foglietti cartacei",
+        "Il generatore di appartamenti e il tracciatore del periodo di mantenimento del territorio con la pulizia delle note con un solo tocco sono eccezionali.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "La mappa termica di 365 giorni è fantastica",
+        "La Panoramica dell'anno di servizio nella versione 2.2/2.3 sembra un'app Apple nativa e motiva davvero la coerenza.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero pubblicità, 100% offline",
+        "Nessuna registrazione, nessun abbonamento, funziona negli scantinati senza segnale e si ripristina in pochi secondi tramite iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Ore di credito fatte bene",
+        "Finalmente un'app che include le ore di credito nei totali annuali pionieristici e le elenca in modo pulito durante l'esportazione dei report.",
+        "Nathan · App Store"
+      ],
+      [
+        "Bellissimo su iPad",
+        "Rivedere il mio programma di lettura della Bibbia e i miei compiti su iPad la sera mi sembra calmo e senza sforzo.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Metti in pausa il movimento",
+    "play_lbl": "▶ Riprendere il movimento",
+    "pi_lbl1": "Effettivo: 50 ore / 50 ore",
+    "pi_lbl2": "Anno di servizio: 604 / 600 ore",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1 · 20:00 - Invia rapporto",
+    "pi_terr": "Territorio A-8 · Edificio 1",
+    "pi_study_b": "Goditi la vita per sempre!",
+    "pi_study_t": "Lezione 24 · Sezione 3"
   }
 }

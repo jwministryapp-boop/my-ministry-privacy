@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehova, saksi, paglilingkod sa larangan, ulat, timer, pioneer, oras, bibliya, pag-aaral, kalendaryo, pagbisita muli, teritoryo, espirituwal na gawi, iskedyul ng pagbabasa ng bibliya, widget, planner, mga tala",
   "nav_screens": "Mga Screen ng App",
   "nav_features": "Lahat ng Mga Tampok",
-  "nav_languages": "35+ Wika",
+  "nav_languages": "60+ Wika",
   "nav_privacy": "Pagkapribado",
   "nav_donate": "Proyekto ng Suporta",
   "nav_faq": "FAQ",
-  "badge": "Available para sa iPhone at iPad • Bersyon 2.0.1 • 35+ Wika",
+  "badge": "Available para sa iPhone at iPad • Bersyon 2.3 • 60+ Wika",
   "hero_title": "Field Service, Pioneer Hours, Teritoryo at Pagbabasa ng Bibliya",
   "hero_sub": "Libre, 100% pribadong app para sa mga Saksi ni Jehova sa iPhone at iPad: live service timer na may mga widget, buwanang ulat, kalendaryo ng mga pioneer, mga teritoryo sa bahay-bahay, mga pagdalaw-muli, pag-aaral sa Bibliya, espirituwal na mga gawi, at 66-aklat na iskedyul ng pagbabasa ng Bibliya.",
   "cta_appstore": "I-download sa App Store",
   "cta_donate": "Suportahan ang Developer",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Mga Wika sa Interface",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline at Pribadong Data",
@@ -114,7 +114,7 @@
       "Walang pagpaparehistro, walang account, walang panlabas na server, at zero analytics. Ang lahat ng mga talaan at mga larawan sa teritoryo ay nananatili nang lokal sa iyong iPhone/iPad, na may instant backup na pag-export at pag-restore sa iCloud Drive o Files."
     ]
   ],
-  "lang_sec_title": "Ganap na Na-localize sa 35+ Wika",
+  "lang_sec_title": "Ganap na Na-localize sa 60+ Wika",
   "lang_sec_sub": "Ang interface ng app, mga widget, at mga notification ay awtomatikong tumutugma sa wika ng iyong device:",
   "donate_badge": "Independent at Ad-Free na Proyekto",
   "donate_title": "Suportahan ang Pag-unlad ng JW Ministry",
@@ -223,7 +223,7 @@
     "Tampok",
     "Papel Notebook",
     "Mga Legacy na App",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -263,7 +263,7 @@
       "Offline at Instant Restore"
     ],
     [
-      "Native Support para sa Pinakabagong iOS, iPad, OLED Dark Mode at 35+ na Wika",
+      "Native Support para sa Pinakabagong iOS, iPad, OLED Dark Mode at 60+ na Wika",
       "—",
       "Itinigil",
       "Modernong SwiftUI Architecture"
@@ -399,11 +399,11 @@
     "Buong pag-optimize para sa pinakabagong mga release ng iOS at iPadOS at pinahusay na proteksyon sa pag-backup sa device."
   ],
   "bible_page": {
-    "title": "5 Mga Plano sa Iskedyul ng Pagbasa ng Bibliya at Espirituwal na Gawi Tracker | JW Ministry",
-    "desc": "Maginhawang iskedyul ng pagbabasa ng Bibliya araw-araw para sa iPhone at iPad: lahat ng 66 na aklat, 5 mga plano (Classic, Chronological, at higit pa), pagtataya ng pagtatapos, at integrasyon ng JW Library.",
+    "title": "6 Mga Plano sa Iskedyul ng Pagbasa ng Bibliya at Espirituwal na Gawi Tracker | JW Ministry",
+    "desc": "Maginhawang iskedyul ng pagbabasa ng Bibliya araw-araw para sa iPhone at iPad: lahat ng 66 na aklat, 6 mga plano (Classic, Chronological, at higit pa), pagtataya ng pagtatapos, at integrasyon ng JW Library.",
     "h1": "Iskedyul sa Pagbasa ng Bibliya at Tagasubaybay ng Espirituwal na Gawi",
-    "intro": "Subaybayan ang bawat kabanata sa lahat ng 66 na aklat sa Bibliya, pumili mula sa 5 plano sa pagbasa, tingnan ang iyong tinatayang petsa ng pagkakumpleto, at buksan ang susunod na hindi pa nababasang kabanata o Daily Text nang direkta sa JW Library.",
-    "routes_title": "5 Built-in na Plano sa Pagbasa ng Bibliya",
+    "intro": "Subaybayan ang bawat kabanata sa lahat ng 66 na aklat sa Bibliya, pumili mula sa 6 plano sa pagbasa, tingnan ang iyong tinatayang petsa ng pagkakumpleto, at buksan ang susunod na hindi pa nababasang kabanata o Daily Text nang direkta sa JW Library.",
+    "routes_title": "6 Built-in na Plano sa Pagbasa ng Bibliya",
     "s1_t": "66 Books Interactive Grid",
     "s1_d": "Suriin ang mga kabanata at subaybayan ang pag-unlad sa Hebrew at Christian Greek Scriptures.",
     "s2_t": "Pang-araw-araw na Espirituwal na Gawi",
@@ -428,6 +428,10 @@
       [
         "5. Pinakamaikling Una",
         "Mula sa pinakamaikling aklat hanggang sa pinakamahaba para sa mabilis na pag-unlad."
+      ],
+      [
+        "6. Buong Bibliya sa Isang Taon",
+        "Basahin ang buong Bibliya sa loob ng 365 araw — 3–4 na kabanata sa isang araw na may malinaw na pang-araw-araw na pagsubaybay sa pag-unlad."
       ]
     ]
   },
@@ -449,5 +453,127 @@
     "unit_h": "h",
     "cta_app": "Track Schedule sa JW Ministry",
     "cta_bible": "Iskedyul sa Pagbasa ng Bibliya"
+  },
+  "wn_title_23": "Ano ang Bago sa Bersyon 2.3 (kasama ang 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Suporta sa iOS 16+ at «Aking Mga Assignment»:</strong> magagamit muli sa higit pang mga device; Ang home screen ay nagpapakita ng hanggang 3 paparating na takdang-aralin (kalagitnaan ng linggo, katapusan ng linggo, kasama ang bagong kategoryang «Iba pa» para sa mga personal na gawain), at ang mga timer pills (+ / −) ay nalalapat kaagad.",
+    "<strong>Pangkalahatang-ideya ng Taon ng Serbisyo (365-Day Heatmap):</strong> interactive na 365-araw na heatmap ng aktibidad na may detalyadong taunang buod ng ministeryo.",
+    "<strong>«Mga Oras ng Kredito» at Malinis na Pag-export ng Publisher:</strong> subaybayan ang mga oras ng kredito na kasama sa mga taunang kabuuan ng pioneer at nakalista nang hiwalay sa mga pag-export ng ulat, kasama ang malinis na format ng ulat para sa Mga Publisher.",
+    "<strong>Tagasubaybay ng Panahon ng Paghawak ng Teritoryo:</strong> awtomatikong 2-linggong paalala sa pagbabalik at one-tap na paglilinis ng tala (habang pinapanatili ang mga address at mga markang «Huwag tumawag»).",
+    "<strong>Interactive na «Spiritual Garden» at Mga Gantimpala:</strong> palaguin ang iyong hardin, kumita ng mga parangal para sa patuloy na pag-abot ng mga layunin, at magtakda ng matalinong mga paalala para sa mga espirituwal na gawi at mga plano sa kalendaryo.",
+    "<strong>Pinahusay na Link ng mga Estudyante ng Bibliya at JW Library:</strong> natatanging buwanang bilang ng estudyante, mabilis na pag-edit/pag-alis mula mismo sa ulat, at awtomatikong pag-redirect ng App Store kung hindi naka-install ang JW Library."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Iba pang paraan ng pagbabayad (Crypto · 0% na bayad)",
+    "hm_kicker": "Bago sa v2.2 – v2.3 • Interactive Preview",
+    "hm_title": "Ang iyong buong taon ng paglilingkod, sa isang sulyap.",
+    "hm_sub": "Ipinapakita ng 365-araw na heatmap ng Pangkalahatang-ideya ng Taon ng Serbisyo ang iyong pang-araw-araw na bilis, Oras ng Kredito, at taunang balanse ng pioneer. Mag-hover o mag-tap anumang araw:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Kabuuan ng Taon ng Serbisyo",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Mga Aktibong Araw",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Nauna sa Layunin",
+    "hm_hint": "Mag-hover o i-tap ang anumang araw na parisukat upang siyasatin",
+    "hm_less": "Mas kaunti",
+    "hm_more": "Higit pa",
+    "cta_h2": "Ang iyong ministeryo, nasa landas.",
+    "cta_p": "I-download ang JW Ministry nang libre para sa iPhone, iPad, at iPhone Duo. Sinusuportahan ang iOS 16 at mas bago.",
+    "cta_meta": "Libre magpakailanman · Walang mga ad · 60+ wika · 100% pribado",
+    "cta_qr_lbl": "I-scan para mag-download",
+    "bento_head_t": "Dinisenyo hanggang sa pinakamaliit na detalye.",
+    "bento_head_s": "Ang mga highlight ng JW Ministry 2.3 — mabilis, mahinahon, at maingat na ginawa para sa mga Apple device.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Pangkalahatang-ideya ng Taon ng Serbisyo",
+        "Interactive na 365-araw na heatmap ng aktibidad",
+        "Tingnan ang iyong buong taon ng paglilingkod sa isang sulyap, kumpleto sa Mga Oras ng Kredito at mga taunang kabuuan ng pioneer."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Mas malawak na Suporta",
+        "iPhone, iPad at iPhone Duo",
+        "Available muli sa mas maraming device gamit ang native Dynamic Island, Mga Live na Aktibidad, at mga foldable na layout."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Mga Wika sa Interface",
+        "Tunay na global na lokalisasyon",
+        "Halos doble ang dami ng mga wika kaysa sa mga alternatibo. Awtomatikong tumutugma ang mga widget at alerto sa iyong device."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "On-Device at Offline",
+        "Pribado ayon sa disenyo",
+        "Walang mga account, walang mga panlabas na server, walang mga tagasubaybay. 1-tap ang JSON + Photos backup sa iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Magpakailanman. Zero Ads.",
+        "Walang mga subscription o paywall",
+        "Bawat feature — Spiritual Garden, My Assignment, at Bible Reading Schedule — ay 100% libre."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Game changer para sa mga pioneer",
+        "Ang pagkakaroon ng buwanang nakaplanong mga oras ay awtomatikong sumasama sa aking aktwal na naiulat na mga oras ay nagpapanatili sa aking 50-oras na iskedyul sa track.",
+        "Alex · App Store"
+      ],
+      [
+        "Espirituwal na Hardin at Gawi",
+        "Ang pag-check off ng Daily Text at pagbabasa ng Bibliya gamit ang 1-tap na mga link ng JW Library ay ginagawang madali ang pang-araw-araw na espirituwal na gawain.",
+        "Sarah · App Store"
+      ],
+      [
+        "Malinis, mabilis at pribado",
+        "Ang timer ng Lock Screen Live na Aktibidad at 1-swipe na conversion mula sa mga plano ng Calendar upang Mag-ulat ng mga entry ay gumagana nang walang putol.",
+        "Hannah · App Store"
+      ],
+      [
+        "Pinalitan lahat ng papel slip",
+        "Ang generator ng apartment at territory holding period tracker na may one-tap note cleanup ay napakatalino.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Ang 365-araw na heatmap ay kahanga-hanga",
+        "Ang Pangkalahatang-ideya ng Taon ng Serbisyo sa v2.2/2.3 ay mukhang isang katutubong Apple app at talagang nag-uudyok sa pagiging pare-pareho.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero ads, 100% offline",
+        "Walang pag-sign up, walang subscription, gumagana sa mga basement na walang signal, at nagre-restore sa loob ng ilang segundo sa pamamagitan ng iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Ang mga oras ng kredito ay ginawa nang tama",
+        "Panghuli, isang app na may kasamang Credit Hours sa mga pioneer na taunang kabuuan at malinis na inilista ang mga ito kapag nag-e-export ng mga ulat.",
+        "Nathan · App Store"
+      ],
+      [
+        "Napakarilag sa iPad",
+        "Ang pagrepaso sa aking iskedyul ng pagbabasa ng Bibliya at Aking Mga Assignment sa iPad sa gabi ay parang kalmado at walang hirap.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ I-pause ang paggalaw",
+    "play_lbl": "▶ Ipagpatuloy ang paggalaw",
+    "pi_lbl1": "Aktwal: 50 h / 50 h",
+    "pi_lbl2": "Taon ng Serbisyo: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1st · 20:00 — Isumite ang Ulat",
+    "pi_terr": "Teritoryo A-8 · Gusali 1",
+    "pi_study_b": "Tangkilikin ang Buhay Magpakailanman!",
+    "pi_study_t": "Aralin 24 · Seksyon 3"
   }
 }

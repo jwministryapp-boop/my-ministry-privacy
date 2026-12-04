@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "is",
+  "og_locale": "is_IS",
+  "name": "Íslenska",
+  "flag": "🇮🇸",
+  "title": "JW Ministry — App fyrir votta Jehóva: Vettvangsþjónusta, skýrsla og svæði",
+  "description": "Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði.",
+  "keywords": "JW þjónusta, Jehóva, vitnisburður, vettvangsþjónusta, skýrsla, tímamælir, brautryðjandi, stundir, biblía, nám, dagatal, endurheimsókn, svæði, andlegar venjur, biblíulestraráætlun, búnaður, skipuleggjandi, minnismiðar",
+  "nav_screens": "App skjáir",
+  "nav_features": "Allir eiginleikar",
+  "nav_languages": "60+ tungumál",
+  "nav_privacy": "Persónuvernd",
+  "nav_donate": "Stuðningsverkefni",
+  "nav_faq": "Algengar spurningar",
+  "badge": "Í boði fyrir iPhone og iPad • Útgáfa 2.3 • 60+ tungumál",
+  "hero_title": "Vettvangsþjónusta, brautryðjendastundir, svæði og biblíulestur",
+  "hero_sub": "Ókeypis, 100% einkaforrit fyrir votta Jehóva á iPhone og iPad: þjónustutímamælir í beinni með búnaði, mánaðarskýrslu, brautryðjendadagatal, svæði hús úr húsi, endurheimsóknir, biblíunám, andlegar venjur og 66 bóka biblíulestraráætlun.",
+  "cta_appstore": "Sækja í App Store",
+  "cta_donate": "Styðjið þróunaraðilann",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Tungumál viðmóts",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Ótengdur og einkagögn",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Innfædd SwiftUI hönnun",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Ókeypis, engin áskrift",
+  "screens_title": "Kannaðu alla skjá JW Ministry",
+  "screens_sub": "Raunveruleg skjáskot úr appinu. Skoðaðu alla 8 skjáina - allt frá tímamælum í beinni þjónustu og biblíunemendalista til brautryðjendadagatalsmarkmiða, svæðiskorta og OLED myrkra stillinga.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Byrjaðu Tab & Live Timer",
+      "Fylgstu með þjónustutíma þínum niður í annan (08:04:08). Gerðu hlé, vistaðu til að tilkynna eða endurstilltu með einum smelli. Auka biblíunám meðan á lotunni stendur, tengja við sérstaka biblíunemendur (t.d. Alex), skrifa fundarskýrslur (svæðisnúmer, félagi) og sjá heildartíma sem varið er í dag."
+    ],
+    [
+      "1-1.jpg",
+      "Andlegar venjur og framfarahringir",
+      "Fylgstu með daglegum, vikulegum og mánaðarlegum andlegum venjum (daglegur texti, biblíulestur, fundaundirbúningur, fjölskyldudýrkun), opnaðu daglega textann beint í JW Library og bættu við sérsniðnum venjum."
+    ],
+    [
+      "1-2.jpg",
+      "Dagskrá biblíulestrar",
+      "Gagnvirkt rist yfir allar 66 biblíubækurnar með 5 lestrarleiðum (klassísk, tímaröð, guðspjöll fyrst, jafnvægi, stystu fyrst), spá um lokadagsetningu og lestur með 1 snertingu í JW Library."
+    ],
+    [
+      "2.jpg",
+      "2. Biblíunemendastjóri",
+      "Haltu skipulagðan lista yfir biblíunemendur þína. Skráðu nákvæmlega námsritið, lexíuna og hlutann (til dæmis: 'Njóttu lífsins að eilífu!, lexía 24, hluti 3') og bættu við nýjum nemendum á nokkrum sekúndum."
+    ],
+    [
+      "3.jpg",
+      "3. Þjónustuár og mánaðarskýrslur",
+      "Skiptu á milli þjónustuára (2025–2026, 2026–2027), fylgstu með heildarstarfsárstímum og klukkustundum sem eftir eru, skoðaðu í hverjum mánuði með nákvæmum lotuskrám, námstölum, nemendamerkjum og deildu mánaðarskýrslu þinni þann 1."
+    ],
+    [
+      "4.jpg",
+      "4. Pioneer Calendar & Goal Progress",
+      "Sjáðu núverandi hlutverk þitt (venjulegur brautryðjandi – 50 klst., aðstoðarmaður 15/30 klst. eða útgefandi) og persónuleg mánaðarleg markmið (t.d. 55 klst.). Sjónræn framvindustika sýnir tíma sem lokið hefur verið í þessum mánuði, mánaðartíma sem eftir eru og fullt þjónustuár ásamt daglegri áætlun þinni."
+    ],
+    [
+      "5.jpg",
+      "5. Landsvæðiskort og hús frá dyrum til dyra",
+      "Hengdu við myndir af landsvæðiskortum eða byggingum (t.d. svæði A-8), síaðu heimilisföng og skráðu hverja heimsókn með dagsetningu, heimsóknarstöðu ('Fyrsta heimsókn', 'Ekki heima', 'Neitun') og hurðarglósur eins og 'Engin kallkerfi'."
+    ],
+    [
+      "6.jpg",
+      "6. Sveigjanlegar stillingar & skýjaafritun",
+      "Flyttu út eða fluttu inn fullt afrit af JSON í gegnum efstu skýjahnappana. Stilltu þjónustuhlutverkið þitt, sérsniðið mánaðarlega tímamarkmið, september–ágúst þjónustuár, 1. mánaðar skýrsluáminningar klukkan 20:00 og endurheimsóknatilkynningar eftir N daga."
+    ],
+    [
+      "7.jpg",
+      "7. True Black OLED Dark Mode (Tímastillir)",
+      "Hannað fyrir þægindi við kvöldvitni og rafhlöðusparnað á OLED iPhone. Fjólubláir kommur með miklum birtuskilum halda stjórntækjum skýrum í hvaða lýsingu sem er."
+    ],
+    [
+      "8.jpg",
+      "8. OLED Dark Mode (stillingar og markmið)",
+      "Sérhver skjár, blað og búnaður lagar sig óaðfinnanlega að ljósu og dökku útliti iOS kerfisins."
+    ]
+  ],
+  "feat_sec_title": "Allt sem þú þarft fyrir skipulagða þjónustu",
+  "feat_sec_sub": "Byggt sérstaklega í kringum raunverulegt vinnuflæði boðbera, aðstoðarbrautryðjenda, almennra brautryðjenda og sérbrautryðjenda.",
+  "features": [
+    [
+      "⏱️",
+      "Snjallteljari, búnaður og lifandi starfsemi",
+      "Ræstu þjónustutímateljarann þinn úr appinu, heimaskjágræjunni eða læsaskjánum. Virki tímamælirinn þinn er sýnilegur á Dynamic Island og læsaskjánum, jafnvel þegar iPhone þinn er læstur."
+    ],
+    [
+      "📚",
+      "Biblíufræði og útgáfuframfarir",
+      "Tengdu biblíunám beint við daglegar skýrslufærslur þínar. Fylgstu með nafni hvers nemanda og núverandi kennslustund í 'Njóttu lífsins að eilífu!' eða önnur námsaðstoð."
+    ],
+    [
+      "📊",
+      "Þjónustuhlutverk og persónuleg tímamarkmið",
+      "Styður útgefanda, aðstoðarbrautryðjandi (15 eða 30 klst), venjulegur brautryðjandi (50 klst), sérbrautryðjandi / trúboði (90/100 klst.), auk sérsniðinnar „Persónulegt skotmark“ (t.d. 55 klst. á mánuði)."
+    ],
+    [
+      "🗓️",
+      "Þjónustuár (sept–ágúst) og dagatal",
+      "Skipuleggðu boðunarfundi, endurteknar dagskrár og fjölskylduguðsþjónustu í dagatalinu. Berðu saman áætlaða og raunverulega tíma, breyttu fyrirhuguðum lotum í skýrslufærslur með höggi og fylgdu árlegu brautryðjendamarkmiðinu þínu."
+    ],
+    [
+      "🗺️",
+      "Svæði, íbúðir og áminningar um heimsóknir",
+      "Búðu til spil fyrir svæði, fjölbýlishús á mörgum hæðum og einkahús. Hengdu kortamyndir, litakóðakort, leitaðu eftir heimilisfangi eða nafni íbúa og fáðu sjálfvirkar áminningar um endurheimsóknir."
+    ],
+    [
+      "🔒",
+      "100% næði í tækinu og fullt öryggisafrit",
+      "Engin skráning, engir reikningar, engir ytri netþjónar og engin greining. Allar skrár og landsvæðismyndir eru staðbundnar á iPhone/iPad þínum, með tafarlausum útflutningi og endurheimt á iCloud Drive eða skrár."
+    ]
+  ],
+  "lang_sec_title": "Alveg staðfært á 60+ tungumál",
+  "lang_sec_sub": "Appviðmótið, búnaðurinn og tilkynningarnar passa sjálfkrafa við tungumál tækisins:",
+  "donate_badge": "Sjálfstætt og auglýsingalaust verkefni",
+  "donate_title": "Styðja þróun JW ráðuneytisins",
+  "donate_sub": "JW Ministry er búið til og viðhaldið af óháðum þróunaraðila til einkanota. Það eru engar auglýsingar, engin greidd stig og engar áskriftir. Ef appið gerir ráðuneytið þitt auðveldara geturðu stutt framtíðaruppfærslur á iOS og endurnýjun Apple Developer leyfis:",
+  "card_fiat_title": "Stuðningur með korti (um allan heim)",
+  "card_fiat_desc": "Fljótleg einu sinni ábending eða mánaðarlegur stuðningur frá hvaða landi sem er í gegnum Boosty eða Patreon:",
+  "btn_boosty": "Stuðningur við Boosty (kort / Apple Pay)",
+  "btn_patreon": "Stuðningur á Patreon",
+  "card_crypto_title": "Beinn dulritunarflutningur (0% vettvangsgjald)",
+  "card_crypto_desc": "Augnablik millifærsla beint í veski þróunaraðila:",
+  "usdt_label": "USDT (aðeins TRC-20 / TRON netkerfi):",
+  "ton_label": "TON / USDT (TON net):",
+  "copy_btn": "Afrita",
+  "copied_msg": "Afritað!",
+  "crypto_warn": "Fyrir USDT (TRC-20), sendu aðeins eignir í gegnum TRON netið.",
+  "faq_title": "Algengar spurningar",
+  "faqs": [
+    [
+      "Hvernig bætir JW Ministry við JW bókasafn fyrir votta Jehóva?",
+      "Þó að JW Library sé notað til að lesa Biblíuna, rit og safnaðarsamkomur, er JW Ministry sérstaklega hannað til að fylgjast með persónulegu boðunarstarfi þínu: skrá vettvangsþjónustuskýrslutíma, skipuleggja reglubundið eða aðstoðarbrautryðjendaáætlun þína (15, 30, 50 eða 100 klukkustundir), stjórna persónulegum landsvæðisskrám og fylgjast með biblíunemendum."
+    ],
+    [
+      "Hvar eru ráðuneytisskrár mínar og svæðisskýrslur geymdar?",
+      "Eingöngu á tækinu þínu (iPhone eða iPad). Forritið hefur engan ytri gagnagrunn eða skýjaþjón, sem tryggir algjöran trúnað um persónulegar athugasemdir þínar og heimilisföng."
+    ],
+    [
+      "Hvernig flyt ég gögnin mín yfir á nýjan iPhone eða iPad?",
+      "Opnaðu Stillingar flipann og pikkaðu á Cloud Upload táknið efst í hægra horninu til að flytja út alla öryggisafrit (þar á meðal svæðismyndir) á iCloud Drive eða AirDrop. Á nýja tækinu þínu skaltu ýta á Cloud Download táknið til að endurheimta allt með einum tappa."
+    ],
+    [
+      "Hvernig virka sjálfvirkar áminningar um endurheimsóknir?",
+      "Í Stillingar → Tilkynningar, virkjaðu „Minni á endurheimsóknir á heimilisföng“ og stilltu tímabilið (til dæmis 3 dagar). Ef þú hefur ekki skráð eftirfylgniheimsókn á heimilisfang innan þess tímabils mun appið minna þig varlega á það."
+    ],
+    [
+      "Styður appið þjónustuárið september–ágúst?",
+      "Já! Bæði Skýrslur flipinn og Dagatalssamantekt reikna út mánaðarlegar og árlegar klukkustundir yfir opinbera september–ágúst þjónustuárið, þar á meðal klukkustundir sem eftir eru í átt að árlegu brautryðjandamarkmiði þínu."
+    ],
+    [
+      "Er JW Ministry góður staðgengill fyrir ServicePlanner eða MyTime á iPhone?",
+      "Já! JW Ministry er virkt viðhaldið fyrir nýjustu iOS og iPadOS útgáfurnar, með lifandi athöfnum á lásskjánum og Dynamic Island, gagnvirkum heimaskjágræjum, fjölbýlishúsavél, skipulagðri vs."
+    ],
+    [
+      "Virkar appið algjörlega án nettengingar meðan á þjónustu stendur hús til dyra?",
+      "Algjörlega. Allir tímamælar, landakort, íbúðaskrár og biblíunemendaskýrslur virka 100% án nettengingar án þess að þurfa farsímagögn eða Wi-Fi."
+    ],
+    [
+      "Get ég breytt fyrirhuguðum boðunarviðburði í dagatalinu í skýrslufærslu?",
+      "Já. Strjúktu einfaldlega á hvaða fyrirhugaða ráðuneytisfund í dagatalinu og pikkaðu á 'Til að tilkynna' — lengdin er sjálfkrafa skráður í mánaðarskýrsluna þína og dregin frá áætlunarstundum sem eftir eru."
+    ],
+    [
+      "Er JW Ministry með biblíulestraráætlun samþætt JW bókasafni?",
+      "Já! Undir flipanum Venjur á upphafsskjánum færðu gagnvirka 66 bóka biblíulestrardagskrá með 5 lestrarleiðum (klassísk, tímaröð, guðspjöll fyrst, jafnvægisblöndun, stystu fyrst), spá um lokadagsetningu og 1-smelltu á 'Lesa í JW Library' tenglum fyrir næsta ólesna kafla og daglegan texta."
+    ],
+    [
+      "Hvernig virkar Spiritual Habits mælirinn?",
+      "Það gerir þér kleift að merkja við daglegar, vikulegar og mánaðarlegar andlegar venjur (daglegur texti, biblíulestur, fundaundirbúningur, einkanám, fjölskyldudýrkun, JW útsendingar og skýrsluskil) með sjónrænum framfarahringjum og stuðningi við sérsniðnar venjur."
+    ]
+  ],
+  "footer_privacy": "Persónuverndarstefna",
+  "footer_issues": "GitHub stuðningur og endurgjöf",
+  "footer_contact": "Hafðu samband við þróunaraðila",
+  "seo_sec_title": "Byggt fyrir vettvangsþjónustu Votta Jehóva og brautryðjendaþjónustu",
+  "seo_sec_sub": "Hvernig JW Ministry hjálpar boðberum, aðstoðarbrautryðjendum, almennum brautryðjendum og sérbrautryðjendum að skipuleggja þjónustuárið sitt.",
+  "seo_pillars": [
+    [
+      "Venjulegir og sérbrautryðjendur (50, 90 og 100 klukkustundir / 600 klukkustunda þjónustuár)",
+      "Að þjóna sem venjulegur brautryðjandi krefst þess að halda utan um bæði 50 klukkustunda mánaðarmarkmið þitt og 600 klukkustunda september–ágúst þjónustuársmarkmið. JW Ministry reiknar sjálfkrafa út lokið þjónustustundir þínar, eftirstöðvar mánaðarlegrar stöðu og framfarir á fullu þjónustuári. Settu sérsniðið persónulegt mánaðarlegt markmið (t.d. 55 klukkustundir), skipuleggðu þjónustudaga í dagatalinu og berðu saman áætlaða tíma þína við raunverulegan uppgefinn tíma."
+    ],
+    [
+      "Hjálparbrautryðjendur (15 og 30 stundir) og safnaðarútgefendur",
+      "Vertu með í sérstakri herferð, heimsókn farandhirðar eða minningarhátíð sem aðstoðarbrautryðjandi? Skiptu um hlutverk þitt í Auxiliary Pioneer (15 klst eða 30 klst) á nokkrum sekúndum. Safnaðarboðberar geta skráð daglega boðunartíma, fylgst með biblíunámum og virkjað sjálfvirka tilkynningu 1. hvers mánaðar klukkan 20:00 svo þú gleymir aldrei að skila inn þjónustuskýrslunni þinni."
+    ],
+    [
+      "Svæði hús úr húsi, íbúðaframleiðandi og endurheimsóknir",
+      "Skiptu út pappírsmiðum fyrir skipulögð stafræn svæðiskort. Hengdu myndir af landsvæðiskortum, litakóðaspjöldum með 10 stílhreinum litum og búðu til heilar fjölbýlishús á mörgum hæðum eftir inngangum og hæðum í einum tappa. Skráðu stöðuna „Fyrsta heimsókn“, „Ekki heima“ eða „Neitun“, leitaðu á öllum svæðum eftir götuheiti eða nafni íbúa og fáðu sjálfvirkar áminningar þegar kominn er tími til að fara í endurheimsókn."
+    ],
+    [
+      "Framfarir biblíunema og nútíma iOS skipti fyrir eldri forrit",
+      "Haltu ítarlegri skrá yfir biblíunemendur þína ásamt núverandi námsriti þeirra (svo sem 'Njóttu lífsins að eilífu!'), kennslunúmeri og kafla. Tengdu nemendur beint við tímamælalotuna þína svo mánaðarleg námstalning þín sé alltaf nákvæm. Byggt með SwiftUI fyrir nýjustu iPhone og iPad gerðirnar, JW Ministry er kjörinn nútímalegur valkostur við hætt forrit eins og ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant og Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "Vinsælar vettvangsþjónustuleitir sem JW Ministry fjallar um:",
+  "seo_tags": [
+    "Jehóva vitnisþjónustuforritið",
+    "Skýrsla votta Jehóva um þjónustu á vettvangi",
+    "brautryðjendastundir Jehóva",
+    "jw reglulegir brautryðjendatímar og dagskrá",
+    "jw aðstoðarbrautryðjandi 15 og 30 klst",
+    "jw sérstakur brautryðjandi vinnutími",
+    "þjónustuár votta Jehóva 2026",
+    "jw & þjónustuárskipuleggjandi",
+    "jw vettvangsþjónustuskýrsluforrit niðurhal ókeypis",
+    "jw territory manager app iOS",
+    "þjónustuskipuleggjandi jw & my time jw valkostur",
+    "jw biblíulestraráætlun app",
+    "daglegur biblíulestur rekja spor einhvers iPhone",
+    "jw andlegar venjur og venja rekja spor einhvers",
+    "tímaröð biblíulestraráætlun iOS"
+  ],
+  "qr_scan_title": "Skannaðu með iPhone / iPad",
+  "qr_scan_sub": "Beindu myndavélinni til að opna hana í App Store",
+  "shot_lang_label": "Tungumál viðmóts á skjámyndum:",
+  "comp_title": "Af hverju útgefendur og frumkvöðlar skipta yfir í JW Ministry",
+  "comp_sub": "Samanburður hlið við hlið fyrir mælingar á vettvangsþjónustu, brautryðjendaáætlun og svæðisstjórnun.",
+  "comp_headers": [
+    "Eiginleiki",
+    "Minnisbók úr pappír",
+    "Eldri forrit",
+    "JW Ráðuneyti 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Tímamælir í beinni á lásskjá og Dynamic Island",
+      "Nei",
+      "Nei",
+      "Já (lifandi starfsemi)"
+    ],
+    [
+      "Pioneer markmiðsreiknivél (15, 30, 50, 100 klst) og 600 klst þjónustuár",
+      "Handvirkur útreikningur",
+      "Hluti",
+      "Sjálfvirkt + sérsniðið markmið"
+    ],
+    [
+      "Skipulögð á móti raunverulegum dagatals- og strjúktu-til-skýrslubreytingum",
+      "Nei",
+      "Nei",
+      "Innbyggt 1-swipe vinnuflæði"
+    ],
+    [
+      "Rafall fyrir fjölbýli + svæðismyndir og 10 litamerki",
+      "Pappírsseðlar",
+      "Aðeins texti",
+      "Full sjónkort + leit"
+    ],
+    [
+      "Áminningar um endurheimsókn og tilkynning um fyrsta mánaðarskýrslu",
+      "Nei",
+      "Basic",
+      "Snjallar iOS tilkynningar"
+    ],
+    [
+      "100% friðhelgi einkalífs í tækinu og fullt iCloud Drive öryggisafrit með myndum",
+      "Auðvelt að tapa",
+      "Brýtur oft á nýjum iOS",
+      "Ótengdur og tafarlaus endurheimt"
+    ],
+    [
+      "Innfæddur stuðningur fyrir nýjustu iOS, iPad, OLED Dark Mode og 60+ tungumál",
+      "—",
+      "Hætt",
+      "Nútíma SwiftUI arkitektúr"
+    ]
+  ],
+  "filter_all": "Allir (10)",
+  "filter_light": "Ljós (8)",
+  "filter_dark": "Dökk (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Hvað er nýtt í útgáfu 2.0.1",
+  "wn_items": [
+    "Nýr mælingar á andlegum venjum á Start flipanum: Dagleg/vikuleg/mánaðarleg framfarahringir, sérsniðnar venjur, hjúskaparstaðastilling fyrir fjölskyldudýrkun og brýn áminning um skýrslu þann 5.",
+    "Biblíulestraráætlun: 5 lestrarleiðir, kaflarakningar í öllum 66 bókunum, lokadagspá og 1-smelltu á 'Lesa í JW Library' tengla.",
+    "Tvöfalt markmiðsmæling í dagatali og græjum: Skoðaðu bæði hlutverkaþörf þína (t.d. 30 klst / 50 klst) og persónulegt mánaðarlegt viðbótarmarkmið í tvöföldum framfarahring.",
+    "Fullur aðlagandi skipulagsstuðningur fyrir samanbrjótanlega iPhone Duo skjái og iPadOS.",
+    "Bætt við 'Deila forriti' og 'App vefsíðu' tenglum í stillingum."
+  ],
+  "howto_name": "Hvernig á að rekja þjónustutíma á vettvangi og brautryðjendaáætlun á iPhone",
+  "howto_steps": [
+    [
+      "Stilltu þjónustuhlutverk þitt og mánaðarlegt markmið",
+      "Veldu Publisher, Auxiliary Pioneer (15/30 klst) eða Regular Pioneer (50 klst) í Stillingar, eða stilltu sérsniðið mánaðarlegt tímamarkmið."
+    ],
+    [
+      "Keyrðu tímamælinn eða tímaáætlunina í dagatalinu",
+      "Fylgstu með vettvangsþjónustunni á lásskjánum og Dynamic Island, eða strjúktu áætluðum dagatalsviðburðum beint inn í skýrsluna þína."
+    ],
+    [
+      "Logasvæði og biblíunám",
+      "Skráðu heimsóknir hús úr húsi, stöðu íbúða og hengdu biblíunemendur við núverandi kennslustund."
+    ],
+    [
+      "Deildu mánaðarlegri vettvangsþjónustuskýrslu þinni",
+      "1. hvers mánaðar, opnaðu skýrsluflipann til að fara yfir og deila fullgerðum tímum þínum og biblíunámi."
+    ]
+  ],
+  "nav_comp": "Samanburður",
+  "sticky_sub": "iPhone & iPad • Ókeypis",
+  "feature_badges": [
+    "Tímamæling • Virkni í beinni",
+    "Biblíufræði • Framvinda kennslustunda",
+    "Þjónustuhlutverk • 15 / 30 / 50 / 100 klst",
+    "Þjónustuár • Áætlun vs. raun",
+    "Landsvæðisskrá • Leit og viðvaranir",
+    "Persónuvernd á tækinu • iCloud öryggisafrit"
+  ],
+  "pillar_badges": [
+    "Venjulegt og sérstakt brautryðjendastarf",
+    "Aðstoðarbrautryðjendur og útgefendur",
+    "Hús úr húsi og persónuleg svæði",
+    "Biblíufræði og nútíma iOS hönnun"
+  ],
+  "pillar_Checklists": [
+    [
+      "Sjálfvirk 50 klst mánaðarlega & 600 klst. september–ágúst þjónustuársmæling",
+      "Sérsniðið mánaðarlegt tímamarkshnekning (t.d. 55 klst./mánuði)",
+      "Tvöföld framvindustika sem ber saman áætlunartíma og tilkynntar klukkustundir"
+    ],
+    [
+      "Skiptu með einum smelli yfir í 15 klst eða 30 klst hjálparbrautryðjendamörk",
+      "Augnablik mánaðarlega skýrslusnið og miðlun þann 1",
+      "Vingjarnleg áminning 1. hvers mánaðar klukkan 20:00"
+    ],
+    [
+      "Fjölhæða íbúðarrafall við innganga og gólf",
+      "Landakortsmyndir, 10 litaþemu og augnablik íbúa-/aðfangaleit",
+      "Sjálfvirkar áminningar um endurheimsóknir eftir valinn fjölda daga"
+    ],
+    [
+      "Fylgstu nákvæmlega með kennslustundum í 'Njóttu lífsins að eilífu!' fyrir hvern nemanda",
+      "Byggt fyrir iOS og iPadOS með Dynamic Island og OLED Dark Mode",
+      "Algjör nútímaleg skipti fyrir eldri ServicePlanner og MyTime forrit"
+    ]
+  ],
+  "rev_title": "Elskuð af útgefendum og frumkvöðlum um allan heim",
+  "rev_sub": "Raunveruleg viðbrögð frá bræðrum og systrum sem nota JW Ministry í daglegri vettvangsþjónustu.",
+  "reviews": [
+    [
+      "Alex, venjulegur brautryðjandi",
+      "Að hafa mánaðarlega skipulagða tíma sjálfkrafa samanlagt í dagatalinu ásamt raunverulegum uppgefnum tímum mínum breytir leik til að halda 50 klukkustunda áætluninni minni á réttan kjöl."
+    ],
+    [
+      "Sarah, aðstoðarbrautryðjandi",
+      "Tímamælir fyrir lásskjá í beinni virkni og 1-stroku umbreytingu frá dagatalinu áformar að tilkynna færslur gera mælingar á 15 og 30 klukkustundum áreynslulausar. Hreint, hratt og 100% einkamál."
+    ],
+    [
+      "Davíð, safnaðarútgefandi",
+      "Fjölbýlisframleiðandinn og tafarlaus leit yfir landsvæði kom í staðinn fyrir alla pappírsmiðana mína. Áminningar um endurheimsóknir hjálpa mér að missa aldrei af eftirfylgni."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Sjálfvirkir mánaðarlegir áætlaðir tímar samtals í dagatalinu með tvöföldum áætlunum á móti raunverulegum framvindustiku.",
+    "Umbreyta með 1 höggi á hvaða tímaáætlun dagatalsþjónustu sem er beint í mánaðarlega skýrslufærslu.",
+    "Augnablik leit eftir götuheiti eða íbúanafni yfir landssvæði, auk 10 litaþemu fyrir svæðiskort.",
+    "Stuðningur á komandi þjónustuári (2026–2027) á skýrsluflipanum með sléttu yfirliti yfir árlega stöðu.",
+    "Full fínstilling fyrir nýjustu iOS & iPadOS útgáfurnar og aukin öryggisafritunarvörn í tækinu."
+  ],
+  "bible_page": {
+    "title": "6 Biblíulestraráætlunaráætlanir og andlegar venjur | JW ráðuneytið",
+    "desc": "Þægileg dagleg biblíulestraráætlun fyrir iPhone og iPad: allar 66 bækurnar, 6 áætlanir (klassísk, tímaröð og fleira), lokaspá og samþætting JW Library.",
+    "h1": "Biblíulestraráætlun og mælingar á andlegum venjum",
+    "intro": "Fylgstu með hverjum kafla í öllum 66 biblíubókunum, veldu úr 6 lestraráætlunum, sjáðu áætlaðan lokadag og opnaðu næsta ólesna kafla eða daglega texta beint í JW Library.",
+    "routes_title": "6 Innbyggð biblíulestraráætlanir",
+    "s1_t": "66 bækur gagnvirkt rist",
+    "s1_d": "Hakaðu við kaflana og fylgdu framförum í hebreskum og kristnum grískum ritningum.",
+    "s2_t": "Daglegar andlegar venjur",
+    "s2_d": "Framfarir hringir fyrir dag, viku og mánuð auk 1-smelltu daglega texta í JW Library.",
+    "routes": [
+      [
+        "1. Klassískt",
+        "Frá 1. Mósebók til Opinberunarbókarinnar — raðlestur á allri Biblíunni."
+      ],
+      [
+        "2. Tímabundið",
+        "Bókum raðað í röð sögulegra atburða og ritunar."
+      ],
+      [
+        "3. Guðspjöll fyrst",
+        "Byrjaðu á kristnu Grísku ritningunum, farðu síðan yfir í Hebresku ritningarnar."
+      ],
+      [
+        "4. Balanced Mix",
+        "Saga, ljóð og guðspjöll til skiptis fyrir daglega fjölbreytni."
+      ],
+      [
+        "5. Stysta Fyrst",
+        "Allt frá stystu bókunum til þeirra lengstu til að fá skjóta tilfinningu fyrir framförum."
+      ],
+      [
+        "6. Heil Biblían á einu ári",
+        "Lestu alla Biblíuna á 365 dögum - 3–4 kaflar á dag með skýrum daglegum framfaramælingum."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioneer tímaáætlun Reiknivél (15, 30, 50 og 600 klukkustundir) | JW ráðuneytið",
+    "desc": "Ókeypis reiknivél fyrir brautryðjendatíma á netinu fyrir votta Jehóva. Reiknaðu út vikulega og daglega þjónustuáætlun þína fyrir 15 klst., 30 klst. aðstoðarbrautryðjendur eða 50 klst. venjulegan brautryðjanda (600 klst. þjónustuár).",
+    "h1": "Pioneer tímaáætlun reiknivél",
+    "intro": "Skipuleggðu þjónustutíma þína á vettvangi fyrir 15 klst. eða 30 klst. Auxiliary Pioneer, 50 klst. venjulegur brautryðjandi (600 klst. á þjónustuári) eða sérsniðið markmið.",
+    "label_goal": "Mánaðarlegt markmið",
+    "opt_15": "Auxiliary Pioneer — 15 klst./mán",
+    "opt_30": "Auxiliary Pioneer — 30 klst./mán",
+    "opt_50": "Venjulegur Pioneer - 50 klst./mán",
+    "opt_90": "Special Pioneer — 90 klst./mán",
+    "opt_100": "Special Pioneer — 100 klst./mán",
+    "label_days": "Ráðuneytisdagar í viku",
+    "res_week": "Klukkutímar á viku",
+    "res_day": "Klukkustundir á þjónustudag",
+    "res_year": "Á starfsári",
+    "unit_h": "h",
+    "cta_app": "Lagaáætlun í JW Ministry",
+    "cta_bible": "Dagskrá biblíulestrar"
+  },
+  "wn_title_23": "Hvað er nýtt í útgáfu 2.3 (þ.mt 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Stuðningur & «My Assignments»:</strong> aftur fáanlegt á fleiri tækjum; Heimaskjár sýnir allt að 3 væntanleg verkefni (miðja viku, helgi, auk nýs «Annað» flokks fyrir persónuleg verkefni), og tímamælipillur (+ / −) gilda strax.",
+    "<strong>Yfirlit yfir þjónustuár (365 daga hitakort):</strong> gagnvirkt 365 daga hitakort með ítarlegu árlegu yfirliti yfir ráðuneytið.",
+    "<strong>«Kredit Hours» & Clean Publisher Export:</strong> fylgist með lánstíma sem eru innifalin í árlegum heildartölum brautryðjenda og eru skráðar sérstaklega í skýrsluútflutningi, auk hreins skýrslusniðs fyrir útgefendur.",
+    "<strong>Landsvæðishaldstímabilsmæling:</strong> sjálfvirk 2ja vikna áminning um skil og hreinsun minnismiða með einum smelli (meðan heimilisföng og «Ekki hringja»-merki eru geymd).",
+    "<strong>Gagnvirkur «andlegur garður» og verðlaun:</strong> ræktaðu garðinn þinn, aflaðu verðlauna fyrir að ná stöðugt markmiðum og settu snjallar áminningar um andlegar venjur og dagatalsáætlanir.",
+    "<strong>Bættur biblíunemendur og JW bókasafnstengil:</strong> einstakur mánaðarfjöldi nemenda, fljótleg breyting/fjarlæging beint úr skýrslunni og sjálfvirk tilvísun í App Store ef JW Library er ekki uppsett."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Aðrir greiðslumátar (Crypto · 0% gjald)",
+    "hm_kicker": "Nýtt í v2.2 – v2.3 • Gagnvirk forskoðun",
+    "hm_title": "Allt þjónustuárið þitt í fljótu bragði.",
+    "hm_sub": "365 daga yfirlit yfir þjónustuárið sýnir daglegan hraða, lánstíma og árlega brautryðjendastöðu. Smelltu eða pikkaðu á hvaða dag sem er:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Þjónustuár Samtals",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Virkir dagar",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Á undan Marki",
+    "hm_hint": "Snúðu eða bankaðu á hvaða dag sem er til að skoða",
+    "hm_less": "Minna",
+    "hm_more": "Meira",
+    "cta_h2": "Þitt ráðuneyti, á réttri leið.",
+    "cta_p": "Sæktu JW Ministry ókeypis fyrir iPhone, iPad og iPhone Duo. Styður iOS 16 og nýrri.",
+    "cta_meta": "Ókeypis að eilífu · Engar auglýsingar · 60+ tungumál · 100% einkamál",
+    "cta_qr_lbl": "Skanna til að sækja",
+    "bento_head_t": "Hannað niður í minnstu smáatriði.",
+    "bento_head_s": "Hápunktar JW Ministry 2.3 — hratt, rólegt og vandað fyrir Apple tæki.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Yfirlit yfir þjónustuár",
+        "Gagnvirkt 365 daga virkni hitakort",
+        "Sjáðu allt þjónustuárið þitt í fljótu bragði, heill með lánstíma og árlegar heildartölur brautryðjenda."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Víðtækari stuðningur",
+        "iPhone, iPad og iPhone Duo",
+        "Aftur fáanlegt á fleiri tækjum með innfæddum Dynamic Island, Live Activities og samanbrjótanlegu skipulagi."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Tungumál viðmóts",
+        "Sannarlega alþjóðleg staðsetning",
+        "Næstum tvöfalt fleiri tungumál en önnur tungumál. Græjur og viðvaranir passa sjálfkrafa við tækið þitt."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Á tækinu og án nettengingar",
+        "Einkamál að hönnun",
+        "Engir reikningar, engir ytri netþjónar, engin rekja spor einhvers. 1-smelltu á JSON + Photos öryggisafrit á iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Að eilífu. Núll auglýsingar.",
+        "Engar áskriftir eða greiðsluveggir",
+        "Sérhver eiginleiki - Andlegur garður, verkefnin mín og biblíulestraráætlun - er 100% ókeypis."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Game changer fyrir brautryðjendur",
+        "Að hafa mánaðarlega skipulagða tíma sjálfkrafa samanlagt ásamt raunverulegum uppgefnum klukkustundum heldur 50 klukkustunda áætluninni minni á réttan kjöl.",
+        "Alex · App Store"
+      ],
+      [
+        "Andlegur garður og venjur",
+        "Að haka við daglegan texta og biblíulestur með 1-smelltu JW Library tenglum gerir daglegar andlegar venjur áreynslulausar.",
+        "Sarah · App Store"
+      ],
+      [
+        "Hreint, hratt og einkarekið",
+        "Tímamælir fyrir lásskjá í beinni virkni og 1-stroku umbreytingu frá dagatalsáætlunum til að tilkynna færslur virka óaðfinnanlega.",
+        "Hannah · App Store"
+      ],
+      [
+        "Skipt um alla pappírsmiða",
+        "Íbúðarrafallinn og eftirlitsmyndavélin með einni smellu seðlahreinsun eru frábær.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 daga hitakort er frábært",
+        "Yfirlit yfir þjónustuár í v2.2/2.3 lítur út eins og innbyggt Apple app og hvetur virkilega til samræmis.",
+        "Daniel · App Store"
+      ],
+      [
+        "Engar auglýsingar, 100% án nettengingar",
+        "Engin skráning, engin áskrift, vinnur í kjallara án merkis og endurheimtir sig á nokkrum sekúndum í gegnum iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Lánstímar gerðir rétt",
+        "Að lokum app sem inniheldur lánstíma í árlegum heildartölum frumkvöðla og skráir þær hreint út þegar skýrslur eru fluttar út.",
+        "Nathan · App Store"
+      ],
+      [
+        "Glæsilegt á iPad",
+        "Það er rólegt og áreynslulaust að fara yfir biblíulestraráætlunina mína og verkefnin mín á iPad á kvöldin.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Gera hlé á hreyfingu",
+    "play_lbl": "▶ Halda áfram hreyfingu",
+    "pi_lbl1": "Raunverulegt: 50 klst / 50 klst",
+    "pi_lbl2": "Þjónustuár: 604 / 600 klst",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Senda skýrslu",
+    "pi_terr": "Svæði A-8 · Bygging 1",
+    "pi_study_b": "Njóttu lífsins að eilífu!",
+    "pi_study_t": "Lexía 24 · Kafli 3"
+  }
+}

@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, temoins, jehovah, prédication, territoires, rapport, pionnier, heures, bible, cours, nouvelle visite, calendrier, chrono, habitudes spirituelles, widget, notes",
   "nav_screens": "Captures",
   "nav_features": "Fonctionnalités",
-  "nav_languages": "35+ Langues",
+  "nav_languages": "60+ Langues",
   "nav_privacy": "Confidentialité",
   "nav_donate": "Soutenir",
   "nav_faq": "FAQ",
-  "badge": "Disponible sur iPhone & iPad • Version 2.0.1 • 35+ Langues",
+  "badge": "Disponible sur iPhone & iPad • Version 2.3 • 60+ Langues",
   "hero_title": "Prédication, rapport, pionnier, territoires et lecture de la Bible",
   "hero_sub": "App gratuite et privée pour Témoins de Jéhovah sur iPhone et iPad : chronomètre avec widgets, rapport mensuel, calendrier de pionnier, territoires, nouvelles visites, cours bibliques, habitudes spirituelles et programme de lecture biblique.",
   "cta_appstore": "Télécharger sur l'App Store",
   "cta_donate": "Soutenir le développeur",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Langues disponibles",
   "stat_2_val": "100%",
   "stat_2_lbl": "Local & Privé",
@@ -204,7 +204,7 @@
     "Fonctionnalité",
     "Notes papier",
     "Anciennes Apps",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -244,7 +244,7 @@
       "100 % Hors ligne & sûr"
     ],
     [
-      "Optimisé pour le dernier iOS, iPad, mode sombre OLED & 35+ langues",
+      "Optimisé pour le dernier iOS, iPad, mode sombre OLED & 60+ langues",
       "—",
       "Abandonnées",
       "Architecture native SwiftUI"
@@ -380,11 +380,11 @@
     "Optimisation complète pour les dernières versions d'iOS et iPadOS et protection renforcée des sauvegardes."
   ],
   "bible_page": {
-    "title": "5 plans de lecture de la Bible et habitudes spirituelles | JW Ministry",
-    "desc": "Programme quotidien de lecture de la Bible sur iPhone et iPad : les 66 livres, 5 options (classique, chronologique et plus), estimation de fin et intégration JW Library.",
+    "title": "6 plans de lecture de la Bible et habitudes spirituelles | JW Ministry",
+    "desc": "Programme quotidien de lecture de la Bible sur iPhone et iPad : les 66 livres, 6 options (classique, chronologique et plus), estimation de fin et intégration JW Library.",
     "h1": "Programme de lecture de la Bible et habitudes spirituelles",
-    "intro": "Cochez chaque chapitre des 66 livres bibliques, choisissez parmi 5 parcours de lecture, suivez la date estimée de fin et ouvrez le chapitre suivant ou le texte du jour dans JW Library.",
-    "routes_title": "5 parcours intégrés de lecture de la Bible",
+    "intro": "Cochez chaque chapitre des 66 livres bibliques, choisissez parmi 6 parcours de lecture, suivez la date estimée de fin et ouvrez le chapitre suivant ou le texte du jour dans JW Library.",
+    "routes_title": "6 parcours intégrés de lecture de la Bible",
     "s1_t": "Grille interactive des 66 livres",
     "s1_d": "Suivez votre progression chapitre par chapitre dans toute la Bible.",
     "s2_t": "Habitudes spirituelles",
@@ -409,6 +409,10 @@
       [
         "5. Courts d'abord",
         "Des livres les plus courts aux plus longs pour avancer rapidement."
+      ],
+      [
+        "6. Bible entière en un an",
+        "Lisez la Bible entière en 365 jours – 3 à 4 chapitres par jour avec un suivi clair des progrès quotidiens."
       ]
     ]
   },
@@ -430,5 +434,127 @@
     "unit_h": "h",
     "cta_app": "Suivre le calendrier dans le JW Ministry",
     "cta_bible": "Calendrier de lecture de la Bible"
+  },
+  "wn_title_23": "Quoi de neuf dans la version 2.3 (y compris 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Prise en charge iOS 16+ et « Mes affectations » :</strong> à nouveau disponible sur davantage d'appareils ; L'écran d'accueil affiche jusqu'à 3 missions à venir (en milieu de semaine, week-end, plus la nouvelle catégorie «Autre» pour les tâches personnelles) et les pilules de minuterie (+ / −) s'appliquent immédiatement.",
+    "<strong>Aperçu de l'année de service (carte thermique de 365 jours) :</strong> carte thermique interactive des activités sur 365 jours avec un résumé annuel détaillé du ministère.",
+    "<strong>« Heures de crédit » et exportation propre des éditeurs :</strong> suivez les heures de crédit incluses dans les totaux annuels pionniers et répertoriées séparément dans les exportations de rapports, ainsi qu'un format de rapport propre pour les éditeurs.",
+    "<strong>Suivi de la période de détention du territoire :</strong> rappel de retour automatique de 2 semaines et nettoyage des notes en un seul clic (tout en conservant les adresses et les marques « Ne pas appeler »).",
+    "<strong>« Jardin spirituel » interactif et récompenses :</strong> cultivez votre jardin, gagnez des récompenses pour avoir constamment atteint vos objectifs et définissez des rappels intelligents pour les habitudes spirituelles et les plans de calendrier.",
+    "<strong>Lien amélioré vers les étudiants de la Bible et la bibliothèque JW :</strong> nombre mensuel unique d'étudiants, modification/suppression rapide directement du rapport et redirection automatique vers l'App Store si la bibliothèque JW n'est pas installée."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Autres modes de paiement (Crypto · 0% de frais)",
+    "hm_kicker": "Nouveau dans v2.2 – v2.3 • Aperçu interactif",
+    "hm_title": "Votre année de service complète, en un coup d’œil.",
+    "hm_sub": "La carte thermique de l'aperçu de l'année de service sur 365 jours montre votre rythme quotidien, vos heures de crédit et votre solde pionnier annuel. Passez la souris ou appuyez n'importe quel jour :",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Année de service Total",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Journées actives",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "En avance sur l'objectif",
+    "hm_hint": "Survolez ou appuyez sur n'importe quelle case du jour pour inspecter",
+    "hm_less": "Moins",
+    "hm_more": "Plus",
+    "cta_h2": "Votre ministère, sur la bonne voie.",
+    "cta_p": "Téléchargez JW Ministry gratuitement pour iPhone, iPad et iPhone Duo. Prend en charge iOS 16 et versions ultérieures.",
+    "cta_meta": "Gratuit pour toujours · Pas de publicité · Plus de 35 langues · 100 % privé",
+    "cta_qr_lbl": "Scannez pour télécharger",
+    "bento_head_t": "Conçu dans les moindres détails.",
+    "bento_head_s": "Les points forts de JW Ministry 2.3 : rapide, calme et soigneusement conçu pour les appareils Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Aperçu de l'année de service",
+        "Carte thermique interactive des activités sur 365 jours",
+        "Visualisez toute votre année de service en un coup d’œil, avec les heures de crédit et les totaux annuels pionniers."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Prise en charge plus large",
+        "iPhone, iPad et iPhone Duo",
+        "À nouveau disponible sur davantage d'appareils avec Dynamic Island natif, activités en direct et mises en page pliables."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Langues d'interface",
+        "Localisation véritablement mondiale",
+        "Près de deux fois plus de langues que d’alternatives. Les widgets et les alertes correspondent automatiquement à votre appareil."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Sur appareil et hors ligne",
+        "Privé par conception",
+        "Pas de comptes, pas de serveurs externes, zéro tracker. 1-appuyez sur Sauvegarde JSON + Photos sur iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Pour toujours. Zéro publicité.",
+        "Pas d'abonnement ni de paywall",
+        "Chaque fonctionnalité – Jardin spirituel, Mes devoirs et Programme de lecture de la Bible – est 100 % gratuite."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Changeur de jeu pour les pionniers",
+        "Le fait que les heures mensuelles planifiées soient automatiquement totalisées avec mes heures réelles déclarées permet de maintenir mon emploi du temps de 50 heures sur la bonne voie.",
+        "Alex · App Store"
+      ],
+      [
+        "Jardin spirituel et habitudes",
+        "Cocher le texte quotidien et la lecture de la Bible avec les liens de la bibliothèque JW en un seul clic facilite les routines spirituelles quotidiennes.",
+        "Sarah · App Store"
+      ],
+      [
+        "Propre, rapide et privé",
+        "La minuterie d'activité en direct de l'écran de verrouillage et la conversion en un seul geste des plans de calendrier en entrées de rapport fonctionnent de manière transparente.",
+        "Hannah · App Store"
+      ],
+      [
+        "Remplacement de tous les bordereaux papier",
+        "Le générateur d'appartements et le suivi des périodes de détention de territoire avec nettoyage des notes en un seul clic sont géniaux.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "La carte thermique de 365 jours est géniale",
+        "L'aperçu de l'année de service dans la version 2.2/2.3 ressemble à une application Apple native et encourage vraiment la cohérence.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zéro publicité, 100 % hors ligne",
+        "Aucune inscription, aucun abonnement, fonctionne dans les sous-sols sans signal et restaure en quelques secondes via iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Heures de crédit bien faites",
+        "Enfin une application qui inclut les heures de crédit dans les totaux annuels pionniers et les répertorie proprement lors de l'exportation des rapports.",
+        "Nathan · App Store"
+      ],
+      [
+        "Magnifique sur iPad",
+        "Réviser mon programme de lecture de la Bible et Mes devoirs sur iPad le soir me semble calme et sans effort.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Mettre le mouvement en pause",
+    "play_lbl": "▶ Reprendre le mouvement",
+    "pi_lbl1": "Réel : 50 h / 50 h",
+    "pi_lbl2": "Année de service : 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1er · 20h00 — Soumettre le rapport",
+    "pi_terr": "Territoire A-8 · Bâtiment 1",
+    "pi_study_b": "Profitez de la vie pour toujours !",
+    "pi_study_t": "Leçon 24 · Section 3"
   }
 }

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ਪਾਇਨੀਅਰ ਅਨੁਸੂਚੀ ਕੈਲਕੁਲੇਟਰ (15, 30, 50 ਅਤੇ 600 ਘੰਟੇ) | JW ਮੰਤਰਾਲੇ</title>
+  <meta name="description" content="ਯਹੋਵਾਹ ਦੇ ਗਵਾਹਾਂ ਲਈ ਮੁਫ਼ਤ ਔਨਲਾਈਨ ਪਾਇਨੀਅਰ ਘੰਟੇ ਕੈਲਕੁਲੇਟਰ। 15 ਘੰਟੇ, 30 ਘੰਟੇ ਸਹਾਇਕ ਜਾਂ 50 ਘੰਟੇ ਰੈਗੂਲਰ ਪਾਇਨੀਅਰ (600 ਘੰਟੇ ਸੇਵਾ ਸਾਲ) ਲਈ ਆਪਣੇ ਹਫ਼ਤਾਵਾਰੀ ਅਤੇ ਰੋਜ਼ਾਨਾ ਖੇਤਰ ਸੇਵਾ ਦੇ ਕਾਰਜਕ੍ਰਮ ਦੀ ਗਣਨਾ ਕਰੋ।" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://jwministry.org/pa/pioneer-calculator/" />
+  <link rel="alternate" hreflang="en" href="https://jwministry.org/pioneer-calculator/" />
+  <link rel="alternate" hreflang="ru" href="https://jwministry.org/ru/pioneer-calculator/" />
+  <link rel="alternate" hreflang="x-default" href="https://jwministry.org/pioneer-calculator/" />
+  <link rel="icon" type="image/png" href="../..//assets/logo.png" />
+  <link rel="stylesheet" href="../..//assets/css/style.css" />
+  <style>
+    .calc-card { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 30px; box-shadow: var(--shadow); margin-bottom: 28px; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 24px; }
+    .calc-field label { display: block; font-size: 0.88rem; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+    .calc-field select, .calc-field input { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--border); background: var(--bg); color: var(--text); font-size: 1rem; font-weight: 600; }
+    .calc-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .res-box { background: var(--accent-soft); border-radius: 16px; padding: 16px; text-align: center; }
+    .res-val { font-size: 1.55rem; font-weight: 800; color: var(--accent-dark); }
+    .res-lbl { font-size: 0.82rem; color: var(--muted); margin-top: 4px; font-weight: 600; }
+  
+    /* === Custom Select Arrow & Focus Fix === */
+    .calc-field select, .calc-box select {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: #fff;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236B42B0' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      background-size: 16px 16px;
+      padding-right: 42px !important;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .calc-field select:focus, .calc-box select:focus {
+      outline: none;
+      border-color: #6B42B0;
+      box-shadow: 0 0 0 3px rgba(107, 66, 176, 0.16);
+    }
+
+  </style>
+  <!-- Google Tag Manager -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MLGW4TF3"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/pa/" class="brand">
+        <img src="../..//assets/logo.png" alt="JW Ministry" class="brand-logo" width="38" height="38" />
+        <span>JW Ministry</span>
+      </a>
+      <div class="nav-right">
+        <div style="display:flex;align-items:center;gap:10px;"><a href="/pa/" class="back-pill" style="padding:7px 14px;border-radius:999px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:0.85rem;">← Home</a><div class="lang-picker" style="position:relative;display:inline-block;">
+        <button type="button" onclick="event.stopPropagation();var m=document.getElementById('calc-lang-dd');var c=this.querySelector('svg');var open=(m.style.display!=='flex');m.style.display=open?'flex':'none';if(c)c.style.transform=open?'rotate(180deg)':'rotate(0deg)';" style="display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #d1d5db;color:#111827;padding:8px 15px;border-radius:999px;font-weight:600;cursor:pointer;font-size:14px;line-height:1.2;transition:border-color .15s ease;"><span>🇮🇳 ਪੰਜਾਬੀ</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transition:transform .15s ease;"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+        <div id="calc-lang-dd" style="display:none;flex-direction:column;position:absolute;right:0;top:calc(100% + 8px);min-width:225px;background:#fff;border:1px solid #e5e7eb;border-radius:18px;box-shadow:0 14px 36px rgba(0,0,0,0.12);padding:8px;gap:2px;z-index:99;max-height:380px;overflow-y:auto;">
+          <a href="/af/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇿🇦 Afrikaans</a>
+<a href="/id/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇩 Bahasa Indonesia</a>
+<a href="/da/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇩🇰 Dansk</a>
+<a href="/de/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇩🇪 Deutsch</a>
+<a href="/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇺🇸 English</a>
+<a href="/es/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇪🇸 Español</a>
+<a href="/fil/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇵🇭 Filipino</a>
+<a href="/fr/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇫🇷 Français</a>
+<a href="/hr/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇭🇷 Hrvatski</a>
+<a href="/rw/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇷🇼 Ikinyarwanda</a>
+<a href="/it/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇹 Italiano</a>
+<a href="/lt/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇱🇹 Lietuvių</a>
+<a href="/hu/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇭🇺 Magyar</a>
+<a href="/nl/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇳🇱 Nederlands</a>
+<a href="/nb/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇳🇴 Norsk Bokmål</a>
+<a href="/pl/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇵🇱 Polski</a>
+<a href="/pt/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇧🇷 Português</a>
+<a href="/ro/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇷🇴 Română</a>
+<a href="/sq/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇦🇱 Shqip</a>
+<a href="/sk/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇸🇰 Slovenčina</a>
+<a href="/sr/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇷🇸 Srpski</a>
+<a href="/fi/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇫🇮 Suomi</a>
+<a href="/sv/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇸🇪 Svenska</a>
+<a href="/tr/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇹🇷 Türkçe</a>
+<a href="/cs/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇨🇿 Čeština</a>
+<a href="/el/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇬🇷 Ελληνικά</a>
+<a href="/bg/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇧🇬 Български</a>
+<a href="/ru/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇷🇺 Русский</a>
+<a href="/uk/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇺🇦 Українська</a>
+<a href="/hi/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇳 हिन्दी</a>
+<a href="/th/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇹🇭 ไทย</a>
+<a href="/ka/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇬🇪 ქართული</a>
+<a href="/ja/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇯🇵 日本語</a>
+<a href="/zh/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇹🇼 繁體中文</a>
+<a href="/ko/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇰🇷 한국어</a>
+<a href="/ar/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇸🇦 العربية</a>
+<a href="/vi/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇻🇳 Tiếng Việt</a>
+<a href="/zh-cn/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇨🇳 简体中文</a>
+<a href="/kk/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇰🇿 Қазақша</a>
+<a href="/uz/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇺🇿 Oʻzbekcha</a>
+<a href="/bn/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇧🇩 বাংলা</a>
+<a href="/sw/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇰🇪 Kiswahili</a>
+<a href="/ms/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇲🇾 Bahasa Melayu</a>
+<a href="/he/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇱 עברית</a>
+<a href="/fa/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇷 فارسی</a>
+<a href="/ur/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇵🇰 اردو</a>
+<a href="/hy/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇦🇲 Հայերեն</a>
+<a href="/az/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇦🇿 Azərbaycan</a>
+<a href="/am/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇪🇹 አማርኛ</a>
+<a href="/ht/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇭🇹 Kreyòl ayisyen</a>
+<a href="/sl/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇸🇮 Slovenščina</a>
+<a href="/is/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇸 Íslenska</a>
+<a href="/ca/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇪🇸 Català</a>
+<a href="/ky/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇰🇬 Кыргызча</a>
+<a href="/lv/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇱🇻 Latviešu</a>
+<a href="/mk/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇲🇰 Македонски</a>
+<a href="/ml/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇳 മലയാളം</a>
+<a href="/mt/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇲🇹 Malti</a>
+<a href="/pa/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;background:#f3ecff;font-weight:700;">🇮🇳 ਪੰਜਾਬੀ</a>
+<a href="/ta/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇳 தமிழ்</a>
+<a href="/te/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇮🇳 తెలుగు</a>
+<a href="/et/pioneer-calculator/" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111827;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;">🇪🇪 Eesti</a>
+        </div>
+      </div></div>
+        
+      </div>
+    </div>
+
+  </header>
+
+  <main class="container" style="max-width:880px;padding:42px 20px 64px;">
+    <span class="badge">JW Ministry • v2.3</span>
+    <h1 style="font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.18;margin-bottom:14px;">ਪਾਇਨੀਅਰ ਅਨੁਸੂਚੀ ਕੈਲਕੁਲੇਟਰ</h1>
+    <p style="font-size:1.05rem;color:var(--muted);margin-bottom:28px;">15 ਘੰਟੇ ਜਾਂ 30 ਘੰਟੇ ਔਕਜ਼ੀਲਰੀ ਪਾਇਨੀਅਰ, 50 ਘੰਟੇ ਰੈਗੂਲਰ ਪਾਇਨੀਅਰ (600 ਘੰਟੇ ਪ੍ਰਤੀ ਸੇਵਾ ਸਾਲ), ਜਾਂ ਇੱਕ ਕਸਟਮ ਟੀਚੇ ਲਈ ਆਪਣੇ ਖੇਤਰ ਸੇਵਾ ਦੇ ਘੰਟਿਆਂ ਦੀ ਯੋਜਨਾ ਬਣਾਓ।</p>
+
+    <div class="calc-card">
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="goal-select">ਮਹੀਨਾਵਾਰ ਟੀਚਾ</label>
+          <select id="goal-select" onchange="calcPioneer()">
+            <option value="50" selected>ਰੈਗੂਲਰ ਪਾਇਨੀਅਰ — 50 ਘੰਟੇ/ਮਹੀਨਾ</option>
+            <option value="30">ਔਗਜ਼ੀਲਰੀ ਪਾਇਨੀਅਰ — 30 ਘੰਟੇ/ਮਹੀਨਾ</option>
+            <option value="15">ਔਗਜ਼ੀਲਰੀ ਪਾਇਨੀਅਰ — 15 ਘੰਟੇ/ਮਹੀਨਾ</option>
+            <option value="90">ਸਪੈਸ਼ਲ ਪਾਇਨੀਅਰ — 90 ਘੰਟੇ/ਮਹੀਨਾ</option>
+            <option value="100">ਸਪੈਸ਼ਲ ਪਾਇਨੀਅਰ — 100 ਘੰਟੇ/ਮਹੀਨਾ</option>
+            <option value="custom">Custom goal</option>
+          </select>
+        </div>
+        <div class="calc-field" id="custom-wrap" style="display:none;">
+          <label for="custom-hours">Custom monthly goal (hours)</label>
+          <input type="number" id="custom-hours" min="1" max="200" value="55" oninput="calcPioneer()" />
+        </div>
+        <div class="calc-field">
+          <label for="days-select">ਮੰਤਰਾਲੇ ਦੇ ਦਿਨ ਪ੍ਰਤੀ ਹਫ਼ਤੇ</label>
+          <select id="days-select" onchange="calcPioneer()">
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4" selected>4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="calc-results">
+        <div class="res-box">
+          <div class="res-val" id="res-week">11.5 h</div>
+          <div class="res-lbl">ਘੰਟੇ ਪ੍ਰਤੀ ਹਫ਼ਤੇ</div>
+        </div>
+        <div class="res-box">
+          <div class="res-val" id="res-day">2.9 h</div>
+          <div class="res-lbl">ਘੰਟੇ ਪ੍ਰਤੀ ਮੰਤਰਾਲੇ ਦਿਨ</div>
+        </div>
+        <div class="res-box">
+          <div class="res-val" id="res-year">600 h</div>
+          <div class="res-lbl">ਪ੍ਰਤੀ ਸੇਵਾ ਸਾਲ</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> JW ਮੰਤਰਾਲੇ ਵਿੱਚ ਟ੍ਰੈਕ ਅਨੁਸੂਚੀ</a>
+      <a href="/pa/bible-reading-schedule/" class="btn btn-secondary">ਬਾਈਬਲ ਰੀਡਿੰਗ ਅਨੁਸੂਚੀ</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="/pa/">← Home</a>
+        <a href="/pa/privacy-policy.html">ਗੋਪਨੀਯਤਾ ਨੀਤੀ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function calcPioneer() {
+      var sel = document.getElementById('goal-select').value;
+      var customWrap = document.getElementById('custom-wrap');
+      var hours = 50;
+      if (sel === 'custom') {
+        customWrap.style.display = 'block';
+        hours = Math.max(1, parseFloat(document.getElementById('custom-hours').value) || 50);
+      } else {
+        customWrap.style.display = 'none';
+        hours = parseFloat(sel);
+      }
+      var days = parseFloat(document.getElementById('days-select').value) || 4;
+      var perWeek = (hours * 12) / 52;
+      var perDay = perWeek / days;
+      var perYear = Math.round(hours * 12);
+      var u = "h";
+      document.getElementById('res-week').innerText = perWeek.toFixed(1) + " " + u;
+      document.getElementById('res-day').innerText = perDay.toFixed(1) + " " + u;
+      document.getElementById('res-year').innerText = perYear + " " + u;
+    }
+    calcPioneer();
+  </script>
+<script>document.addEventListener('click',function(){var m=document.getElementById('calc-lang-dd');if(m)m.style.display='none';var s=document.querySelector('.lang-picker svg');if(s)s.style.transform='rotate(0deg)';});</script>
+</body>
+</html>

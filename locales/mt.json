@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "mt",
+  "og_locale": "mt_MT",
+  "name": "Malti",
+  "flag": "🇲🇹",
+  "title": "JW Ministry — App għax-Xhieda taʼ Jehovah: Field Service, Report & Territories",
+  "description": "App tax-Xhieda ta’ Jehovah b’xejn għall-iPhone u l-iPad: timer tas-servizz tal-għalqa, rapport ta’ kull xahar, sigħat ta’ pijunier, kalendarju, skeda tal-qari tal-Bibbja, drawwiet spiritwali u territorji.",
+  "keywords": "Ministeru JW, Jehovah, xhieda, servizz tal-għalqa, rapport, tajmer, pijunier, sigħat, bibbja, studju, kalendarju, żjara lura, territorji, drawwiet spiritwali, skeda tal-qari tal-Bibbja, widget, pjanifikatur, noti",
+  "nav_screens": "App Screens",
+  "nav_features": "Il-Karatteristiċi kollha",
+  "nav_languages": "60+ Lingwa",
+  "nav_privacy": "Privatezza",
+  "nav_donate": "Proġett ta' Appoġġ",
+  "nav_faq": "FAQ",
+  "badge": "Disponibbli għal iPhone & iPad • Verżjoni 2.3 • 60+ Lingwa",
+  "hero_title": "Servizz tal-Qasam, Sigħat Pijunieri, Territorji u Qari tal-Bibbja",
+  "hero_sub": "App 100% privata b’xejn għax-Xhieda ta’ Jehovah fuq iPhone u iPad: timer ta’ servizz dirett b’widgets, rapport ta’ kull xahar, kalendarju ta’ pijunieri, territorji minn dar għal dar, żjarat lura, studji tal-Bibbja, drawwiet spiritwali, u skeda ta’ qari tal-Bibbja ta’ 66 ktieb.",
+  "cta_appstore": "Niżżel fuq l-App Store",
+  "cta_donate": "Appoġġ lill-Iżviluppatur",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Lingwi tal-Interface",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Dejta Offline u Privata",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Disinn Nattiv ta' SwiftUI",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Ħieles, Bla Abbonamenti",
+  "screens_title": "Esplora Kull Skrin tal-Ministeru JW",
+  "screens_sub": "Screenshots attwali mill-app. Fittex it-8 skrins kollha — mit-timer tal-ministeru live u l-lista tal-istudenti tal-Bibbja għal miri tal-kalendarju pijunier, karti tat-territorju, u mod skur OLED.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Ibda Tab & Live Timer",
+      "Intraċċa l-ħin tal-ministeru tiegħek sat-tieni (08:04:08). Waqqaf, issalva biex tirrapporta, jew reset f'vit wieħed. Żid l-istudji tal-Bibbja matul is-sessjoni, ehmeż studenti speċifiċi tal-Bibbja (eż., Alex), ikteb noti tas-sessjoni (numru tat-territorju, sieħba), u ara l-ħin totali li qattgħu llum."
+    ],
+    [
+      "1-1.jpg",
+      "Drawwiet Spiritwali u Ċrieki tal-Progress",
+      "Issegwi d-drawwiet spiritwali ta 'kuljum, ta' kull ġimgħa u ta 'kull xahar (Test ta' Kuljum, qari tal-Bibbja, tħejjija għal laqgħat, Qima tal-Familja), iftaħ it-Test ta 'Kuljum direttament f'JW Library, u żid drawwiet tad-dwana."
+    ],
+    [
+      "1-2.jpg",
+      "Skeda tal-Qari tal-Bibbja",
+      "Grilja interattiva tas-66 ktieb tal-Bibbja kollha b'5 rotot ta' qari (Klassiku, Kronoloġiku, Evanġelji L-Ewwel, Ibbilanċjat, L-Iqsar L-Ewwel), tbassir tad-data tat-tlestija, u qari b'tap wieħed fil-Librerija JW."
+    ],
+    [
+      "2.jpg",
+      "2. Maniġer tal-Istudenti tal-Bibbja",
+      "Żomm lista organizzata tal-istudenti tal-Bibbja tiegħek. Irreġistra l-pubblikazzjoni eżatta tal-istudju, il-lezzjoni, u t-taqsima (pereżempju: 'Enjoy Life Forever!, lezzjoni 24, taqsima 3') u żid studenti ġodda f'sekondi."
+    ],
+    [
+      "3.jpg",
+      "3. Sena ta' Servizz u Rapporti ta' Kull Xahar",
+      "Aqleb bejn is-snin ta’ servizz (2025–2026, 2026–2027), immonitorja s-sigħat totali tas-sena tas-servizz u s-sigħat li jifdal, irrevedi kull xahar b’reġistri ta’ sessjoni dettaljati, għadd ta’ studji, tags tal-istudenti, u aqsam ir-rapport ta’ kull xahar tiegħek fl-1."
+    ],
+    [
+      "4.jpg",
+      "4. Kalendarju Pijunier u Progress tal-Għan",
+      "Ara r-rwol attwali tiegħek (Pijunier regolari – 50 h, Awżiljarju 15/30 h, jew Pubblikatur) u l-mira personali ta’ kull xahar (eż., 55 h). L-istrixxa tal-progress viżwali turi s-sigħat kompluti dan ix-xahar, is-sigħat ta' kull xahar li fadal, u l-bilanċ sħiħ tas-sena tas-servizz flimkien mal-iskeda ta' kuljum tiegħek."
+    ],
+    [
+      "5.jpg",
+      "5. Karti tat-Territorju u Log Bieb għal Bieb",
+      "Ehmeż ritratti ta' mapep jew bini tat-territorju (eż., Territorju A-8), iffiltra l-indirizzi, u illoggja kull żjara bid-data, l-istatus taż-żjara ('L-ewwel żjara', 'Mhux id-dar', 'Rifjut'), u noti tal-bieb bħal 'L-ebda intercom'."
+    ],
+    [
+      "6.jpg",
+      "6. Settings Flessibbli & Cloud Backup",
+      "Esportazzjoni jew importazzjoni JSON backups sħaħ permezz tal-buttuni sħaba ta 'fuq. Ikkonfigura r-rwol tas-servizz tiegħek, il-mira tas-siegħa ta' kull xahar tad-dwana, is-sena tas-servizz ta' Settembru–Awwissu, tfakkiriet tar-rapport tal-1 tax-xahar fit-20:00, u notifiki taż-żjara lura wara N ijiem."
+    ],
+    [
+      "7.jpg",
+      "7. True Black OLED Dark Mode (Timer)",
+      "Iddisinjat għall-kumdità waqt ix-xhieda filgħaxija u l-iffrankar tal-batterija fuq iPhones OLED. Aċċenti vjola b'kuntrast għoli jżommu l-kontrolli ċari fi kwalunkwe dawl."
+    ],
+    [
+      "8.jpg",
+      "8. OLED Dark Mode (Settings u Għanijiet)",
+      "Kull skrin, folja, u widget jadatta bla xkiel għad-dehriet Dawl u Skur tas-sistema iOS."
+    ]
+  ],
+  "feat_sec_title": "Dak kollu li għandek bżonn għal Ministeru Organizzat",
+  "feat_sec_sub": "Mibnija speċifikament madwar il-fluss tax-xogħol reali ta’ pubblikaturi, pijunieri awżiljarji, pijunieri regolari, u pijunieri speċjali.",
+  "features": [
+    [
+      "⏱️",
+      "Timer Smart, Widgets u Attivitajiet Live",
+      "Ibda t-tajmer tal-ministeru tiegħek mill-app, il-widget tal-Iskrin tad-Dar, jew il-Lock Screen. It-tajmer attiv tiegħek jibqa' viżibbli fuq il-Dynamic Island u l-Lock Screen anke meta l-iPhone tiegħek ikun imsakkar."
+    ],
+    [
+      "📚",
+      "Bible Studies & Publication Progress",
+      "Link studji tal-Bibbja direttament mal-entrati tiegħek rapport ta 'kuljum. Issegwi l-isem ta' kull student u l-lezzjoni attwali f''Enjoy Life Forever!' jew kwalunkwe għajnuna oħra għall-istudju."
+    ],
+    [
+      "📊",
+      "Rwoli ta' Servizz u Miri ta' Sigħat Personali",
+      "Jappoġġja Pubblikatur, Pijunier Awżiljarju (15 jew 30 siegħa), Pijunier Regolari (50 siegħa), Pijunier Speċjali / Missjunarju (90 / 100 siegħa), flimkien ma' override personalizzat 'Mira Personali' (eż., 55 siegħa/xahar)."
+    ],
+    [
+      "🗓️",
+      "Sena ta' Servizz (Settembru–Awissu) & Kalendarju",
+      "Ippjana laqgħat tal-ministeru, skedi rikorrenti, u Qima tal-Familja fil-Kalendarju. Qabbel is-sigħat ippjanati ma' dawk attwali, ikkonverti s-sessjonijiet ippjanati f'daħliet ta' rapport bi swipe, u ssegwi l-mira ta' pijunier annwali tiegħek."
+    ],
+    [
+      "🗺️",
+      "Territorji, Appartamenti u Tfakkiriet taż-Żjara",
+      "Oħloq karti għal territorji, bini ta 'appartamenti b'ħafna sulari, u djar privati. Ehmeż ritratti tal-mapep, karti tal-kodiċi tal-kulur, fittex bl-indirizz jew bl-isem tar-resident, u rċievi tfakkiriet awtomatiċi biex tagħmel żjarat lura."
+    ],
+    [
+      "🔒",
+      "Privatezza 100% Fuq l-Apparat & Backups Sħiħ",
+      "L-ebda reġistrazzjoni, l-ebda kontijiet, l-ebda servers esterni, u analitika żero. Ir-rekords u r-ritratti tat-territorju kollha jibqgħu lokalment fuq l-iPhone/iPad tiegħek, b'esportazzjoni ta' backup instantanja u restawr fuq iCloud Drive jew Files."
+    ]
+  ],
+  "lang_sec_title": "Kompletament lokalizzat f'60+ Lingwa",
+  "lang_sec_sub": "L-interface tal-app, widgets, u notifiki awtomatikament jaqblu mal-lingwa tal-apparat tiegħek:",
+  "donate_badge": "Proġett Indipendenti u Ħieles mir-Reklami",
+  "donate_title": "Appoġġa l-Iżvilupp tal-Ministeru JW",
+  "donate_sub": "JW Ministry huwa maħluq u miżmum minn żviluppatur indipendenti għall-użu personali. M'hemm l-ebda reklami, l-ebda saffi mħallsa, u l-ebda abbonament. Jekk l-app tagħmel il-ministeru tiegħek aktar faċli, tista' tappoġġja aġġornamenti futuri tal-iOS u tiġdid tal-liċenzja tal-Apple Developer:",
+  "card_fiat_title": "Appoġġ bil-Kard (Mad-Dinja)",
+  "card_fiat_desc": "Ponta ta' darba jew appoġġ ta' kull xahar minn kwalunkwe pajjiż permezz ta' Boosty jew Patreon:",
+  "btn_boosty": "Appoġġ fuq Boosty (Kards / Apple Pay)",
+  "btn_patreon": "Appoġġ fuq Patreon",
+  "card_crypto_title": "Trasferiment Kripto Dirett (0% Tariffa tal-Pjattaforma)",
+  "card_crypto_desc": "Trasferiment istantanju direttament lill-kartiera tal-iżviluppatur:",
+  "usdt_label": "USDT (TRC-20 / TRON Network biss):",
+  "ton_label": "TON / USDT (Netwerk TON):",
+  "copy_btn": "Kopja",
+  "copied_msg": "Ikkopjati!",
+  "crypto_warn": "Għal USDT (TRC-20), ibgħat l-assi permezz tan-netwerk TRON biss.",
+  "faq_title": "Mistoqsijiet Frekwenti",
+  "faqs": [
+    [
+      "JW Ministry kif jikkumplimenta JW Library għax- Xhieda taʼ Jehovah?",
+      "Filwaqt li JW Library tintuża għall-qari tal-Bibbja, pubblikazzjonijiet, u laqgħat tal-kongregazzjoni, JW Ministry huwa mibni apposta biex issegwi l-ministeru personali tal-għalqa tiegħek: illoggjar is-sigħat tar-rapporti tas-servizz tal-għalqa, tippjana l-iskeda regolari jew awżiljarja tiegħek tal-pijunieri (15, 30, 50, jew 100 siegħa), timmaniġġja r-rekords personali tat-territorju, u ssegwi l-istudenti tal-Bibbja."
+    ],
+    [
+      "Fejn huma maħżuna r-rekords tal-ministeru tiegħi u n-noti tat-territorju?",
+      "Esklussivament fuq it-tagħmir tiegħek (iPhone jew iPad). L-app m'għandha l-ebda database esterna jew cloud server, li tiżgura kunfidenzjalità sħiħa tan-noti u l-indirizzi personali tiegħek."
+    ],
+    [
+      "Kif nittrasferixxi d-dejta tiegħi għal iPhone jew iPad ġdid?",
+      "Iftaħ it-tab Settings u tektek l-ikona Cloud Upload fir-rokna ta 'fuq tal-lemin biex tesporta fajl backup sħiħ (inklużi ritratti tat-territorju) lejn iCloud Drive jew AirDrop. Fuq it-tagħmir il-ġdid tiegħek, tektek l-ikona Cloud Download biex tirrestawra kollox f'vit wieħed."
+    ],
+    [
+      "Kif jaħdmu t-tfakkiriet ta' żjara lura awtomatiċi?",
+      "F'Settings → Notifiki, abilita 'Fakkru dwar żjarat ta' ritorn fl-indirizzi' u ssettja l-intervall (per eżempju, 3 ijiem). Jekk ma illoggjajtx żjara ta' segwitu f'indirizz f'dak il-perjodu, l-app se tfakkarkom bil-mod."
+    ],
+    [
+      "L-app tappoġġja s-Sena ta' Servizz ta' Settembru–Awwissu?",
+      "Iva! Kemm it-tab tar-Rapport kif ukoll is-sommarju tal-Kalendarju jikkalkulaw is-sigħat ta’ kull xahar u annwali matul is-sena ta’ servizz uffiċjali ta’ Settembru–Awwissu, inklużi s-sigħat li jifdal lejn il-mira ta’ pijunier annwali tiegħek."
+    ],
+    [
+      "JW Ministry huwa sostitut tajjeb għal ServicePlanner jew MyTime fuq iPhone?",
+      "Iva! JW Ministry huwa miżmum b'mod attiv għall-aħħar rilaxxi ta 'iOS u iPadOS, li jinkludu Attivitajiet Live fuq il-Lock Screen u Dynamic Island, widgets interattivi ta' l-Iskrin tad-Dar, ġeneratur tal-bini ta 'appartamenti, tracking tal-kalendarju Ippjanat vs."
+    ],
+    [
+      "L-app taħdem kompletament offline waqt il-ministeru bieb bieb?",
+      "Assolutament. It-tajmers, il-mapep tat-territorju, ir-rekords tal-appartamenti, u n-noti tal-istudenti tal-Bibbja kollha jaħdmu 100% offline mingħajr ma jeħtieġu data mobbli jew Wi-Fi."
+    ],
+    [
+      "Nista' nikkonverti avveniment tal-ministeru ppjanat fil-Kalendarju f'entrata ta' Rapport?",
+      "Iva. Sempliċement skja fuq kwalunkwe sessjoni tal-ministeru ppjanata fil-Kalendarju u tektek 'Biex tirrapporta' — it-tul ta' żmien jiġi illoggjat awtomatikament fir-rapport ta' kull xahar tiegħek u mnaqqas mis-sigħat ippjanati li jifdal tiegħek."
+    ],
+    [
+      "JW Ministry jinkludi Skeda tal-​Qari tal-​Bibbja integrata mal-​JW Library?",
+      "Iva! Taħt it-tab Drawwiet fuq l-iskrin Start, ikollok Skeda interattiva ta’ Qari tal-Bibbja ta’ 66 ktieb b’5 rotot ta’ qari (Klassiku, Kronoloġiku, Evanġelji L-Ewwel, Taħlita Bilanċjata, L-Iqsar L-Ewwel), tbassir tad-data tat-tlestija, u links ‘Aqra fil-Librerija JW’ b’tektek 1 għall-kapitlu li jmiss u t-Test ta’ Kuljum li ma jinqarax."
+    ],
+    [
+      "Kif jaħdem it-tracker tad-drawwiet Spiritwali?",
+      "Iħallik tiċċekkja drawwiet spiritwali ta’ kuljum, ta’ kull ġimgħa u ta’ kull xahar (Test ta’ Kuljum, qari tal-Bibbja, tħejjija għal laqgħat, Studju Personali, Qima tal-Familja, Xandir JW, u sottomissjoni ta’ rapporti) b’ċrieki ta’ progress viżwali u appoġġ għal drawwiet tad-dwana."
+    ]
+  ],
+  "footer_privacy": "Politika ta' Privatezza",
+  "footer_issues": "Appoġġ u Feedback GitHub",
+  "footer_contact": "Ikkuntattja lill-Iżviluppatur",
+  "seo_sec_title": "Mibnija għax- Xhieda taʼ Jehovah Field Service u l- Ministeru tal- Pijunieri",
+  "seo_sec_sub": "Kif JW Ministry jgħin pubblikaturi, pijunieri awżiljarji, pijunieri regolari, u pijunieri speċjali jorganizzaw is-sena taʼ servizz tagħhom.",
+  "seo_pillars": [
+    [
+      "Pijunieri Regolari u Speċjali (50, 90 u 100 Siegħa / Sena ta' Servizz ta' 600 Siegħa)",
+      "Li taqdi bħala pijunier regolari jeħtieġ li żżomm kont kemm tal-mira tiegħek taʼ 50 siegħa fix-xahar kif ukoll tal-mira tiegħek tas-sena taʼ servizz taʼ Settembru–Awissu taʼ 600 siegħa. JW Ministry awtomatikament jikkalkula s-sigħat kompluti tal-ministeru tiegħek, il-bilanċ li jifdal fix-xahar, u l-progress tas-sena tas-servizz sħiħ. Issettja mira personali personalizzata ta' kull xahar (eż. 55 siegħa), skeda l-ġranet tal-ministeru fil-Kalendarju, u qabbel is-sigħat ippjanati tiegħek mal-ħin attwali rapportat tiegħek."
+    ],
+    [
+      "Pijunieri Awżiljarji (15 & 30 Siegħa) u Pubblikaturi tal-Kongregazzjoni",
+      "Li tingħaqad maʼ kampanja speċjali, żjara taʼ indokratur tas- circuit, jew staġun tat- Tifkira bħala pijunier awżiljarju? Aqleb ir-rwol tiegħek għal Pijunier Awżiljarju (15 h jew 30 h) f'sekondi. Il- pubblikaturi tal- kongregazzjoni jistgħu jirreġistraw is- sessjonijiet tal- ministeru taʼ kuljum, isegwu studji tal- Bibbja, u jagħmlu notifika awtomatika fl- 1 taʼ kull xahar fit- 20:00 sabiex qatt ma tinsa tissottometti r- rapport tas- servizz tal- għalqa tiegħek."
+    ],
+    [
+      "Territorji minn Dar għal Dar, Ġeneratur ta' Appartamenti u Żjarat ta' Ritorn",
+      "Ibdel il-karti tal-karti b'karti tat-territorju diġitali organizzati. Waħħal ritratti ta 'mapep tat-territorju, karti tal-kodiċi tal-kulur b'10 kuluri stylish, u ġġenera bini ta' appartamenti sħaħ b'ħafna sulari minn daħliet u sulari f'vit wieħed. Irreġistra l-istatus ta' 'L-ewwel żjara', 'Mhux id-dar', jew 'Rifjut', fittex fit-territorji kollha skont l-indirizz tat-triq jew l-isem tar-resident, u rċievi tfakkiriet awtomatiċi meta jkun wasal iż-żmien li tagħmel żjara lura."
+    ],
+    [
+      "Progress tal-Istudenti tal-Bibbja u Sostituzzjoni Moderna tal-iOS għal Apps Legati",
+      "Żomm lista dettaljata tal-istudenti tal-Bibbja tiegħek flimkien mal-pubblikazzjoni attwali tal-istudju tagħhom (bħal ‘Igawdu Ħajja Għal Dejjem!’), in-numru tal-lezzjoni, u t-taqsima. Waħħal l-istudenti direttament mas-sessjoni tat-tajmer tiegħek sabiex l-għadd ta' studju tiegħek ta' kull xahar ikun dejjem preċiż. Mibnija b'mod nattiv ma 'SwiftUI għall-aħħar mudelli ta' iPhone u iPad, JW Ministry hija l-alternattiva moderna ideali għal apps li ma tkomplewx bħal ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant, u Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "Tfittxijiet Popolari għas-Servizzi tal-Qalma Koperti mill-Ministeru JW:",
+  "seo_tags": [
+    "app tas-servizz tal-għalqa tax-xhieda ta’ Ġeħova",
+    "rapport taʼ servizz taʼ l- għalqa tax- xhieda taʼ Ġeħova",
+    "sigħat taʼ pijunier taʼ xhieda taʼ Ġeħova",
+    "jw sigħat u skeda regolari tal-pijunieri",
+    "jw pijunier awżiljarju 15 u 30 siegħa",
+    "jw tracker speċjali tas-sigħat tal-pijunieri",
+    "is-sena taʼ servizz tax-xhieda taʼ Ġeħova 2026",
+    "jw & planner tas-sena tas-servizz",
+    "Niżżel l-app tar-rapport tas-servizz tal-post jw b’xejn",
+    "App għall-maniġer tat-territorji jw iOS",
+    "planner tas-servizz jw u l-ħin tiegħi jw alternattiva",
+    "App għall-iskeda tal-qari tal-bibbja jw",
+    "tracker tal-qari tal-bibbja ta 'kuljum iPhone",
+    "jw drawwiet spiritwali u tracker ta' rutina",
+    "pjan kronoloġiku tal-qari tal-bibbja iOS"
+  ],
+  "qr_scan_title": "Skennja bl-iPhone / iPad",
+  "qr_scan_sub": "Ippunta l-kamera tiegħek biex tiftaħ fl-App Store",
+  "shot_lang_label": "Lingwa tal-interface fuq screenshots:",
+  "comp_title": "Għaliex Pubblikaturi u Pijunieri Jaqilbu għal JW Ministry",
+  "comp_sub": "Paragun maġenb xulxin għat-traċċar tas-servizz tal-għalqa, l-iskedar tal-pijunieri, u l-ġestjoni tat-territorju.",
+  "comp_headers": [
+    "Karatteristika",
+    "Notebook tal-Karta",
+    "Apps Legati",
+    "JW Ministeru 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Live Ministeru Timer fuq Lock Screen u Dynamic Island",
+      "Nru",
+      "Nru",
+      "Iva (Attivitajiet Live)"
+    ],
+    [
+      "Pioneer Goal Calculator (15, 30, 50, 100h) & 600h Sena ta' Servizz",
+      "Kalkolu manwali",
+      "Parzjali",
+      "Awtomatiku + Għan Personalizzat"
+    ],
+    [
+      "Kalendarju Ippjanat vs Attwali & Konverżjoni Swipe-to-Rapport",
+      "Nru",
+      "Nru",
+      "Fluss tax-Xogħol ta '1-Swipe inkorporat"
+    ],
+    [
+      "Ġeneratur tal-Bini tal-Appartamenti + Ritratti tat-Territorju u 10 Tikketti tal-Kulur",
+      "Slips tal-karti",
+      "Test biss",
+      "Karti Viżwali Sħiħ + Fittex"
+    ],
+    [
+      "Tfakkiriet ta' Żjara lura u Notifika ta' Rapport ta' l-Ewwel tax-Xahar",
+      "Nru",
+      "Bażiku",
+      "Notifiki Smart iOS"
+    ],
+    [
+      "Privatezza 100% Fuq l-Apparat & Backup Sħiħ ta' Drive iCloud b'Ritratti",
+      "Faċli li titlef",
+      "Ħafna drabi tkisser fuq iOS ġdid",
+      "Offline u Restore Instant"
+    ],
+    [
+      "Appoġġ Nattiv għall-aħħar iOS, iPad, OLED Dark Mode & 60+ Lingwa",
+      "—",
+      "Twaqqaf",
+      "Arkitettura SwiftUI Moderna"
+    ]
+  ],
+  "filter_all": "Kollha (10)",
+  "filter_light": "Dawl (8)",
+  "filter_dark": "Skur (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "X'hemm Ġdid fil-Verżjoni 2.0.1",
+  "wn_items": [
+    "Tracker tad-Dwawwiet Spiritwali Ġodda fuq it-tab Bidu: Ċrieki ta 'progress ta' Kuljum / Ġimgħa / Xahar, drawwiet tad-dwana, iffissar ta 'Status Ċivili għall-Qima tal-Familja, u tfakkira ta' rapport urġenti fil-5.",
+    "Skeda tal-Qari tal-Bibbja: 5 rotot tal-qari, traċċar tal-kapitoli fis-66 ktieb kollha, tbassir tad-data tat-tlestija, u links 'Aqra fil-Librerija JW' b'daqqa waħda.",
+    "Traċċar ta' Għan Doppju fil-Kalendarju u l-Widgets: ara kemm ir-rekwiżit tar-rwol tiegħek (eż., 30 h / 50 h) kif ukoll mira personali addizzjonali ta' kull xahar f'ċirku ta' progress doppju.",
+    "Appoġġ sħiħ ta 'tqassim adattiv għal skrins iPhone Duo li jintwew u iPadOS.",
+    "Żiedu links 'Share App' u 'App Website' fis-Settings."
+  ],
+  "howto_name": "Kif Issegwi s-Sigħat tas-Servizz fuq il-Qasam u l-Iskeda tal-Pijunieri fuq l-iPhone",
+  "howto_steps": [
+    [
+      "Issettja r-rwol tas-servizz tiegħek u l-mira ta 'kull xahar",
+      "Agħżel Pubblikatur, Pijunier Awżiljarju (15/30 h), jew Pijunier Regolari (50 h) f'Settings, jew waqqaf mira ta' kull xahar apposta għal siegħa."
+    ],
+    [
+      "Mexxi t-tajmer jew l-iskeda live fil-Kalendarju",
+      "Issegwi l-ministeru tal-qasam fuq il-Lock Screen u l-Gżira Dinamika, jew iżżel l-avvenimenti tal-Kalendarju skedati direttament fir-Rapport tiegħek."
+    ],
+    [
+      "Log territorji u studji tal-Bibbja",
+      "Irreġistra ż-żjarat minn dar għal dar, l-istatus tal-appartamenti, u waħħal studenti tal-Bibbja mal-lezzjoni attwali tagħhom."
+    ],
+    [
+      "Aqsam ir-rapport ta' kull xahar tas-servizz tal-għalqa tiegħek",
+      "Fl-1 tax-xahar, iftaħ it-tab Rapport biex tirrevedi u taqsam is-sigħat kompluti u l-istudji tal-Bibbja tiegħek."
+    ]
+  ],
+  "nav_comp": "Tqabbil",
+  "sticky_sub": "iPhone & iPad • Ħieles",
+  "feature_badges": [
+    "Traċċar tal-Ħin • Attivitajiet Live",
+    "Studji tal-Bibbja • Progress tal-Lezzjoni",
+    "Rwoli tas-Servizz • 15 / 30 / 50 / 100 h",
+    "Sena ta' Servizz • Pjan vs Attwali",
+    "Log tat-Territorju • Fittex u Twissijiet",
+    "Privatezza fuq l-Apparat • iCloud Backup"
+  ],
+  "pillar_badges": [
+    "Ministeru Pijunieri Regolari u Speċjali",
+    "Pijunieri Awżiljarji u Pubblikaturi",
+    "Dar għal Dar u Territorji Personali",
+    "Studji tal-Bibbja u Disinn Modern tal-iOS"
+  ],
+  "pillar_Checklists": [
+    [
+      "Traċċar awtomatiku ta' 50 siegħa fix-xahar u 600 siegħa ta' Settembru–Awissu",
+      "Iċċekkja l-mira ta' kull xahar personalizzata (eż., 55 siegħa/xahar)",
+      "Barra ta' progress doppja li tqabbel is-sigħat skedati vs irrappurtati"
+    ],
+    [
+      "Aqleb b'tap wieħed għal għanijiet ta' Pijunieri Awżiljarji ta' 15-il siegħa jew 30 siegħa",
+      "Ifformattjar u qsim instantanju ta 'rapport ta' kull xahar fl-1",
+      "Notifika ta' tfakkira ġentili fl-1 ta' kull xahar fit-20:00"
+    ],
+    [
+      "Ġeneratur ta 'appartamenti b'ħafna sulari minn daħliet u sulari",
+      "Ritratti tal-mapep tat-territorju, 10 temi bil-kulur u tfittxija immedjata tar-residenti/l-indirizz",
+      "Tfakkiriet awtomatizzati ta' żjara lura wara n-numru ta' jiem magħżul tiegħek"
+    ],
+    [
+      "Intraċċa l-lezzjonijiet eżatti f''Enjoy Life Forever!' għal kull student",
+      "Mibnija b'mod nattiv għal iOS & iPadOS b'Dynamic Island & OLED Dark Mode",
+      "Sostitut modern komplut għall-apps ServicePlanner & MyTime tal-wirt"
+    ]
+  ],
+  "rev_title": "Maħbub minn Publishers & Pioneers Worldwide",
+  "rev_sub": "Feedback reali minn aħwa li jużaw il-​Ministeru JW fis-​servizz tagħhom taʼ kuljum għall-​għalqa.",
+  "reviews": [
+    [
+      "Alex, Pijunier Regolari",
+      "Li jkollok is-sigħat ippjanati ta' kull xahar awtomatikament totalizzati fil-Kalendarju flimkien mas-sigħat attwali rrappurtati tiegħi hija bidla fil-logħba biex inżomm l-iskeda tiegħi ta' 50 siegħa fit-triq it-tajba."
+    ],
+    [
+      "Sarah, Pijunier Awżiljarju",
+      "It-timer tal-Lock Screen Live Activity u l-konverżjoni 1-swipe mill-pjanijiet tal-Kalendarju għall-entrati ta 'Rapportar jagħmlu t-traċċar ta' 15 u 30 siegħa mingħajr sforz. Nadif, veloċi, u 100% privat."
+    ],
+    [
+      "David, Pubblikatur tal-Kongregazzjoni",
+      "Il-ġeneratur tal-bini tal-appartamenti u t-tfittxija immedjata madwar in-noti tat-territorju ħadu post il-karti kollha tiegħi. It-tfakkiriet taż-żjara lura jgħinuni qatt ma nitlef segwitu."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Total ta' sigħat ippjanati ta' kull xahar awtomatiku fil-Kalendarju b'bar doppju ta' progress Ippjanat vs Attwali.",
+    "Konverżjoni b'daqqa waħda ta' kwalunkwe sessjoni tal-ministeru tal-Kalendarju skedata direttament f'entrata ta' Rapport ta' kull xahar.",
+    "Tfittxija immedjata bl-indirizz tat-triq jew l-isem tar-residenti madwar it-Territorji, flimkien ma' 10 temi bil-kulur għall-karti tat-territorju.",
+    "Appoġġ għas-Sena ta' Servizz li ġejja (2026–2027) fit-tab tar-Rapport b'sommarju eleganti tal-bilanċ annwali.",
+    "Ottimizzazzjoni sħiħa għall-aħħar rilaxxi ta' iOS u iPadOS u protezzjoni mtejba ta' backup fuq it-tagħmir."
+  ],
+  "bible_page": {
+    "title": "6 Pjanijiet tal-Iskeda tal-Qari tal-Bibbja & Tracker tad-Dwawwiet Spiritwali | JW Ministeru",
+    "desc": "Skeda konvenjenti ta 'kuljum tal-qari tal-Bibbja għall-iPhone u l-iPad: is-66 ktieb kollha, 6 pjanijiet (Klassiċi, Kronoloġiċi, u aktar), tbassir ta' tlestija, u integrazzjoni tal-Librerija JW.",
+    "h1": "Skeda tal-Qari tal-Bibbja u Tracker tad-drawwiet Spiritwali",
+    "intro": "Intraċċa kull kapitlu fis-66 ktieb Bibliku kollha, agħżel minn 6 pjanijiet ta’ qari, ara d-data stmata tat-tlestija tiegħek, u iftaħ il-kapitlu li jmiss li ma jinqarax jew it-Test ta’ Kuljum direttament f’JW Library.",
+    "routes_title": "6 Pjanijiet ta’ Qari tal-Bibbja Inkorporati",
+    "s1_t": "66 Kotba Grid Interattiv",
+    "s1_d": "Iċċekkja l-kapitoli u ssegwi l-progress fl-Iskrittura Griega Ebrajka u Kristjana.",
+    "s2_t": "Drawwiet Spiritwali ta’ Kuljum",
+    "s2_d": "Ċrieki tal-progress għall-Jum, il-Ġimgħa, u x-Xahar flimkien ma '1-tektek Test ta' Kuljum fil-Librerija JW.",
+    "routes": [
+      [
+        "1. Klassiku",
+        "Mill-Ġenesi sal-Apokalissi — qari sekwenzjali tal-Bibbja kollha."
+      ],
+      [
+        "2. Kronoloġiku",
+        "Kotba rranġati fl-ordni ta 'ġrajjiet storiċi u kitba."
+      ],
+      [
+        "3. Evanġelji L-Ewwel",
+        "Ibda bl- Iskrittura Griega Kristjana, imbagħad imxi għall- Iskrittura Ebrajka."
+      ],
+      [
+        "4. Ħallat Ibbilanċjat",
+        "Storja alternata, poeżija, u Evanġelji għal varjetà ta 'kuljum."
+      ],
+      [
+        "5. L-Iqsar L-Ewwel",
+        "Mill-iqsar kotba għall-itwal għal sens rapidu ta 'progress."
+      ],
+      [
+        "6. Bibbja Sħiħa f'Sena",
+        "Aqra l-Bibbja kollha fi 365 jum — 3–4 kapitli kuljum b’apparat ċar li jsegwi l-progress ta’ kuljum."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Kalkulatur tal-Iskeda Pioneer (15, 30, 50 & 600 Siegħa) | JW Ministeru",
+    "desc": "Kalkulatur ta' sigħat ta' pijunieri onlajn b'xejn għax-Xhieda ta' Jehovah. Ikkalkula l-iskeda tiegħek taʼ servizz tal-għalqa taʼ kull ġimgħa u taʼ kuljum għal 15-il siegħa, 30 siegħa taʼ pijunier awżiljarju jew 50 siegħa taʼ pijunier regolari (600 siegħa taʼ servizz).",
+    "h1": "Pioneer Skeda Kalkulatur",
+    "intro": "Ippjana s-sigħat tas-servizz tal-post tiegħek għal 15-il siegħa jew 30 siegħa Pijunier Awżiljarju, 50 siegħa Pijunier Regolari (600 siegħa kull sena ta’ servizz), jew mira personalizzata.",
+    "label_goal": "Għan ta’ kull xahar",
+    "opt_15": "Pijunier Awżiljarju - 15 h/mo",
+    "opt_30": "Pijunier Awżiljarju - 30 h/mo",
+    "opt_50": "Pijunier regolari - 50 h/mo",
+    "opt_90": "Pijunier Speċjali — 90 h/mo",
+    "opt_100": "Pijunier Speċjali — 100 h/mo",
+    "label_days": "Ġranet tal-Ministeru fil-ġimgħa",
+    "res_week": "Sigħat fil-ġimgħa",
+    "res_day": "Sigħat għal kull jum ta’ ministeru",
+    "res_year": "Għal kull sena ta' servizz",
+    "unit_h": "h",
+    "cta_app": "Skeda tal-Binarji fil-Ministeru JW",
+    "cta_bible": "Skeda tal-Qari tal-Bibbja"
+  },
+  "wn_title_23": "X'hemm Ġdid fil-Verżjoni 2.3 (inkl. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Appoġġ għall-iOS 16+ & «L-Assenjamenti Tiegħi»:</strong> disponibbli għal darb'oħra fuq aktar tagħmir; L-iskrin tad-dar juri sa 3 inkarigi li ġejjin (f'nofs il-ġimgħa, tmiem il-ġimgħa, flimkien ma' kategorija ġdida \"Oħrajn\" għal kompiti personali), u pilloli timer (+ / -) japplikaw immedjatament.",
+    "<strong>Ħarsa ġenerali tas-Sena tas-Servizz (Mappa tas-Sħana ta' 365 Jum):</strong> mappa tas-sħana interattiva ta' attività ta' 365 jum b'sommarju annwali dettaljat tal-ministeru.",
+    "<strong>\"Sigħat ta' Kreditu\" & Esportazzjoni ta' Pubblikatur Nadif:</strong> sigħat ta' kreditu tat-track inklużi f'totali annwali ta' pijuniera u elenkati separatament f'esportazzjonijiet ta' rapporti, flimkien ma' format ta' rapport nadif għall-Pubblikaturi.",
+    "<strong>Territory Holding Period Tracker:</strong> tfakkira awtomatika tar-ritorn ta’ ġimagħtejn u tindif ta’ nota b’tap wieħed (filwaqt li żżomm l-indirizzi u l-marki «Tċempelx»).",
+    "<strong>\"Ġnien Spiritwali\" u Premjijiet Interattivi:</strong> kabbar il-ġnien tiegħek, jaqla' premjijiet biex tilħaq miri b'mod konsistenti, u waqqaf tfakkiriet intelliġenti għal drawwiet spiritwali u pjanijiet tal-kalendarju.",
+    "<strong>Studenti tal-Bibbja mtejba u Link tal-Librerija JW:</strong> għadd uniku ta 'studenti ta' kull xahar, editjar/neħħa malajr dritt mir-rapport, u redirezzjoni awtomatika tal-App Store jekk il-Librerija JW mhix installata."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Metodi oħra ta' ħlas (Crypto · 0% miżata)",
+    "hm_kicker": "Ġdid fi v2.2 – v2.3 • Preview Interattiv",
+    "hm_title": "Is-sena kollha tas-servizz tiegħek, f'daqqa t'għajn.",
+    "hm_sub": "Il-mappa ġenerali tas-Sena tas-Servizz ta’ 365 jum turi l-pass ta’ kuljum tiegħek, is-Sigħat ta’ Kreditu, u l-bilanċ annwali tal-pijunieri. Passa jew tektek kull jum:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Total tas-Sena tas-Servizz",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Jiem Attivi",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Quddiem Goal",
+    "hm_hint": "Hover jew tektek kull jum kwadru biex tispezzjona",
+    "hm_less": "Inqas",
+    "hm_more": "Aktar",
+    "cta_h2": "Il-ministeru tiegħek, fit-triq it-tajba.",
+    "cta_p": "Niżżel JW Ministry b'xejn għal iPhone, iPad, u iPhone Duo. Jappoġġja iOS 16 u aktar tard.",
+    "cta_meta": "B'xejn għal dejjem · Ebda reklami · 60+ lingwa · 100% privat",
+    "cta_qr_lbl": "Skennja biex tniżżel",
+    "bento_head_t": "Iddisinjat sal-iżgħar dettall.",
+    "bento_head_s": "Il-punti ewlenin ta 'JW Ministry 2.3 — veloċi, kalm, u maħduma bir-reqqa għall-apparat Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Ħarsa ġenerali tas-Sena tas-Servizz",
+        "Mappa tas-sħana interattiva ta' attività ta' 365 jum",
+        "Ara s-sena kollha tas-servizz tiegħek f'daqqa t'għajn, kompluta b'Sigħat ta' Kreditu u totali annwali ta' pijuniera."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Appoġġ usa'",
+        "iPhone, iPad & iPhone Duo",
+        "Disponibbli għal darb'oħra fuq aktar apparati b'Gżira Dinamika indiġena, Attivitajiet Live, u layouts li jintwew."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Lingwi tal-Interface",
+        "Lokalizzazzjoni tassew globali",
+        "Kważi d-doppju ta' lingwi daqs alternattivi. Widgets u twissijiet jaqblu mat-tagħmir tiegħek awtomatikament."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Fuq l-Apparat u Offline",
+        "Privat bid-disinn",
+        "L-ebda kontijiet, l-ebda servers esterni, żero trackers. 1-tektek JSON + Ritratti backup fuq iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Għal dejjem. Reklami Żero.",
+        "Ebda abbonamenti jew paywalls",
+        "Kull karatteristika — Ġnien Spiritwali, Inkarigi Tiegħi, u Skeda tal-Qari tal-Bibbja — hija 100% b’xejn."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Game changer għall-pijunieri",
+        "Wara li s-sigħat ippjanati ta' kull xahar jinġabru awtomatikament flimkien mas-sigħat attwali rrappurtati tiegħi jżomm l-iskeda tiegħi ta' 50 siegħa fit-triq it-tajba.",
+        "Alex · App Store"
+      ],
+      [
+        "Ġnien Spiritwali u Drawwiet",
+        "Li tikkontrolla t-Test ta’ Kuljum u l-qari tal-Bibbja b’links tal-JW Library b’tap wieħed jagħmel ir-rutini spiritwali ta’ kuljum mingħajr sforz.",
+        "Sarah · App Store"
+      ],
+      [
+        "Nadif, veloċi u privat",
+        "It-timer tal-Attività Live tal-Lock Screen u l-konverżjoni b'swipe 1 mill-pjanijiet tal-Kalendarju biex l-entrati tar-Rapportar jaħdmu bla xkiel.",
+        "Hannah · App Store"
+      ],
+      [
+        "Ibdel il-karti kollha",
+        "Il-ġeneratur tal-appartamenti u t-tracker tal-perjodu taż-żamma tat-territorju b'tindif ta 'nota ta' vit wieħed huma brillanti.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Il-mappa tas-sħana ta’ 365 jum hija tal-biża’",
+        "Il-Ħarsa Ġenerali tas-Sena tas-Servizz f'v2.2/2.3 tidher qisha app nattiva ta' Apple u verament timmotiva l-konsistenza.",
+        "Daniel · App Store"
+      ],
+      [
+        "Żero reklami, 100% offline",
+        "L-ebda reġistrazzjoni, l-ebda abbonament, xogħlijiet fil-kantini mingħajr sinjal, u restawr f'sekondi permezz ta 'iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Sigħat ta' kreditu magħmula sew",
+        "Fl-aħħarnett app li tinkludi Sigħat ta' Kreditu f'totali annwali ta' pijuniera u telenkahom b'mod nadif meta tesporta r-rapporti.",
+        "Nathan · App Store"
+      ],
+      [
+        "Sabiħ fuq l-iPad",
+        "Ir-reviżjoni tal-iskeda tiegħi tal-qari tal-Bibbja u l-Inkarigi Tiegħi fuq l-iPad filgħaxija tħossok kalm u mingħajr sforz.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Waqqaf il-mozzjoni",
+    "play_lbl": "▶ Ibda l-moviment",
+    "pi_lbl1": "Attwali: 50 h / 50 h",
+    "pi_lbl2": "Sena tas-Servizz: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1 · 20:00 — Issottometti Rapport",
+    "pi_terr": "Territorju A-8 · Bini 1",
+    "pi_study_b": "Igawdu l-Ħajja Għal Dejjem!",
+    "pi_study_t": "Lezzjoni 24 · Taqsima 3"
+  }
+}

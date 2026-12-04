@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hr">
+<html lang="hr" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="hr_HR" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "Besplatna aplikacija Jehovinih svjedoka za iPhone i iPad: mjerač vremena, izvještaj, sati pionira, kalendar, raspored čitanja Biblije, duhovne navike, područja i tečajevi.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Croatian/1.jpg",
       "https://jwministry.org/screenshots/Croatian/1-1.jpg",
@@ -251,8 +305,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -260,9 +314,9 @@
           <a href="#screens">Snimke zaslona</a>
           <a href="#features">Značajke</a>
           <a href="#comparison">Usporedba</a>
-          <a href="#languages">35+ Jezika</a>
+          <a href="#languages">60+ Jezika</a>
           <a href="#faq">Česta pitanja</a>
-          <a href="./privacy-policy.html">Privatnost</a>
+          <a href="../privacy-policy.html">Privatnost</a>
           <a href="#donate" class="nav-donate-pill">Podrži</a>
         </nav>
 
@@ -272,7 +326,8 @@
             <span>Hrvatski</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -308,6 +363,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -323,19 +405,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Snimke zaslona</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Značajke</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Usporedba</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Jezika</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Jezika</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>Česta pitanja</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Privatnost</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privatnost</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Podrži</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Za iPhone i iPad • Verzija 2.0.1 • 35+ Jezika</span>
+          <span class="badge">Za iPhone i iPad • Verzija 2.3 • 60+ Jezika</span>
           <h1>Služba, izvještaj, pioniri, područja i raspored čitanja Biblije</h1>
           <p class="lead">Besplatna i privatna aplikacija Jehovinih svjedoka za iPhone i iPad: mjerač vremena s widgetima, mjesečni izvještaj, kalendar pionira, kartice područja, ponovni posjeti, biblijski tečajevi, duhovne navike i čitanje Biblije.</p>
           <div class="cta-row">
@@ -346,23 +429,32 @@
               Podrži autora
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Croatian/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Croatian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Croatian/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Croatian/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Croatian/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Croatian/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Jezika sučelja</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Jezika sučelja</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Lokalno i privatno</div></div>
           <div class="stat-box"><div class="stat-val">iPhone i iPad</div><div class="stat-lbl">Izvorni iOS dizajn</div></div>
           <div class="stat-box"><div class="stat-val">0 Reklama</div><div class="stat-lbl">Potpuno besplatno</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Skenirajte kamerom za preuzimanje u App Storeu">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">Skenirajte kamerom za preuzimanje u App Storeu</div>
@@ -375,13 +467,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>Istražite svaki zaslon aplikacije JW Ministry</h2>
+          <h2>Istražite svaki zaslon aplikacije JW&nbsp;Ministry</h2>
           <p>Stvarne snimke zaslona na hrvatskom jeziku — od štoperice za službu i biblijskih tečajeva do kalendara pionira, područja i tamnog OLED načina.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Jezik snimki zaslona:</span>
               <strong id="active-shot-lang-name">Hrvatski</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Croatian/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -395,94 +499,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Croatian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Kartica Start i štoperica službe — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Croatian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Kartica Start i štoperica službe — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Kartica Start i štoperica službe</h3><p>Mjerite vrijeme službe u sekundu, dodajte biblijske tečajeve, odaberite interesenta i pišite bilješke s područja.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Croatian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Duhovne navike i prstenovi napretka — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Croatian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Duhovne navike i prstenovi napretka — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Duhovne navike i prstenovi napretka</h3><p>Pratite dnevne, tjedne i mjesečne navike (dnevni citat, čitanje Biblije, priprema za sastanke, obiteljsko proučavanje), otvorite dnevni citat izravno u JW Libraryju i dodajte vlastite navike.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Croatian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Raspored čitanja Biblije — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Croatian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Raspored čitanja Biblije — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Raspored čitanja Biblije</h3><p>Interaktivna mreža svih 66 biblijskih knjiga s 5 planova čitanja (Klasični, Kronološki, Prvo evanđelja, Uravnoteženi, Prvo kraće knjige), procjenom završetka i izravnim otvaranjem u JW Libraryju.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Croatian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Evidencija biblijskih tečajeva — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Croatian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Evidencija biblijskih tečajeva — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Evidencija biblijskih tečajeva</h3><p>Spremite svakog interesenta uz trenutnu publikaciju, lekciju i odlomak (npr. „Sretan život – sada i zauvijek!, 24. lekcija”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Croatian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Mjesečni izvještaj i službena godina — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Croatian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Mjesečni izvještaj i službena godina — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Mjesečni izvještaj i službena godina</h3><p>Prebacujte se između službenih godina (2025–2026, 2026–2027), pratite ukupne sate i podijelite izvještaj 1. u mjesecu.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Croatian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendar i cilj pionira — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Croatian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendar i cilj pionira — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Kalendar i cilj pionira</h3><p>Odaberite svoje zaduženje (Stalni pionir – 50 h, Pomoćni – 15/30 h ili Objavitelj) ili postavite osobni mjesečni cilj.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Croatian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartice područja i od kuće do kuće — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Croatian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartice područja i od kuće do kuće — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Kartice područja i od kuće do kuće</h3><p>Priložite fotografije karte područja, filtrirajte adrese i bilježite svaki posjet („Prvi posjet”, „Nema nikoga”, „Odbijanje”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Croatian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Postavke, podsjetnici i iCloud sigurnosna kopija — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Croatian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Postavke, podsjetnici i iCloud sigurnosna kopija — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Postavke, podsjetnici i iCloud sigurnosna kopija</h3><p>Izvezite i uvezite potpune sigurnosne kopije, uključite podsjetnik 1. u mjesecu u 20:00 i obavijesti za ponovne posjete.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Croatian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED Tamni način (Štoperica) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Croatian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED Tamni način (Štoperica) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. OLED Tamni način (Štoperica)</h3><p>Ugodna tamna tema za večernje svjedočenje i uštedu baterije.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Croatian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Tamni način (Postavke) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Croatian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Tamni način (Postavke) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED Tamni način (Postavke)</h3><p>Potpuna prilagodba svijetlom i tamnom načinu sustava iOS.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Dizajniran do najsitnijih detalja.</h2>
+          <p>Najvažnije stvari JW&nbsp;Ministry 2.3 — brz, smiren i promišljeno izrađen za Apple uređaje.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Pregled godine službe</span><div class="ab-big-num">365</div></div><div><h3>Interaktivna 365-dnevna toplinska karta aktivnosti</h3><p>Pogledajte svoju cijelu godinu službe na prvi pogled, zajedno s kreditnim satima i pionirskim godišnjim ukupnim iznosima.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Šira podrška</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad i iPhone Duo</h3><p>Ponovno dostupno na više uređaja s izvornim Dynamic Islandom, Live Activities i sklopivim izgledima.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Jezici sučelja</span><div class="ab-big-num">60+</div></div><div><h3>Doista globalna lokalizacija</h3><p>Gotovo dvostruko više jezika nego alternativa. Widgeti i upozorenja automatski odgovaraju vašem uređaju.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Na uređaju i izvan mreže</span><div class="ab-big-num">100%</div></div><div><h3>Privatno po dizajnu</h3><p>Bez računa, bez vanjskih poslužitelja, bez tragača. Sigurnosno kopiranje JSON + fotografija jednim dodirom na iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Zauvijek. Nula oglasa.</span><div class="ab-big-num">Free</div></div><div><h3>Nema pretplata ili paywalla</h3><p>Svaka značajka — Duhovni vrt, Moji zadaci i Raspored čitanja Biblije — 100% je besplatna.</p></div></article></div>
       </div>
     </section>
 
@@ -545,22 +659,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Što je novo u verziji 2.0.1</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Što je novo u verziji 2.3 (uključujući 2.1–2.2)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>Podrška za iOS 16+ & «Moji zadaci»:</strong> ponovno dostupno na više uređaja; Početni zaslon prikazuje do 3 nadolazeća zadatka (sredinom tjedna, vikendom, plus nova kategorija «Ostalo» za osobne zadatke), a mjerenje vremena (+ / −) primjenjuje se odmah.</li>
+            <li><strong>Pregled službene godine (365-dnevna toplinska karta):</strong> interaktivna 365-dnevna toplinska karta aktivnosti s detaljnim godišnjim sažetkom službe.</li>
+            <li><strong>«Kreditni sati» & Clean Publisher Export:</strong> pratite kreditne sate uključene u pionir godišnje ukupne iznose i navedene zasebno u izvozima izvješća, plus čisti format izvješća za izdavače.</li>
+            <li><strong>Praćenje razdoblja zadržavanja teritorija:</strong> automatski 2-tjedni podsjetnik za povratak i čišćenje bilješke jednim dodirom (uz zadržavanje adresa i oznaka «Ne zovi»).</li>
+            <li><strong>Interaktivni «Duhovni vrt» i nagrade:</strong> uzgajajte svoj vrt, zaradite nagrade za dosljedno postizanje ciljeva i postavite pametne podsjetnike za duhovne navike i kalendarske planove.</li>
+            <li><strong>Poboljšana veza za Istraživače Biblije i JW Library:</strong> jedinstveni mjesečni broj učenika, brzo uređivanje/uklanjanje izravno iz izvješća i automatsko preusmjeravanje App Storea ako JW Library nije instaliran.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Novi odjeljak «Duhovne navike» na kartici Start: prstenovi napretka (Dan / Tjedan / Mjesec), vlastite navike, opcija za obiteljsko proučavanje i hitni podsjetnik 5. u mjesecu.</li>
             <li>Raspored čitanja Biblije: 5 ruta čitanja, praćenje poglavlja svih 66 knjiga, procjena datuma završetka i gumb «Čitaj u JW Libraryju».</li>
             <li>Dvostruki cilj u Kalendaru i widgetima: istovremeni prikaz norme pionira (30 ili 50 h) i osobnog mjesečnog cilja u dvostrukom prstenu.</li>
             <li>Potpuna prilagodba sučelja za sklopivi zaslon iPhone Duo i iPadOS.</li>
             <li>Dodani gumbi «Podijeli aplikaciju» i «Web stranica» u Postavkama.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Automatski zbroj planiranih sati u mjesecu u Kalendaru i dvostruka traka napretka (Planirano vs. Ostvareno).</li>
             <li>Pretvaranje planiranog termina iz Kalendara izravno u unos Izvještaja jednim potezom prsta.</li>
             <li>Trenutačna pretraga po adresi ili imenu stanara u svim područjima te 10 boja za kartice područja.</li>
@@ -571,14 +694,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">Novo u v2.2 – v2.3 • Interaktivni pregled</span>
+              <h2>Cijela vaša radna godina, na prvi pogled.</h2>
+              <p>Toplinska karta za 365-dnevni pregled službene godine prikazuje vaš dnevni tempo, kreditne sate i godišnji pionirski saldo. Zadržite pokazivač ili dodirnite bilo koji dan:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Ukupna godina službe</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Aktivni dani</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Ispred cilja</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">Zadržite pokazivač ili dodirnite bilo koji dnevni kvadrat za pregled</span>
+            <span class="heatmap-legend">Manje <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Više</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Zašto objavitelji i pioniri biraju JW Ministry</h2>
+          <h2>Zašto objavitelji i pioniri biraju JW&nbsp;Ministry</h2>
           <p>Usporedba mogućnosti za izvještaj o službi, raspored pionira i vođenje područja.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Značajka</th><th class="">Papirnate bilješke</th><th class="">Starije aplikacije</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Štoperica uživo na zaključanom zaslonu i Dynamic Islandu</td><td class="">Ne</td><td class="">Ne</td><td class="highlight-col">Da (Live Activities)</td></tr><tr><td class="">Izračun sati pionira (15, 30, 50 h) i službene godine (600 h)</td><td class="">Ručno</td><td class="">Djelomično</td><td class="highlight-col">Automatski + Osobni cilj</td></tr><tr><td class="">Usporedba Plan vs. Stvarno u Kalendaru i potez u Izvještaj</td><td class="">Ne</td><td class="">Ne</td><td class="highlight-col">Jednim potezom prsta</td></tr><tr><td class="">Generator stambenih zgrada + Fotografije karata i 10 boja</td><td class="">Papirnati listići</td><td class="">Samo tekst</td><td class="highlight-col">Vizualne kartice + Pretraga</td></tr><tr><td class="">Podsjetnici za ponovne posjete i predaju izvještaja 1. u mjesecu</td><td class="">Ne</td><td class="">Osnovno</td><td class="highlight-col">Pametne iOS obavijesti</td></tr><tr><td class="">100% lokalna privatnost i potpuna kopija s fotografijama na iCloud Drive</td><td class="">Lako se izgubi</td><td class="">Greške pri promjeni iPhonea</td><td class="highlight-col">100% Offline i sigurno</td></tr><tr><td class="">Izvorna podrška za novi iOS, iPad, OLED tamni način i 35+ jezika</td><td class="">—</td><td class="">Ne ažurira se</td><td class="highlight-col">Moderan SwiftUI dizajn</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Značajka</th><th class="">Papirnate bilješke</th><th class="">Starije aplikacije</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Štoperica uživo na zaključanom zaslonu i Dynamic Islandu</td><td class="">Ne</td><td class="">Ne</td><td class="highlight-col">Da (Live Activities)</td></tr><tr><td class="">Izračun sati pionira (15, 30, 50 h) i službene godine (600 h)</td><td class="">Ručno</td><td class="">Djelomično</td><td class="highlight-col">Automatski + Osobni cilj</td></tr><tr><td class="">Usporedba Plan vs. Stvarno u Kalendaru i potez u Izvještaj</td><td class="">Ne</td><td class="">Ne</td><td class="highlight-col">Jednim potezom prsta</td></tr><tr><td class="">Generator stambenih zgrada + Fotografije karata i 10 boja</td><td class="">Papirnati listići</td><td class="">Samo tekst</td><td class="highlight-col">Vizualne kartice + Pretraga</td></tr><tr><td class="">Podsjetnici za ponovne posjete i predaju izvještaja 1. u mjesecu</td><td class="">Ne</td><td class="">Osnovno</td><td class="highlight-col">Pametne iOS obavijesti</td></tr><tr><td class="">100% lokalna privatnost i potpuna kopija s fotografijama na iCloud Drive</td><td class="">Lako se izgubi</td><td class="">Greške pri promjeni iPhonea</td><td class="highlight-col">100% Offline i sigurno</td></tr><tr><td class="">Izvorna podrška za novi iOS, iPad, OLED tamni način i 60+ jezika</td><td class="">—</td><td class="">Ne ažurira se</td><td class="highlight-col">Moderan SwiftUI dizajn</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -587,37 +736,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Stvoreno za službu propovijedanja i pionirsku službu Jehovinih svjedoka</h2>
-          <p>Kako JW Ministry pomaže objaviteljima i pionirima tijekom cijele službene godine.</p>
+          <p>Kako JW&nbsp;Ministry pomaže objaviteljima i pionirima tijekom cijele službene godine.</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Stalni i specijalni pioniri</span>
           <h3>Stalni i specijalni pioniri (50, 90 i 100 sati / Službena godina 600 sati)</h3>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Stvarno: 50 h / 50 h</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Servisna godina: 604 / 600 h</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
           <p>Jednostavno pratite mjesečni cilj od 50 sati i godišnji cilj od 600 sati od rujna do kolovoza. Postavite osobni cilj (npr. 55 sati) i usporedite planirane sate sa stvarnima u Kalendaru.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatski saldo za 50 h mjesečno i 600 h u službenoj godini</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Osobni mjesečni cilj sati (npr. 55 sati)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dvostruka traka: planirani vs. prijavljeni sati</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Pomoćni pioniri i objavitelji</span>
           <h3>Pomoćni pioniri (15 i 30 sati) i skupštinski objavitelji</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1. · 20:00 — Podnesite izvješće</span></div>
+          </div>
           <p>Tijekom posebnih akcija ili razdoblja Spomen-svečanosti prebacite se na Pomoćnog pionira (15 ili 30 sati) jednim dodirom. Podsjetnik 1. u mjesecu u 20:00 pomaže vam da na vrijeme predate izvještaj.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Brzo prebacivanje na cilj od 15 ili 30 sati</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dijeljenje mjesečnog izvještaja jednim dodirom</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatski podsjetnik 1. u mjesecu u 20:00</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Od kuće do kuće i osobna područja</span>
           <h3>Područja od kuće do kuće, zgrade i ponovni posjeti</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Teritorij A-8 · Zgrada 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Izradite digitalne kartice područja s fotografijom karte, 10 boja i generatorom stanova. Bilježite „Nema nikoga” i brzo pretražujte po imenu ili adresi.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Generator stanova po ulazima i katovima</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Fotografije karata, 10 boja i brza pretraga po imenu ili adresi</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Automatske obavijesti za ponovne posjete</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Biblijski tečajevi i iOS</span>
           <h3>Praćenje biblijskih tečajeva i moderna zamjena za ServicePlanner / MyTime</h3>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Zauvijek uživajte u životu!</strong><span>Lekcija 24 · Odjeljak 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
           <p>Spremite trenutnu lekciju svakog interesenta u knjizi „Sretan život – sada i zauvijek!”. Izrađeno za iPhone i iPad.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Praćenje lekcija u knjizi „Sretan život – sada i zauvijek!”</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Widgeti, Dynamic Island i OLED tamni način</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Moderna zamjena za ServicePlanner i MyTime</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Popularna pretraživanja vezana uz službu propovijedanja:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Popularna pretraživanja vezana uz službu propovijedanja:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Jehovinih svjedoka služba propovijedanja</span>
             <span class="seo-tag">izvještaj o službi propovijedanja JW iPhone</span>
             <span class="seo-tag">stalni pionir (50 sati)</span>
@@ -625,7 +801,7 @@
             <span class="seo-tag">službena godina (rujan–kolovoz) 2026–2027</span>
             <span class="seo-tag">osobno područje i ponovni posjeti</span>
             <span class="seo-tag">biblijski tečajevi („Sretan život – sada i zauvijek!”)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -635,12 +811,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Iskustva objavitelja i pionira</h2>
-          <p>Što kažu braća i sestre koji svakodnevno koriste JW Ministry u službi.</p>
+          <p>Što kažu braća i sestre koji svakodnevno koriste JW&nbsp;Ministry u službi.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Automatski zbroj planiranih sati u Kalendaru usporedno sa stvarnim vremenom uvelike mi olakšava održavanje rasporeda od 50 sati.”</p><div class="review-author">Luka, stalni pionir</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Štoperica na zaključanom zaslonu i prebacivanje plana iz Kalendara u izvještaj jednim potezom prsta rade izvrsno.”</p><div class="review-author">Ana, pomoćna pionirka</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Generator zgrada i pretraga po imenu u karticama područja zamijenili su sve moje papirnate bilješke.”</p><div class="review-author">Marko, objavitelj</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Pauziraj pokret" data-play="▶ Nastavite kretanje" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Pauziraj pokret</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Promjena igre za pionire</div><p class="rev-pro-body">To što se mjesečno planirani sati automatski zbrajaju uz moje stvarno prijavljene sate održava moj 50-satni raspored na pravom putu.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Duhovni vrt i navike</div><p class="rev-pro-body">Označavanje dnevnog teksta i čitanja Biblije pomoću poveznica JW knjižnice jednim dodirom olakšava dnevne duhovne rutine.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Čisto, brzo i privatno</div><p class="rev-pro-body">Odbrojavanje aktivnosti uživo na zaključanom zaslonu i konverzija jednim prelaskom prsta iz kalendarskih planova u unose izvješća rade besprijekorno.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zamijenjeni svi papirići</div><p class="rev-pro-body">Generator apartmana i uređaj za praćenje razdoblja držanja teritorija s čišćenjem bilješki jednim dodirom su sjajni.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Promjena igre za pionire</div><p class="rev-pro-body">To što se mjesečno planirani sati automatski zbrajaju uz moje stvarno prijavljene sate održava moj 50-satni raspored na pravom putu.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Duhovni vrt i navike</div><p class="rev-pro-body">Označavanje dnevnog teksta i čitanja Biblije pomoću poveznica JW knjižnice jednim dodirom olakšava dnevne duhovne rutine.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Čisto, brzo i privatno</div><p class="rev-pro-body">Odbrojavanje aktivnosti uživo na zaključanom zaslonu i konverzija jednim prelaskom prsta iz kalendarskih planova u unose izvješća rade besprijekorno.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Zamijenjeni svi papirići</div><p class="rev-pro-body">Generator apartmana i uređaj za praćenje razdoblja držanja teritorija s čišćenjem bilješki jednim dodirom su sjajni.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dnevna toplinska karta je sjajna</div><p class="rev-pro-body">Pregled godine usluge u v2.2/2.3 izgleda kao izvorna Appleova aplikacija i stvarno motivira dosljednost.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nema oglasa, 100% offline</div><p class="rev-pro-body">Nema prijave, nema pretplata, radi u podrumima bez signala i vraća se u nekoliko sekundi putem iCloud Drivea.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kreditni sati odrađeni kako treba</div><p class="rev-pro-body">Napokon aplikacija koja uključuje kreditne sate u pioneer godišnje ukupne iznose i jasno ih navodi prilikom izvoza izvješća.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Prekrasno na iPadu</div><p class="rev-pro-body">Pregledavanje mog rasporeda čitanja Biblije i Mojih zadataka na iPadu navečer djeluje mirno i bez napora.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365-dnevna toplinska karta je sjajna</div><p class="rev-pro-body">Pregled godine usluge u v2.2/2.3 izgleda kao izvorna Appleova aplikacija i stvarno motivira dosljednost.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Nema oglasa, 100% offline</div><p class="rev-pro-body">Nema prijave, nema pretplata, radi u podrumima bez signala i vraća se u nekoliko sekundi putem iCloud Drivea.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kreditni sati odrađeni kako treba</div><p class="rev-pro-body">Napokon aplikacija koja uključuje kreditne sate u pioneer godišnje ukupne iznose i jasno ih navodi prilikom izvoza izvješća.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Prekrasno na iPadu</div><p class="rev-pro-body">Pregledavanje mog rasporeda čitanja Biblije i Mojih zadataka na iPadu navečer djeluje mirno i bez napora.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -686,6 +870,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -696,48 +907,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Neovisan projekt bez reklama i pretplata</span>
-            <h2>Podržite razvoj aplikacije JW Ministry</h2>
-            <p>JW Ministry je potpuno besplatna aplikacija bez oglasa. Ako vam pomaže u službi, možete podržati buduća iOS ažuriranja i godišnju Apple Developer licencu:</p>
+            <h2>Podržite razvoj aplikacije JW&nbsp;Ministry</h2>
+            <p>JW&nbsp;Ministry je potpuno besplatna aplikacija bez oglasa. Ako vam pomaže u službi, možete podržati buduća iOS ažuriranja i godišnju Apple Developer licencu:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Podrška karticom (Cijeli svijet)</h3>
               <p>Brza donacija putem Boostyja ili Patreona:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Podrži na Boostyju</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Podrži na Patreonu</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Izravna kripto uplata (0% naknade)</h3>
-              <p>Izravno u novčanik programera:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (samo TRC-20 / TRON mreža):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Kopirano!" onclick="copyWalletText('usdt-addr', this)">Kopiraj</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Ostali načini plaćanja (kripto · 0% naknade)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Izravno u novčanik programera:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (samo TRC-20 / TRON mreža):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Kopirano!" onclick="copyWalletText('usdt-addr', this)">Kopiraj</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (TON mreža):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Kopirano!" onclick="copyWalletText('ton-addr', this)">Kopiraj</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (TON mreža):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Kopirano!" onclick="copyWalletText('ton-addr', this)">Kopiraj</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -750,27 +966,65 @@
           <h2>Često postavljana pitanja (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>Kako JW Ministry nadopunjuje aplikaciju JW Library?</summary><p>Dok JW Library služi za čitanje Biblije, publikacija i sastanke, JW Ministry je stvoren za evidenciju vaše osobne službe propovijedanja: mjerenje sati, raspored pionira (15, 30, 50 h), kartice područja i biblijske tečajeve.</p></details>
+          <details class="faq-item"><summary>Kako JW&nbsp;Ministry nadopunjuje aplikaciju JW Library?</summary><p>Dok JW Library služi za čitanje Biblije, publikacija i sastanke, JW&nbsp;Ministry je stvoren za evidenciju vaše osobne službe propovijedanja: mjerenje sati, raspored pionira (15, 30, 50 h), kartice područja i biblijske tečajeve.</p></details>
           <details class="faq-item"><summary>Gdje se spremaju moji izvještaji i bilješke s područja?</summary><p>Isključivo lokalno u memoriji vašeg iPhonea ili iPada. Nikakvi podaci ne šalju se na vanjske poslužitelje.</p></details>
           <details class="faq-item"><summary>Kako prenijeti podatke na novi iPhone?</summary><p>U kartici Postavke dodirnite ikonu oblaka gore desno za izvoz potpune kopije na iCloud Drive i vratite je na novom uređaju.</p></details>
           <details class="faq-item"><summary>Radi li aplikacija u službi bez interneta?</summary><p>Da, aplikacija radi 100% offline bez mobilnih podataka ili Wi-Fi mreže.</p></details>
         </div>
       </div>
     </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Vaše ministarstvo, na pravom putu.</h2>
+            <p>Preuzmite JW&nbsp;Ministry besplatno za iPhone, iPad i iPhone Duo. Podržava iOS 16 i novije.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Preuzmi u App Storeu</a>
+            </div>
+            <div class="final-cta-meta">Zauvijek besplatno · Bez oglasa · 60+ jezika · 100% privatno</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>Skeniraj za preuzimanje</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/hr/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 Raspored čitanja Biblije →</a>
-      <a href="/hr/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Pioneer Kalkulator rasporeda →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/hr/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Raspored čitanja Biblije</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/hr/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Pioneer Kalkulator rasporeda</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Pravila privatnosti</a>
+        <a href="../privacy-policy.html">Pravila privatnosti</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">GitHub podrška</a>
         <a href="mailto:jwministry.app@outlook.com">Kontaktirajte autora (jwministry.app@outlook.com)</a>
       </div>
@@ -780,9 +1034,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone i iPad • Besplatno</div>
       </div>
     </div>

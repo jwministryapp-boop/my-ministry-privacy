@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "iPhone ve iPad için ücretsiz Yehova'nın Şahitleri uygulaması: sayaç, aylık rapor, öncü saatleri, takvim, Kutsal Kitap okuma programı, ruhi alışkanlıklar, sahalar ve tetkikler.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Turkish/1.jpg",
       "https://jwministry.org/screenshots/Turkish/1-1.jpg",
@@ -251,8 +305,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -260,9 +314,9 @@
           <a href="#screens">Ekranlar</a>
           <a href="#features">Özellikler</a>
           <a href="#comparison">Karşılaştırma</a>
-          <a href="#languages">35+ Dil</a>
+          <a href="#languages">60+ Dil</a>
           <a href="#faq">SSS</a>
-          <a href="./privacy-policy.html">Gizlilik</a>
+          <a href="../privacy-policy.html">Gizlilik</a>
           <a href="#donate" class="nav-donate-pill">Destek Ol</a>
         </nav>
 
@@ -272,7 +326,8 @@
             <span>Türkçe</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -308,6 +363,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill "><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -323,19 +405,20 @@
         <a href="#screens" onclick="closeMobileMenu()"><span>Ekranlar</span><span>›</span></a>
         <a href="#features" onclick="closeMobileMenu()"><span>Özellikler</span><span>›</span></a>
         <a href="#comparison" onclick="closeMobileMenu()"><span>Karşılaştırma</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>35+ Dil</span><span>›</span></a>
+        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Dil</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>SSS</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>Gizlilik</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Gizlilik</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Destek Ol</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">iPhone ve iPad • Sürüm 2.0.1 • 35+ Dil</span>
+          <span class="badge">iPhone ve iPad • Sürüm 2.3 • 60+ Dil</span>
           <h1>Tarla hizmeti, rapor, öncülük, sahalar ve Kutsal Kitap okuma</h1>
           <p class="lead">iPhone ve iPad için ücretsiz ve gizli Yehova'nın Şahitleri uygulaması: widget'lı sayaç, aylık rapor, öncü takvimi, saha kartları, tekrar ziyaretler, Kutsal Kitap tetkikleri, ruhi alışkanlıklar ve okuma programı.</p>
           <div class="cta-row">
@@ -346,23 +429,32 @@
               Geliştiriciyi Destekle
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Turkish/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Turkish/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Turkish/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Turkish/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Turkish/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Turkish/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">Arayüz Dili</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Arayüz Dili</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Yerel ve Gizli</div></div>
           <div class="stat-box"><div class="stat-val">iPhone ve iPad</div><div class="stat-lbl">Yerel iOS Tasarımı</div></div>
           <div class="stat-box"><div class="stat-val">0 Reklam</div><div class="stat-lbl">Tamamen Ücretsiz</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="App Store'dan indirmek için kamerayla tarayın">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">App Store'dan indirmek için kamerayla tarayın</div>
@@ -375,13 +467,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>JW Ministry'nin Tüm Ekranlarını Keşfedin</h2>
+          <h2>JW&nbsp;Ministry'nin Tüm Ekranlarını Keşfedin</h2>
           <p>Türkçe arayüzün gerçek ekran görüntüleri — hizmet sayacından Kutsal Kitap tetkiklerine, öncü takviminden sahalara ve OLED karanlık moda kadar.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>Ekran görüntüsü dili:</span>
               <strong id="active-shot-lang-name">Türkçe</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Turkish/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -395,94 +499,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Turkish/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Başlangıç Sekmesi ve Hizmet Sayacı — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Turkish/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Başlangıç Sekmesi ve Hizmet Sayacı — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. Başlangıç Sekmesi ve Hizmet Sayacı</h3><p>Hizmet sürenizi saniyesine kadar ölçün, Kutsal Kitap tetkikleri ekleyin, öğrenci seçin ve saha notları yazın.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Turkish/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Ruhi alışkanlıklar ve ilerleme halkaları — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Turkish/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Ruhi alışkanlıklar ve ilerleme halkaları — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Ruhi alışkanlıklar ve ilerleme halkaları</h3><p>Günlük, haftalık ve aylık alışkanlıkları (günün ayeti, Kutsal Kitap okuma, ibadet hazırlığı, Aile İbadeti) takip edin, günün ayetini doğrudan JW Library'de açın ve kendi alışkanlıklarınızı ekleyin.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Turkish/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Kutsal Kitap Okuma Programı — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Turkish/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Kutsal Kitap Okuma Programı — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>Kutsal Kitap Okuma Programı</h3><p>66 Kutsal Kitap kitabının tamamını içeren etkileşimli tablo, 5 okuma rotası (Klasik, Kronolojik, Önce İnciller, Dengeli, Önce Kısa Kitaplar), tahmini bitiş tarihi ve JW Library kısayolu.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Turkish/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Kutsal Kitap Tetkik Öğrencileri — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Turkish/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Kutsal Kitap Tetkik Öğrencileri — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. Kutsal Kitap Tetkik Öğrencileri</h3><p>Her öğrenciyi mevcut yayın, ders ve kısımla kaydedin (örn. “Sonsuza Dek Mutlu Bir Yaşam!, 24. ders”).</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Turkish/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Aylık Rapor ve Hizmet Yılı — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Turkish/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Aylık Rapor ve Hizmet Yılı — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. Aylık Rapor ve Hizmet Yılı</h3><p>Hizmet yılları (2025–2026, 2026–2027) arasında geçiş yapın, toplam saatleri görün ve ayın 1'inde raporunuzu paylaşın.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Turkish/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Takvim ve Öncü Saat Hedefi — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Turkish/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Takvim ve Öncü Saat Hedefi — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. Takvim ve Öncü Saat Hedefi</h3><p>Rolünüzü (Daimi öncü – 50 sa., Yardımcı – 15/30 sa. veya Müjdeci) veya kişisel aylık hedefinizi ilerleme çubuğuyla takip edin.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Turkish/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Saha Kartları ve Evden Eve Kayıt — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Turkish/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Saha Kartları ve Evden Eve Kayıt — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. Saha Kartları ve Evden Eve Kayıt</h3><p>Saha haritası fotoğrafı ekleyin, adresleri filtreleyin ve her ziyareti (“İlk ziyaret”, “Evde yok”, “Red”) kaydedin.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Turkish/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Ayarlar, Hatırlatıcılar ve iCloud Yedekleme — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Turkish/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Ayarlar, Hatırlatıcılar ve iCloud Yedekleme — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. Ayarlar, Hatırlatıcılar ve iCloud Yedekleme</h3><p>Tam yedekleri dışa/içe aktarın, ayın 1'i saat 20:00 rapor hatırlatıcısını ve tekrar ziyaret bildirimlerini açın.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Turkish/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED Karanlık Mod (Sayaç) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Turkish/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED Karanlık Mod (Sayaç) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. OLED Karanlık Mod (Sayaç)</h3><p>Akşam şahitliği ve pil tasarrufu için göz yormayan karanlık tema.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Turkish/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Karanlık Mod (Ayarlar) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Turkish/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED Karanlık Mod (Ayarlar) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED Karanlık Mod (Ayarlar)</h3><p>iOS açık ve koyu sistem temalarına tam uyum.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>En küçük ayrıntısına kadar tasarlandı.</h2>
+          <p>JW Minister 2.3'ün öne çıkan özellikleri: hızlı, sakin ve Apple cihazları için özenle hazırlanmış.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Hizmet Yılına Genel Bakış</span><div class="ab-big-num">365</div></div><div><h3>Etkileşimli 365 günlük etkinlik ısı haritası</h3><p>Kredi Saatleri ve öncü yıllık toplamlarla birlikte tüm hizmet yılınızı bir bakışta görün.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Daha Geniş Destek</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad ve iPhone Duo</h3><p>Yerel Dinamik Ada, Canlı Etkinlikler ve katlanabilir düzenlerle yeniden daha fazla cihazda kullanılabilir.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Arayüz Dilleri</span><div class="ab-big-num">60+</div></div><div><h3>Gerçekten küresel yerelleştirme</h3><p>Alternatiflerin neredeyse iki katı kadar dil. Widget'lar ve uyarılar cihazınızla otomatik olarak eşleşir.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Cihazda ve Çevrimdışı</span><div class="ab-big-num">100%</div></div><div><h3>Tasarım gereği özel</h3><p>Hesap yok, harici sunucu yok, sıfır izleyici. JSON + Fotoğrafları iCloud Drive'a yedeklemeye 1 dokunun.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Sonsuza kadar. Sıfır Reklam.</span><div class="ab-big-num">Free</div></div><div><h3>Abonelik veya ödeme duvarı yok</h3><p>Her özellik (Manevi Bahçe, Ödevlerim ve İncil Okuma Programı) %100 ücretsizdir.</p></div></article></div>
       </div>
     </section>
 
@@ -545,22 +659,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>Sürüm 2.0.1 Yenilikleri</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">Sürüm 2.3'teki Yenilikler (2.1–2.2 dahil)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>iOS 16+ Desteği ve «Ödevlerim»:</strong> yine daha fazla cihazda mevcut; Ana ekran yaklaşan 3 ödevi gösterir (hafta ortası, hafta sonu artı kişisel görevler için yeni "Diğer" kategorisi) ve zamanlayıcı hapları (+ / −) hemen uygulanır.</li>
+            <li><strong>Hizmet Yılına Genel Bakış (365 Günlük Isı Haritası):</strong> Ayrıntılı yıllık bakanlık özetini içeren etkileşimli 365 günlük aktivite ısı haritası.</li>
+            <li><strong>«Kredi Saatleri» ve Temiz Yayıncı Dışa Aktarımı:</strong> öncü yıllık toplamlara dahil edilen ve rapor dışa aktarımlarında ayrı olarak listelenen kredi saatlerinin yanı sıra Yayıncılar için temiz bir rapor formatını izleyin.</li>
+            <li><strong>Bölge Bekletme Dönemi Takibi:</strong> 2 haftalık otomatik iade hatırlatıcısı ve tek dokunuşla not temizleme (adresleri ve "Arama" işaretlerini korurken).</li>
+            <li><strong>İnteraktif "Ruhsal Bahçe" ve Ödüller:</strong> Bahçenizi büyütün, hedeflerinize sürekli olarak ulaşarak ödüller kazanın ve manevi alışkanlıklar ve takvim planları için akıllı hatırlatıcılar ayarlayın.</li>
+            <li><strong>Geliştirilmiş İncil Tetkikçileri ve JW Kütüphane Bağlantısı:</strong> benzersiz aylık öğrenci sayısı, doğrudan rapordan hızlı düzenleme/kaldırma ve JW Kütüphanesi yüklü değilse otomatik App Store yönlendirmesi.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>Başlangıç sekmesinde yeni «Ruhi Alışkanlıklar» bölümü: ilerleme halkaları (Gün / Hafta / Ay), özel alışkanlıklar, Aile İbadeti için medeni durum ayarı ve ayın 5'inde acil rapor hatırlatıcısı.</li>
             <li>Kutsal Kitap Okuma Programı: 5 okuma rotası, 66 kitapta bölüm takibi, bitiş tarihi tahmini ve «JW Library'de Oku» düğmesi.</li>
             <li>Takvim ve araç takımlarında çift hedef: öncü hedefini (30 veya 50 sa.) ve kişisel aylık hedefi çift halkada birlikte görüntüleme.</li>
             <li>Katlanabilir iPhone Duo ekranı ve iPadOS için tam arayüz uyumu.</li>
             <li>Ayarlara «Uygulamayı Paylaş» ve «Web Sitesi» bağlantıları eklendi.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>Takvimde aylık planlanan saatlerin otomatik toplamı ve çift Plan vs Gerçek ilerleme çubuğu.</li>
             <li>Takvimdeki planlanan bir hizmeti tek kaydırmayla doğrudan Rapor kaydına dönüştürme.</li>
             <li>Tüm sahalarda adres veya isimle anında arama ve saha kartları için 10 renk teması.</li>
@@ -571,14 +694,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">v2.2 – v2.3'teki yenilikler • İnteraktif Önizleme</span>
+              <h2>Bir bakışta tüm hizmet yılınız.</h2>
+              <p>365 Günlük Hizmet Yılına Genel Bakış ısı haritası günlük hızınızı, Kredi Saatlerinizi ve yıllık öncü bakiyenizi gösterir. Herhangi bir gün üzerine gelin veya dokunun:</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>Hizmet Yılı Toplamı</span></div>
+              <div class="hm-pill"><strong>231</strong><span>Aktif Günler</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>Gol Önünde</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">İncelemek için herhangi bir gün karesinin üzerine gelin veya dokunun</span>
+            <span class="heatmap-legend">Daha az <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> Daha Fazla</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>Müjdeciler ve Öncüler Neden JW Ministry'yi Seçiyor?</h2>
+          <h2>Müjdeciler ve Öncüler Neden JW&nbsp;Ministry'yi Seçiyor?</h2>
           <p>Tarla hizmeti raporu, öncü programı ve saha takibi için özellik karşılaştırması.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Özellik</th><th class="">Kağıt Notlar</th><th class="">Eski Uygulamalar</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">Kilit ekranında ve Dynamic Island'da canlı sayaç</td><td class="">Hayır</td><td class="">Hayır</td><td class="highlight-col">Evet (Live Activities)</td></tr><tr><td class="">Öncü saat (15, 30, 50 sa.) ve hizmet yılı (600 sa.) hesaplama</td><td class="">Manuel</td><td class="">Kısmen</td><td class="highlight-col">Otomatik + Kişisel hedef</td></tr><tr><td class="">Takvimde Plan vs Gerçek karşılaştırması ve Rapora kaydırma</td><td class="">Hayır</td><td class="">Hayır</td><td class="highlight-col">Tek dokunuşla</td></tr><tr><td class="">Apartman daire oluşturucu + Saha fotoğrafları ve 10 renk</td><td class="">Kağıt notlar</td><td class="">Sadece metin</td><td class="highlight-col">Görsel kartlar + Arama</td></tr><tr><td class="">Tekrar ziyaret ve ayın 1'inde rapor gönderme hatırlatıcısı</td><td class="">Hayır</td><td class="">Temel</td><td class="highlight-col">Akıllı iOS bildirimleri</td></tr><tr><td class="">%100 çevrimdışı gizlilik ve fotoğraflı tam iCloud Drive yedeği</td><td class="">Kaybolma riski</td><td class="">Telefon değişiminde hata</td><td class="highlight-col">%100 Çevrimdışı ve güvenli</td></tr><tr><td class="">Yeni iOS, iPad, OLED karanlık mod ve 35+ dil desteği</td><td class="">—</td><td class="">Güncellenmiyor</td><td class="highlight-col">Modern SwiftUI tasarımı</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">Özellik</th><th class="">Kağıt Notlar</th><th class="">Eski Uygulamalar</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Kilit ekranında ve Dynamic Island'da canlı sayaç</td><td class="">Hayır</td><td class="">Hayır</td><td class="highlight-col">Evet (Live Activities)</td></tr><tr><td class="">Öncü saat (15, 30, 50 sa.) ve hizmet yılı (600 sa.) hesaplama</td><td class="">Manuel</td><td class="">Kısmen</td><td class="highlight-col">Otomatik + Kişisel hedef</td></tr><tr><td class="">Takvimde Plan vs Gerçek karşılaştırması ve Rapora kaydırma</td><td class="">Hayır</td><td class="">Hayır</td><td class="highlight-col">Tek dokunuşla</td></tr><tr><td class="">Apartman daire oluşturucu + Saha fotoğrafları ve 10 renk</td><td class="">Kağıt notlar</td><td class="">Sadece metin</td><td class="highlight-col">Görsel kartlar + Arama</td></tr><tr><td class="">Tekrar ziyaret ve ayın 1'inde rapor gönderme hatırlatıcısı</td><td class="">Hayır</td><td class="">Temel</td><td class="highlight-col">Akıllı iOS bildirimleri</td></tr><tr><td class="">%100 çevrimdışı gizlilik ve fotoğraflı tam iCloud Drive yedeği</td><td class="">Kaybolma riski</td><td class="">Telefon değişiminde hata</td><td class="highlight-col">%100 Çevrimdışı ve güvenli</td></tr><tr><td class="">Yeni iOS, iPad, OLED karanlık mod ve 60+ dil desteği</td><td class="">—</td><td class="">Güncellenmiyor</td><td class="highlight-col">Modern SwiftUI tasarımı</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -587,37 +736,64 @@
       <div class="container">
         <div class="sec-head">
           <h2>Yehova'nın Şahitlerinin Tarla Hizmeti ve Öncülük Hizmeti İçin Tasarlandı</h2>
-          <p>JW Ministry hizmet yılı boyunca müjdecilere ve öncülere nasıl yardımcı olur?</p>
+          <p>JW&nbsp;Ministry hizmet yılı boyunca müjdecilere ve öncülere nasıl yardımcı olur?</p>
         </div>
         <div class="seo-grid">
           <article class="seo-card">
           <span class="pillar-kicker">Daimi ve Özel Öncüler</span>
           <h3>Daimi ve Özel Öncüler (50, 90 ve 100 saat / 600 saatlik Hizmet Yılı)</h3>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>Gerçek: 50 sa / 50 sa</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>Hizmet Yılı: 604 / 600 saat</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
           <p>Eylül–Ağustos hizmet yılı boyunca aylık 50 saat ve yıllık 600 saat hedefinizi otomatik takip edin. Kişisel hedef (örn. 55 saat) belirleyin ve Takvimde planlanan ile gerçekleşen süreyi karşılaştırın.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Aylık 50 saat ve hizmet yılı 600 saat otomatik bakiye</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Özel aylık saat hedefi (örn. 55 saat)</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Planlanan vs bildirilen saatler için çift ilerleme çubuğu</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Yardımcı Öncüler ve Müjdeciler</span>
           <h3>Yardımcı Öncüler (15 ve 30 saat) ve Cemaat Müjdecileri</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1. · 20:00 — Raporu Gönder</span></div>
+          </div>
           <p>Özel faaliyet aylarında veya Anma Yemeği döneminde tek dokunuşla Yardımcı Öncü (15 veya 30 saat) rolüne geçin. Her ayın 1'i saat 20:00 hatırlatıcısı raporunuzu zamanında vermenize yardımcı olur.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>15 veya 30 saatlik yardımcı öncü hedefine hızlı geçiş</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Tek dokunuşla aylık rapor paylaşımı</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Her ayın 1'inde saat 20:00 otomatik hatırlatma</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Evden Eve ve Kişisel Sahalar</span>
           <h3>Evden Eve Sahalar, Apartmanlar ve Tekrar Ziyaretler</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>Bölge A-8 · Bina 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>Harita fotoğraflı, 10 renkli dijital saha kartları oluşturun ve katlara göre daireleri otomatik üretin. “Evde yok” kayıtlarını tutun ve isim veya adresle arayın.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Giriş ve katlara göre apartman daire oluşturucu</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Saha haritası fotoğrafları, 10 renk ve hızlı arama</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Belirlenen gün sonrasında otomatik tekrar ziyaret bildirimi</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">Kutsal Kitap Tetkikleri ve iOS</span>
           <h3>Tetkik Öğrencisi Takibi ve Eski Uygulamaların Modern Alternatifi</h3>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>Sonsuza Kadar Hayatın Tadını Çıkarın!</strong><span>Ders 24 · Bölüm 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
           <p>Her öğrencinin “Sonsuza Dek Mutlu Bir Yaşam!” kitabındaki dersini kaydedin. ServicePlanner ve MyTime yerine modern iPhone ve iPad çözümü.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>“Sonsuza Dek Mutlu Bir Yaşam!” ders ve kısım takibi</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Widget'lar, Dynamic Island ve OLED karanlık mod</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>ServicePlanner ve MyTime için modern iOS alternatifi</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">Tarla hizmetiyle ilgili popüler aramalar:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">Tarla hizmetiyle ilgili popüler aramalar:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">Yehova'nın Şahitleri tarla hizmeti</span>
             <span class="seo-tag">tarla hizmeti raporu JW iPhone</span>
             <span class="seo-tag">daimi öncü (50 saat)</span>
@@ -625,7 +801,7 @@
             <span class="seo-tag">hizmet yılı (Eylül–Ağustos) 2026–2027</span>
             <span class="seo-tag">kişisel sahalar ve tekrar ziyaretler</span>
             <span class="seo-tag">Kutsal Kitap tetkikleri (“Sonsuza Dek Mutlu Bir Yaşam!”)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -635,12 +811,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>Müjdeci ve Öncülerin Yorumları</h2>
-          <p>JW Ministry'yi günlük hizmetlerinde kullanan kardeşlerin görüşleri.</p>
+          <p>JW&nbsp;Ministry'yi günlük hizmetlerinde kullanan kardeşlerin görüşleri.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Takvimde planlanan saatlerin toplamını gerçekleşen saatlerle yan yana görmek 50 saatlik programımı korumamı çok kolaylaştırdı.”</p><div class="review-author">Emre, Daimi Öncü</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Kilit ekranındaki canlı sayaç ve Takvimdeki planı kaydırarak doğrudan rapora aktarma özelliği harika çalışıyor.”</p><div class="review-author">Zeynep, Yardımcı Öncü</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“Apartman oluşturucu ve sahalarda isimle arama özelliği tüm kağıt notlarımın yerini aldı.”</p><div class="review-author">Murat, Müjdeci</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ Hareketi duraklat" data-play="▶ Harekete devam et" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ Hareketi duraklat</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Öncüler için oyun değiştirici</div><p class="rev-pro-body">Aylık olarak planlanan saatlerin rapor edilen fiili saatlerle birlikte otomatik olarak toplanması, 50 saatlik programımın yolunda gitmesini sağlıyor.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Manevi Bahçe ve Alışkanlıklar</div><p class="rev-pro-body">Tek dokunuşla JW Library bağlantılarıyla Günlük Metin ve Kutsal Kitap okumalarını kontrol etmek, günlük manevi rutinleri zahmetsiz hale getirir.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Temiz, hızlı ve özel</div><p class="rev-pro-body">Kilit Ekranı Canlı Etkinlik zamanlayıcısı ve Takvim planlarından Rapor girişlerine tek kaydırmayla dönüştürme sorunsuz bir şekilde çalışır.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Tüm kağıt fişlerini değiştirdi</div><p class="rev-pro-body">Tek dokunuşla not temizleme özelliğine sahip apartman oluşturucu ve bölge tutma dönemi izleyicisi mükemmeldir.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Öncüler için oyun değiştirici</div><p class="rev-pro-body">Aylık olarak planlanan saatlerin rapor edilen fiili saatlerle birlikte otomatik olarak toplanması, 50 saatlik programımın yolunda gitmesini sağlıyor.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Manevi Bahçe ve Alışkanlıklar</div><p class="rev-pro-body">Tek dokunuşla JW Library bağlantılarıyla Günlük Metin ve Kutsal Kitap okumalarını kontrol etmek, günlük manevi rutinleri zahmetsiz hale getirir.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Temiz, hızlı ve özel</div><p class="rev-pro-body">Kilit Ekranı Canlı Etkinlik zamanlayıcısı ve Takvim planlarından Rapor girişlerine tek kaydırmayla dönüştürme sorunsuz bir şekilde çalışır.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Tüm kağıt fişlerini değiştirdi</div><p class="rev-pro-body">Tek dokunuşla not temizleme özelliğine sahip apartman oluşturucu ve bölge tutma dönemi izleyicisi mükemmeldir.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365 günlük ısı haritası harika</div><p class="rev-pro-body">v2.2/2.3'teki Hizmet Yılına Genel Bakış, yerel bir Apple uygulamasına benziyor ve tutarlılığı gerçekten motive ediyor.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Sıfır reklam, %100 çevrimdışı</div><p class="rev-pro-body">Kayıt yok, abonelik yok, bodrum katlarında sinyal olmadan çalışıyor ve iCloud Drive aracılığıyla saniyeler içinde geri yükleniyor.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kredi saatleri doğru uygulandı</div><p class="rev-pro-body">Son olarak, öncü yıllık toplamlarda Kredi Saatleri'ni içeren ve raporları dışa aktarırken bunları temiz bir şekilde listeleyen bir uygulama.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">iPad'de muhteşem</div><p class="rev-pro-body">Akşamları iPad'de Kutsal Kitap okuma programımı ve Ödevlerimi gözden geçirmek sakin ve zahmetsiz geliyor.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365 günlük ısı haritası harika</div><p class="rev-pro-body">v2.2/2.3'teki Hizmet Yılına Genel Bakış, yerel bir Apple uygulamasına benziyor ve tutarlılığı gerçekten motive ediyor.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Sıfır reklam, %100 çevrimdışı</div><p class="rev-pro-body">Kayıt yok, abonelik yok, bodrum katlarında sinyal olmadan çalışıyor ve iCloud Drive aracılığıyla saniyeler içinde geri yükleniyor.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">Kredi saatleri doğru uygulandı</div><p class="rev-pro-body">Son olarak, öncü yıllık toplamlarda Kredi Saatleri'ni içeren ve raporları dışa aktarırken bunları temiz bir şekilde listeleyen bir uygulama.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">iPad'de muhteşem</div><p class="rev-pro-body">Akşamları iPad'de Kutsal Kitap okuma programımı ve Ödevlerimi gözden geçirmek sakin ve zahmetsiz geliyor.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -686,6 +870,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -696,48 +907,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Reklamsız ve Bağımsız Proje</span>
-            <h2>JW Ministry'nin Geliştirilmesini Destekleyin</h2>
-            <p>JW Ministry tamamen ücretsizdir; reklam veya abonelik içermez. Uygulama hizmetinizde size yardımcı oluyorsa gelecekteki iOS güncellemelerini ve yıllık Apple Developer lisansını destekleyebilirsiniz:</p>
+            <h2>JW&nbsp;Ministry'nin Geliştirilmesini Destekleyin</h2>
+            <p>JW&nbsp;Ministry tamamen ücretsizdir; reklam veya abonelik içermez. Uygulama hizmetinizde size yardımcı oluyorsa gelecekteki iOS güncellemelerini ve yıllık Apple Developer lisansını destekleyebilirsiniz:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>Kart ile Destek (Dünya Çapında)</h3>
               <p>Boosty veya Patreon üzerinden hızlı destek:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Boosty'de Destek Ol</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Patreon'da Destek Ol</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>Doğrudan Kripto Transferi (%0 Komisyon)</h3>
-              <p>Doğrudan geliştiricinin cüzdanına:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (yalnızca TRC-20 / TRON ağı):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="Kopyalandı!" onclick="copyWalletText('usdt-addr', this)">Kopyala</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>Diğer ödeme yöntemleri (Kripto · %0 ücret)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">Doğrudan geliştiricinin cüzdanına:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (yalnızca TRC-20 / TRON ağı):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="Kopyalandı!" onclick="copyWalletText('usdt-addr', this)">Kopyala</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (TON ağı):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="Kopyalandı!" onclick="copyWalletText('ton-addr', this)">Kopyala</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (TON ağı):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="Kopyalandı!" onclick="copyWalletText('ton-addr', this)">Kopyala</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -750,27 +966,65 @@
           <h2>Sıkça Sorulan Sorular (SSS)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>JW Ministry, JW Library uygulamasını nasıl tamamlar?</summary><p>JW Library Kutsal Kitabı, yayınları okumak ve ibadetler için kullanılırken; JW Ministry kişisel tarla hizmeti kayıtlarınız içindir: saat sayacı, öncü programı (15, 30, 50 sa.), kişisel saha notları ve tetkik öğrencileri.</p></details>
+          <details class="faq-item"><summary>JW&nbsp;Ministry, JW Library uygulamasını nasıl tamamlar?</summary><p>JW Library Kutsal Kitabı, yayınları okumak ve ibadetler için kullanılırken; JW&nbsp;Ministry kişisel tarla hizmeti kayıtlarınız içindir: saat sayacı, öncü programı (15, 30, 50 sa.), kişisel saha notları ve tetkik öğrencileri.</p></details>
           <details class="faq-item"><summary>Raporlarım ve saha notlarım nerede saklanıyor?</summary><p>Yalnızca kendi iPhone veya iPad cihazınızın hafızasında. Hiçbir veri dış sunuculara gönderilmez.</p></details>
           <details class="faq-item"><summary>Verilerimi yeni bir iPhone'a nasıl aktarırım?</summary><p>Ayarlar sekmesinde sağ üstteki bulut simgesine dokunarak tam yedeği iCloud Drive'a aktarın ve yeni cihazınızda tek dokunuşla geri yükleyin.</p></details>
           <details class="faq-item"><summary>Uygulama hizmette internet olmadan çalışır mı?</summary><p>Evet, mobil veri veya Wi-Fi gerektirmeden %100 çevrimdışı çalışır.</p></details>
         </div>
       </div>
     </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>Bakanlığınız yolunda.</h2>
+            <p>JW Minister'ı iPhone, iPad ve iPhone Duo için ücretsiz indirin. iOS 16 ve sonraki sürümleri destekler.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> App Store'dan İndir</a>
+            </div>
+            <div class="final-cta-meta">Sonsuza kadar ücretsiz · Reklamsız · 60+ dil · %100 özel</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>İndirmek için tarayın</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/tr/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 İncil Okuma Programı →</a>
-      <a href="/tr/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ Pioneer Program Hesaplayıcı →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/tr/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>İncil Okuma Programı</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/tr/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>Pioneer Program Hesaplayıcı</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">Gizlilik Politikası</a>
+        <a href="../privacy-policy.html">Gizlilik Politikası</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">GitHub Destek</a>
         <a href="mailto:jwministry.app@outlook.com">Geliştiriciyle İletişim (jwministry.app@outlook.com)</a>
       </div>
@@ -780,9 +1034,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone ve iPad • Ücretsiz</div>
       </div>
     </div>

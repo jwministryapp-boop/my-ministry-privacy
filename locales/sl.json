@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "sl",
+  "og_locale": "sl_SI",
+  "name": "Slovenščina",
+  "flag": "🇸🇮",
+  "title": "JW Ministry — Aplikacija za Jehovove priče: terenska služba, poročilo in ozemlja",
+  "description": "Brezplačna aplikacija Jehovovih prič za iPhone in iPad: časovnik oznanjevanja, mesečno poročilo, pionirske ure, koledar, urnik branja Svetega pisma, duhovne navade in področja.",
+  "keywords": "JW Ministrstvo, jehova, priča, služba na terenu, poročilo, časovnik, pionir, ure, biblija, študij, koledar, ponovni obisk, ozemlja, duhovne navade, urnik branja Svetega pisma, pripomoček, planer, zapiski",
+  "nav_screens": "Zasloni aplikacij",
+  "nav_features": "Vse funkcije",
+  "nav_languages": "60+ jezikov",
+  "nav_privacy": "Zasebnost",
+  "nav_donate": "Podporni projekt",
+  "nav_faq": "pogosta vprašanja",
+  "badge": "Na voljo za iPhone in iPad • Različica 2.3 • 60+ jezikov",
+  "hero_title": "Služba na terenu, pionirske ure, področja in branje Svetega pisma",
+  "hero_sub": "Brezplačna, 100-odstotno zasebna aplikacija za Jehovove priče na iPhone in iPad: časovnik storitev v živo s pripomočki, mesečno poročilo, pionirski koledar, področja od hiše do hiše, ponovni obiski, biblijske študije, duhovne navade in urnik branja Svetega pisma s 66 knjigami.",
+  "cta_appstore": "Prenesite iz App Store",
+  "cta_donate": "Podprite razvijalca",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Jeziki vmesnika",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Brez povezave in zasebni podatki",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Native SwiftUI Design",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Brezplačno, brez naročnin",
+  "screens_title": "Raziščite vsak zaslon JW Ministry",
+  "screens_sub": "Dejanski posnetki zaslona iz aplikacije. Brskajte po vseh 8 zaslonih — od časovnika za strežbo v živo in seznama biblijskih učencev do ciljev pionirskega koledarja, kartic ozemlja in temnega načina OLED.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Zavihek Start & Časovnik v živo",
+      "Sledite svojemu ministrskemu času do sekunde (08:04:08). Začasno ustavite, shranite v poročilo ali ponastavite z enim dotikom. Povečajte biblijske študije med sejo, priložite določene biblijske študente (npr. Alex), napišite opombe o seji (številka območja, spremljevalec) in si oglejte skupni čas, porabljen danes."
+    ],
+    [
+      "1-1.jpg",
+      "Prstani za duhovne navade in napredek",
+      "Sledite dnevnim, tedenskim in mesečnim duhovnim navadam (dnevno besedilo, branje Svetega pisma, priprave na sestanek, družinsko bogoslužje), odprite dnevno besedilo neposredno v JW Library in dodajte navade po meri."
+    ],
+    [
+      "1-2.jpg",
+      "Urnik branja Svetega pisma",
+      "Interaktivna mreža vseh 66 svetopisemskih knjig s 5 potmi branja (klasična, kronološka, najprej evangeliji, uravnotežena, najprej najkrajša), napoved datuma zaključka in branje z enim dotikom v knjižnici JW."
+    ],
+    [
+      "2.jpg",
+      "2. Vodja Preučevalcev Biblije",
+      "Vodite organiziran seznam svojih biblijskih učencev. Posnemite natančno študijsko publikacijo, lekcijo in razdelek (na primer: 'Uživaj življenje za vedno!, lekcija 24, razdelek 3') in dodajte nove študente v nekaj sekundah."
+    ],
+    [
+      "3.jpg",
+      "3. Letna in mesečna poročila o službi",
+      "Preklapljajte med delovnimi leti (2025–2026, 2026–2027), spremljajte skupne ure delovnega leta in preostale ure, pregledujte vsak mesec s podrobnimi dnevniki sej, štetjem študija, oznakami študentov in delite svoje mesečno poročilo 1."
+    ],
+    [
+      "4.jpg",
+      "4. Pioneer koledar & napredek cilja",
+      "Oglejte si svojo trenutno vlogo (redni pionir – 50 ur, pomožni 15/30 ur ali oznanjevalec) in osebni mesečni cilj (npr. 55 ur). Vizualna vrstica napredka prikazuje opravljene ure v tem mesecu, preostale mesečne ure in stanje celotnega leta storitve poleg vašega dnevnega urnika."
+    ],
+    [
+      "5.jpg",
+      "5. Ozemeljske kartice in dnevnik od vrat do vrat",
+      "Priložite fotografije zemljevidov ozemlja ali zgradb (npr. Ozemlje A-8), filtrirajte naslove in zabeležite vsak obisk z datumom, stanjem obiska ('Prvi obisk', 'Ni doma', 'Zavrnitev') in opombe na vratih, kot je 'Brez interkoma'."
+    ],
+    [
+      "6.jpg",
+      "6. Prilagodljive nastavitve in varnostno kopiranje v oblaku",
+      "Izvozite ali uvozite polne varnostne kopije JSON prek zgornjih gumbov v oblaku. Konfigurirajte svojo servisno vlogo, mesečni ciljni urnik po meri, servisno leto september–avgust, opomnike za poročilo prvega v mesecu ob 20:00 in obvestila o ponovnem obisku po N dneh."
+    ],
+    [
+      "7.jpg",
+      "7. Temni način True Black OLED (časovnik)",
+      "Zasnovan za udobje med večernim pričevanjem in varčevanje z baterijo na OLED iPhonih. Vijolični poudarki z visokim kontrastom poskrbijo, da so kontrole jasne pri kateri koli svetlobi."
+    ],
+    [
+      "8.jpg",
+      "8. Temni način OLED (Nastavitve in cilji)",
+      "Vsak zaslon, list in pripomoček se brezhibno prilagaja svetlobnemu in temnemu videzu sistema iOS."
+    ]
+  ],
+  "feat_sec_title": "Vse, kar potrebujete za organizirano oznanjevanje",
+  "feat_sec_sub": "Zasnovan posebej za dejanski potek dela oznanjevalcev, pomožnih pionirjev, rednih pionirjev in posebnih pionirjev.",
+  "features": [
+    [
+      "⏱️",
+      "Pametni časovnik, pripomočki in dejavnosti v živo",
+      "Zaženite svoj ministrski časovnik iz aplikacije, pripomočka za začetni zaslon ali zaklenjenega zaslona. Vaš aktivni časovnik ostane viden na dinamičnem otoku in zaklenjenem zaslonu, tudi ko je vaš iPhone zaklenjen."
+    ],
+    [
+      "📚",
+      "Svetopisemske študije in napredek publikacij",
+      "Povežite svetopisemske študije neposredno z dnevnimi vnosi v poročila. Sledite imenu vsakega učenca in trenutni lekciji v 'Uživaj življenje za vedno!' ali kateri koli drug študijski pripomoček."
+    ],
+    [
+      "📊",
+      "Storitvene vloge in osebne ciljne ure",
+      "Podpira založnika, pomožnega pionirja (15 ali 30 ur), rednega pionirja (50 ur), posebnega pionirja/misijonarja (90/100 ur) ter preglasitev »osebnega cilja« po meri (npr. 55 ur/mesec)."
+    ],
+    [
+      "🗓️",
+      "Leto službe (september–avgust) in koledar",
+      "V koledarju načrtujte ministrske sestanke, ponavljajoče se urnike in družinsko bogoslužje. Primerjajte načrtovane in dejanske ure, pretvorite načrtovane seje v vnose v poročila z vlečenjem in spremljajte svoj letni pionirski cilj."
+    ],
+    [
+      "🗺️",
+      "Ozemlja, stanovanja in opomniki za obisk",
+      "Ustvarite kartice za ozemlja, večnadstropne stanovanjske zgradbe in zasebne hiše. Priložite fotografije zemljevidov, kartice z barvnimi kodami, iščite po naslovu ali imenu prebivalca in prejmite samodejne opomnike za ponovne obiske."
+    ],
+    [
+      "🔒",
+      "100-odstotna zasebnost v napravi in popolne varnostne kopije",
+      "Brez registracije, brez računov, brez zunanjih strežnikov in brez analitike. Vsi zapisi in fotografije ozemlja ostanejo lokalno na vašem iPhone/iPad, s takojšnjim izvozom varnostne kopije in obnovitvijo v iCloud Drive ali Files."
+    ]
+  ],
+  "lang_sec_title": "Popolnoma lokalizirano v več kot 35 jezikov",
+  "lang_sec_sub": "Vmesnik aplikacije, pripomočki in obvestila se samodejno ujemajo z jezikom vaše naprave:",
+  "donate_badge": "Neodvisen projekt brez oglasov",
+  "donate_title": "Podprite razvoj ministrstva JW",
+  "donate_sub": "JW Ministry je ustvaril in vzdržuje neodvisni razvijalec za osebno uporabo. Ni oglasov, ni plačljivih stopenj in ni naročnin. Če vam aplikacija olajša službo, lahko podprete prihodnje posodobitve iOS-a in podaljšanje licence za razvijalce Apple:",
+  "card_fiat_title": "Podpora s kartico (po vsem svetu)",
+  "card_fiat_desc": "Hitri enkratni nasvet ali mesečna podpora iz katere koli države prek Boostyja ali Patreona:",
+  "btn_boosty": "Podpora za Boosty (kartice / Apple Pay)",
+  "btn_patreon": "Podpora na Patreonu",
+  "card_crypto_title": "Neposredni kripto prenos (0 % provizija za platformo)",
+  "card_crypto_desc": "Takojšen prenos neposredno v denarnico razvijalca:",
+  "usdt_label": "USDT (samo omrežje TRC-20 / TRON):",
+  "ton_label": "TON/USDT (omrežje TON):",
+  "copy_btn": "Kopiraj",
+  "copied_msg": "Kopirano!",
+  "crypto_warn": "Za USDT (TRC-20) pošljite sredstva samo prek omrežja TRON.",
+  "faq_title": "Pogosto zastavljena vprašanja",
+  "faqs": [
+    [
+      "Kako ministrstvo JW dopolnjuje knjižnico JW za Jehovove priče?",
+      "Medtem ko se JW Library uporablja za branje Svetega pisma, publikacij in skupščinskih shodov, je JW Minister namensko zgrajen za sledenje vaši osebni terenski službi: beleženje ur poročil o terenski službi, načrtovanje vašega rednega ali pomožnega pionirskega urnika (15, 30, 50 ali 100 ur), vodenje osebnih evidenc o območjih in sledenje biblijskim učencem."
+    ],
+    [
+      "Kje so shranjeni moji ministrski zapisi in ozemeljski zapiski?",
+      "Izključno na vaši napravi (iPhone ali iPad). Aplikacija nima zunanje baze podatkov ali strežnika v oblaku, kar zagotavlja popolno zaupnost vaših osebnih zapiskov in naslovov."
+    ],
+    [
+      "Kako prenesem svoje podatke na nov iPhone ali iPad?",
+      "Odprite zavihek Nastavitve in tapnite ikono za nalaganje v oblak v zgornjem desnem kotu, da izvozite celotno varnostno kopijo (vključno s fotografijami ozemlja) v iCloud Drive ali AirDrop. Na vaši novi napravi tapnite ikono za prenos v oblak, da obnovite vse z enim dotikom."
+    ],
+    [
+      "Kako delujejo samodejni opomniki za ponovni obisk?",
+      "V Nastavitve → Obvestila omogočite 'Opomni o ponovnih obiskih na naslovih' in nastavite interval (npr. 3 dni). Če v tem obdobju niste zabeležili nadaljnjega obiska naslova, vas bo aplikacija nežno opomnila."
+    ],
+    [
+      "Ali aplikacija podpira službeno leto september–avgust?",
+      "ja! Zavihek Poročilo in povzetek koledarja izračunata mesečne in letne ure v uradnem službenem letu od septembra do avgusta, vključno s preostalimi urami do vašega letnega pionirskega cilja."
+    ],
+    [
+      "Ali je JW Ministry dobra zamenjava za ServicePlanner ali MyTime na iPhone?",
+      "ja! JW Ministry se aktivno vzdržuje za najnovejše izdaje iOS in iPadOS, ki vključujejo dejavnosti v živo na zaklenjenem zaslonu in dinamičnem otoku, interaktivne pripomočke za začetni zaslon, generator stanovanjske zgradbe, sledenje koledarju med načrtovanim in dejanskim in varnostno kopiranje iCloud Drive z enim dotikom."
+    ],
+    [
+      "Ali aplikacija med službovanjem od vrat do vrat deluje popolnoma brez povezave?",
+      "Vsekakor. Vsi časovniki, zemljevidi ozemlja, evidence stanovanj in zapiski preučevalcev Biblije delujejo 100 % brez povezave, ne da bi potrebovali mobilne podatke ali Wi-Fi."
+    ],
+    [
+      "Ali lahko načrtovan dogodek ministrstva v koledarju pretvorim v vnos poročila?",
+      "ja Preprosto povlecite po kateri koli načrtovani ministrski seji v koledarju in tapnite »Za poročilo« — trajanje se samodejno zabeleži v vašem mesečnem poročilu in odšteje od vaših preostalih načrtovanih ur."
+    ],
+    [
+      "Ali ministrstvo JW vključuje urnik branja Svetega pisma, ki je integriran s knjižnico JW?",
+      "ja! Pod zavihkom Navade na začetnem zaslonu dobite interaktivni urnik branja Svetega pisma s 66 knjigami s 5 potmi branja (klasični, kronološki, najprej evangeliji, uravnotežena mešanica, najprej najkrajši), napovedjo datuma dokončanja in povezavami »Preberi v knjižnici JW« z enim dotikom za naslednje neprebrano poglavje in dnevno besedilo."
+    ],
+    [
+      "Kako deluje sledilnik duhovnih navad?",
+      "Omogoča vam preverjanje dnevnih, tedenskih in mesečnih duhovnih navad (dnevno besedilo, branje Svetega pisma, priprava na sestanek, osebno preučevanje, družinsko čaščenje, JW Broadcasting in oddaja poročil) z vizualnimi obroči napredka in podporo za navade po meri."
+    ]
+  ],
+  "footer_privacy": "Politika zasebnosti",
+  "footer_issues": "Podpora in povratne informacije za GitHub",
+  "footer_contact": "Obrnite se na razvijalca",
+  "seo_sec_title": "Zgrajeno za terensko službo in pionirsko službo Jehovovih prič",
+  "seo_sec_sub": "Kako JW Ministrstvo pomaga oznanjevalcem, pomožnim pionirjem, rednim pionirjem in posebnim pionirjem organizirati službeno leto.",
+  "seo_pillars": [
+    [
+      "Redni in posebni pionirji (50, 90 in 100 ur / 600-urno službeno leto)",
+      "Če želite služiti kot redni pionir, morate spremljati svoj mesečni cilj 50 ur in cilj službenega leta 600 ur od septembra do avgusta. JW Ministry samodejno izračuna vaše opravljene službene ure, preostalo mesečno stanje in napredek v celotnem delovnem letu. Nastavite osebni mesečni cilj po meri (npr. 55 ur), razporedite dneve ministriranja v koledarju in primerjajte načrtovane ure z dejanskim prijavljenim časom."
+    ],
+    [
+      "Pomožni pionirji (15 in 30 ur) in občinski oznanjevalci",
+      "Se pridružiš posebni akciji, obisku okrajnega nadzornika ali sezoni spominske slovesnosti kot pomožni pionir? V nekaj sekundah zamenjajte svojo vlogo na pomožnega pionirja (15 h ali 30 h). Oznanjevalci kongregacije lahko beležijo dnevne službene seje, spremljajo svetopisemske študije in omogočijo samodejno obvestilo 1. v mesecu ob 20:00, tako da nikoli ne pozabite oddati svojega poročila o oznanjevanju."
+    ],
+    [
+      "Območja od hiše do hiše, generator stanovanj in ponovni obiski",
+      "Zamenjajte papirnate liste z organiziranimi digitalnimi ozemeljskimi karticami. Priložite fotografije zemljevidov ozemlja, barvno kodirajte kartice z 10 elegantnimi barvami in z enim dotikom ustvarite celotne večnadstropne stanovanjske zgradbe po vhodih in nadstropjih. Beležite statuse 'Prvi obisk', 'Ni doma' ali 'Zavrnitev', iščite po vseh ozemljih po naslovu ali imenu prebivalca in prejemajte samodejne opomnike, ko je čas za ponovni obisk."
+    ],
+    [
+      "Napredek učencev Biblije in sodobna zamenjava za iOS za podedovane aplikacije",
+      "Vodite podroben seznam svojih biblijskih učencev skupaj z njihovo trenutno študijsko publikacijo (kot je 'Uživaj življenje za vedno!'), številko lekcije in razdelkom. Študente priključite neposredno na vašo časovno sejo, da bo vaš mesečni štetje učenja vedno točen. JW Ministry, ki je izvirno zgrajen s SwiftUI za najnovejše modele iPhone in iPad, je idealna sodobna alternativa ukinjenim aplikacijam, kot so ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant in Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "Priljubljena iskanja storitev na terenu, ki jih pokriva ministrstvo JW:",
+  "seo_tags": [
+    "aplikacija za terensko oznanjevanje jehova priča",
+    "poročilo o službi Jehovovih prič",
+    "pionirske ure jehovehove priče",
+    "jw ure in razpored rednih pionirjev",
+    "jw pomožni pionir 15 in 30 ur",
+    "sledilnik ur posebnih pionirjev jw",
+    "službeno leto Jehovovih prič 2026",
+    "jw & načrtovalec delovnega leta",
+    "Brezplačen prenos aplikacije jw field service report",
+    "aplikacija za upravljanje teritorija jw iOS",
+    "načrtovalec storitev jw & moj čas jw alternativa",
+    "aplikacija za razpored branja svetega pisma jw",
+    "sledilnik dnevnega branja svetega pisma iPhone",
+    "jw duhovne navade in rutinski sledilnik",
+    "kronološki načrt branja svetega pisma iOS"
+  ],
+  "qr_scan_title": "Skenirajte z iPhone/iPad",
+  "qr_scan_sub": "Usmerite kamero, da jo odprete v App Store",
+  "shot_lang_label": "Jezik vmesnika na posnetkih zaslona:",
+  "comp_title": "Zakaj založniki in pionirji preidejo na ministrstvo JW",
+  "comp_sub": "Vzporedna primerjava za sledenje storitev na terenu, pionirsko načrtovanje in upravljanje ozemlja.",
+  "comp_headers": [
+    "Funkcija",
+    "Papirnati zvezek",
+    "Podedovane aplikacije",
+    "JW ministrstvo 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Ministrski časovnik v živo na zaklenjenem zaslonu in dinamični otok",
+      "št",
+      "št",
+      "Da (aktivnosti v živo)"
+    ],
+    [
+      "Pioneerjev kalkulator ciljev (15, 30, 50, 100h) in 600h delovno leto",
+      "Ročni izračun",
+      "Delno",
+      "Samodejni + cilj po meri"
+    ],
+    [
+      "Načrtovano v primerjavi z dejansko pretvorbo koledarja in poročila",
+      "št",
+      "št",
+      "Vgrajen potek dela z enim potegom"
+    ],
+    [
+      "Generator stanovanjskih zgradb + fotografije ozemlja in 10 barvnih oznak",
+      "Listki za papir",
+      "Samo besedilo",
+      "Celotne vizualne kartice + iskanje"
+    ],
+    [
+      "Opomniki o ponovnem obisku in obvestilo o poročilu prvega v mesecu",
+      "št",
+      "Osnovno",
+      "Pametna obvestila iOS"
+    ],
+    [
+      "100-odstotna zasebnost v napravi in popolna varnostna kopija iCloud Drive s fotografijami",
+      "Enostavno izgubiti",
+      "Pogosto se zlomi na novem iOS-u",
+      "Brez povezave in takojšnja obnovitev"
+    ],
+    [
+      "Izvorna podpora za najnovejše iOS, iPad, temni način OLED & 60+ jezikov",
+      "—",
+      "Prekinjeno",
+      "Moderna arhitektura SwiftUI"
+    ]
+  ],
+  "filter_all": "Vse (10)",
+  "filter_light": "Svetloba (8)",
+  "filter_dark": "temno (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Kaj je novega v različici 2.0.1",
+  "wn_items": [
+    "Nov sledilnik duhovnih navad na zavihku Start: dnevni/tedenski/mesečni obroči za napredek, navade po meri, nastavitev zakonskega stanja za družinsko bogoslužje in opomnik za nujno poročilo 5.",
+    "Razpored branja Svetega pisma: 5 poti branja, sledenje poglavjem v vseh 66 knjigah, napoved datuma zaključka in povezave »Preberi v knjižnici JW« z enim dotikom.",
+    "Sledenje dvojnemu cilju v koledarju in pripomočkih: oglejte si tako zahtevo za svojo vlogo (npr. 30 h / 50 h) kot dodatni osebni mesečni cilj v dvojnem obroču napredka.",
+    "Popolna podpora za prilagodljivo postavitev za zložljive zaslone iPhone Duo in iPadOS.",
+    "Dodani povezavi »Deli aplikacijo« in »Spletna stran aplikacije« v nastavitvah."
+  ],
+  "howto_name": "Kako slediti delovnim uram terenske službe in Pioneerjevemu urniku na iPhoneu",
+  "howto_steps": [
+    [
+      "Določite svojo servisno vlogo in mesečni cilj",
+      "V nastavitvah izberite Založnik, Pomožni pionir (15/30 ur) ali Redni pionir (50 ur) ali pa nastavite mesečni cilj po meri."
+    ],
+    [
+      "Zaženite časovnik v živo ali urnik v koledarju",
+      "Spremljajte terensko ministrstvo na zaklenjenem zaslonu in dinamičnem otoku ali povlecite načrtovane koledarske dogodke neposredno v svoje poročilo."
+    ],
+    [
+      "Ozemlja dnevnika in študije Svetega pisma",
+      "Beležite obiske od hiše do hiše, stanje stanovanj in priložite biblijske učence njihovi trenutni lekciji."
+    ],
+    [
+      "Delite svoje mesečno poročilo o oznanjevanju",
+      "Prvega v mesecu odprite zavihek Poročilo, da pregledate in delite svoje opravljene ure in biblijske študije."
+    ]
+  ],
+  "nav_comp": "Primerjava",
+  "sticky_sub": "iPhone in iPad • Brezplačno",
+  "feature_badges": [
+    "Sledenje času • Dejavnosti v živo",
+    "Svetopisemske študije • Napredek lekcije",
+    "Storitvene vloge • 15 / 30 / 50 / 100 h",
+    "Leto storitve • Načrt v primerjavi z dejanskim",
+    "Dnevnik ozemlja • Iskanje in opozorila",
+    "Zasebnost v napravi • Varnostno kopiranje v iCloud"
+  ],
+  "pillar_badges": [
+    "Redna in posebna pionirska služba",
+    "Pomožni pionirji in založniki",
+    "Od hiše do hiše in osebna ozemlja",
+    "Svetopisemske študije in sodoben dizajn iOS-a"
+  ],
+  "pillar_Checklists": [
+    [
+      "Samodejno sledenje 50 ur mesečno in 600 ur september–avgust servisno leto",
+      "Preglasitev ciljne mesečne ure po meri (npr. 55 h/mesec)",
+      "Dvojna vrstica napredka, ki primerja načrtovane in prijavljene ure"
+    ],
+    [
+      "Preklop z enim dotikom na 15-urne ali 30-urne pomožne pionirske cilje",
+      "Takojšnje oblikovanje in deljenje mesečnih poročil 1",
+      "Nežno obvestilo o opomniku 1. v mesecu ob 20.00"
+    ],
+    [
+      "Večnadstropni stanovanjski generator po vhodih in etažah",
+      "Fotografije zemljevida ozemlja, 10 barvnih tem in takojšnje iskanje prebivalcev/naslovov",
+      "Samodejni opomniki za ponovni obisk po izbranem številu dni"
+    ],
+    [
+      "Spremljajte natančne lekcije v 'Uživaj življenje za vedno!' za vsakega študenta",
+      "Prvotno ustvarjen za iOS in iPadOS z dinamičnim otokom in temnim načinom OLED",
+      "Popolna sodobna zamenjava za stare aplikacije ServicePlanner & MyTime"
+    ]
+  ],
+  "rev_title": "Obožujejo ga založniki in pionirji po vsem svetu",
+  "rev_sub": "Resnične povratne informacije bratov in sester, ki uporabljajo JW ministrstvo v svoji vsakodnevni terenski službi.",
+  "reviews": [
+    [
+      "Alex, redni pionir",
+      "Samodejno seštevanje mesečnih načrtovanih ur v koledarju skupaj z mojimi dejansko prijavljenimi urami je sprememba igre za ohranjanje mojega 50-urnega urnika na pravi poti."
+    ],
+    [
+      "Sarah, pomožna pionirka",
+      "Časovnik dejavnosti v živo na zaklenjenem zaslonu in pretvorba koledarskih načrtov v vnose v poročila z enim potegom olajšata sledenje 15 in 30 ur. Čisto, hitro in 100 % zasebno."
+    ],
+    [
+      "David, občinski založnik",
+      "Generator za stanovanjsko hišo in takojšnje iskanje po zapisih o ozemlju sta zamenjala vse moje listke. Opomniki za ponovni obisk mi pomagajo, da nikoli ne zamudim nadaljnjega obiska."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Samodejno mesečno načrtovano skupno število ur v koledarju z dvojno vrstico napredka Načrtovano in Dejansko.",
+    "Pretvorba katere koli načrtovane službene seje v koledarju z enim potegom neposredno v vnos mesečnega poročila.",
+    "Takojšnje iskanje po naslovu ali imenu prebivalca po ozemljih in 10 barvnih tem za kartice ozemlja.",
+    "Podpora za prihajajoče službeno leto (2026–2027) na zavihku Poročilo z elegantnim letnim povzetkom stanja.",
+    "Popolna optimizacija za najnovejše izdaje iOS in iPadOS ter izboljšana zaščita varnostnega kopiranja v napravi."
+  ],
+  "bible_page": {
+    "title": "6 načrtov za branje Svetega pisma in sledilnik duhovnih navad | Ministrstvo JW",
+    "desc": "Priročen dnevni razpored branja Svetega pisma za iPhone in iPad: vseh 66 knjig, 6 načrtov (klasični, kronološki in več), napoved dokončanja in integracija JW Library.",
+    "h1": "Urnik branja Svetega pisma in sledilnik duhovnih navad",
+    "intro": "Sledite vsakemu poglavju v vseh 66 biblijskih knjigah, izbirajte med 6 načrti branja, oglejte si predvideni datum zaključka in odprite naslednje neprebrano poglavje ali dnevno besedilo neposredno v knjižnici JW.",
+    "routes_title": "6 vgrajenih načrtov za branje Svetega pisma",
+    "s1_t": "66 knjig Interaktivna mreža",
+    "s1_d": "Obkljukajte poglavja in spremljajte napredek v Hebrejskih in Krščanskih grških spisih.",
+    "s2_t": "Daily Spiritual Habits",
+    "s2_d": "Zvonjenja napredka za dan, teden in mesec ter dnevno besedilo z 1 dotikom v knjižnici JW.",
+    "routes": [
+      [
+        "1. Classic",
+        "Od Geneze do Razodetja — zaporedno branje celotnega Svetega pisma."
+      ],
+      [
+        "2. Chronological",
+        "Knjige urejene po vrstnem redu zgodovinskih dogodkov in pisav."
+      ],
+      [
+        "3. Gospels First",
+        "Začnite s Krščanskimi grškimi spisi, nato se premaknite na Hebrejske spise."
+      ],
+      [
+        "4. Balanced Mix",
+        "Menjava zgodovine, poezije in evangelijev za dnevno pestrost."
+      ],
+      [
+        "5. Shortest First",
+        "Od najkrajših knjig do najdaljših za hiter občutek napredka."
+      ],
+      [
+        "6. Celotno Sveto pismo v enem letu",
+        "Preberite celotno Sveto pismo v 365 dneh — 3–4 poglavja na dan z jasnim dnevnim sledilcem napredka."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioneerjev kalkulator urnika (15, 30, 50 in 600 ur) | Ministrstvo JW",
+    "desc": "Brezplačni spletni kalkulator pionirskih ur za Jehovove priče. Izračunajte svoj tedenski in dnevni urnik oznanjevanja za 15-urno, 30-urno pomožno ali 50-urno redno pioniranje (600-urno službeno leto).",
+    "h1": "Pioneer kalkulator urnika",
+    "intro": "Načrtujte svoje ure oznanjevanja za 15- ali 30-urno pomožno pioniranje, 50-urno redno pioniranje (600 ur na službeno leto) ali cilj po meri.",
+    "label_goal": "Mesečni cilj",
+    "opt_15": "Pomožni pionir — 15 h/mesec",
+    "opt_30": "Pomožni pionir — 30 h/mesec",
+    "opt_50": "Redni pionir — 50 ur/mesec",
+    "opt_90": "Posebni pionir — 90 ur/mesec",
+    "opt_100": "Posebni pionir — 100 ur/mesec",
+    "label_days": "Ministrski dnevi v tednu",
+    "res_week": "Ure na teden",
+    "res_day": "Ure na ministrski dan",
+    "res_year": "Na servisno leto",
+    "unit_h": "h",
+    "cta_app": "Sledite razporedu v ministrstvu JW",
+    "cta_bible": "Urnik branja Svetega pisma"
+  },
+  "wn_title_23": "Kaj je novega v različici 2.3 (vključno z 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Podpora za iOS 16+ & «Moje naloge»:</strong> znova na voljo v več napravah; Na domačem zaslonu so prikazane do 3 prihajajoče naloge (sredi tedna, konec tedna in nova kategorija »Drugo« za osebna opravila), časovnik (+ / −) pa se uporabi takoj.",
+    "<strong>Pregled leta službe (365-dnevni toplotni zemljevid):</strong> interaktivni 365-dnevni toplotni zemljevid dejavnosti s podrobnim letnim povzetkom ministrstva.",
+    "<strong>«Kreditne ure» & čisti izvoz založnikov:</strong> spremljajte kreditne ure, vključene v letne skupne vrednosti pionirja in navedene ločeno v izvozih poročil, poleg tega pa čista oblika poročila za založnike.",
+    "<strong>Sledilnik obdobja hrambe na ozemlju:</strong> samodejni 2-tedenski opomnik za vrnitev in čiščenje zapiskov z enim dotikom (ob ohranjanju naslovov in oznak »Ne kliči«).",
+    "<strong>Interaktivni «Duhovni vrt» in nagrade:</strong> gojite svoj vrt, zaslužite si nagrade za dosledno doseganje ciljev in nastavite pametne opomnike za duhovne navade in koledarske načrte.",
+    "<strong>Izboljšana povezava Preučevalcev Biblije & JW Library:</strong> edinstveno mesečno število študentov, hitro urejanje/odstranjevanje neposredno iz poročila in samodejna preusmeritev App Store, če JW Library ni nameščena."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Drugi načini plačila (kripto · 0 % provizija)",
+    "hm_kicker": "Novo v v2.2 – v2.3 • Interaktivni predogled",
+    "hm_title": "Vaše celotno delovno leto, na prvi pogled.",
+    "hm_sub": "Toplotni zemljevid 365-dnevnega pregleda službenega leta prikazuje vaš dnevni tempo, kreditne ure in letno pionirsko stanje. Premaknite miškin kazalec ali tapnite kateri koli dan:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Leto storitve Skupaj",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktivni dnevi",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Pred ciljem",
+    "hm_hint": "Premaknite miškin kazalec ali se dotaknite katerega koli dnevnega kvadratka, da ga pregledate",
+    "hm_less": "Manj",
+    "hm_more": "več",
+    "cta_h2": "Vaše ministrstvo na dobri poti.",
+    "cta_p": "Prenesite JW Ministry brezplačno za iPhone, iPad in iPhone Duo. Podpira iOS 16 in novejše.",
+    "cta_meta": "Za vedno brezplačno · Brez oglasov · 60+ jezikov · 100 % zasebno",
+    "cta_qr_lbl": "Skeniraj za prenos",
+    "bento_head_t": "Zasnovano do najmanjše podrobnosti.",
+    "bento_head_s": "Vrhunci JW Ministry 2.3 — hiter, umirjen in premišljeno oblikovan za naprave Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Pregled leta storitve",
+        "Interaktivni 365-dnevni toplotni zemljevid dejavnosti",
+        "Oglejte si svoje celotno leto službovanja na prvi pogled, skupaj s kreditnimi urami in pionirskimi letnimi skupnimi vrednostmi."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Širša podpora",
+        "iPhone, iPad in iPhone Duo",
+        "Ponovno na voljo v več napravah z izvirnim dinamičnim otokom, dejavnostmi v živo in zložljivimi postavitvami."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Jeziki vmesnika",
+        "Resnično globalna lokalizacija",
+        "Skoraj dvakrat več jezikov kot alternativ. Pripomočki in opozorila se samodejno ujemajo z vašo napravo."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "V napravi in brez povezave",
+        "Zasebno po zasnovi",
+        "Brez računov, brez zunanjih strežnikov, nič sledilcev. Varnostno kopiranje JSON + fotografij v iCloud Drive z 1 dotikom."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Za vedno. Nič oglasov.",
+        "Brez naročnin ali plačljivih zidov",
+        "Vsaka funkcija – Duhovni vrt, Moje naloge in Urnik branja Svetega pisma – je 100 % brezplačna."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Sprememba igre za pionirje",
+        "Če imam mesečno načrtovane ure, ki se samodejno seštejejo skupaj z mojimi dejansko prijavljenimi urami, ohranja moj 50-urni urnik na dobri poti.",
+        "Alex · App Store"
+      ],
+      [
+        "Duhovni vrt in navade",
+        "Če obkljukate dnevno besedilo in branje Svetega pisma s povezavami JW Library z enim dotikom, olajšate dnevne duhovne rutine.",
+        "Sarah · App Store"
+      ],
+      [
+        "Čisto, hitro in zasebno",
+        "Časovnik dejavnosti v živo na zaklenjenem zaslonu in pretvorba koledarskih načrtov v vnose v poročilu z enim potegom delujeta brezhibno.",
+        "Hannah · App Store"
+      ],
+      [
+        "Zamenjani vsi lističi",
+        "Stanovanjski generator in sledilnik obdobja zadrževanja ozemlja s čiščenjem zapiskov z enim dotikom sta odlična.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dnevni toplotni zemljevid je odličen",
+        "Pregled leta storitve v različici 2.2/2.3 je videti kot izvorna Applova aplikacija in resnično spodbuja doslednost.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nič oglasov, 100 % brez povezave",
+        "Brez prijave, brez naročnin, deluje v kleteh brez signala in obnovi v nekaj sekundah prek iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Dobro opravljene kreditne ure",
+        "Končno aplikacija, ki vključuje kreditne ure v letnih skupnih vrednostih Pioneer in jih jasno navaja pri izvozu poročil.",
+        "Nathan · App Store"
+      ],
+      [
+        "Čudovito na iPadu",
+        "Zvečer pregledovanje urnika branja Svetega pisma in Mojih nalog na iPadu je umirjeno in lahkotno.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Začasno ustavite gibanje",
+    "play_lbl": "▶ Nadaljujte z gibanjem",
+    "pi_lbl1": "Dejansko: 50 h / 50 h",
+    "pi_lbl2": "Servisno leto: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Oddaja poročila",
+    "pi_terr": "Ozemlje A-8 · Stavba 1",
+    "pi_study_b": "Uživaj življenje za vedno!",
+    "pi_study_t": "Lekcija 24 · Oddelek 3"
+  }
+}

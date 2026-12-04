@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, Jehovai, dëshmitar, shërbim në terren, raport, kohëmatës, pionier, orë, bibël, studim, kalendar, rivizitë, territore, zakone shpirtërore, orar leximi të Biblës, miniaplikacion, planifikues, shënime",
   "nav_screens": "Ekranet e aplikacioneve",
   "nav_features": "Të gjitha veçoritë",
-  "nav_languages": "35+ gjuhë",
+  "nav_languages": "60+ gjuhë",
   "nav_privacy": "Privatësia",
   "nav_donate": "Projekti Mbështetës",
   "nav_faq": "FAQ",
-  "badge": "E disponueshme për iPhone dhe iPad • Versioni 2.0.1 • 35+ gjuhë",
+  "badge": "E disponueshme për iPhone dhe iPad • Versioni 2.3 • 60+ gjuhë",
   "hero_title": "Shërbimi në terren, Orari i Pionierit, Territoret dhe Leximi i Biblës",
   "hero_sub": "Aplikacion falas, 100% privat për Dëshmitarët e Jehovait në iPhone dhe iPad: kohëmatës shërbimi i drejtpërdrejtë me miniaplikacione, raporte mujore, kalendar pionierësh, territore shtëpi më shtëpi, rivizita, studime biblike, zakone shpirtërore dhe një orar leximi i Biblës me 66 libra.",
   "cta_appstore": "Shkarkoni në App Store",
   "cta_donate": "Mbështetni Zhvilluesin",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Gjuhët e ndërfaqes",
   "stat_2_val": "100%",
   "stat_2_lbl": "Të dhëna jashtë linje dhe private",
@@ -114,7 +114,7 @@
       "Pa regjistrim, pa llogari, pa serverë të jashtëm dhe zero analitikë. Të gjitha regjistrimet dhe fotot e territorit qëndrojnë në vend në iPhone/iPad, me eksportimin dhe rivendosjen e menjëhershme të rezervimit në iCloud Drive ose Files."
     ]
   ],
-  "lang_sec_title": "Lokalizuar plotësisht në 35+ gjuhë",
+  "lang_sec_title": "Lokalizuar plotësisht në 60+ gjuhë",
   "lang_sec_sub": "Ndërfaqja e aplikacionit, miniaplikacionet dhe njoftimet përputhen automatikisht me gjuhën e pajisjes suaj:",
   "donate_badge": "Projekt i pavarur dhe pa reklama",
   "donate_title": "Mbështetni zhvillimin e JW Ministry",
@@ -223,7 +223,7 @@
     "Veçori",
     "Fletore letre",
     "Aplikacionet e trashëgimisë",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -263,7 +263,7 @@
       "Rivendosja jashtë linje dhe e menjëhershme"
     ],
     [
-      "Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 35+ gjuhë",
+      "Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 60+ gjuhë",
       "—",
       "Ndërprerë",
       "Arkitektura moderne SwiftUI"
@@ -399,11 +399,11 @@
     "Optimizimi i plotë për versionet më të fundit të iOS dhe iPadOS dhe mbrojtje e përmirësuar e rezervimit në pajisje."
   ],
   "bible_page": {
-    "title": "5 Planet e orarit të leximit të Biblës dhe gjurmuesi i zakoneve shpirtërore | Ministria e JW",
-    "desc": "Orari i përshtatshëm ditor i leximit të Biblës për iPhone dhe iPad: të 66 librat, 5 plane (klasike, kronologjike dhe më shumë), parashikimi i përfundimit dhe integrimi i JW Library.",
+    "title": "6 Planet e orarit të leximit të Biblës dhe gjurmuesi i zakoneve shpirtërore | Ministria e JW",
+    "desc": "Orari i përshtatshëm ditor i leximit të Biblës për iPhone dhe iPad: të 66 librat, 6 plane (klasike, kronologjike dhe më shumë), parashikimi i përfundimit dhe integrimi i JW Library.",
     "h1": "Orari i leximit të Biblës dhe gjurmuesi i zakoneve shpirtërore",
-    "intro": "Gjurmoni çdo kapitull në të 66 librat e Biblës, zgjidhni nga 5 planet e leximit, shikoni datën e parashikuar të përfundimit dhe hapni kapitullin tjetër të palexuar ose Tekstin ditor direkt në JW Library.",
-    "routes_title": "5 Plane të integruara të leximit të Biblës",
+    "intro": "Gjurmoni çdo kapitull në të 66 librat e Biblës, zgjidhni nga 6 planet e leximit, shikoni datën e parashikuar të përfundimit dhe hapni kapitullin tjetër të palexuar ose Tekstin ditor direkt në JW Library.",
+    "routes_title": "6 Plane të integruara të leximit të Biblës",
     "s1_t": "Rrjeti ndërveprues i librave 66",
     "s1_d": "Shikoni kapitujt dhe gjurmoni përparimin në Shkrimet Hebraike dhe të Krishtere Greke.",
     "s2_t": "Zakonet e përditshme shpirtërore",
@@ -428,6 +428,10 @@
       [
         "5. Më e shkurtra e para",
         "Nga librat më të shkurtër tek më të gjatët për një ndjenjë të shpejtë përparimi."
+      ],
+      [
+        "6. E gjithë Bibla në një vit",
+        "Lexoni të gjithë Biblën në 365 ditë - 3–4 kapituj në ditë me një gjurmues të qartë të përparimit ditor."
       ]
     ]
   },
@@ -449,5 +453,127 @@
     "unit_h": "h",
     "cta_app": "Regjistro orarin në JW Ministry",
     "cta_bible": "Orari i leximit të Biblës"
+  },
+  "wn_title_23": "Çfarë ka të re në versionin 2.3 (përfshirë 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Mbështetje për iOS 16+ dhe «Detyrat e mia»:</strong> ofrohet sërish në më shumë pajisje; Ekrani bazë tregon deri në 3 detyra të ardhshme (mesjavë, fundjavë, plus kategorinë e re «Të tjera» për detyrat personale) dhe pilulat e kohëmatësit (+ / −) zbatohen menjëherë.",
+    "<strong>Përmbledhje e Vitit të Shërbimit (Hartë Nxehtësie 365-ditore):</strong> Harta e ngrohjes interaktive 365-ditore e aktivitetit me një përmbledhje të detajuar vjetore të ministrisë.",
+    "<strong>«Ora e kreditit» dhe Eksporti i pastër i botuesve:</strong> gjurmoni orët e kreditit të përfshira në totalet vjetore pioniere dhe të listuara veçmas në eksportet e raporteve, plus një format raporti të pastër për Publishers.",
+    "<strong>Gjurmuesi i periudhës së mbajtjes së territorit:</strong> rikujtues automatik 2-javor i kthimit dhe pastrim me një trokitje të shënimeve (duke mbajtur adresat dhe shenjat \"Mos telefono\").",
+    "<strong>«Kopshti shpirtëror» dhe çmimet interaktive:</strong> rriteni kopshtin tuaj, fitoni çmime për arritjen e qëllimeve të vazhdueshme dhe vendosni rikujtues të zgjuar për zakonet shpirtërore dhe planet kalendarike.",
+    "<strong>Lidhja e Përmirësuar e Studentëve të Biblës dhe e JW Library:</strong> numër unik mujor i studentëve, modifikim/hiq i shpejtë direkt nga raporti dhe ridrejtim automatik i App Store nëse JW Library nuk është i instaluar."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Mënyra të tjera pagese (Crypto · 0% tarifë)",
+    "hm_kicker": "E re në v2.2 – v2.3 • Paraafishimi interaktiv",
+    "hm_title": "I gjithë viti juaj i shërbimit, me një shikim.",
+    "hm_sub": "Harta e nxehtësisë e Përmbledhjes së Vitit të Shërbimit 365-ditor tregon ritmin tuaj ditor, orët e kreditit dhe bilancin vjetor të pionierëve. Zhvendos ose trokit çdo ditë:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Totali i Vitit të Shërbimit",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Ditë aktive",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Përpara golit",
+    "hm_hint": "Lërini pezull ose trokitni lehtë mbi çdo katror për të inspektuar",
+    "hm_less": "Më pak",
+    "hm_more": "Më shumë",
+    "cta_h2": "Ministria juaj, në rrugën e duhur.",
+    "cta_p": "Shkarkoni JW Ministry falas për iPhone, iPad dhe iPhone Duo. Mbështet iOS 16 dhe më vonë.",
+    "cta_meta": "Pa pagesë përgjithmonë · Pa reklama · 60+ gjuhë · 100% private",
+    "cta_qr_lbl": "Skanoni për të shkarkuar",
+    "bento_head_t": "Projektuar deri në detajet më të vogla.",
+    "bento_head_s": "Pikat kryesore të JW Ministry 2.3 — i shpejtë, i qetë dhe i krijuar me mend për pajisjet Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Përmbledhje e Vitit të Shërbimit",
+        "Harta e nxehtësisë interaktive 365-ditore e aktivitetit",
+        "Shihni të gjithë vitin tuaj të shërbimit me një shikim, i plotësuar me Orët e Kreditit dhe totalet vjetore pioniere."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Mbështetje më e gjerë",
+        "iPhone, iPad dhe iPhone Duo",
+        "I disponueshëm përsëri në më shumë pajisje me \"Ishullin dinamik\" vendas, \"Aktivitetet e drejtpërdrejta\" dhe paraqitjet e palosshme."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Gjuhët e ndërfaqes",
+        "Lokalizimi i vërtetë global",
+        "Pothuajse dy herë më shumë gjuhë se sa alternativa. Miniaplikacionet dhe sinjalizimet përputhen automatikisht me pajisjen tuaj."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Në pajisje dhe jashtë linje",
+        "Privat sipas dizajnit",
+        "Asnjë llogari, pa serverë të jashtëm, zero gjurmues. 1-trokitje e lehtë JSON + Rezervimi i fotografive në iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Përgjithmonë. Zero reklama.",
+        "Nuk ka abonime ose mure pagese",
+        "Çdo veçori - Kopshti Shpirtëror, Detyrat e Mia dhe Orari i Leximit të Biblës - është 100% falas."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Ndryshues i lojës për pionierët",
+        "Të kesh orët e planifikuara mujore të përmbledhura automatikisht së bashku me orët e mia aktuale të raportuara, e mban orarin tim 50-orësh në rrugën e duhur.",
+        "Alex · App Store"
+      ],
+      [
+        "Kopshti shpirtëror dhe zakonet",
+        "Kontrollimi i tekstit ditor dhe leximit të Biblës me lidhjet e JW Library me 1 trokitje i bën të lehta rutinat e përditshme shpirtërore.",
+        "Sarah · App Store"
+      ],
+      [
+        "E pastër, e shpejtë dhe private",
+        "Kohëmatësi i kyçjes së \"Aktivitetit të drejtpërdrejtë të ekranit\" dhe konvertimi me 1 rrëshqitje nga planet e \"Kalendarit\" për të raportuar hyrjet funksionojnë pa probleme.",
+        "Hannah · App Store"
+      ],
+      [
+        "Zëvendësoi të gjitha fletët e letrës",
+        "Gjeneratori i apartamentit dhe gjurmuesi i periudhës së mbajtjes së territorit me pastrimin e shënimeve me një trokitje janë të shkëlqyera.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Harta e nxehtësisë 365-ditore është e mrekullueshme",
+        "Përmbledhja e Vitit të Shërbimit në v2.2/2.3 duket si një aplikacion origjinal i Apple dhe vërtet motivon qëndrueshmërinë.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero reklama, 100% offline",
+        "Asnjë regjistrim, pa abonime, funksionon në bodrume pa sinjal dhe restaurohet në sekonda nëpërmjet iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Orari i kredisë është bërë siç duhet",
+        "Më në fund një aplikacion që përfshin Orët e Kreditit në totalet vjetore pioniere dhe i rendit ato në mënyrë të pastër kur eksporton raporte.",
+        "Nathan · App Store"
+      ],
+      [
+        "E mrekullueshme në iPad",
+        "Rishikimi i orarit tim të leximit të Biblës dhe Detyrat e Mia në iPad në mbrëmje ndihet i qetë dhe pa mundim.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Ndalo lëvizjen",
+    "play_lbl": "▶ Rifilloni lëvizjen",
+    "pi_lbl1": "Aktuale: 50 orë / 50 orë",
+    "pi_lbl2": "Viti i Shërbimit: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1 · 20:00 — Paraqisni raportin",
+    "pi_terr": "Territori A-8 · Ndërtesa 1",
+    "pi_study_b": "Shijoje jetën përgjithmonë!",
+    "pi_study_t": "Mësimi 24 · Seksioni 3"
   }
 }

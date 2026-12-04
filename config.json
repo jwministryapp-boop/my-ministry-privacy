@@ -2,7 +2,7 @@
   "base_url": "https://jwministry.org",
   "app_store_id": "6756040136",
   "app_store_url": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
-  "version": "2.0.1",
+  "version": "2.3",
   "patreon_url": "https://www.patreon.com/cw/JWMinistry",
   "boosty_url": "https://boosty.to/jwministry",
   "usdt_trc20": "TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw",
@@ -45,7 +45,34 @@
     "ka",
     "ja",
     "zh",
-    "ko"
+    "ko",
+    "ar",
+    "vi",
+    "zh-cn",
+    "kk",
+    "uz",
+    "bn",
+    "sw",
+    "ms",
+    "he",
+    "fa",
+    "ur",
+    "hy",
+    "az",
+    "am",
+    "ht",
+    "sl",
+    "is",
+    "ca",
+    "ky",
+    "lv",
+    "mk",
+    "ml",
+    "mt",
+    "pa",
+    "ta",
+    "te",
+    "et"
   ],
   "all_35_languages": [
     "English",
@@ -82,7 +109,34 @@
     "Norsk Bokmål",
     "Suomi",
     "Afrikaans",
-    "Ikinyarwanda"
+    "Ikinyarwanda",
+    "العربية",
+    "Tiếng Việt",
+    "简体中文",
+    "Қазақша",
+    "Oʻzbekcha",
+    "বাংলা",
+    "Kiswahili",
+    "Bahasa Melayu",
+    "עברית",
+    "فارسی",
+    "اردو",
+    "Հայերեն",
+    "Azərbaycan",
+    "አማርኛ",
+    "Kreyòl ayisyen",
+    "Slovenščina",
+    "Íslenska",
+    "Català",
+    "Кыргызча",
+    "Latviešu",
+    "Македонски",
+    "മലയാളം",
+    "Malti",
+    "ਪੰਜਾਬੀ",
+    "தமிழ்",
+    "తెలుగు",
+    "Eesti"
   ],
   "lang_folder_map": [
     [
@@ -224,6 +278,114 @@
     [
       "Ikinyarwanda",
       "Kinyarwanda"
+    ],
+    [
+      "العربية",
+      "English"
+    ],
+    [
+      "Tiếng Việt",
+      "English"
+    ],
+    [
+      "简体中文",
+      "English"
+    ],
+    [
+      "Қазақша",
+      "English"
+    ],
+    [
+      "Oʻzbekcha",
+      "English"
+    ],
+    [
+      "বাংলা",
+      "English"
+    ],
+    [
+      "Kiswahili",
+      "English"
+    ],
+    [
+      "Bahasa Melayu",
+      "English"
+    ],
+    [
+      "עברית",
+      "English"
+    ],
+    [
+      "فارسی",
+      "English"
+    ],
+    [
+      "اردو",
+      "English"
+    ],
+    [
+      "Հայերեն",
+      "English"
+    ],
+    [
+      "Azərbaycan",
+      "English"
+    ],
+    [
+      "አማርኛ",
+      "English"
+    ],
+    [
+      "Kreyòl ayisyen",
+      "English"
+    ],
+    [
+      "Slovenščina",
+      "English"
+    ],
+    [
+      "Íslenska",
+      "English"
+    ],
+    [
+      "Català",
+      "English"
+    ],
+    [
+      "Кыргызча",
+      "English"
+    ],
+    [
+      "Latviešu",
+      "English"
+    ],
+    [
+      "Македонски",
+      "English"
+    ],
+    [
+      "മലയാളം",
+      "English"
+    ],
+    [
+      "Malti",
+      "English"
+    ],
+    [
+      "ਪੰਜਾਬੀ",
+      "English"
+    ],
+    [
+      "தமிழ்",
+      "English"
+    ],
+    [
+      "తెలుగు",
+      "English"
+    ],
+    [
+      "Eesti",
+      "English"
     ]
   ],
   "ga_measurement_id": "GTM-MLGW4TF3"

@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, swiadkowie, jehowy, służba, sprawozdanie, tereny, pionier, godziny, biblia, plan czytania biblii, studium, odwiedziny, kalendarz, stoper, planer, notatki",
   "nav_screens": "Zrzuty ekranu",
   "nav_features": "Funkcje",
-  "nav_languages": "35+ języków",
+  "nav_languages": "60+ języków",
   "nav_privacy": "Prywatność",
   "nav_donate": "Wesprzyj",
   "nav_faq": "FAQ",
-  "badge": "Dostępne na iPhone i iPad • Wersja 2.0.1 • 35+ języków",
+  "badge": "Dostępne na iPhone i iPad • Wersja 2.3 • 60+ języków",
   "hero_title": "Służba, sprawozdanie, pionier, tereny i plan czytania Biblii",
   "hero_sub": "Darmowa, w 100% prywatna aplikacja Świadków Jehowy na iPhone i iPad: stoper z widżetami, sprawozdanie miesięczne, kalendarz pioniera, karty terenów, odwiedziny ponowne, studia biblijne, zwyczaje duchowe i plan czytania Biblii.",
   "cta_appstore": "Pobierz w App Store",
   "cta_donate": "Wesprzyj twórcę",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Języków interfejsu",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokalnie i prywatnie",
@@ -192,7 +192,7 @@
     "Funkcja",
     "Notatnik papierowy",
     "Starsze aplikacje",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -368,11 +368,11 @@
     "Pełna optymalizacja pod najnowsze wersje iOS i iPadOS oraz wzmocniona ochrona kopii zapasowych."
   ],
   "bible_page": {
-    "title": "5 planów czytania Biblii i tracker zwyczajów duchowych | JW Ministry",
-    "desc": "Wygodny codzienny plan czytania Biblii na iPhone i iPad: wszystkie 66 ksiąg, 5 wariantów (klasyczny, chronologiczny i inne), prognoza ukończenia i integracja z JW Library.",
+    "title": "6 planów czytania Biblii i tracker zwyczajów duchowych | JW Ministry",
+    "desc": "Wygodny codzienny plan czytania Biblii na iPhone i iPad: wszystkie 66 ksiąg, 6 wariantów (klasyczny, chronologiczny i inne), prognoza ukończenia i integracja z JW Library.",
     "h1": "Plan czytania Biblii i tracker zwyczajów duchowych",
-    "intro": "Oznaczaj przeczytane rozdziały we wszystkich 66 księgach Biblii, wybieraj spośród 5 planów czytania, sprawdzaj prognozę ukończenia i otwieraj kolejny rozdział lub tekst dzienny w JW Library.",
-    "routes_title": "5 wbudowanych planów czytania Biblii",
+    "intro": "Oznaczaj przeczytane rozdziały we wszystkich 66 księgach Biblii, wybieraj spośród 6 planów czytania, sprawdzaj prognozę ukończenia i otwieraj kolejny rozdział lub tekst dzienny w JW Library.",
+    "routes_title": "6 wbudowanych planów czytania Biblii",
     "s1_t": "Interaktywna siatka 66 ksiąg",
     "s1_d": "Oznaczaj rozdziały i śledź postępy w całej Biblii.",
     "s2_t": "Zwyczaje duchowe",
@@ -397,6 +397,10 @@
       [
         "5. Najpierw krótkie",
         "Od najkrótszych ksiąg do najdłuższych dla szybkiego postępu."
+      ],
+      [
+        "6. Cała Biblia w rok",
+        "Przeczytaj całą Biblię w 365 dni — 3–4 rozdziały dziennie z przejrzystym codziennym śledzeniem postępów."
       ]
     ]
   },
@@ -418,5 +422,127 @@
     "unit_h": "godz",
     "cta_app": "Śledź harmonogram w JW Ministry",
     "cta_bible": "Harmonogram czytania Biblii"
+  },
+  "wn_title_23": "Co nowego w wersji 2.3 (w tym 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Wsparcie iOS 16+ i «Moje zadania»:</strong> ponownie dostępne na większej liczbie urządzeń; Na ekranie głównym wyświetlane są maksymalnie 3 nadchodzące zadania (w środku tygodnia, w weekend oraz nowa kategoria „Inne” dla zadań osobistych), a pigułki licznika czasu (+ / -) działają natychmiast.",
+    "<strong>Przegląd roku służbowego (365-dniowa mapa cieplna):</strong> interaktywna 365-dniowa mapa cieplna działań ze szczegółowym rocznym podsumowaniem służby.",
+    "<strong>«Godziny kredytowe» i czysty eksport wydawców:</strong> śledź godziny kredytowe uwzględnione w rocznych sumach pionierskich i wymienione osobno w eksportach raportów, a także przejrzysty format raportu dla wydawców.",
+    "<strong>Śledzenie okresu posiadania terytorium:</strong> automatyczne przypomnienie o powrocie po 2 tygodniach i czyszczenie notatek jednym dotknięciem (przy zachowaniu adresów i znaków „Nie dzwoń”).",
+    "<strong>Interaktywny «Ogród Duchowy» i nagrody:</strong> rozwijaj swój ogród, zdobywaj nagrody za konsekwentne osiąganie celów i ustawiaj inteligentne przypomnienia o duchowych nawykach i planach kalendarzowych.",
+    "<strong>Ulepszone łącze Badaczy Pisma Świętego i JW Library:</strong> unikalna miesięczna liczba uczniów, szybka edycja/usuwanie bezpośrednio z raportu i automatyczne przekierowanie do App Store, jeśli JW Library nie jest zainstalowana."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Inne metody płatności (Krypto · 0% opłaty)",
+    "hm_kicker": "Nowość w wersji 2.2 – v2.3 • Interaktywny podgląd",
+    "hm_title": "Cały rok służby w skrócie.",
+    "hm_sub": "Mapa cieplna przeglądu roku służbowego na 365 dni pokazuje Twoje dzienne tempo, godziny kredytowania i roczny bilans pioniera. Najedź kursorem lub dotknij dowolnego dnia:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Całkowity rok służby",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktywne dni",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Przed bramką",
+    "hm_hint": "Najedź kursorem lub dotknij dowolnego kwadratu dnia, aby sprawdzić",
+    "hm_less": "Mniej",
+    "hm_more": "Więcej",
+    "cta_h2": "Twoja służba jest na właściwej drodze.",
+    "cta_p": "Pobierz JW Ministry bezpłatnie na iPhone'a, iPada i iPhone'a Duo. Obsługuje iOS 16 i nowsze wersje.",
+    "cta_meta": "Zawsze za darmo · Brak reklam · Ponad 35 języków · 100% prywatności",
+    "cta_qr_lbl": "Zeskanuj, aby pobrać",
+    "bento_head_t": "Zaprojektowane w najmniejszym szczególe.",
+    "bento_head_s": "Najważniejsze cechy JW Ministry 2.3 — szybkie, spokojne i starannie zaprojektowane dla urządzeń Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Przegląd roku służbowego",
+        "Interaktywna 365-dniowa mapa cieplna aktywności",
+        "Zobacz w skrócie cały rok pracy, wraz z godzinami kredytowymi i pionierskimi rocznymi sumami."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Szersze wsparcie",
+        "iPhone, iPad i iPhone Duo",
+        "Dostępne ponownie na większej liczbie urządzeń z natywną wyspą Dynamic Island, aktywnościami na żywo i składanymi układami."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Języki interfejsu",
+        "Prawdziwie globalna lokalizacja",
+        "Prawie dwa razy więcej języków niż alternatyw. Widżety i alerty automatycznie dopasowują się do Twojego urządzenia."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Na urządzeniu i offline",
+        "Prywatny z założenia",
+        "Żadnych kont, żadnych zewnętrznych serwerów, zero trackerów. Kopia zapasowa JSON + Zdjęcia jednym dotknięciem na iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Na zawsze. Zero reklam.",
+        "Żadnych subskrypcji i paywallów",
+        "Każda funkcja — Ogród duchowy, Moje zadania i Harmonogram czytania Biblii — jest w 100% bezpłatna."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Zmiana zasad gry dla pionierów",
+        "Dzięki automatycznemu sumowaniu miesięcznych zaplanowanych godzin do faktycznie zgłoszonych godzin mój 50-godzinny harmonogram jest realizowany zgodnie z planem.",
+        "Alex · App Store"
+      ],
+      [
+        "Duchowy ogród i nawyki",
+        "Sprawdzanie codziennego tekstu i czytania Biblii za pomocą łączy JW Library jednym dotknięciem sprawia, że codzienne czynności duchowe nie wymagają wysiłku.",
+        "Sarah · App Store"
+      ],
+      [
+        "Czysto, szybko i prywatnie",
+        "Timer aktywności na ekranie blokady i konwersja jednym przesunięciem z planów Kalendarza na wpisy w raportach działają bezproblemowo.",
+        "Hannah · App Store"
+      ],
+      [
+        "Wymieniono wszystkie kartki papieru",
+        "Generator mieszkań i moduł śledzenia okresu zajmowanego terytorium z funkcją czyszczenia notatek jednym dotknięciem są genialne.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dniowa mapa cieplna jest niesamowita",
+        "Przegląd roku serwisowego w wersji 2.2/2.3 wygląda jak natywna aplikacja Apple i naprawdę motywuje do konsekwencji.",
+        "Daniel · App Store"
+      ],
+      [
+        "Zero reklam, 100% offline",
+        "Bez rejestracji, bez subskrypcji, działa w piwnicach bez sygnału i przywraca w ciągu kilku sekund za pośrednictwem iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Godziny kredytowe wykonane prawidłowo",
+        "Wreszcie aplikacja, która uwzględnia godziny kredytowe w pionierskich rocznych sumach i wyświetla je w przejrzysty sposób podczas eksportowania raportów.",
+        "Nathan · App Store"
+      ],
+      [
+        "Wspaniale na iPadzie",
+        "Przeglądanie harmonogramu czytania Biblii i Moich zadań na iPadzie wieczorem daje poczucie spokoju i braku wysiłku.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Wstrzymaj ruch",
+    "play_lbl": "▶ Wznów ruch",
+    "pi_lbl1": "Rzeczywisty: 50 godz. / 50 godz",
+    "pi_lbl2": "Rok serwisowy: 604 / 600 godz",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Prześlij raport",
+    "pi_terr": "Terytorium A-8 · Budynek 1",
+    "pi_study_b": "Ciesz się życiem na zawsze!",
+    "pi_study_t": "Lekcja 24 · Sekcja 3"
   }
 }

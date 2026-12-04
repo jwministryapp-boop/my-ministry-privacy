@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "vi",
+  "og_locale": "vi_VN",
+  "name": "Tiếng Việt",
+  "flag": "🇻🇳",
+  "title": "JW Ministry — Ứng dụng dành cho Nhân Chứng Giê-hô-va: Dịch vụ thực địa, Báo cáo & Lãnh thổ",
+  "description": "Ứng dụng Nhân Chứng Giê-hô-va miễn phí dành cho iPhone và iPad: đồng hồ tính giờ rao giảng, báo cáo hàng tháng, giờ tiên phong, lịch, lịch đọc Kinh Thánh, thói quen và khu vực tâm linh.",
+  "keywords": "JW Ministry, jehovah, nhân chứng, phục vụ tại hiện trường, báo cáo, hẹn giờ, người tiên phong, giờ, kinh thánh, nghiên cứu, lịch, thăm lại, lãnh thổ, thói quen tâm linh, lịch đọc kinh thánh, widget, kế hoạch, ghi chú",
+  "nav_screens": "Màn hình ứng dụng",
+  "nav_features": "Tất cả tính năng",
+  "nav_languages": "Hơn 35 ngôn ngữ",
+  "nav_privacy": "Quyền riêng tư",
+  "nav_donate": "Dự án hỗ trợ",
+  "nav_faq": "Câu hỏi thường gặp",
+  "badge": "Có sẵn cho iPhone và iPad • Phiên bản 2.3 • Hơn 35 ngôn ngữ",
+  "hero_title": "Đi rao giảng, giờ tiên phong, khu vực và đọc Kinh Thánh",
+  "hero_sub": "Ứng dụng miễn phí, 100% riêng tư dành cho Nhân Chứng Giê-hô-va trên iPhone và iPad: đồng hồ hẹn giờ thờ phượng trực tiếp với các tiện ích, báo cáo hàng tháng, lịch tiên phong, khu vực rao giảng từng nhà, thăm lại, học Kinh Thánh, thói quen tâm linh và lịch trình đọc Kinh Thánh gồm 66 cuốn.",
+  "cta_appstore": "Tải xuống trên App Store",
+  "cta_donate": "Hỗ trợ nhà phát triển",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Ngôn ngữ giao diện",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Dữ liệu ngoại tuyến và riêng tư",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Thiết kế SwiftUI gốc",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Miễn phí, Không đăng ký",
+  "screens_title": "Khám phá mọi màn hình của JW Ministry",
+  "screens_sub": "Ảnh chụp màn hình thực tế từ ứng dụng. Duyệt qua tất cả 8 màn hình - từ bộ đếm thời gian mục vụ trực tiếp và danh sách học viên Kinh Thánh đến các mục tiêu lịch tiên phong, thẻ lãnh thổ và chế độ tối OLED.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Tab Bắt đầu & Hẹn giờ trực tiếp",
+      "Theo dõi thời gian mục vụ của bạn đến từng giây (08:04:08). Tạm dừng, lưu để báo cáo hoặc đặt lại chỉ bằng một lần nhấn. Tăng cường nghiên cứu Kinh Thánh trong suốt buổi học, đính kèm những học viên Kinh Thánh cụ thể (ví dụ: Alex), viết ghi chú cho buổi học (số lãnh thổ, bạn đồng hành) và xem tổng thời gian dành cho ngày hôm nay."
+    ],
+    [
+      "1-1.jpg",
+      "Thói quen tâm linh & Nhẫn tiến bộ",
+      "Theo dõi các thói quen tâm linh hàng ngày, hàng tuần và hàng tháng (Văn bản hàng ngày, đọc Kinh thánh, chuẩn bị cho cuộc họp, Thờ phượng gia đình), mở Văn bản hàng ngày trực tiếp trong Thư viện JW và thêm các thói quen tùy chỉnh."
+    ],
+    [
+      "1-2.jpg",
+      "Lịch đọc Kinh Thánh",
+      "Lưới tương tác gồm tất cả 66 sách Kinh Thánh với 5 lộ trình đọc (Cổ điển, Theo trình tự thời gian, Phúc âm trước, Cân bằng, Ngắn nhất trước), dự báo ngày hoàn thành và đọc 1 lần nhấn trong Thư viện JW."
+    ],
+    [
+      "2.jpg",
+      "2. Người quản lý Học viên Kinh Thánh",
+      "Giữ một danh sách có tổ chức các học viên Kinh Thánh của bạn. Ghi lại ấn phẩm, bài học và phần nghiên cứu chính xác (ví dụ: 'Tận hưởng cuộc sống mãi mãi!, bài 24, phần 3') và thêm học sinh mới sau vài giây."
+    ],
+    [
+      "3.jpg",
+      "3. Báo cáo năm và hàng tháng của dịch vụ",
+      "Chuyển đổi giữa các năm phục vụ (2025–2026, 2026–2027), theo dõi tổng số giờ trong năm phục vụ và số giờ còn lại, xem xét hàng tháng với nhật ký phiên chi tiết, số lượng học tập, thẻ sinh viên và chia sẻ báo cáo hàng tháng của bạn vào ngày 1."
+    ],
+    [
+      "4.jpg",
+      "4. Lịch Tiên phong & Tiến độ Mục tiêu",
+      "Xem vai trò hiện tại của bạn (Tiên phong đều đều – 50 giờ, Phụ tá 15/30 giờ hoặc Nhà xuất bản) và mục tiêu cá nhân hàng tháng (ví dụ: 55 giờ). Thanh tiến trình trực quan hiển thị số giờ đã hoàn thành trong tháng này, số giờ còn lại hàng tháng và số dư trong năm dịch vụ cùng với lịch trình hàng ngày của bạn."
+    ],
+    [
+      "5.jpg",
+      "5. Thẻ lãnh thổ & Nhật ký từng nhà",
+      "Đính kèm ảnh chụp bản đồ lãnh thổ hoặc các tòa nhà (ví dụ: Lãnh thổ A-8), lọc địa chỉ và ghi lại ngày tháng, trạng thái chuyến thăm mỗi lần ghé thăm ('Chuyến thăm đầu tiên', 'Không có ở nhà', 'Từ chối') và các ghi chú ở ô cửa như 'Không có máy liên lạc'."
+    ],
+    [
+      "6.jpg",
+      "6. Cài đặt linh hoạt & Sao lưu đám mây",
+      "Xuất hoặc nhập bản sao lưu JSON đầy đủ thông qua các nút trên đám mây. Định cấu hình vai trò dịch vụ của bạn, mục tiêu giờ tùy chỉnh hàng tháng, năm dịch vụ từ tháng 9 đến tháng 8, lời nhắc báo cáo ngày đầu tiên lúc 20:00 và quay lại thông báo truy cập sau N ngày."
+    ],
+    [
+      "7.jpg",
+      "7. Chế độ tối OLED đen thực sự (Hẹn giờ)",
+      "Được thiết kế để mang lại sự thoải mái khi làm chứng vào buổi tối và tiết kiệm pin trên iPhone OLED. Các điểm nhấn màu tím có độ tương phản cao giúp điều khiển rõ ràng trong mọi điều kiện ánh sáng."
+    ],
+    [
+      "8.jpg",
+      "8. Chế độ tối OLED (Cài đặt & Mục tiêu)",
+      "Mọi màn hình, trang tính và tiện ích đều thích ứng liền mạch với giao diện Sáng và Tối của hệ thống iOS."
+    ]
+  ],
+  "feat_sec_title": "Mọi thứ bạn cần cho mục vụ có tổ chức",
+  "feat_sec_sub": "Được xây dựng đặc biệt dựa trên quy trình làm việc thực tế của những người công bố, tiên phong phụ trợ, tiên phong đều đều và tiên phong đặc biệt.",
+  "features": [
+    [
+      "⏱️",
+      "Hẹn giờ thông minh, Widget & Hoạt động trực tiếp",
+      "Bắt đầu hẹn giờ mục vụ của bạn từ ứng dụng, tiện ích Màn hình chính hoặc Màn hình khóa. Bộ hẹn giờ hoạt động của bạn vẫn hiển thị trên Dynamic Island và Màn hình khóa ngay cả khi iPhone của bạn bị khóa."
+    ],
+    [
+      "📚",
+      "Nghiên cứu Kinh thánh & Tiến độ xuất bản",
+      "Liên kết trực tiếp các nghiên cứu Kinh Thánh với các mục báo cáo hàng ngày của bạn. Theo dõi tên từng học sinh và bài học hiện tại trong 'Tận hưởng cuộc sống mãi mãi!' hoặc bất kỳ hỗ trợ học tập nào khác."
+    ],
+    [
+      "📊",
+      "Vai trò phục vụ & Mục tiêu giờ cá nhân",
+      "Hỗ trợ Nhà xuất bản, Tiên phong phụ trợ (15 hoặc 30 giờ), Tiên phong đều đặn (50 giờ), Tiên phong đặc biệt / Truyền giáo (90/100 giờ), cộng với ghi đè 'Mục tiêu cá nhân' tùy chỉnh (ví dụ: 55 giờ/tháng)."
+    ],
+    [
+      "🗓️",
+      "Năm phục vụ (tháng 9–tháng 8) & Lịch",
+      "Lên kế hoạch cho các buổi họp mục vụ, lịch trình định kỳ và Buổi thờ phượng của gia đình trong Lịch. So sánh số giờ dự kiến ​​với số giờ thực tế, chuyển đổi các phiên đã lên kế hoạch thành các mục báo cáo bằng thao tác vuốt và theo dõi mục tiêu tiên phong hàng năm của bạn."
+    ],
+    [
+      "🗺️",
+      "Lãnh thổ, căn hộ và lời nhắc chuyến thăm",
+      "Tạo thẻ cho các lãnh thổ, tòa nhà chung cư nhiều tầng và nhà riêng. Đính kèm ảnh bản đồ, thẻ mã màu, tìm kiếm theo địa chỉ hoặc tên cư dân và nhận lời nhắc tự động để quay lại thăm."
+    ],
+    [
+      "🔒",
+      "100% quyền riêng tư trên thiết bị và sao lưu toàn bộ",
+      "Không đăng ký, không tài khoản, không máy chủ bên ngoài và không cần phân tích. Tất cả hồ sơ và ảnh lãnh thổ đều được lưu trữ cục bộ trên iPhone/iPad của bạn, với tính năng xuất và khôi phục bản sao lưu ngay lập tức vào iCloud Drive hoặc Tệp."
+    ]
+  ],
+  "lang_sec_title": "Bản địa hóa hoàn toàn sang hơn 35 ngôn ngữ",
+  "lang_sec_sub": "Giao diện ứng dụng, tiện ích và thông báo tự động khớp với ngôn ngữ thiết bị của bạn:",
+  "donate_badge": "Dự án độc lập và không có quảng cáo",
+  "donate_title": "Hỗ trợ sự phát triển của Bộ JW",
+  "donate_sub": "JW Ministry được tạo ra và duy trì bởi một nhà phát triển độc lập cho mục đích sử dụng cá nhân. Không có quảng cáo, không có tầng trả phí và không có đăng ký. Nếu ứng dụng giúp mục vụ của bạn dễ dàng hơn, bạn có thể hỗ trợ các bản cập nhật iOS trong tương lai và gia hạn giấy phép Nhà phát triển của Apple:",
+  "card_fiat_title": "Hỗ trợ bằng thẻ (Toàn cầu)",
+  "card_fiat_desc": "Mẹo nhanh một lần hoặc hỗ trợ hàng tháng từ bất kỳ quốc gia nào thông qua Boosty hoặc Patreon:",
+  "btn_boosty": "Hỗ trợ trên Boosty (Thẻ / Apple Pay)",
+  "btn_patreon": "Hỗ trợ trên Patreon",
+  "card_crypto_title": "Chuyển tiền điện tử trực tiếp (Phí nền tảng 0%)",
+  "card_crypto_desc": "Chuyển tức thì trực tiếp vào ví của nhà phát triển:",
+  "usdt_label": "USDT (chỉ mạng TRC-20 / TRON):",
+  "ton_label": "TON/USDT (Mạng TON):",
+  "copy_btn": "Sao chép",
+  "copied_msg": "Đã sao chép!",
+  "crypto_warn": "Đối với USDT (TRC-20), chỉ gửi tài sản qua mạng TRON.",
+  "faq_title": "Câu hỏi thường gặp",
+  "faqs": [
+    [
+      "Bộ JW bổ sung Thư viện JW dành cho Nhân Chứng Giê-hô-va như thế nào?",
+      "Trong khi Thư viện JW được dùng để đọc Kinh thánh, các ấn phẩm và các buổi họp hội thánh, thì JW Ministry được xây dựng nhằm mục đích theo dõi thánh chức rao giảng cá nhân của bạn: ghi lại số giờ báo cáo rao giảng, lập kế hoạch làm tiên phong đều đặn hoặc phụ trợ (15, 30, 50 hoặc 100 giờ), quản lý hồ sơ khu vực cá nhân và theo dõi các học viên Kinh Thánh."
+    ],
+    [
+      "Hồ sơ mục vụ và ghi chú khu vực của tôi được lưu trữ ở đâu?",
+      "Độc quyền trên thiết bị của bạn (iPhone hoặc iPad). Ứng dụng không có cơ sở dữ liệu bên ngoài hoặc máy chủ đám mây, đảm bảo bảo mật hoàn toàn các ghi chú và địa chỉ cá nhân của bạn."
+    ],
+    [
+      "Làm cách nào để chuyển dữ liệu của tôi sang iPhone hoặc iPad mới?",
+      "Mở tab Cài đặt và nhấn vào biểu tượng Tải lên đám mây ở góc trên bên phải để xuất tệp sao lưu đầy đủ (bao gồm ảnh lãnh thổ) sang iCloud Drive hoặc AirDrop. Trên thiết bị mới của bạn, hãy nhấn vào biểu tượng Tải xuống đám mây để khôi phục mọi thứ chỉ bằng một lần nhấn."
+    ],
+    [
+      "Lời nhắc thăm lại tự động hoạt động như thế nào?",
+      "Trong Cài đặt → Thông báo, bật 'Nhắc nhở về những lần quay lại địa chỉ' và đặt khoảng thời gian (ví dụ: 3 ngày). Nếu bạn chưa ghi lại chuyến thăm tiếp theo tới một địa chỉ trong khoảng thời gian đó, ứng dụng sẽ nhẹ nhàng nhắc nhở bạn."
+    ],
+    [
+      "Ứng dụng này có hỗ trợ Năm công tác từ tháng 9 đến tháng 8 không?",
+      "Đúng! Cả tab Báo cáo và phần tóm tắt Lịch đều tính toán số giờ hàng tháng và hàng năm trong năm công tác chính thức từ tháng 9 đến tháng 8, bao gồm cả số giờ còn lại để đạt được mục tiêu tiên phong hàng năm của bạn."
+    ],
+    [
+      "JW Ministry có phải là sự thay thế tốt cho ServicePlanner hoặc MyTime trên iPhone không?",
+      "Đúng! JW Ministry được tích cực duy trì cho các bản phát hành iOS và iPadOS mới nhất, bao gồm Hoạt động trực tiếp trên Màn hình khóa và Đảo động, các tiện ích Màn hình chính tương tác, trình tạo tòa nhà chung cư, theo dõi lịch theo kế hoạch so với thực tế và sao lưu iCloud Drive 1 lần nhấn."
+    ],
+    [
+      "Ứng dụng có hoạt động hoàn toàn ngoại tuyến khi đi rao giảng từng nhà không?",
+      "Tuyệt đối. Tất cả bộ tính giờ, bản đồ lãnh thổ, hồ sơ căn hộ và ghi chú của sinh viên Kinh Thánh đều hoạt động ngoại tuyến 100% mà không yêu cầu dữ liệu di động hoặc Wi-Fi."
+    ],
+    [
+      "Tôi có thể chuyển một sự kiện mục vụ đã lên kế hoạch trong Lịch thành mục Báo cáo không?",
+      "Đúng. Chỉ cần vuốt vào bất kỳ phiên mục vụ đã lên kế hoạch nào trong Lịch và nhấn vào 'Báo cáo' — thời lượng được tự động ghi vào báo cáo hàng tháng của bạn và được khấu trừ khỏi số giờ dự kiến ​​còn lại của bạn."
+    ],
+    [
+      "Bộ JW có bao gồm Lịch đọc Kinh Thánh được tích hợp với Thư viện JW không?",
+      "Đúng! Trong tab Thói quen trên màn hình Bắt đầu, bạn sẽ nhận được Lịch đọc Kinh thánh gồm 66 cuốn tương tác với 5 lộ trình đọc (Cổ điển, Theo trình tự thời gian, Phúc âm trước tiên, Kết hợp cân bằng, Đầu tiên ngắn nhất), dự báo ngày hoàn thành và các liên kết 'Đọc trong Thư viện JW' chỉ bằng 1 lần nhấn cho chương chưa đọc tiếp theo và Văn bản hàng ngày."
+    ],
+    [
+      "Công cụ theo dõi Thói quen Tâm linh hoạt động như thế nào?",
+      "Nó cho phép bạn kiểm tra các thói quen tâm linh hàng ngày, hàng tuần và hàng tháng (Văn bản hàng ngày, đọc Kinh thánh, chuẩn bị buổi họp, Học hỏi cá nhân, Thờ phượng gia đình, Phát thanh JW và nộp báo cáo) bằng các vòng tiến trình trực quan và hỗ trợ cho các thói quen tùy chỉnh."
+    ]
+  ],
+  "footer_privacy": "Chính sách bảo mật",
+  "footer_issues": "Hỗ trợ và phản hồi của GitHub",
+  "footer_contact": "Liên hệ với nhà phát triển",
+  "seo_sec_title": "Được xây dựng cho Bộ Tiên phong & Dịch vụ Thực địa của Nhân chứng Giê-hô-va",
+  "seo_sec_sub": "Cách JW Ministry giúp những người công bố, tiên phong phụ trợ, tiên phong đều đều và tiên phong đặc biệt tổ chức năm công tác của họ.",
+  "seo_pillars": [
+    [
+      "Tiên phong đều đều và đặc biệt (50, 90 & 100 giờ / 600 giờ mỗi năm công tác)",
+      "Làm tiên phong đều đều đòi hỏi bạn phải theo dõi mục tiêu 50 giờ mỗi tháng và mục tiêu 600 giờ công tác từ tháng 9 đến tháng 8 trong năm công tác. JW Ministry tự động tính toán số giờ phục vụ đã hoàn thành của bạn, số dư hàng tháng còn lại và tiến độ trọn năm phục vụ. Đặt mục tiêu cá nhân hàng tháng tùy chỉnh (ví dụ: 55 giờ), lên lịch các ngày mục vụ trong Lịch và so sánh số giờ dự kiến ​​với thời gian báo cáo thực tế của bạn."
+    ],
+    [
+      "Tiên phong phụ trợ (15 và 30 giờ) và người công bố hội thánh",
+      "Tham gia một đợt rao giảng đặc biệt, chuyến viếng thăm của giám thị vòng quanh hoặc mùa Lễ Tưởng Niệm với tư cách là người tiên phong phụ trợ? Chuyển vai trò của bạn sang Tiên phong phụ trợ (15 giờ hoặc 30 giờ) trong vài giây. Người công bố của hội thánh có thể ghi lại các buổi rao giảng hàng ngày, theo dõi việc học Kinh Thánh và bật thông báo tự động vào lúc 20:00 ngày 1 hàng tháng để bạn không bao giờ quên gửi báo cáo rao giảng của mình."
+    ],
+    [
+      "Lãnh thổ đến từng nhà, xây dựng căn hộ và các chuyến thăm trở lại",
+      "Thay thế phiếu giấy bằng thẻ lãnh thổ kỹ thuật số có tổ chức. Đính kèm ảnh bản đồ lãnh thổ, thẻ mã màu với 10 màu sắc thời trang và tạo toàn bộ tòa nhà chung cư nhiều tầng theo lối vào và tầng chỉ bằng một lần nhấn. Ghi lại các trạng thái 'Chuyến thăm đầu tiên', 'Không ở nhà' hoặc 'Từ chối', tìm kiếm trên tất cả các lãnh thổ theo địa chỉ đường phố hoặc tên cư dân và nhận lời nhắc tự động khi đến lúc quay lại."
+    ],
+    [
+      "Tiến trình học Kinh Thánh & Sự thay thế iOS hiện đại cho các ứng dụng cũ",
+      "Duy trì một danh sách chi tiết về những người học Kinh Thánh cùng với ấn phẩm học hỏi hiện tại của họ (chẳng hạn như 'Hãy tận hưởng cuộc sống mãi mãi!'), số bài học và phần. Gắn trực tiếp học sinh vào phiên hẹn giờ của bạn để số lượng học tập hàng tháng của bạn luôn chính xác. Được xây dựng nguyên bản bằng SwiftUI cho các mẫu iPhone và iPad mới nhất, JW Ministry là giải pháp thay thế hiện đại lý tưởng cho các ứng dụng đã ngừng hoạt động như ServicePlanner, MyTime, NW Pub, My Service & Bible, Field Service Assistant và Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "Các tìm kiếm dịch vụ hiện trường phổ biến được JW Ministry bao gồm:",
+  "seo_tags": [
+    "ứng dụng dịch vụ hiện trường nhân chứng của jehovah",
+    "báo cáo công tác hiện trường của nhân chứng Giê-hô-va",
+    "giờ tiên phong của nhân chứng Giê-hô-va",
+    "jw giờ và thời gian biểu của người tiên phong đều đều",
+    "jw tiên phong phụ trợ 15 và 30 giờ",
+    "jw theo dõi giờ tiên phong đặc biệt",
+    "lễ phục vụ của nhân chứng Giê-hô-va năm 2026",
+    "jw và người lập kế hoạch năm công tác",
+    "tải xuống ứng dụng báo cáo dịch vụ hiện trường jw miễn phí",
+    "ứng dụng quản lý lãnh thổ jw iOS",
+    "người lập kế hoạch dịch vụ jw và thời gian của tôi jw thay thế",
+    "ứng dụng lịch đọc kinh thánh jw",
+    "trình theo dõi đọc kinh thánh hàng ngày iPhone",
+    "jw thói quen tâm linh & theo dõi thói quen",
+    "kế hoạch đọc kinh thánh theo trình tự thời gian iOS"
+  ],
+  "qr_scan_title": "Quét bằng iPhone/iPad",
+  "qr_scan_sub": "Trỏ máy ảnh của bạn để mở trong App Store",
+  "shot_lang_label": "Ngôn ngữ giao diện trên ảnh chụp màn hình:",
+  "comp_title": "Tại sao Nhà xuất bản & Người tiên phong chuyển sang Bộ JW",
+  "comp_sub": "So sánh song song về theo dõi dịch vụ tại hiện trường, lập kế hoạch tiên phong và quản lý lãnh thổ.",
+  "comp_headers": [
+    "Tính năng",
+    "Sổ tay giấy",
+    "Ứng dụng kế thừa",
+    "Bộ JW 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Bộ hẹn giờ trực tiếp trên màn hình khóa & Đảo động",
+      "Không",
+      "Không",
+      "Có (Hoạt động trực tiếp)"
+    ],
+    [
+      "Máy tính mục tiêu Pioneer (15, 30, 50, 100h) & Năm phục vụ 600h",
+      "Tính toán thủ công",
+      "một phần",
+      "Mục tiêu tự động + tùy chỉnh"
+    ],
+    [
+      "Chuyển đổi theo kế hoạch so với Lịch thực tế & Chuyển đổi vuốt để báo cáo",
+      "Không",
+      "Không",
+      "Quy trình làm việc 1 lần vuốt tích hợp"
+    ],
+    [
+      "Máy phát điện tòa nhà chung cư + Ảnh lãnh thổ & Thẻ 10 màu",
+      "Phiếu giấy",
+      "Chỉ văn bản",
+      "Thẻ hình ảnh đầy đủ + Tìm kiếm"
+    ],
+    [
+      "Lời nhắc thăm lại & Thông báo báo cáo đầu tháng",
+      "Không",
+      "Cơ bản",
+      "Thông báo iOS thông minh"
+    ],
+    [
+      "100% quyền riêng tư trên thiết bị & Sao lưu toàn bộ iCloud Drive kèm theo ảnh",
+      "Dễ bị mất",
+      "Thường bị hỏng trên iOS mới",
+      "Khôi phục ngoại tuyến và tức thì"
+    ],
+    [
+      "Hỗ trợ gốc cho iOS, iPad, Chế độ tối OLED mới nhất và hơn 35 ngôn ngữ",
+      "—",
+      "Đã ngừng sản xuất",
+      "Kiến trúc SwiftUI hiện đại"
+    ]
+  ],
+  "filter_all": "Tất cả (10)",
+  "filter_light": "Ánh sáng (8)",
+  "filter_dark": "Bóng tối (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Có gì mới trong phiên bản 2.0.1",
+  "wn_items": [
+    "Trình theo dõi Thói quen Tâm linh mới trên tab Bắt đầu: Vòng tiến trình Hàng ngày/Hàng tuần/Hàng tháng, thói quen tùy chỉnh, cài đặt Tình trạng hôn nhân cho Buổi thờ cúng của Gia đình và lời nhắc báo cáo khẩn cấp vào ngày 5.",
+    "Lịch đọc Kinh thánh: 5 lộ trình đọc, theo dõi chương của tất cả 66 cuốn sách, dự báo ngày hoàn thành và liên kết 'Đọc trong Thư viện JW' chỉ bằng một lần nhấn.",
+    "Theo dõi Mục tiêu kép trong Lịch & Tiện ích: xem cả yêu cầu về vai trò của bạn (ví dụ: 30 giờ / 50 giờ) và mục tiêu cá nhân hàng tháng bổ sung trong vòng tiến trình kép.",
+    "Hỗ trợ bố cục thích ứng đầy đủ cho màn hình iPhone Duo có thể gập lại và iPadOS.",
+    "Đã thêm liên kết 'Chia sẻ ứng dụng' và 'Trang web ứng dụng' trong Cài đặt."
+  ],
+  "howto_name": "Cách theo dõi giờ phục vụ tại hiện trường và lịch trình tiên phong trên iPhone",
+  "howto_steps": [
+    [
+      "Đặt vai trò dịch vụ và mục tiêu hàng tháng của bạn",
+      "Chọn Người phát hành, Tiên phong phụ trợ (15/30 giờ) hoặc Tiên phong thường trực (50 giờ) trong Cài đặt hoặc đặt mục tiêu số giờ tùy chỉnh hàng tháng."
+    ],
+    [
+      "Chạy bộ hẹn giờ hoặc lịch trình trực tiếp trong Lịch",
+      "Theo dõi mục vụ hiện trường trên Màn hình khóa & Đảo động hoặc vuốt trực tiếp các sự kiện Lịch đã lên lịch vào Báo cáo của bạn."
+    ],
+    [
+      "Ghi lại các vùng lãnh thổ và nghiên cứu Kinh Thánh",
+      "Ghi lại các chuyến thăm từng nhà, tình trạng căn hộ và đính kèm các học viên Kinh Thánh với bài học hiện tại của họ."
+    ],
+    [
+      "Chia sẻ báo cáo dịch vụ hiện trường hàng tháng của bạn",
+      "Vào ngày đầu tiên của tháng, hãy mở tab Báo cáo để xem lại và chia sẻ số giờ đã hoàn thành cũng như các bài học Kinh Thánh của bạn."
+    ]
+  ],
+  "nav_comp": "So sánh",
+  "sticky_sub": "iPhone & iPad • Miễn phí",
+  "feature_badges": [
+    "Theo dõi thời gian • Hoạt động trực tiếp",
+    "Nghiên cứu Kinh Thánh • Tiến độ bài học",
+    "Vai trò dịch vụ • 15 / 30 / 50 / 100 h",
+    "Năm phục vụ • Kế hoạch so với thực tế",
+    "Nhật ký lãnh thổ • Tìm kiếm & Cảnh báo",
+    "Quyền riêng tư trên thiết bị • Sao lưu iCloud"
+  ],
+  "pillar_badges": [
+    "Mục vụ tiên phong thường xuyên và đặc biệt",
+    "Tiên phong phụ trợ & Nhà xuất bản",
+    "Lãnh thổ cá nhân và từng nhà",
+    "Nghiên cứu Kinh thánh & Thiết kế iOS hiện đại"
+  ],
+  "pillar_Checklists": [
+    [
+      "Tự động theo dõi năm dịch vụ 50 giờ hàng tháng và 600 giờ từ tháng 9 đến tháng 8",
+      "Ghi đè mục tiêu giờ tùy chỉnh hàng tháng (ví dụ: 55 giờ/tháng)",
+      "Thanh tiến trình kép so sánh số giờ đã lên lịch và số giờ được báo cáo"
+    ],
+    [
+      "Chuyển đổi một lần nhấn sang mục tiêu 15 giờ hoặc 30 giờ của Tiên phong phụ trợ",
+      "Định dạng và chia sẻ báo cáo hàng tháng ngay lập tức vào ngày đầu tiên",
+      "Thông báo nhắc nhở nhẹ nhàng vào ngày 1 hàng tháng vào lúc 20h00"
+    ],
+    [
+      "Máy phát điện chung cư nhiều tầng theo lối vào và các tầng",
+      "Ảnh bản đồ lãnh thổ, 10 chủ đề màu sắc và tìm kiếm địa chỉ/cư dân tức thì",
+      "Lời nhắc thăm lại tự động sau số ngày bạn đã chọn"
+    ],
+    [
+      "Theo dõi chính xác các bài học trong 'Tận hưởng cuộc sống mãi mãi!' cho mỗi học sinh",
+      "Được xây dựng nguyên bản cho iOS và iPadOS với Dynamic Island & OLED Dark Mode",
+      "Sự thay thế hiện đại hoàn chỉnh cho các ứng dụng ServicePlanner & MyTime cũ"
+    ]
+  ],
+  "rev_title": "Được các nhà xuất bản và người tiên phong trên toàn thế giới yêu thích",
+  "rev_sub": "Phản hồi thực tế từ các anh chị em sử dụng JW Ministry trong công việc rao giảng hàng ngày.",
+  "reviews": [
+    [
+      "Alex, tiên phong đều đều",
+      "Việc tự động tính tổng số giờ đã lên kế hoạch hàng tháng trong Lịch cùng với số giờ được báo cáo thực tế của tôi là một yếu tố thay đổi cuộc chơi để giữ cho lịch trình 50 giờ của tôi đi đúng hướng."
+    ],
+    [
+      "Sarah, tiên phong phụ trợ",
+      "Bộ hẹn giờ Hoạt động trực tiếp trên Màn hình khóa và chuyển đổi 1 lần vuốt từ các gói Lịch sang các mục Báo cáo giúp việc theo dõi 15 và 30 giờ trở nên dễ dàng. Sạch sẽ, nhanh chóng và riêng tư 100%."
+    ],
+    [
+      "David, Người xuất bản hội thánh",
+      "Trình tạo tòa nhà chung cư và tìm kiếm tức thời trên các ghi chú lãnh thổ đã thay thế tất cả các phiếu giấy của tôi. Lời nhắc thăm lại giúp tôi không bao giờ bỏ lỡ lần theo dõi."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Tự động tổng số giờ theo kế hoạch hàng tháng trong Lịch với thanh tiến trình kép Theo kế hoạch so với thực tế.",
+    "1 lần vuốt chuyển đổi bất kỳ phiên mục vụ Lịch đã lên lịch nào trực tiếp thành mục Báo cáo hàng tháng.",
+    "Tìm kiếm nhanh theo địa chỉ đường phố hoặc tên cư dân trên khắp các Lãnh thổ, cùng với 10 chủ đề màu sắc cho thẻ lãnh thổ.",
+    "Hỗ trợ Năm dịch vụ sắp tới (2026–2027) trong tab Báo cáo với bản tóm tắt số dư hàng năm đẹp mắt.",
+    "Tối ưu hóa hoàn toàn cho các bản phát hành iOS & iPadOS mới nhất cũng như nâng cao khả năng bảo vệ sao lưu trên thiết bị."
+  ],
+  "bible_page": {
+    "title": "6 Kế hoạch Lịch trình Đọc Kinh thánh & Theo dõi Thói quen Tâm linh | Bộ JW",
+    "desc": "Lịch đọc Kinh Thánh hàng ngày thuận tiện cho iPhone và iPad: tất cả 66 cuốn sách, 6 kế hoạch (Cổ điển, Theo trình tự thời gian, v.v.), dự báo hoàn thành và tích hợp Thư viện JW.",
+    "h1": "Lịch đọc Kinh Thánh & Theo dõi thói quen tâm linh",
+    "intro": "Theo dõi từng chương trên tất cả 66 sách Kinh thánh, chọn trong số 6 kế hoạch đọc, xem ngày hoàn thành ước tính của bạn và mở chương chưa đọc tiếp theo hoặc Văn bản hàng ngày trực tiếp trong Thư viện JW.",
+    "routes_title": "6 kế hoạch đọc Kinh Thánh tích hợp",
+    "s1_t": "Lưới tương tác 66 cuốn sách",
+    "s1_d": "Kiểm tra các chương và theo dõi tiến trình của Kinh thánh tiếng Do Thái và tiếng Hy Lạp.",
+    "s2_t": "Thói quen tâm linh hàng ngày",
+    "s2_d": "Vòng tiến trình cho Ngày, Tuần và Tháng cùng với Văn bản hàng ngày chỉ cần nhấn 1 lần trong Thư viện JW.",
+    "routes": [
+      [
+        "1. Cổ điển",
+        "Từ Sáng Thế Ký đến Khải Huyền — đọc tuần tự toàn bộ Kinh Thánh."
+      ],
+      [
+        "2. Theo trình tự thời gian",
+        "Sách sắp xếp theo thứ tự các sự kiện lịch sử và văn bản."
+      ],
+      [
+        "3. Tin Mừng Đầu Tiên",
+        "Bắt đầu với phần Kinh Thánh tiếng Hy Lạp, sau đó chuyển sang phần Kinh Thánh tiếng Hê-bơ-rơ."
+      ],
+      [
+        "4. Sự kết hợp cân bằng",
+        "Lịch sử, thơ ca và Tin Mừng xen kẽ cho đa dạng hàng ngày."
+      ],
+      [
+        "5. Ngắn nhất đầu tiên",
+        "Từ những cuốn sách ngắn nhất đến những cuốn sách dài nhất để có cảm giác tiến bộ nhanh chóng."
+      ],
+      [
+        "6. Toàn bộ Kinh Thánh trong một năm",
+        "Đọc toàn bộ Kinh thánh trong 365 ngày - 3–4 chương mỗi ngày với trình theo dõi tiến độ hàng ngày rõ ràng."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Máy tính lịch trình Pioneer (15, 30, 50 & 600 giờ) | Bộ JW",
+    "desc": "Công cụ tính số giờ tiên phong trực tuyến miễn phí dành cho Nhân Chứng Giê-hô-va. Tính toán lịch trình rao giảng hàng tuần và hàng ngày của bạn trong 15 giờ, 30 giờ làm tiên phong phụ hoặc 50 giờ làm tiên phong đều đều (600 giờ một năm công tác).",
+    "h1": "Máy tính lịch trình tiên phong",
+    "intro": "Lập kế hoạch số giờ rao giảng của bạn trong 15 giờ hoặc 30 giờ cho Tiên phong phụ trợ, 50 giờ cho Tiên phong đều đều (600 giờ mỗi năm công tác) hoặc một mục tiêu tùy chỉnh.",
+    "label_goal": "Mục tiêu hàng tháng",
+    "opt_15": "Tiên phong phụ trợ - 15 giờ/tháng",
+    "opt_30": "Tiên phong phụ trợ - 30 giờ/tháng",
+    "opt_50": "Tiên phong thường xuyên - 50 giờ/tháng",
+    "opt_90": "Tiên phong đặc biệt - 90 giờ/tháng",
+    "opt_100": "Tiên phong đặc biệt - 100 giờ/tháng",
+    "label_days": "Các ngày mục vụ mỗi tuần",
+    "res_week": "Số giờ mỗi tuần",
+    "res_day": "Giờ mỗi ngày mục vụ",
+    "res_year": "Mỗi năm phục vụ",
+    "unit_h": "h",
+    "cta_app": "Theo dõi lịch trình trong JW Ministry",
+    "cta_bible": "Lịch đọc Kinh Thánh"
+  },
+  "wn_title_23": "Có gì mới trong phiên bản 2.3 (bao gồm 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Hỗ trợ iOS 16+ & «Bài tập của tôi»:</strong> lại có sẵn trên nhiều thiết bị hơn; Màn hình chính hiển thị tối đa 3 bài tập sắp tới (giữa tuần, cuối tuần, cộng với danh mục «Khác» mới dành cho nhiệm vụ cá nhân) và các viên thuốc hẹn giờ (+ / -) sẽ được áp dụng ngay lập tức.",
+    "<strong>Tổng quan về Năm phục vụ (Bản đồ nhiệt 365 ngày):</strong> bản đồ nhiệt hoạt động tương tác trong 365 ngày với bản tóm tắt chi tiết về mục vụ hàng năm.",
+    "<strong>«Giờ tín dụng» & Xuất nhà xuất bản sạch:</strong> theo dõi số giờ tín dụng được bao gồm trong tổng số hàng năm của người tiên phong và được liệt kê riêng trong xuất báo cáo, cùng với định dạng báo cáo rõ ràng dành cho Nhà xuất bản.",
+    "<strong>Trình theo dõi thời gian lưu giữ theo lãnh thổ:</strong> nhắc nhở trả lại tự động trong 2 tuần và dọn dẹp ghi chú bằng một cú chạm (trong khi vẫn giữ địa chỉ và dấu \"Không gọi\").",
+    "<strong>\"Khu vườn tâm linh\" & Giải thưởng tương tác:</strong> phát triển khu vườn của bạn, giành giải thưởng khi liên tục đạt được mục tiêu và đặt lời nhắc thông minh về thói quen tâm linh và kế hoạch lịch.",
+    "<strong>Cải thiện Liên kết Học viên Kinh thánh & Thư viện JW:</strong> số lượng học viên hàng tháng duy nhất, chỉnh sửa/xóa nhanh ngay khỏi báo cáo và chuyển hướng App Store tự động nếu Thư viện JW chưa được cài đặt."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Các phương thức thanh toán khác (Tiền điện tử · Phí 0%)",
+    "hm_kicker": "Tính năng mới trong v2.2 – v2.3 • Xem trước tương tác",
+    "hm_title": "Sơ lược về toàn bộ năm phục vụ của bạn.",
+    "hm_sub": "Bản đồ nhiệt Tổng quan về Năm Dịch vụ 365 ngày cho thấy tốc độ hàng ngày, Số giờ Tín dụng và số dư tiên phong hàng năm của bạn. Di chuột hoặc nhấn vào bất kỳ ngày nào:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Tổng số năm phục vụ",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Ngày hoạt động",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Trước mục tiêu",
+    "hm_hint": "Di chuột hoặc chạm vào ô vuông ngày bất kỳ để kiểm tra",
+    "hm_less": "Ít hơn",
+    "hm_more": "Thêm",
+    "cta_h2": "Chức vụ của bạn đang đi đúng hướng.",
+    "cta_p": "Tải xuống JW Ministry miễn phí cho iPhone, iPad và iPhone Duo. Hỗ trợ iOS 16 trở lên.",
+    "cta_meta": "Miễn phí mãi mãi · Không có quảng cáo · Hơn 35 ngôn ngữ · Riêng tư 100%",
+    "cta_qr_lbl": "Quét để tải xuống",
+    "bento_head_t": "Được thiết kế tỉ mỉ đến từng chi tiết nhỏ nhất.",
+    "bento_head_s": "Điểm nổi bật của JW Ministry 2.3 — nhanh chóng, êm dịu và được chế tạo chu đáo dành cho các thiết bị Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Tổng quan về năm phục vụ",
+        "Bản đồ nhiệt hoạt động tương tác 365 ngày",
+        "Xem nhanh toàn bộ năm làm việc của bạn, hoàn chỉnh với Giờ Tín dụng và tổng số hàng năm của người tiên phong."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Hỗ trợ rộng rãi hơn",
+        "Bộ đôi iPhone, iPad và iPhone",
+        "Lại có sẵn trên nhiều thiết bị hơn với Đảo động, Hoạt động trực tiếp gốc và bố cục có thể gập lại."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Ngôn ngữ giao diện",
+        "Bản địa hóa toàn cầu thực sự",
+        "Gần gấp đôi số ngôn ngữ so với các lựa chọn thay thế. Các widget và cảnh báo sẽ tự động khớp với thiết bị của bạn."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Trên thiết bị & ngoại tuyến",
+        "Riêng tư theo thiết kế",
+        "Không có tài khoản, không có máy chủ bên ngoài, không có trình theo dõi. Sao lưu JSON + Ảnh 1 lần nhấn vào iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Mãi mãi. Không có quảng cáo.",
+        "Không có đăng ký hoặc tường phí",
+        "Mọi tính năng - Khu vườn tâm linh, Bài tập của tôi và Lịch đọc Kinh thánh - đều miễn phí 100%."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Người thay đổi cuộc chơi cho những người tiên phong",
+        "Việc tự động tính tổng số giờ đã lên kế hoạch hàng tháng cùng với số giờ được báo cáo thực tế của tôi giúp lịch trình 50 giờ của tôi đi đúng hướng.",
+        "Alex · App Store"
+      ],
+      [
+        "Khu vườn tâm linh & thói quen",
+        "Việc kiểm tra việc đọc Văn bản hàng ngày và Kinh thánh bằng các liên kết Thư viện JW chỉ bằng 1 lần nhấn giúp các hoạt động tâm linh hàng ngày trở nên dễ dàng.",
+        "Sarah · App Store"
+      ],
+      [
+        "Sạch sẽ, nhanh chóng và riêng tư",
+        "Bộ hẹn giờ hoạt động trực tiếp trên màn hình khóa và chuyển đổi 1 lần vuốt từ gói Lịch sang mục Báo cáo hoạt động liền mạch.",
+        "Hannah · App Store"
+      ],
+      [
+        "Đã thay thế toàn bộ giấy tờ",
+        "Trình tạo căn hộ và trình theo dõi thời gian nắm giữ lãnh thổ với tính năng dọn dẹp ghi chú bằng một lần chạm thật tuyệt vời.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "Bản đồ nhiệt 365 ngày thật tuyệt vời",
+        "Tổng quan về Năm dịch vụ trong v2.2/2.3 trông giống như một ứng dụng gốc của Apple và thực sự thúc đẩy tính nhất quán.",
+        "Daniel · App Store"
+      ],
+      [
+        "Không có quảng cáo, ngoại tuyến 100%",
+        "Không cần đăng ký, không đăng ký, hoạt động ở tầng hầm không có tín hiệu và khôi phục sau vài giây qua iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Giờ tín dụng được thực hiện đúng",
+        "Cuối cùng, một ứng dụng bao gồm Giờ Tín dụng trong tổng số hàng năm của người tiên phong và liệt kê chúng một cách rõ ràng khi xuất báo cáo.",
+        "Nathan · App Store"
+      ],
+      [
+        "Tuyệt đẹp trên iPad",
+        "Xem lại lịch đọc Kinh Thánh và Bài tập của tôi trên iPad vào buổi tối, tôi cảm thấy bình tĩnh và dễ dàng.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Tạm dừng chuyển động",
+    "play_lbl": "► Tiếp tục chuyển động",
+    "pi_lbl1": "Thực tế: 50h/50h",
+    "pi_lbl2": "Năm phục vụ: 604/600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "Ngày 1 · 20:00 — Gửi báo cáo",
+    "pi_terr": "Lãnh thổ A-8 · Tòa nhà 1",
+    "pi_study_b": "Tận hưởng cuộc sống mãi mãi!",
+    "pi_study_t": "Bài 24 · Phần 3"
+  }
+}

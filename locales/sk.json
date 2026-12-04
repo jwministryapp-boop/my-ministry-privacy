@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, svedkovia, jehovovi, služba, správa, obvody, priekopník, hodiny, biblia, štúdium, návšteva, kalendár, časovač, plánovač, poznámky",
   "nav_screens": "Snímky",
   "nav_features": "Funkcie",
-  "nav_languages": "35+ Jazykov",
+  "nav_languages": "60+ Jazykov",
   "nav_privacy": "Súkromie",
   "nav_donate": "Podporiť",
   "nav_faq": "FAQ",
-  "badge": "Pre iPhone a iPad • Verzia 2.0.1 • 35+ Jazykov",
+  "badge": "Pre iPhone a iPad • Verzia 2.3 • 60+ Jazykov",
   "hero_title": "Služba, správa, priekopník, obvody a plán čítania Biblie",
   "hero_sub": "Bezplatná a súkromná aplikácia Jehovových svedkov pre iPhone a iPad: časovač s widgetmi, mesačná správa, kalendár priekopníka, karty obvodov, opätovné návštevy, biblické štúdiá, duchovné návyky a plán čítania Biblie.",
   "cta_appstore": "Stiahnuť v App Store",
   "cta_donate": "Podporiť vývojára",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Jazyky rozhrania",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline a súkromné ​​údaje",
@@ -208,7 +208,7 @@
     "Funkcia",
     "Papierové poznámky",
     "Staršie aplikácie",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -248,7 +248,7 @@
       "Offline a okamžité obnovenie"
     ],
     [
-      "Natívna podpora pre najnovšie iOS, iPad, tmavý režim OLED a 35+ jazykov",
+      "Natívna podpora pre najnovšie iOS, iPad, tmavý režim OLED a 60+ jazykov",
       "—",
       "Prerušené",
       "Moderná architektúra SwiftUI"
@@ -384,11 +384,11 @@
     "Úplná optimalizácia pre najnovšie vydania iOS a iPadOS a vylepšená ochrana zálohovania na zariadení."
   ],
   "bible_page": {
-    "title": "5 variantov plánu čítania Biblie a tracker duchovných návykov | JW Ministry",
-    "desc": "Prehľadný denný plán čítania Biblie pre iPhone a iPad: všetkých 66 kníh, 5 variantov (klasický, chronologický a ďalšie), odhad dokončenia a integrácia s JW Library.",
+    "title": "6 variantov plánu čítania Biblie a tracker duchovných návykov | JW Ministry",
+    "desc": "Prehľadný denný plán čítania Biblie pre iPhone a iPad: všetkých 66 kníh, 6 variantov (klasický, chronologický a ďalšie), odhad dokončenia a integrácia s JW Library.",
     "h1": "5 variantov plánu čítania Biblie a tracker duchovných návykov",
-    "intro": "Prehľadný denný plán čítania Biblie pre iPhone a iPad: všetkých 66 kníh, 5 variantov (klasický, chronologický a ďalšie), odhad dokončenia a integrácia s JW Library.",
-    "routes_title": "5 vstavaných plánov čítania Biblie",
+    "intro": "Prehľadný denný plán čítania Biblie pre iPhone a iPad: všetkých 66 kníh, 6 variantov (klasický, chronologický a ďalšie), odhad dokončenia a integrácia s JW Library.",
+    "routes_title": "6 vstavaných plánov čítania Biblie",
     "s1_t": "Interaktívna mriežka 66 kníh",
     "s1_d": "Odškrtávajte si kapitoly a sledujte pokrok v Hebrejských a Kresťanských gréckych Písmach.",
     "s2_t": "Denné duchovné návyky",
@@ -413,6 +413,10 @@
       [
         "5. Najkratšia prvá",
         "Od najkratších kníh po tie najdlhšie pre rýchly pocit pokroku."
+      ],
+      [
+        "6. Celá Biblia za rok",
+        "Prečítajte si celú Bibliu za 365 dní – 3–4 kapitoly denne s prehľadným denným sledovačom pokroku."
       ]
     ]
   },
@@ -434,5 +438,127 @@
     "unit_h": "h",
     "cta_app": "Rozpis tratí v JW Ministry",
     "cta_bible": "Rozpis čítania Biblie"
+  },
+  "wn_title_23": "Čo je nové vo verzii 2.3 (vrátane 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Podpora iOS 16+ a «Moje úlohy»:</strong> opäť k dispozícii na viacerých zariadeniach; Domovská obrazovka zobrazuje až 3 nadchádzajúce úlohy (uprostred týždňa, víkend, plus nová kategória «Iné» pre osobné úlohy) a tabletky časovača (+ / −) platia okamžite.",
+    "<strong>Prehľad služobného roku (365-dňová teplotná mapa):</strong> interaktívna 365-dňová tepelná mapa aktivít s podrobným ročným zhrnutím služby.",
+    "<strong>«Úverové hodiny» a čistý export vydavateľov:</strong> sledujte kreditné hodiny zahrnuté v priekopníckych ročných súčtoch a uvedené samostatne v exportoch prehľadov, plus čistý formát prehľadu pre vydavateľov.",
+    "<strong>Sledovanie obdobia zadržania územia:</strong> automatické 2-týždňové pripomenutie návratu a vyčistenie poznámky jedným klepnutím (pri zachovaní adries a značiek „Nevolať“).",
+    "<strong>Interaktívna «Duchovná záhrada» a ocenenia:</strong> pestujte svoju záhradu, získavajte ocenenia za neustále dosahovanie cieľov a nastavte si inteligentné pripomienky pre duchovné zvyky a plány v kalendári.",
+    "<strong>Vylepšené prepojenie medzi študentmi Biblie a knižnicou JW:</strong> jedinečný mesačný počet študentov, rýchla úprava/odstránenie priamo zo správy a automatické presmerovanie z obchodu App Store, ak nie je nainštalovaná knižnica JW."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Iné spôsoby platby (Crypto · 0% poplatok)",
+    "hm_kicker": "Novinka vo verzii 2.2 – v2.3 • Interaktívna ukážka",
+    "hm_title": "Celý váš služobný rok na prvý pohľad.",
+    "hm_sub": "Tepelná mapa 365-dňového prehľadu servisného roku zobrazuje vaše denné tempo, kreditné hodiny a ročný priekopnícky zostatok. Umiestnite kurzor myši alebo klepnite na ľubovoľný deň:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Celkom za rok služby",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktívne dni",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Pred cieľom",
+    "hm_hint": "Ak chcete vykonať kontrolu, umiestnite kurzor myši alebo klepnite na ľubovoľný štvorec dňa",
+    "hm_less": "Menej",
+    "hm_more": "Viac",
+    "cta_h2": "Vaša služba, na dobrej ceste.",
+    "cta_p": "Stiahnite si JW Ministry zadarmo pre iPhone, iPad a iPhone Duo. Podporuje iOS 16 a novší.",
+    "cta_meta": "Navždy zadarmo · Žiadne reklamy · 60+ jazykov · 100% súkromné",
+    "cta_qr_lbl": "Naskenujte a stiahnite",
+    "bento_head_t": "Navrhnuté do najmenšieho detailu.",
+    "bento_head_s": "To najlepšie z JW Ministry 2.3 — rýchle, pokojné a premyslene vytvorené pre zariadenia Apple.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Prehľad servisného roku",
+        "Interaktívna 365-dňová teplotná mapa aktivít",
+        "Pozrite si celý rok svojej služby na prvý pohľad, doplnený o kreditné hodiny a priekopnícke ročné súčty."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Širšia podpora",
+        "iPhone, iPad a iPhone Duo",
+        "K dispozícii na viacerých zariadeniach opäť s natívnym dynamickým ostrovom, živými aktivitami a skladacími rozloženiami."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Jazyky rozhrania",
+        "Skutočne globálna lokalizácia",
+        "Takmer dvakrát toľko jazykov ako alternatív. Widgety a upozornenia sa automaticky zhodujú s vaším zariadením."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Na zariadení a offline",
+        "Súkromné podľa návrhu",
+        "Žiadne účty, žiadne externé servery, žiadne sledovače. 1-ťuknite na zálohovanie JSON + Fotky na iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "navždy. Nulové reklamy.",
+        "Žiadne predplatné ani paywally",
+        "Každá funkcia – Duchovná záhrada, Moje úlohy a Rozvrh čítania Biblie – je 100% zadarmo."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Menič hier pre priekopníkov",
+        "Vďaka automatickému súčtu mesačných plánovaných hodín spolu s mojimi skutočnými nahlásenými hodinami je môj 50-hodinový plán na správnej ceste.",
+        "Alex · App Store"
+      ],
+      [
+        "Duchovná záhrada a zvyky",
+        "Začiarknutím denného textu a čítania Biblie pomocou odkazov na JW Library jedným klepnutím uľahčíte každodenné duchovné rutiny.",
+        "Sarah · App Store"
+      ],
+      [
+        "Čistý, rýchly a súkromný",
+        "Časovač živej aktivity na uzamknutej obrazovke a prevod z plánov Kalendára na položky prehľadu jedným prejdením prstom fungujú bez problémov.",
+        "Hannah · App Store"
+      ],
+      [
+        "Vymenené všetky papieriky",
+        "Generátor bytov a sledovanie obdobia udržiavania územia s vyčistením poznámok jedným klepnutím sú skvelé.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dňová teplotná mapa je úžasná",
+        "Prehľad servisného roku vo verzii 2.2/2.3 vyzerá ako natívna aplikácia Apple a skutočne motivuje k konzistentnosti.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nulové reklamy, 100 % offline",
+        "Žiadna registrácia, žiadne predplatné, funguje v pivniciach bez signálu a obnovuje sa v priebehu niekoľkých sekúnd cez iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Úverové hodiny vykonané správne",
+        "Konečne aplikácia, ktorá zahŕňa kreditné hodiny v priekopníckych ročných súčtoch a uvádza ich pri exporte prehľadov čisto.",
+        "Nathan · App Store"
+      ],
+      [
+        "Nádherné na iPade",
+        "Keď si večer prezerám môj rozvrh čítania Biblie a Moje úlohy na iPade, cítim sa pokojne a bez námahy.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pozastavenie pohybu",
+    "play_lbl": "▶ Obnovte pohyb",
+    "pi_lbl1": "Skutočné: 50 h / 50 h",
+    "pi_lbl2": "Rok prevádzky: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Odoslať správu",
+    "pi_terr": "Územie A-8 · Budova 1",
+    "pi_study_b": "Užite si život navždy!",
+    "pi_study_t": "Lekcia 24 · Sekcia 3"
   }
 }

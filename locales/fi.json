@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehovan, todistajat, kenttäpalvelus, alueet, raportti, tienraivaaja, tunnit, raamattu, tutkistelu, uusintakäynti, kalenteri, ajastin",
   "nav_screens": "Näyttökuvat",
   "nav_features": "Ominaisuudet",
-  "nav_languages": "35+ Kieltä",
+  "nav_languages": "60+ Kieltä",
   "nav_privacy": "Tietosuoja",
   "nav_donate": "Tue",
   "nav_faq": "UKK",
-  "badge": "Saatavilla iPhonelle ja iPadille • Versio 2.0.1 • 35+ Kieltä",
+  "badge": "Saatavilla iPhonelle ja iPadille • Versio 2.3 • 60+ Kieltä",
   "hero_title": "Kenttäpalvelus, raportti, tienraivaus, alueet ja Raamatun lukeminen",
   "hero_sub": "Ilmainen ja yksityinen sovellus Jehovan todistajille iPhonelle ja iPadille: ajastin widgeteillä, kuukausiraportti, tienraivaajan kalenteri, aluekortit, uusintakäynnit, raamattukurssit, hengelliset tavat ja lukemisaikataulu.",
   "cta_appstore": "Lataa App Storesta",
   "cta_donate": "Tue kehittäjää",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Kieltä",
   "stat_2_val": "100%",
   "stat_2_lbl": "Paikallinen & Yksityinen",
@@ -192,7 +192,7 @@
     "Ominaisuus",
     "Paperimuistiinpanot",
     "Vanhat sovellukset",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -368,11 +368,11 @@
     "Täysi optimointi uusimmille iOS- ja iPadOS-versioille sekä parannettu varmuuskopioiden suojaus."
   ],
   "bible_page": {
-    "title": "5 Raamatun lukemisaikataulua & hengellisten tapojen seuranta | JW Ministry",
-    "desc": "Kätevä päivittäinen Raamatun lukemisaikataulu iPhonelle ja iPadille: kaikki 66 kirjaa, 5 vaihtoehtoa (klassinen, kronologinen ym.), ennuste ja JW Library -integraatio.",
+    "title": "6 Raamatun lukemisaikataulua & hengellisten tapojen seuranta | JW Ministry",
+    "desc": "Kätevä päivittäinen Raamatun lukemisaikataulu iPhonelle ja iPadille: kaikki 66 kirjaa, 6 vaihtoehtoa (klassinen, kronologinen ym.), ennuste ja JW Library -integraatio.",
     "h1": "5 Raamatun lukemisaikataulua & hengellisten tapojen seuranta",
-    "intro": "Kätevä päivittäinen Raamatun lukemisaikataulu iPhonelle ja iPadille: kaikki 66 kirjaa, 5 vaihtoehtoa (klassinen, kronologinen ym.), ennuste ja JW Library -integraatio.",
-    "routes_title": "5 sisäänrakennettua Raamatun lukusuunnitelmaa",
+    "intro": "Kätevä päivittäinen Raamatun lukemisaikataulu iPhonelle ja iPadille: kaikki 66 kirjaa, 6 vaihtoehtoa (klassinen, kronologinen ym.), ennuste ja JW Library -integraatio.",
+    "routes_title": "6 sisäänrakennettua Raamatun lukusuunnitelmaa",
     "s1_t": "66 kirjaa interaktiivinen ruudukko",
     "s1_d": "Tarkista luvut ja seuraa edistymistä Raamatun heprealaisissa ja kreikkalaisissa kirjoituksissa.",
     "s2_t": "Päivittäiset henkiset tavat",
@@ -397,6 +397,10 @@
       [
         "5. Lyhyin ensin",
         "Lyhyimmistä kirjoista pisimpiin saadakseen nopean edistymisen tunteen."
+      ],
+      [
+        "6. Koko Raamattu vuodessa",
+        "Lue koko Raamattu 365 päivässä – 3–4 lukua päivässä selkeällä päivittäisellä edistymismittarilla."
       ]
     ]
   },
@@ -418,5 +422,127 @@
     "unit_h": "h",
     "cta_app": "Rata-aikataulu JW Ministry",
     "cta_bible": "Raamatun lukuaikataulu"
+  },
+  "wn_title_23": "Mitä uutta versiossa 2.3 (sis. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ -tuki ja «Omat tehtävät»:</strong> saatavilla taas useammille laitteille; Aloitusnäyttö näyttää jopa 3 tulevaa tehtävää (keskiviikko, viikonloppu sekä uusi «Muu»-luokka henkilökohtaisiin tehtäviin), ja ajastinpillerit (+ / −) ovat voimassa välittömästi.",
+    "<strong>Palveluvuoden yleiskatsaus (365 päivän lämpökartta):</strong> interaktiivinen 365 päivän toiminnan lämpökartta, jossa on yksityiskohtainen vuotuinen ministeriön yhteenveto.",
+    "<strong>«Luottotunnit» ja puhdas julkaisijavienti:</strong> Seuraa luottotunnit, jotka sisältyvät pioneerien vuosittaisiin kokonaismääriin ja lueteltu erikseen raporttien viennissä, sekä puhdas raporttimuoto julkaisijoille.",
+    "<strong>Territory Holding Period Tracker:</strong> automaattinen 2 viikon palautusmuistutus ja muistiinpanojen puhdistus yhdellä napautuksella (säilyttäen osoitteet ja \"Älä soita\" -merkit).",
+    "<strong>Interaktiivinen \"Spiritual Garden\" & Awards:</strong> kasvata puutarhaasi, ansaitse palkintoja jatkuvasta tavoitteiden saavuttamisesta ja aseta älykkäitä muistutuksia henkisistä tavoista ja kalenterisuunnitelmista.",
+    "<strong>Parannettu Raamatun opiskelijoiden ja JW-kirjaston linkki:</strong> ainutlaatuinen kuukausittainen opiskelijamäärä, nopea muokkaaminen/poistaminen suoraan raportista ja automaattinen App Store -uudelleenohjaus, jos JW-kirjastoa ei ole asennettu."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Muut maksutavat (Crypto · 0 % maksu)",
+    "hm_kicker": "Uutta versiossa 2.2 – v2.3 • Interaktiivinen esikatselu",
+    "hm_title": "Koko palveluvuotesi yhdellä silmäyksellä.",
+    "hm_sub": "365 päivän palveluvuoden yleiskatsaus -lämpökartta näyttää päivittäisen vauhtisi, luottotunnit ja vuotuisen pioneerisaldosi. Vie hiiri tai napauta minä päivänä tahansa:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Palveluvuosi yhteensä",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktiiviset päivät",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Tavoitteen edellä",
+    "hm_hint": "Vie hiiri tai napauta mitä tahansa päiväruutua tarkistaaksesi",
+    "hm_less": "Vähemmän",
+    "hm_more": "Lisää",
+    "cta_h2": "Ministeriönne on raiteilla.",
+    "cta_p": "Lataa JW Ministry ilmaiseksi iPhonelle, iPadille ja iPhone Duolle. Tukee iOS 16:ta ja uudempia.",
+    "cta_meta": "Ilmainen ikuisesti · Ei mainoksia · 60+ kieltä · 100% yksityinen",
+    "cta_qr_lbl": "Skannaa ladataksesi",
+    "bento_head_t": "Suunniteltu pienintä yksityiskohtaa myöten.",
+    "bento_head_s": "JW Ministry 2.3:n kohokohdat – nopea, rauhallinen ja harkiten Apple-laitteille suunniteltu.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Palveluvuoden yleiskatsaus",
+        "Interaktiivinen 365 päivän aktiivisuuslämpökartta",
+        "Näet koko palveluvuotesi yhdellä silmäyksellä, luottotunnit ja pioneerivuosittaiset kokonaissummat."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Laajempi tuki",
+        "iPhone, iPad ja iPhone Duo",
+        "Saatavilla taas useammille laitteille alkuperäisen Dynamic Islandin, Live-aktiviteetin ja taitettavan asettelun ansiosta."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Käyttöliittymäkielet",
+        "Todella globaali lokalisointi",
+        "Lähes kaksi kertaa enemmän kieliä kuin vaihtoehtoja. Widgetit ja hälytykset vastaavat laitettasi automaattisesti."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Laitteessa ja offline-tilassa",
+        "Suunniteltu yksityinen",
+        "Ei tilejä, ei ulkoisia palvelimia, nolla seurantalaitteita. Yhdellä napautuksella JSON + Photos -varmuuskopio iCloud Driveen."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Ikuisesti. Nolla mainoksia.",
+        "Ei tilauksia tai maksumuureja",
+        "Jokainen ominaisuus – Spiritual Garden, My Assignments ja Bible Reading Schedule – on 100 % ilmainen."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Pelinvaihtaja pioneereille",
+        "Kuukausittain suunniteltujen tuntien automaattinen laskeminen todellisten raportoitujen tuntien rinnalle pitää 50 tunnin aikatauluni oikeilla jäljillä.",
+        "Alex · App Store"
+      ],
+      [
+        "Henkinen puutarha ja tavat",
+        "Päivittäisen tekstin ja Raamatun lukemisen tarkistaminen yhdellä napautuksella JW Library -linkeillä tekee päivittäisistä hengellisistä rutiineista vaivatonta.",
+        "Sarah · App Store"
+      ],
+      [
+        "Puhdas, nopea ja yksityinen",
+        "Lock Screen Live Activity -ajastin ja yhden pyyhkäisyn muuntaminen kalenterisuunnitelmista raporttimerkintöiksi toimivat saumattomasti.",
+        "Hannah · App Store"
+      ],
+      [
+        "Kaikki paperilaput vaihdettu",
+        "Asuntogeneraattori ja alueen hallintajakson seuranta yhdellä napautuksella nuottien siivouksella ovat loistavia.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 päivän lämpökartta on mahtava",
+        "Palveluvuoden yleiskatsaus versiossa 2.2/2.3 näyttää alkuperäiseltä Apple-sovellukselta ja todella motivoi johdonmukaisuutta.",
+        "Daniel · App Store"
+      ],
+      [
+        "Ei mainoksia, 100 % offline-tilassa",
+        "Ei kirjautumista, ei tilauksia, toimii kellareissa ilman signaalia ja palautuu sekunneissa iCloud Driven kautta.",
+        "Rachel · App Store"
+      ],
+      [
+        "Luottotunnit tehty oikein",
+        "Lopuksi sovellus, joka sisältää luottotunnit pioneerivuosittaisina kokonaismäärinä ja luettelee ne selkeästi raporttien viennissä.",
+        "Nathan · App Store"
+      ],
+      [
+        "Upea iPadilla",
+        "Raamatun lukuaikatauluni ja Tehtäväni tarkistaminen iPadilla illalla tuntuu rauhalliselta ja vaivattomalta.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Keskeytä liike",
+    "play_lbl": "▶ Jatka liikettä",
+    "pi_lbl1": "Todellinen: 50 h / 50 h",
+    "pi_lbl2": "Palveluvuosi: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Lähetä raportti",
+    "pi_terr": "Alue A-8 · Rakennus 1",
+    "pi_study_b": "Nauti elämästä ikuisesti!",
+    "pi_study_t": "Oppitunti 24 · Osa 3"
   }
 }

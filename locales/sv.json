@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehovas, vittnen, tjänst, rapport, distrikt, pionjär, timmar, bibel, studium, återbesök, kalender, timer, planerare, anteckningar",
   "nav_screens": "Skärmbilder",
   "nav_features": "Funktioner",
-  "nav_languages": "35+ Språk",
+  "nav_languages": "60+ Språk",
   "nav_privacy": "Integritet",
   "nav_donate": "Stöd",
   "nav_faq": "Vanliga frågor",
-  "badge": "För iPhone & iPad • Version 2.0.1 • 35+ Språk",
+  "badge": "För iPhone & iPad • Version 2.3 • 60+ Språk",
   "hero_title": "Tjänst, rapport, pionjärtimmar, distrikt & bibelläsningsschema",
   "hero_sub": "Gratis och privat app för Jehovas vittnen på iPhone och iPad: tjänstetimer med widgetar, månadsrapport, pionjärkalender, distriktskort, återbesök, bibelkurser, andliga vanor och bibelläsningsschema.",
   "cta_appstore": "Hämta i App Store",
   "cta_donate": "Stöd utvecklaren",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Språk",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokalt & Privat",
@@ -192,7 +192,7 @@
     "Funktion",
     "Pappersanteckningar",
     "Äldre appar",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -232,7 +232,7 @@
       "100 % Offline & säkert"
     ],
     [
-      "Stöd för senaste iOS, iPad, mörkt OLED-läge & 35+ språk",
+      "Stöd för senaste iOS, iPad, mörkt OLED-läge & 60+ språk",
       "—",
       "Uppdateras ej",
       "Modern SwiftUI-design"
@@ -368,11 +368,11 @@
     "Full optimering för senaste iOS & iPadOS och förstärkt skydd för säkerhetskopior."
   ],
   "bible_page": {
-    "title": "5 bibelläsningsscheman & spårare för andliga vanor | JW Ministry",
-    "desc": "Smidigt dagligt bibelläsningsschema för iPhone & iPad: alla 66 böcker, 5 alternativ (klassisk, kronologisk m.fl.), prognos och JW Library-integration.",
+    "title": "6 bibelläsningsscheman & spårare för andliga vanor | JW Ministry",
+    "desc": "Smidigt dagligt bibelläsningsschema för iPhone & iPad: alla 66 böcker, 6 alternativ (klassisk, kronologisk m.fl.), prognos och JW Library-integration.",
     "h1": "5 bibelläsningsscheman & spårare för andliga vanor",
-    "intro": "Smidigt dagligt bibelläsningsschema för iPhone & iPad: alla 66 böcker, 5 alternativ (klassisk, kronologisk m.fl.), prognos och JW Library-integration.",
-    "routes_title": "5 inbyggda bibelläsningsplaner",
+    "intro": "Smidigt dagligt bibelläsningsschema för iPhone & iPad: alla 66 böcker, 6 alternativ (klassisk, kronologisk m.fl.), prognos och JW Library-integration.",
+    "routes_title": "6 inbyggda bibelläsningsplaner",
     "s1_t": "66 Böcker Interaktivt rutnät",
     "s1_d": "Bocka av kapitel och följ framsteg i hebreiska och kristna grekiska skrifter.",
     "s2_t": "Dagliga andliga vanor",
@@ -397,6 +397,10 @@
       [
         "5. Kortast först",
         "Från de kortaste böckerna till de längsta för en snabb känsla av framsteg."
+      ],
+      [
+        "6. Hela Bibeln på ett år",
+        "Läs hela Bibeln på 365 dagar - 3–4 kapitel om dagen med en tydlig daglig framstegsmätare."
       ]
     ]
   },
@@ -418,5 +422,127 @@
     "unit_h": "h",
     "cta_app": "Spårschema i JW Ministry",
     "cta_bible": "Bibelläsningsschema"
+  },
+  "wn_title_23": "Vad är nytt i version 2.3 (inkl. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ Support & «Mina uppdrag»:</strong> tillgängligt på fler enheter igen; Hemskärmen visar upp till 3 kommande uppdrag (mitt i veckan, helg, plus ny kategori «Övrigt» för personliga uppgifter), och timerpiller (+/-) gäller omedelbart.",
+    "<strong>Serviceårsöversikt (365-dagars värmekarta):</strong> interaktiv 365-dagars aktivitetsvärmekarta med en detaljerad årlig sammanfattning av ministeriet.",
+    "<strong>«Credit Hours» & Clean Publisher Export:</strong> spåra kredittimmar som ingår i pionjärernas årliga summor och listas separat i rapportexporter, plus ett rent rapportformat för Publishers.",
+    "<strong>Spårning av territoriuminnehavsperiod:</strong> automatisk 2-veckors returpåminnelse och sanering av anteckningar med en knapptryckning (samtidigt som adresser och \"Ring inte\"-märken behålls).",
+    "<strong>Interaktiv «Andlig trädgård» och utmärkelser:</strong> odla din trädgård, tjäna utmärkelser för att konsekvent nå mål och ställ in smarta påminnelser om andliga vanor och kalenderplaner.",
+    "<strong>Förbättrad länk för bibelstudenter och JW Library:</strong> unikt antal studenter per månad, snabb redigering/ta bort direkt från rapporten och automatisk App Store-omdirigering om JW Library inte är installerat."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Andra betalningsmetoder (Crypto · 0% avgift)",
+    "hm_kicker": "Nytt i v2.2 – v2.3 • Interaktiv förhandsgranskning",
+    "hm_title": "Hela ditt tjänsteår, en överblick.",
+    "hm_sub": "Värmekartan för 365-dagars översikt över serviceår visar din dagliga takt, kredittimmar och årliga pionjärsaldo. Håll muspekaren eller tryck på vilken dag som helst:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Totalt tjänsteår",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktiva dagar",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Inför mål",
+    "hm_hint": "Håll muspekaren eller tryck på valfri dagruta för att inspektera",
+    "hm_less": "Mindre",
+    "hm_more": "Mer",
+    "cta_h2": "Din tjänst, på rätt spår.",
+    "cta_p": "Ladda ner JW Ministry gratis för iPhone, iPad och iPhone Duo. Stöder iOS 16 och senare.",
+    "cta_meta": "Gratis för alltid · Inga annonser · 60+ språk · 100 % privat",
+    "cta_qr_lbl": "Skanna för att ladda ner",
+    "bento_head_t": "Designad in i minsta detalj.",
+    "bento_head_s": "Höjdpunkterna i JW Ministry 2.3 — snabbt, lugnt och omtänksamt utformat för Apple-enheter.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Tjänsteårsöversikt",
+        "Interaktiv 365-dagars aktivitetsvärmekarta",
+        "Se hela ditt tjänsteår på ett ögonblick, komplett med kredittimmar och banbrytande årliga summor."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Bredare stöd",
+        "iPhone, iPad och iPhone Duo",
+        "Tillgänglig på fler enheter igen med inbyggda Dynamic Island, Live Activities och vikbara layouter."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Gränssnittsspråk",
+        "Verkligen global lokalisering",
+        "Nästan dubbelt så många språk som alternativ. Widgetar och varningar matchar din enhet automatiskt."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "På enheten och offline",
+        "Privat genom design",
+        "Inga konton, inga externa servrar, noll spårare. 1-klicka på JSON + Foto-säkerhetskopiering till iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "För alltid. Noll annonser.",
+        "Inga abonnemang eller betalväggar",
+        "Varje funktion – Spiritual Garden, My Assignments och Bibelläsningsschema – är 100 % gratis."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Game changer för pionjärer",
+        "Att ha månatliga planerade timmar automatiskt summerade tillsammans med mina faktiska rapporterade timmar håller mitt 50-timmarsschema på rätt spår.",
+        "Alex · App Store"
+      ],
+      [
+        "Andlig trädgård och vanor",
+        "Att bocka av daglig text och bibelläsning med JW Library-länkar med 1 tryck gör dagliga andliga rutiner lätta.",
+        "Sarah · App Store"
+      ],
+      [
+        "Rent, snabbt och privat",
+        "Låsskärm Live Activity timer och 1-svep konvertering från kalenderplaner till Rapportposter fungerar sömlöst.",
+        "Hannah · App Store"
+      ],
+      [
+        "Bytte ut alla papperslappar",
+        "Lägenhetsgeneratorn och tidsspåraren för territoriuminnehav med sedelsanering med en knapptryckning är lysande.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dagars värmekarta är fantastisk",
+        "Serviceårsöversikten i v2.2/2.3 ser ut som en inbyggd Apple-app och motiverar verkligen konsekvens.",
+        "Daniel · App Store"
+      ],
+      [
+        "Noll annonser, 100 % offline",
+        "Ingen registrering, inga prenumerationer, fungerar i källare utan signal och återställs på några sekunder via iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kredittimmar gjorda på rätt sätt",
+        "Äntligen en app som inkluderar kredittimmar i pionjärer årligen och listar dem rent vid export av rapporter.",
+        "Nathan · App Store"
+      ],
+      [
+        "Snyggt på iPad",
+        "Att se över mitt bibellässchema och Mina uppdrag på iPad på kvällen känns lugnt och enkelt.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pausa rörelse",
+    "play_lbl": "▶ Återuppta rörelsen",
+    "pi_lbl1": "Faktiskt: 50 h / 50 h",
+    "pi_lbl2": "Tjänsteår: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1:a · 20:00 — Skicka in rapport",
+    "pi_terr": "Territorium A-8 · Byggnad 1",
+    "pi_study_b": "Njut av livet för alltid!",
+    "pi_study_t": "Lektion 24 · Avsnitt 3"
   }
 }

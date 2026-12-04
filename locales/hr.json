@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehovini, svjedoci, služba, izvještaj, područja, pionir, sati, biblija, tečaj, ponovni posjet, kalendar, mjerač, planer, bilješke",
   "nav_screens": "Snimke zaslona",
   "nav_features": "Značajke",
-  "nav_languages": "35+ Jezika",
+  "nav_languages": "60+ Jezika",
   "nav_privacy": "Privatnost",
   "nav_donate": "Podrži",
   "nav_faq": "Česta pitanja",
-  "badge": "Za iPhone i iPad • Verzija 2.0.1 • 35+ Jezika",
+  "badge": "Za iPhone i iPad • Verzija 2.3 • 60+ Jezika",
   "hero_title": "Služba, izvještaj, pioniri, područja i raspored čitanja Biblije",
   "hero_sub": "Besplatna i privatna aplikacija Jehovinih svjedoka za iPhone i iPad: mjerač vremena s widgetima, mjesečni izvještaj, kalendar pionira, kartice područja, ponovni posjeti, biblijski tečajevi, duhovne navike i čitanje Biblije.",
   "cta_appstore": "Preuzmi u App Storeu",
   "cta_donate": "Podrži autora",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Jezika sučelja",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokalno i privatno",
@@ -192,7 +192,7 @@
     "Značajka",
     "Papirnate bilješke",
     "Starije aplikacije",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -232,7 +232,7 @@
       "100% Offline i sigurno"
     ],
     [
-      "Izvorna podrška za novi iOS, iPad, OLED tamni način i 35+ jezika",
+      "Izvorna podrška za novi iOS, iPad, OLED tamni način i 60+ jezika",
       "—",
       "Ne ažurira se",
       "Moderan SwiftUI dizajn"
@@ -368,11 +368,11 @@
     "Potpuna optimizacija za najnoviji iOS i iPadOS te pojačana zaštita sigurnosnih kopija."
   ],
   "bible_page": {
-    "title": "5 varijanti rasporeda čitanja Biblije i duhovne navike | JW Ministry",
-    "desc": "Praktičan dnevni raspored čitanja Biblije za iPhone i iPad: svih 66 knjiga, 5 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
+    "title": "6 varijanti rasporeda čitanja Biblije i duhovne navike | JW Ministry",
+    "desc": "Praktičan dnevni raspored čitanja Biblije za iPhone i iPad: svih 66 knjiga, 6 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
     "h1": "5 varijanti rasporeda čitanja Biblije i duhovne navike",
-    "intro": "Praktičan dnevni raspored čitanja Biblije za iPhone i iPad: svih 66 knjiga, 5 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
-    "routes_title": "5 ugrađenih planova čitanja Biblije",
+    "intro": "Praktičan dnevni raspored čitanja Biblije za iPhone i iPad: svih 66 knjiga, 6 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
+    "routes_title": "6 ugrađenih planova čitanja Biblije",
     "s1_t": "66 knjiga Interaktivna mreža",
     "s1_d": "Označite poglavlja i pratite napredak u Hebrejskim i Kršćanskim grčkim spisima.",
     "s2_t": "Dnevne duhovne navike",
@@ -397,6 +397,10 @@
       [
         "5. Prvo najkraće",
         "Od najkraćih knjiga do najdužih za brzi osjećaj napretka."
+      ],
+      [
+        "6. Cijela Biblija u godinu dana",
+        "Pročitajte cijelu Bibliju u 365 dana — 3-4 poglavlja dnevno s jasnim dnevnim praćenjem napretka."
       ]
     ]
   },
@@ -418,5 +422,127 @@
     "unit_h": "h",
     "cta_app": "Raspored staza u JW Ministry",
     "cta_bible": "Raspored čitanja Biblije"
+  },
+  "wn_title_23": "Što je novo u verziji 2.3 (uključujući 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>Podrška za iOS 16+ & «Moji zadaci»:</strong> ponovno dostupno na više uređaja; Početni zaslon prikazuje do 3 nadolazeća zadatka (sredinom tjedna, vikendom, plus nova kategorija «Ostalo» za osobne zadatke), a mjerenje vremena (+ / −) primjenjuje se odmah.",
+    "<strong>Pregled službene godine (365-dnevna toplinska karta):</strong> interaktivna 365-dnevna toplinska karta aktivnosti s detaljnim godišnjim sažetkom službe.",
+    "<strong>«Kreditni sati» & Clean Publisher Export:</strong> pratite kreditne sate uključene u pionir godišnje ukupne iznose i navedene zasebno u izvozima izvješća, plus čisti format izvješća za izdavače.",
+    "<strong>Praćenje razdoblja zadržavanja teritorija:</strong> automatski 2-tjedni podsjetnik za povratak i čišćenje bilješke jednim dodirom (uz zadržavanje adresa i oznaka «Ne zovi»).",
+    "<strong>Interaktivni «Duhovni vrt» i nagrade:</strong> uzgajajte svoj vrt, zaradite nagrade za dosljedno postizanje ciljeva i postavite pametne podsjetnike za duhovne navike i kalendarske planove.",
+    "<strong>Poboljšana veza za Istraživače Biblije i JW Library:</strong> jedinstveni mjesečni broj učenika, brzo uređivanje/uklanjanje izravno iz izvješća i automatsko preusmjeravanje App Storea ako JW Library nije instaliran."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Ostali načini plaćanja (kripto · 0% naknade)",
+    "hm_kicker": "Novo u v2.2 – v2.3 • Interaktivni pregled",
+    "hm_title": "Cijela vaša radna godina, na prvi pogled.",
+    "hm_sub": "Toplinska karta za 365-dnevni pregled službene godine prikazuje vaš dnevni tempo, kreditne sate i godišnji pionirski saldo. Zadržite pokazivač ili dodirnite bilo koji dan:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Ukupna godina službe",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktivni dani",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Ispred cilja",
+    "hm_hint": "Zadržite pokazivač ili dodirnite bilo koji dnevni kvadrat za pregled",
+    "hm_less": "Manje",
+    "hm_more": "Više",
+    "cta_h2": "Vaše ministarstvo, na pravom putu.",
+    "cta_p": "Preuzmite JW Ministry besplatno za iPhone, iPad i iPhone Duo. Podržava iOS 16 i novije.",
+    "cta_meta": "Zauvijek besplatno · Bez oglasa · 60+ jezika · 100% privatno",
+    "cta_qr_lbl": "Skeniraj za preuzimanje",
+    "bento_head_t": "Dizajniran do najsitnijih detalja.",
+    "bento_head_s": "Najvažnije stvari JW Ministry 2.3 — brz, smiren i promišljeno izrađen za Apple uređaje.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Pregled godine službe",
+        "Interaktivna 365-dnevna toplinska karta aktivnosti",
+        "Pogledajte svoju cijelu godinu službe na prvi pogled, zajedno s kreditnim satima i pionirskim godišnjim ukupnim iznosima."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Šira podrška",
+        "iPhone, iPad i iPhone Duo",
+        "Ponovno dostupno na više uređaja s izvornim Dynamic Islandom, Live Activities i sklopivim izgledima."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Jezici sučelja",
+        "Doista globalna lokalizacija",
+        "Gotovo dvostruko više jezika nego alternativa. Widgeti i upozorenja automatski odgovaraju vašem uređaju."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Na uređaju i izvan mreže",
+        "Privatno po dizajnu",
+        "Bez računa, bez vanjskih poslužitelja, bez tragača. Sigurnosno kopiranje JSON + fotografija jednim dodirom na iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Zauvijek. Nula oglasa.",
+        "Nema pretplata ili paywalla",
+        "Svaka značajka — Duhovni vrt, Moji zadaci i Raspored čitanja Biblije — 100% je besplatna."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Promjena igre za pionire",
+        "To što se mjesečno planirani sati automatski zbrajaju uz moje stvarno prijavljene sate održava moj 50-satni raspored na pravom putu.",
+        "Alex · App Store"
+      ],
+      [
+        "Duhovni vrt i navike",
+        "Označavanje dnevnog teksta i čitanja Biblije pomoću poveznica JW knjižnice jednim dodirom olakšava dnevne duhovne rutine.",
+        "Sarah · App Store"
+      ],
+      [
+        "Čisto, brzo i privatno",
+        "Odbrojavanje aktivnosti uživo na zaključanom zaslonu i konverzija jednim prelaskom prsta iz kalendarskih planova u unose izvješća rade besprijekorno.",
+        "Hannah · App Store"
+      ],
+      [
+        "Zamijenjeni svi papirići",
+        "Generator apartmana i uređaj za praćenje razdoblja držanja teritorija s čišćenjem bilješki jednim dodirom su sjajni.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dnevna toplinska karta je sjajna",
+        "Pregled godine usluge u v2.2/2.3 izgleda kao izvorna Appleova aplikacija i stvarno motivira dosljednost.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nema oglasa, 100% offline",
+        "Nema prijave, nema pretplata, radi u podrumima bez signala i vraća se u nekoliko sekundi putem iCloud Drivea.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kreditni sati odrađeni kako treba",
+        "Napokon aplikacija koja uključuje kreditne sate u pioneer godišnje ukupne iznose i jasno ih navodi prilikom izvoza izvješća.",
+        "Nathan · App Store"
+      ],
+      [
+        "Prekrasno na iPadu",
+        "Pregledavanje mog rasporeda čitanja Biblije i Mojih zadataka na iPadu navečer djeluje mirno i bez napora.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pauziraj pokret",
+    "play_lbl": "▶ Nastavite kretanje",
+    "pi_lbl1": "Stvarno: 50 h / 50 h",
+    "pi_lbl2": "Servisna godina: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Podnesite izvješće",
+    "pi_terr": "Teritorij A-8 · Zgrada 1",
+    "pi_study_b": "Zauvijek uživajte u životu!",
+    "pi_study_t": "Lekcija 24 · Odjeljak 3"
   }
 }

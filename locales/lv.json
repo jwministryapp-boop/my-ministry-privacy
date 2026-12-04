@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "lv",
+  "og_locale": "lv_LV",
+  "name": "Latviešu",
+  "flag": "🇱🇻",
+  "title": "JW ministrija — lietotne Jehovas lieciniekiem: lauka dienests, ziņojumi un teritorijas",
+  "description": "Bezmaksas Jehovas liecinieku lietotne iPhone un iPad ierīcēm: lauka dienesta taimeris, ikmēneša atskaite, pionieru stundas, kalendārs, Bībeles lasīšanas grafiks, garīgie ieradumi un teritorijas.",
+  "keywords": "JW ministrija, Jehova, liecinieks, lauka dienests, ziņojums, taimeris, pionieris, stundas, Bībele, studijas, kalendārs, atkārtota vizīte, teritorijas, garīgie ieradumi, Bībeles lasīšanas grafiks, logrīks, plānotājs, piezīmes",
+  "nav_screens": "Lietotņu ekrāni",
+  "nav_features": "Visas funkcijas",
+  "nav_languages": "60+ valodas",
+  "nav_privacy": "Privātums",
+  "nav_donate": "Atbalsta projekts",
+  "nav_faq": "FAQ",
+  "badge": "Pieejams iPhone un iPad • Versija 2.3 • 60+ valodas",
+  "hero_title": "Lauku dienests, pionieru stundas, teritorijas un Bībeles lasīšana",
+  "hero_sub": "Bezmaksas, 100% privāta lietotne Jehovas lieciniekiem iPhone un iPad ierīcēs: tiešraides taimeris ar logrīkiem, ikmēneša atskaite, pionieru kalendārs, mājas uz māju, atkārtotas vizītes, Bībeles nodarbības, garīgie ieradumi un 66 grāmatu Bībeles lasīšanas grafiks.",
+  "cta_appstore": "Lejupielādējiet no App Store",
+  "cta_donate": "Atbalstiet izstrādātāju",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Interfeisa valodas",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Bezsaistes un privātie dati",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Vietējais SwiftUI dizains",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Bezmaksas, bez abonementiem",
+  "screens_title": "Izpētiet katru JW Ministrijas ekrānu",
+  "screens_sub": "Faktiskie ekrānuzņēmumi no lietotnes. Pārlūkojiet visus 8 ekrānus — no tiešā kalpošanas taimera un Bībeles studentu saraksta līdz celmlauža kalendāra mērķiem, teritoriju kartēm un OLED tumšajam režīmam.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Start Tab & Live Timer",
+      "Izsekojiet savu kalpošanas laiku līdz sekundei (08:04:08). Apturiet, saglabājiet ziņošanai vai atiestatiet ar vienu pieskārienu. Sesijas laikā palieliniet Bībeles nodarbības, pievienojiet konkrētus Bībeles studentus (piemēram, Aleksu), uzrakstiet sesijas piezīmes (teritorijas numurs, pavadonis) un skatiet kopējo šodien pavadīto laiku."
+    ],
+    [
+      "1-1.jpg",
+      "Garīgie ieradumi un progresa gredzeni",
+      "Izsekojiet ikdienas, iknedēļas un ikmēneša garīgajiem ieradumiem (ikdienas teksts, Bībeles lasīšana, sagatavošanās sanāksmei, ģimenes pielūgsme), atveriet ikdienas tekstu tieši JW bibliotēkā un pievienojiet pielāgotus ieradumus."
+    ],
+    [
+      "1-2.jpg",
+      "Bībeles lasīšanas grafiks",
+      "Interaktīvs visu 66 Bībeles grāmatu režģis ar 5 lasīšanas ceļiem (klasiskā, hronoloģiskā, evaņģēliju vispirms, līdzsvarotā, īsākā vispirms), pabeigšanas datuma prognozi un 1 pieskāriena lasīšanu JW bibliotēkā."
+    ],
+    [
+      "2.jpg",
+      "2. Bībeles studentu vadītājs",
+      "Saglabājiet sakārtotu sarakstu ar saviem Bībeles studentiem. Ierakstiet precīzu mācību publikāciju, stundu un sadaļu (piemēram, “Izbaudiet dzīvi mūžīgi!, 24. nodarbība, 3. sadaļa”) un pievienojiet jaunus studentus dažu sekunžu laikā."
+    ],
+    [
+      "3.jpg",
+      "3. Pakalpojuma gada un ikmēneša pārskati",
+      "Pārslēdzieties starp darba gadiem (2025.–2026., 2026.–2027.), pārraugiet kopējo darba gada stundu skaitu un atlikušās stundas, katru mēnesi pārskatiet, izmantojot detalizētus sesiju žurnālus, studiju skaitu, studentu atzīmes un kopīgojiet savu ikmēneša pārskatu 1. datumā."
+    ],
+    [
+      "4.jpg",
+      "4. Pioniera kalendārs un mērķu sasniegšana",
+      "Skatiet savu pašreizējo lomu (pastāvīgais pionieris — 50 h, palīgs 15/30 h vai izdevējs) un personīgo mēneša mērķi (piemēram, 55 h). Vizuālā progresa josla parāda šajā mēnesī pabeigtās stundas, atlikušās mēneša stundas un pilna pakalpojuma gada bilanci kopā ar jūsu ikdienas grafiku."
+    ],
+    [
+      "5.jpg",
+      "5. Teritorijas kartes un žurnāls no durvīm līdz durvīm",
+      "Pievienojiet teritoriju karšu vai ēku fotoattēlus (piem., Teritorija A-8), filtrējiet adreses un reģistrējiet katru apmeklējumu, norādot datumu, apmeklējuma statusu (\"Pirmais apmeklējums\", \"Nav mājās\", \"Atteikums\") un durvju piezīmes, piemēram, \"Nav domofona\"."
+    ],
+    [
+      "6.jpg",
+      "6. Elastīgi iestatījumi un mākoņa dublēšana",
+      "Eksportējiet vai importējiet pilnus JSON dublējumus, izmantojot augšējās mākoņa pogas. Konfigurējiet savu pakalpojumu lomu, pielāgotu ikmēneša stundu mērķi, septembra–augusta pakalpojuma gadu, mēneša 1. atskaites atgādinājumus plkst. 20:00 un paziņojumus par atkārtotu apmeklējumu pēc N dienām."
+    ],
+    [
+      "7.jpg",
+      "7. True Black OLED tumšais režīms (taimeris)",
+      "Paredzēts komfortam vakara vērošanas laikā un akumulatora taupīšanai OLED iPhone tālruņos. Augsta kontrasta purpursarkanie akcenti nodrošina skaidru kontroli jebkurā apgaismojumā."
+    ],
+    [
+      "8.jpg",
+      "8. OLED tumšais režīms (iestatījumi un mērķi)",
+      "Katrs ekrāns, lapa un logrīks nemanāmi pielāgojas iOS sistēmas gaišajam un tumšajam izskatam."
+    ]
+  ],
+  "feat_sec_title": "Viss, kas nepieciešams organizētai kalpošanai",
+  "feat_sec_sub": "Tas ir īpaši izveidots, ņemot vērā reālo izdevēju, palīgpionieru, pastāvīgo pionieru un īpašo pionieru darbplūsmu.",
+  "features": [
+    [
+      "⏱️",
+      "Viedais taimeris, logrīki un tiešraides aktivitātes",
+      "Sāciet savu ministrijas taimeri no lietotnes, sākuma ekrāna logrīka vai bloķēšanas ekrāna. Jūsu aktīvais taimeris paliek redzams dinamiskajā salā un bloķēšanas ekrānā pat tad, ja jūsu iPhone ir bloķēts."
+    ],
+    [
+      "📚",
+      "Bībeles studiju un publikāciju gaita",
+      "Saistiet Bībeles nodarbības tieši ar ikdienas atskaites ierakstiem. Izsekojiet katra skolēna vārdam un pašreizējai nodarbībai sadaļā “Izbaudi dzīvi mūžīgi!” vai kāds cits mācību palīglīdzeklis."
+    ],
+    [
+      "📊",
+      "Pakalpojumu lomas un personīgie stundu mērķi",
+      "Atbalsta izdevēju, palīgpionieru (15 vai 30 stundas), parasto pionieru (50 stundas), īpašo pionieru/misionāru (90/100 stundas), kā arī pielāgotu “Personiskā mērķa” ignorēšanu (piemēram, 55 stundas mēnesī)."
+    ],
+    [
+      "🗓️",
+      "Pakalpojuma gads (septembris–augusts) un kalendārs",
+      "Kalendārā ieplānojiet kalpošanas sanāksmes, periodiskus grafikus un ģimenes dievkalpojumus. Salīdziniet plānotās un faktiskās stundas, pārveidojiet plānotās sesijas atskaites ierakstos ar vilkšanu un izsekojiet savu ikgadējo pioniera mērķi."
+    ],
+    [
+      "🗺️",
+      "Teritorijas, dzīvokļi un atgādinājumi par apmeklējumiem",
+      "Izveidojiet kartes teritorijām, daudzstāvu daudzdzīvokļu mājām un privātmājām. Pievienojiet kartes fotoattēlus, krāsu kodu kartītes, meklējiet pēc adreses vai iedzīvotāja vārda un saņemiet automātiskus atgādinājumus par atkārtotu apmeklējumu."
+    ],
+    [
+      "🔒",
+      "100% konfidencialitāte ierīcē un pilnīgas dublējumkopijas",
+      "Bez reģistrācijas, bez kontiem, bez ārējiem serveriem un nulles analītikas. Visi ieraksti un teritorijas fotoattēli tiek saglabāti lokāli jūsu iPhone/iPad ierīcē, ar tūlītēju dublējumu eksportēšanu un atjaunošanu iCloud diskā vai failos."
+    ]
+  ],
+  "lang_sec_title": "Pilnībā lokalizēts 60+ valodās",
+  "lang_sec_sub": "Lietotnes saskarne, logrīki un paziņojumi automātiski atbilst jūsu ierīces valodai:",
+  "donate_badge": "Neatkarīgs projekts bez reklāmām",
+  "donate_title": "Atbalstīt JW ministrijas attīstību",
+  "donate_sub": "JW Ministry personīgai lietošanai izveido un uztur neatkarīgs izstrādātājs. Nav reklāmu, nav maksas līmeņu un nav abonementu. Ja lietotne atvieglo jūsu darbu, varat atbalstīt turpmākos iOS atjauninājumus un Apple izstrādātāja licences atjaunošanu.",
+  "card_fiat_title": "Atbalsts ar karti (visā pasaulē)",
+  "card_fiat_desc": "Ātrs vienreizējs padoms vai ikmēneša atbalsts no jebkuras valsts, izmantojot Boosty vai Patreon:",
+  "btn_boosty": "Atbalsts pakalpojumā Boosty (kartes / Apple Pay)",
+  "btn_patreon": "Patreon atbalsts",
+  "card_crypto_title": "Tieša kriptovalūtu pārsūtīšana (0% platformas maksa)",
+  "card_crypto_desc": "Tūlītēja pārsūtīšana tieši uz izstrādātāja maku:",
+  "usdt_label": "USDT (tikai TRC-20/TRON tīkls):",
+  "ton_label": "TON/USDT (TON tīkls):",
+  "copy_btn": "Kopēt",
+  "copied_msg": "Kopēts!",
+  "crypto_warn": "USDT (TRC-20) gadījumā sūtiet līdzekļus tikai caur TRON tīklu.",
+  "faq_title": "Bieži uzdotie jautājumi",
+  "faqs": [
+    [
+      "Kā JW kalpošana papildina JW bibliotēku Jehovas lieciniekiem?",
+      "Kamēr JW bibliotēku izmanto Bībeles lasīšanai, publikācijām un draudzes sapulcēm, JW kalpošana ir paredzēta, lai izsekotu jūsu personīgajai sludināšanai: lai reģistrētu tīruma dienesta atskaites stundas, plānotu savu parasto vai palīgpionieru grafiku (15, 30, 50 vai 100 stundas), pārvaldītu personīgos teritorijas ierakstus un izsekotu Bībeles studentiem."
+    ],
+    [
+      "Kur tiek glabāti mani ministrijas ieraksti un teritorijas piezīmes?",
+      "Tikai jūsu ierīcē (iPhone vai iPad). Lietojumprogrammai nav ārējas datu bāzes vai mākoņa servera, kas nodrošina pilnīgu jūsu personīgo piezīmju un adrešu konfidencialitāti."
+    ],
+    [
+      "Kā pārsūtīt datus uz jaunu iPhone vai iPad?",
+      "Atveriet cilni Iestatījumi un augšējā labajā stūrī pieskarieties ikonai Cloud Upload, lai eksportētu pilnu dublējuma failu (tostarp teritorijas fotoattēlus) uz iCloud Drive vai AirDrop. Jaunajā ierīcē pieskarieties mākoņa lejupielādes ikonai, lai atjaunotu visu ar vienu pieskārienu."
+    ],
+    [
+      "Kā darbojas automātiskie atkārtota apmeklējuma atgādinājumi?",
+      "Sadaļā Iestatījumi → Paziņojumi iespējojiet \"Atgādināt par atkārtotiem adrešu apmeklējumiem\" un iestatiet intervālu (piemēram, 3 dienas). Ja šajā periodā neesat reģistrējis papildu apmeklējumu uz kādu adresi, lietotne jums to uzmanīgi atgādinās."
+    ],
+    [
+      "Vai lietotne atbalsta dienesta gadu septembris–augusts?",
+      "Jā! Gan cilnē Pārskats, gan kalendāra kopsavilkumā tiek aprēķinātas mēneša un gada stundas oficiālajā septembra–augusta dienesta gadā, ieskaitot atlikušās stundas, lai sasniegtu jūsu gada pioniera mērķi."
+    ],
+    [
+      "Vai JW Ministry ir labs ServicePlanner vai MyTime aizstājējs iPhone ierīcē?",
+      "Jā! JW Ministrija tiek aktīvi uzturēta jaunākajiem iOS un iPadOS laidieniem, kas ietver tiešraides darbības bloķēšanas ekrānā un dinamiskajā salā, interaktīvus sākuma ekrāna logrīkus, daudzdzīvokļu ēkas ģeneratoru, plānotā un faktiskā kalendāra izsekošanu un iCloud Drive dublējumkopijas ar vienu pieskārienu."
+    ],
+    [
+      "Vai lietotne darbojas pilnīgi bezsaistē, kalpojot no durvīm līdz durvīm?",
+      "Pilnīgi noteikti. Visi taimeri, teritoriju kartes, dzīvokļu ieraksti un Bībeles studentu piezīmes darbojas 100% bezsaistē, neprasot mobilos datus vai Wi-Fi."
+    ],
+    [
+      "Vai es varu pārvērst kalendārā plānoto kalpošanas pasākumu par atskaites ierakstu?",
+      "Jā. Vienkārši velciet uz jebkuru plānoto ministrijas sesiju kalendārā un pieskarieties “Ziņot” — ilgums tiek automātiski reģistrēts jūsu ikmēneša pārskatā un tiek atskaitīts no atlikušajām plānotajām stundām."
+    ],
+    [
+      "Vai JW ministrija ietver Bībeles lasīšanas grafiku, kas ir integrēts JW bibliotēkā?",
+      "Jā! Sākuma ekrāna cilnē Paradumi tiek parādīts interaktīvs 66 grāmatu Bībeles lasīšanas grafiks ar 5 lasīšanas ceļiem (klasiskais, hronoloģiskais, evaņģēlijus vispirms, līdzsvarots, īsākais pirmais), pabeigšanas datuma prognozi un 1 pieskāriena saitēm “Lasīt JW bibliotēkā” nākamajai nelasītajai nodaļai un ikdienas tekstam."
+    ],
+    [
+      "Kā darbojas garīgo ieradumu izsekotājs?",
+      "Tas ļauj pārbaudīt ikdienas, iknedēļas un ikmēneša garīgos ieradumus (ikdienas teksts, Bībeles lasīšana, gatavošanās sapulcēm, personīgās mācības, ģimenes pielūgsme, JW apraide un ziņojumu iesniegšana) ar vizuāliem progresa gredzeniem un pielāgotu paradumu atbalstu."
+    ]
+  ],
+  "footer_privacy": "Privātuma politika",
+  "footer_issues": "GitHub atbalsts un atsauksmes",
+  "footer_contact": "Sazinieties ar izstrādātāju",
+  "seo_sec_title": "Radīts Jehovas liecinieku lauka dienestam un pionieru kalpošanai",
+  "seo_sec_sub": "Kā JW kalpošana palīdz sludinātājiem, palīgpionieriem, pastāvīgajiem pionieriem un īpašajiem pionieriem organizēt savu dienesta gadu.",
+  "seo_pillars": [
+    [
+      "Regulāri un īpašie pionieri (50, 90 un 100 stundas / 600 stundu dienesta gads)",
+      "Lai kalpotu kā pastāvīgajam pionierim, ir jāseko līdzi gan savam 50 stundu ikmēneša mērķim, gan 600 stundu septembra–augusta dienesta gada mērķim. JW Ministry automātiski aprēķina jūsu pabeigtās kalpošanas stundas, atlikušo mēneša bilanci un pilna darba gada progresu. Iestatiet pielāgotu personīgo mēneša mērķi (piemēram, 55 stundas), ieplānojiet kalpošanas dienas kalendārā un salīdziniet plānotās stundas ar faktisko uzrādīto laiku."
+    ],
+    [
+      "Palīgpionieri (15 un 30 stundas) un draudzes izdevēji",
+      "Vai pievienoties kādai īpašai kampaņai, rajona pārrauga apmeklējumam vai piemiņas sezonai kā palīgpionierim? Pārslēdziet savu lomu uz palīgpionieru (15 h vai 30 h) dažu sekunžu laikā. Draudzes sludinātāji var reģistrēt ikdienas kalpošanas sesijas, izsekot Bībeles studijām un iespējot automātisku paziņojumu katra mēneša 1. datumā pulksten 20:00, lai jūs nekad neaizmirstu iesniegt sludināšanas ziņojumu."
+    ],
+    [
+      "Teritorijas starp mājām, dzīvokļu ģenerators un atkārtotas vizītes",
+      "Nomainiet papīra lapiņas ar sakārtotām digitālajām teritorijas kartēm. Pievienojiet teritoriju karšu fotoattēlus, krāsu kodu kartes ar 10 stilīgām krāsām un ar vienu pieskārienu izveidojiet veselas daudzstāvu daudzdzīvokļu ēkas pēc ieejām un stāviem. Ierakstiet statusus “Pirmais apmeklējums”, “Nav mājās” vai “Atteikums”, meklējiet visās teritorijās pēc adreses vai iedzīvotāja vārda un saņemiet automātiskus atgādinājumus, kad ir pienācis laiks veikt atkārtotu apmeklējumu."
+    ],
+    [
+      "Bībeles studentu progress un mūsdienu iOS aizstāšana mantotajām lietotnēm",
+      "Saglabājiet detalizētu savu Bībeles studentu sarakstu kopā ar viņu pašreizējo studiju publikāciju (piemēram, “Izbaudi dzīvi mūžīgi!”), nodarbības numuru un sadaļu. Pievienojiet studentus tieši savai taimera sesijai, lai jūsu ikmēneša studiju skaits vienmēr būtu precīzs. Jaunākajiem iPhone un iPad modeļiem izstrādāta ar SwiftUI, JW Ministry ir ideāla moderna alternatīva tādām pārtrauktām lietotnēm kā ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant un Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "Populāri Field Service meklējumi, uz kuriem attiecas JW ministrija:",
+  "seo_tags": [
+    "Jehovas liecinieku lauka dienesta lietotne",
+    "Jehovas liecinieku sludināšanas ziņojums",
+    "Jehovas liecinieku pionieru stundas",
+    "jw regulāras pionieru stundas un grafiks",
+    "jw palīgpionieris 15 un 30 stundas",
+    "jw īpašais pionieru stundu izsekotājs",
+    "Jehovas liecinieku dienesta gads 2026",
+    "jw un kalpošanas gada plānotājs",
+    "jw lauka servisa ziņojumu lietotnes lejupielāde bez maksas",
+    "jw teritorijas pārvaldnieka lietotne iOS",
+    "pakalpojumu plānotājs jw un mans laiks jw alternatīva",
+    "jw Bībeles lasīšanas grafika lietotne",
+    "ikdienas Bībeles lasīšanas izsekotājs iPhone",
+    "jw garīgo paradumu un rutīnas izsekotājs",
+    "hronoloģiskais Bībeles lasīšanas plāns iOS"
+  ],
+  "qr_scan_title": "Skenējiet ar iPhone / iPad",
+  "qr_scan_sub": "Pavērsiet kameru, lai atvērtu to App Store",
+  "shot_lang_label": "Interfeisa valoda ekrānuzņēmumos:",
+  "comp_title": "Kāpēc izdevēji un pionieri pāriet uz JW ministriju",
+  "comp_sub": "Līdzās salīdzinājums lauka pakalpojumu izsekošanai, pionieru plānošanai un teritorijas pārvaldībai.",
+  "comp_headers": [
+    "Funkcija",
+    "Papīra piezīmju grāmatiņa",
+    "Mantotās lietotnes",
+    "JW ministrija 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Tiešraides ministrijas taimeris bloķēšanas ekrānā un dinamiskajā salā",
+      "Nē",
+      "Nē",
+      "Jā (tiešraides aktivitātes)"
+    ],
+    [
+      "Pioneer mērķu kalkulators (15, 30, 50, 100h) un 600h kalpošanas gads",
+      "Manuāls aprēķins",
+      "Daļēja",
+      "Automātiski + pielāgots mērķis"
+    ],
+    [
+      "Plānotais salīdzinājumā ar faktisko kalendāra reklāmguvumu un velciet, lai ziņotu",
+      "Nē",
+      "Nē",
+      "Iebūvēta 1 vilkšanas darbplūsma"
+    ],
+    [
+      "Daudzdzīvokļu ēku ģenerators + teritorijas fotoattēli un 10 krāsu atzīmes",
+      "Papīra lapiņas",
+      "Tikai teksts",
+      "Pilnas vizuālās kartes + meklēšana"
+    ],
+    [
+      "Atgādinājumi par atkārtotu apmeklējumu un pirmā mēneša atskaites paziņojums",
+      "Nē",
+      "Pamata",
+      "Viedie iOS paziņojumi"
+    ],
+    [
+      "100% konfidencialitāte ierīcē un pilna iCloud diska dublēšana ar fotoattēliem",
+      "Viegli zaudēt",
+      "Jaunajā iOS ierīcē bieži pārtraukumi",
+      "Bezsaistē un tūlītēja atjaunošana"
+    ],
+    [
+      "Vietējais atbalsts jaunākajām iOS, iPad, OLED tumšā režīma un 60+ valodām",
+      "—",
+      "Pārtraukts",
+      "Mūsdienu SwiftUI arhitektūra"
+    ]
+  ],
+  "filter_all": "Visi (10)",
+  "filter_light": "Gaisma (8)",
+  "filter_dark": "Tumšs (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Kas jauns versijā 2.0.1",
+  "wn_items": [
+    "Jauns garīgo ieradumu izsekotājs cilnē Sākt: ikdienas/nedēļas/mēneša progresa gredzeni, pielāgoti ieradumi, ģimenes stāvokļa iestatījums ģimenes pielūgsmei un steidzams ziņojuma atgādinājums 5. datumā.",
+    "Bībeles lasīšanas grafiks: 5 lasīšanas maršruti, nodaļu izsekošana visās 66 grāmatās, pabeigšanas datuma prognoze un saites “Lasīt JW bibliotēkā” ar vienu pieskārienu.",
+    "Divu mērķu izsekošana programmā Kalendārs un logrīki: skatiet gan savas lomas prasības (piemēram, 30 h/50 h), gan papildu personīgo mēneša mērķi dubultā progresa gredzenā.",
+    "Pilns adaptīvā izkārtojuma atbalsts salokāmiem iPhone Duo ekrāniem un iPadOS.",
+    "Iestatījumos ir pievienotas saites “Kopīgot lietotni” un “Lietotnes vietne”."
+  ],
+  "howto_name": "Kā izsekot dienesta stundām un pionieru grafiku iPhone tālrunī",
+  "howto_steps": [
+    [
+      "Iestatiet savu pakalpojumu lomu un ikmēneša mērķi",
+      "Sadaļā Iestatījumi izvēlieties Publisher, Auxiliary Pioneer (15/30 h) vai Regular Pioneer (50 h) vai iestatiet pielāgotu ikmēneša stundu mērķi."
+    ],
+    [
+      "Palaidiet tiešraides taimeri vai grafiku kalendārā",
+      "Sekojiet līdzi darbam bloķēšanas ekrānā un dinamiskajā salā vai velciet ieplānotos kalendāra pasākumus tieši savā pārskatā."
+    ],
+    [
+      "Logu teritorijas un Bībeles studijas",
+      "Ierakstiet mājas apmeklējumus, dzīvokļu statusus un pievienojiet Bībeles studentiem viņu pašreizējo stundu."
+    ],
+    [
+      "Kopīgojiet savu ikmēneša lauka dienesta ziņojumu",
+      "Mēneša 1. datumā atveriet cilni Pārskats, lai pārskatītu un kopīgotu savas stundas un Bībeles nodarbības."
+    ]
+  ],
+  "nav_comp": "Salīdzinājums",
+  "sticky_sub": "iPhone un iPad • Bezmaksas",
+  "feature_badges": [
+    "Laika izsekošana • Tiešraides aktivitātes",
+    "Bībeles studijas • Nodarbības gaita",
+    "Servisa lomas • 15/30/50/100 h",
+    "Pakalpojuma gads • Plāns salīdzinājumā ar faktisko",
+    "Teritorijas žurnāls • Meklēt un brīdinājumi",
+    "Ierīces konfidencialitāte • iCloud dublēšana"
+  ],
+  "pillar_badges": [
+    "Regulārā un īpašā pionieru kalpošana",
+    "Palīgpionieri un izdevēji",
+    "Mājas uz māju un personīgās teritorijas",
+    "Bībeles studijas un mūsdienīgs iOS dizains"
+  ],
+  "pillar_Checklists": [
+    [
+      "Automātiska 50 h mēnesī un 600 h septembra–augusta ekspluatācijas gada izsekošana",
+      "Pielāgota mēneša stundu mērķa ignorēšana (piemēram, 55 h/mēnesī)",
+      "Divkārša norises josla, kurā tiek salīdzinātas plānotās un ziņotās stundas"
+    ],
+    [
+      "Ar vienu pieskārienu pārslēdzieties uz 15 h vai 30 h Auxiliary Pioneer mērķiem",
+      "Tūlītēja ikmēneša pārskatu formatēšana un kopīgošana pirmajā datumā",
+      "Maigs atgādinājuma paziņojums katra mēneša 1. datumā plkst. 20:00"
+    ],
+    [
+      "Daudzstāvu dzīvokļu ģenerators pie ieejām un stāviem",
+      "Teritorijas kartes fotoattēli, 10 krāsu motīvi un tūlītēja iedzīvotāju/adreses meklēšana",
+      "Automātiski atgādinājumi par atkārtotu apmeklējumu pēc jūsu izvēlētā dienu skaita"
+    ],
+    [
+      "Izsekojiet precīzām nodarbībām sadaļā \"Izbaudiet dzīvi mūžīgi!\" katram studentam",
+      "Izstrādāts operētājsistēmai iOS un iPadOS ar Dynamic Island un OLED tumšo režīmu",
+      "Pilnīga moderna mantoto ServicePlanner un MyTime lietotņu nomaiņa"
+    ]
+  ],
+  "rev_title": "Iecienījuši Publishers & Pioneers Worldwide",
+  "rev_sub": "Patiesas atsauksmes no brāļiem un māsām, kuri izmanto JW kalpošanu ikdienas sludināšanā.",
+  "reviews": [
+    [
+      "Alekss, pastāvīgais pionieris",
+      "Ikmēneša plānoto stundu automātiska summēšana kalendārā kopā ar manām faktiskajām uzrādītajām stundām var mainīt manu 50 stundu grafiku."
+    ],
+    [
+      "Sāra, palīgpioniere",
+      "Bloķēšanas ekrāna reāllaika aktivitāšu taimeris un 1 vilkšanas pārvēršana no kalendāra plāniem uz pārskatu ierakstiem padara izsekošanu 15 un 30 stundas bez piepūles. Tīrs, ātrs un 100% privāts."
+    ],
+    [
+      "Dāvids, draudzes izdevējs",
+      "Daudzdzīvokļu mājas ģenerators un tūlītējas meklēšanas piezīmes teritorijā aizstāja visas manas papīra lapiņas. Atgādinājumi par atkārtotām vizītēm palīdz man nekad nepalaist garām kādu turpmāko darbību."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Automātiska mēneša plānoto stundu kopējā summa kalendārā ar dubultu plānoto un faktisko progresa joslu.",
+    "Jebkuras ieplānotās Kalendāra kalpošanas sesijas konvertēšana ar 1 vilkšanu tieši ikmēneša pārskata ierakstā.",
+    "Tūlītēja meklēšana pēc adreses vai iedzīvotāja vārda visās teritorijās, kā arī 10 krāsu motīvi teritoriju kartēm.",
+    "Gaidāmā pakalpojuma gada (2026–2027) atbalsts cilnē Pārskats ar gludu gada bilances kopsavilkumu.",
+    "Pilnīga optimizācija jaunākajiem iOS un iPadOS laidieniem un uzlabota ierīces dublējuma aizsardzība."
+  ],
+  "bible_page": {
+    "title": "6 Bībeles lasīšanas grafika plāni un garīgo paradumu izsekotājs | JW ministrija",
+    "desc": "Ērts ikdienas Bībeles lasīšanas grafiks iPhone un iPad ierīcēm: visas 66 grāmatas, 6 plāni (klasiskā, hronoloģiskā un vairāk), pabeigšanas prognoze un JW bibliotēkas integrācija.",
+    "h1": "Bībeles lasīšanas grafiks un garīgo ieradumu izsekotājs",
+    "intro": "Izsekojiet katru nodaļu visās 66 Bībeles grāmatās, izvēlieties kādu no 6 lasīšanas plāniem, skatiet plānoto pabeigšanas datumu un atveriet nākamo nelasīto nodaļu vai ikdienas tekstu tieši JW bibliotēkā.",
+    "routes_title": "6 iebūvēti Bībeles lasīšanas plāni",
+    "s1_t": "66 grāmatas Interaktīvais režģis",
+    "s1_d": "Pārbaudiet nodaļas un sekojiet līdzi progresam Ebreju un Kristiešu grieķu rakstos.",
+    "s2_t": "Ikdienas garīgie ieradumi",
+    "s2_d": "Progresa zvani par dienu, nedēļu un mēnesi, kā arī ar vienu pieskārienu ikdienas tekstam JW bibliotēkā.",
+    "routes": [
+      [
+        "1. Klasika",
+        "No 1. Mozus grāmatas līdz Atklāsmes grāmatai — secīga visas Bībeles lasīšana."
+      ],
+      [
+        "2. Hronoloģiski",
+        "Grāmatas sakārtotas vēsturisko notikumu un rakstības secībā."
+      ],
+      [
+        "3. Vispirms evaņģēliji",
+        "Sāciet ar Kristiešu grieķu rakstiem, pēc tam pārejiet uz Ebreju rakstiem."
+      ],
+      [
+        "4. Balanced Mix",
+        "Pārmaiņus vēsture, dzeja un evaņģēliji ikdienas daudzveidībai."
+      ],
+      [
+        "5. Īsākais pirmais",
+        "No īsākajām grāmatām līdz garākajām, lai ātri sajustu progresu."
+      ],
+      [
+        "6. Visa Bībele gadā",
+        "Lasiet visu Bībeli 365 dienās — 3–4 nodaļas dienā, izmantojot skaidru ikdienas progresa sekotāju."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioneer grafika kalkulators (15, 30, 50 un 600 stundas) | JW ministrija",
+    "desc": "Bezmaksas tiešsaistes pionieru stundu kalkulators Jehovas lieciniekiem. Aprēķiniet savu iknedēļas un ikdienas lauka dienesta grafiku 15 h, 30 h palīgdarbībā vai 50 h regulārajam pionierim (600 h dienesta gadā).",
+    "h1": "Pioneer grafiku kalkulators",
+    "intro": "Plānojiet savas lauka dienesta stundas 15 h vai 30 h palīgpionierim, 50 h regulārajam pionierim (600 stundas dienesta gadā) vai pielāgotu mērķi.",
+    "label_goal": "Mēneša mērķis",
+    "opt_15": "Palīgpionieris — 15 h/mēn",
+    "opt_30": "Palīgpionieris — 30 h/mēn",
+    "opt_50": "Regulārais Pioneer — 50 h/mēn",
+    "opt_90": "Special Pioneer — 90 h/mēn",
+    "opt_100": "Special Pioneer — 100 h/mēn",
+    "label_days": "Kalpošanas dienas nedēļā",
+    "res_week": "Stundas nedēļā",
+    "res_day": "Stundas kalpošanas dienā",
+    "res_year": "Par kalpošanas gadu",
+    "unit_h": "h",
+    "cta_app": "Trases grafiks JW Ministrijā",
+    "cta_bible": "Bībeles lasīšanas grafiks"
+  },
+  "wn_title_23": "Kas jauns versijā 2.3 (t.sk. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ atbalsts un “Mani uzdevumi”:</strong> atkal pieejami vairākās ierīcēs; Sākuma ekrānā tiek parādīti līdz 3 gaidāmajiem uzdevumiem (nedēļas vidus, nedēļas nogale, kā arī jauna kategorija \"Cits\" personiskajiem uzdevumiem), un taimera tabletes (+ / −) tiek piemērotas nekavējoties.",
+    "<strong>Pakalpojuma gada pārskats (365 dienu siltuma karte):</strong> interaktīva 365 dienu aktivitāšu karte ar detalizētu gada ministrijas kopsavilkumu.",
+    "<strong>“Kredītstundas” un tīrs izdevēju eksports:</strong> izsekojiet kredītstundas, kas iekļautas pionieru gada kopsummā un atsevišķi uzskaitītas pārskatu eksportēšanā, kā arī tīrs pārskata formāts izdevējiem.",
+    "<strong>Teritorijas aizturēšanas perioda izsekotājs:</strong> automātisks 2 nedēļu atgriešanās atgādinājums un piezīmju tīrīšana ar vienu pieskārienu (saglabājot adreses un atzīmes “Nezvanīt”).",
+    "<strong>Interaktīvs \"Garīgais dārzs\" un balvas:</strong> audzējiet savu dārzu, nopelniet balvas par konsekventu mērķu sasniegšanu un iestatiet gudrus atgādinājumus par garīgajiem ieradumiem un kalendāra plāniem.",
+    "<strong>Uzlabota Bībeles studentu un JW bibliotēkas saite:</strong> unikāls studentu skaits mēnesī, ātra rediģēšana/noņemšana tieši no pārskata un automātiska App Store novirzīšana, ja JW bibliotēka nav instalēta."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Citas maksājuma metodes (kriptonauda · 0% maksa)",
+    "hm_kicker": "Jaunums versijā v2.2 – v2.3 • Interaktīvais priekšskatījums",
+    "hm_title": "Īsumā par visu jūsu kalpošanas gadu.",
+    "hm_sub": "365 dienu pakalpojuma gada pārskata siltuma kartē ir redzams jūsu ikdienas temps, kredītstundas un gada pionieru atlikums. Virziet kursoru vai pieskarieties jebkurā dienā:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Pakalpojuma gads Kopā",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktīvās dienas",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Pirms mērķa",
+    "hm_hint": "Virziet kursoru vai pieskarieties jebkuram dienas laukumam, lai to pārbaudītu",
+    "hm_less": "Mazāk",
+    "hm_more": "Vairāk",
+    "cta_h2": "Jūsu ministrija uz pareizā ceļa.",
+    "cta_p": "Lejupielādējiet JW Ministry bez maksas iPhone, iPad un iPhone Duo. Atbalsta iOS 16 un jaunākas versijas.",
+    "cta_meta": "Bezmaksas uz visiem laikiem · Bez reklāmām · 60+ valodas · 100% privāts",
+    "cta_qr_lbl": "Skenējiet, lai lejupielādētu",
+    "bento_head_t": "Izstrādāts līdz mazākajai detaļai.",
+    "bento_head_s": "JW Ministry 2.3 galvenās iezīmes — ātra, mierīga un pārdomāti izstrādāta Apple ierīcēm.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Pakalpojuma gada pārskats",
+        "Interaktīva 365 dienu aktivitātes siltuma karte",
+        "Vienā mirklī skatiet visu savu nostrādāto gadu, kopā ar kredītstundām un pionieru gada kopsummu."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Plašāks atbalsts",
+        "iPhone, iPad un iPhone Duo",
+        "Atkal pieejams vairākās ierīcēs ar vietējo Dynamic Island, tiešraides aktivitātēm un salokāmiem izkārtojumiem."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Interfeisa valodas",
+        "Patiesi globāla lokalizācija",
+        "Gandrīz divreiz vairāk valodu nekā alternatīvas. Logrīki un brīdinājumi automātiski saskaņo jūsu ierīci."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Ierīcē un bezsaistē",
+        "Privāti pēc dizaina",
+        "Nav kontu, nav ārējo serveru, nav izsekotāju. Viena pieskāriena JSON + fotoattēlu dublēšana iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Uz visiem laikiem. Nulle reklāmu.",
+        "Nav abonementu vai maksas sienu",
+        "Katra funkcija — Garīgais dārzs, Mani uzdevumi un Bībeles lasīšanas grafiks — ir 100% bezmaksas."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Spēļu mainītājs pionieriem",
+        "Ikmēneša plānoto stundu automātiska summēšana kopā ar manām faktiskajām uzrādītajām stundām nodrošina manu 50 stundu grafiku.",
+        "Alex · App Store"
+      ],
+      [
+        "Garīgais dārzs un ieradumi",
+        "Ikdienas teksta un Bībeles lasīšanas pārbaudīšana, izmantojot vienu pieskārienu JW Library saitēm, atvieglo ikdienas garīgo darbību.",
+        "Sarah · App Store"
+      ],
+      [
+        "Tīrs, ātrs un privāts",
+        "Bloķēšanas ekrāna tiešraides taimeris un 1 vilkšanas pārvēršana no kalendāra plāniem uz pārskatu ierakstiem darbojas nevainojami.",
+        "Hannah · App Store"
+      ],
+      [
+        "Nomainītas visas papīra lapiņas",
+        "Dzīvokļa ģenerators un teritorijas turēšanas perioda izsekotājs ar viena pieskāriena piezīmju tīrīšanu ir izcili.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 dienu siltuma karte ir lieliska",
+        "Pakalpojuma gada pārskats versijā 2.2/2.3 izskatās kā vietējā Apple lietotne un patiešām motivē konsekvenci.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nulle reklāmu, 100% bezsaistē",
+        "Nav reģistrēšanās, nav abonementu, darbojas pagrabos bez signāla un tiek atjaunots dažu sekunžu laikā, izmantojot iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kredīta stundas nokārtotas pareizi",
+        "Visbeidzot, programma, kurā ir iekļautas kredītstundas pirmajās gada summās un tās ir skaidri norādītas, eksportējot pārskatus.",
+        "Nathan · App Store"
+      ],
+      [
+        "Lieliski iPad",
+        "Pārskatot savu Bībeles lasīšanas grafiku un Manus uzdevumus iPad vakarā, jūtos mierīgs un bez piepūles.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Apturēt kustību",
+    "play_lbl": "▶ Atsākt kustību",
+    "pi_lbl1": "Faktiskais: 50 h / 50 h",
+    "pi_lbl2": "Servisa gads: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Iesniegt ziņojumu",
+    "pi_terr": "Teritorija A-8 · 1. ēka",
+    "pi_study_b": "Izbaudi dzīvi mūžīgi!",
+    "pi_study_t": "24. nodarbība · 3. sadaļa"
+  }
+}

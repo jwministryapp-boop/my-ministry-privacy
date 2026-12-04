@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, Jehova, liudytojas, lauko tarnyba, ataskaita, laikmatis, pionierius, valandos, Biblija, studijos, kalendorius, pakartotinis apsilankymas, teritorijos, dvasiniai įpročiai, Biblijos skaitymo tvarkaraštis, valdiklis, planuotojas, užrašai",
   "nav_screens": "App Screens",
   "nav_features": "All Features",
-  "nav_languages": "35+ Languages",
+  "nav_languages": "60+ Languages",
   "nav_privacy": "Privatumas",
   "nav_donate": "Paramos projektas",
   "nav_faq": "FAQ",
-  "badge": "Available for iPhone & iPad • Version 2.0.1 • 35+ Languages",
+  "badge": "Available for iPhone & iPad • Version 2.3 • 60+ Languages",
   "hero_title": "Field Service, Pioneer Hours, Territories & Bible Reading",
   "hero_sub": "Free, 100% private app for Jehovah's Witnesses on iPhone and iPad: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.",
   "cta_appstore": "Download on the App Store",
   "cta_donate": "Palaikykite kūrėją",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Sąsajos kalbos",
   "stat_2_val": "100%",
   "stat_2_lbl": "Neprisijungus ir privatūs duomenys",
@@ -114,7 +114,7 @@
       "Jokios registracijos, jokių paskyrų, jokių išorinių serverių ir nulio analizės. Visi įrašai ir teritorijos nuotraukos lieka vietoje jūsų iPhone / iPad, greitai eksportuojant ir atkuriant atsargines kopijas į iCloud diską arba failus."
     ]
   ],
-  "lang_sec_title": "Fully Localized into 35+ Languages",
+  "lang_sec_title": "Fully Localized into 60+ Languages",
   "lang_sec_sub": "Programos sąsaja, valdikliai ir pranešimai automatiškai atitinka jūsų įrenginio kalbą:",
   "donate_badge": "Nepriklausomas projektas be skelbimų",
   "donate_title": "Remti JW Ministry plėtrą",
@@ -223,7 +223,7 @@
     "Feature",
     "Popierinis užrašų knygelė",
     "Pasenusios programos",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -399,11 +399,11 @@
     "Full optimization for the latest iOS & iPadOS releases and enhanced on-device backup protection."
   ],
   "bible_page": {
-    "title": "5 Biblijos skaitymo tvarkaraščio planai ir dvasinių įpročių stebėjimo priemonė | JW Ministry",
-    "desc": "Patogus kasdienis Biblijos skaitymo grafikas iPhone ir iPad: visos 66 knygos, 5 planai (klasikinis, chronologinis ir kt.), užbaigimo prognozė ir JW Library integracija.",
+    "title": "6 Biblijos skaitymo tvarkaraščio planai ir dvasinių įpročių stebėjimo priemonė | JW Ministry",
+    "desc": "Patogus kasdienis Biblijos skaitymo grafikas iPhone ir iPad: visos 66 knygos, 6 planai (klasikinis, chronologinis ir kt.), užbaigimo prognozė ir JW Library integracija.",
     "h1": "Biblijos skaitymo tvarkaraštis ir dvasinių įpročių stebėjimo priemonė",
-    "intro": "Stebėkite kiekvieną skyrių visose 66 Biblijos knygose, pasirinkite iš 5 skaitymo planų, peržiūrėkite numatomą baigimo datą ir atidarykite kitą neskaitytą skyrių arba kasdienį tekstą tiesiai JW Library.",
-    "routes_title": "5 integruoti Biblijos skaitymo planai",
+    "intro": "Stebėkite kiekvieną skyrių visose 66 Biblijos knygose, pasirinkite iš 6 skaitymo planų, peržiūrėkite numatomą baigimo datą ir atidarykite kitą neskaitytą skyrių arba kasdienį tekstą tiesiai JW Library.",
+    "routes_title": "6 integruoti Biblijos skaitymo planai",
     "s1_t": "66 knygų interaktyvus tinklelis",
     "s1_d": "Peržiūrėkite skyrius ir stebėkite pažangą hebrajų ir krikščionių graikiškuose Raštuose.",
     "s2_t": "Kasdieniai dvasiniai įpročiai",
@@ -428,6 +428,10 @@
       [
         "5. Shortest First",
         "From the shortest books to the longest for a quick sense of progress."
+      ],
+      [
+        "6. Visa Biblija per metus",
+        "Perskaitykite visą Bibliją per 365 dienas – 3–4 skyrius per dieną naudodami aiškų kasdienės pažangos stebėjimo priemonę."
       ]
     ]
   },
@@ -449,5 +453,127 @@
     "unit_h": "h",
     "cta_app": "Trasos tvarkaraštis JW Ministry",
     "cta_bible": "Biblijos skaitymo tvarkaraštis"
+  },
+  "wn_title_23": "Kas naujo 2.3 versijoje (įskaitant 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>„iOS 16+“ palaikymas ir „Mano užduotys“:</strong> vėl pasiekiama daugiau įrenginių; Pradiniame ekrane rodomos iki 3 būsimų užduočių (savaitės vidurys, savaitgalis ir nauja kategorija „Kita“ asmeninėms užduotims), o laikmačio tabletės (+ / −) taikomos nedelsiant.",
+    "<strong>Paslaugų metų apžvalga (365 dienų šilumos žemėlapis):</strong> interaktyvus 365 dienų veiklos planas su išsamia kasmetine ministerijos santrauka.",
+    "<strong>„Kredito valandos“ ir švarus leidėjo eksportas:</strong> stebėkite kredito valandas, įtrauktas į pirmaujančias metines sumas ir nurodytas atskirai eksportuojant ataskaitas, taip pat švarus leidėjų ataskaitos formatas.",
+    "<strong>Teritorijos laikymo laikotarpio stebėjimo priemonė:</strong> automatinis 2 savaičių grįžimo priminimas ir užrašų išvalymas vienu paspaudimu (išsaugant adresus ir „Neskambinti“ žymas).",
+    "<strong>Interaktyvus „Dvasinis sodas“ ir apdovanojimai:</strong> auginkite savo sodą, gaukite apdovanojimų už nuolatinį tikslų siekimą ir nustatykite protingus priminimus apie dvasinius įpročius ir kalendorinius planus.",
+    "<strong>Patobulinta Biblijos studentų ir JW bibliotekos nuoroda:</strong> unikalus mėnesinis studentų skaičius, greitas redagavimas / pašalinimas tiesiai iš ataskaitos ir automatinis programų parduotuvės peradresavimas, jei JW biblioteka neįdiegta."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Kiti mokėjimo būdai (kriptovaliuta · 0 % mokestis)",
+    "hm_kicker": "Naujiena v2.2 – v2.3 • Interaktyvi peržiūra",
+    "hm_title": "Visus jūsų tarnavimo metus iš pirmo žvilgsnio.",
+    "hm_sub": "365 dienų tarnavimo metų apžvalgos šilumos žemėlapis rodo jūsų dienos tempą, kredito valandas ir metinį pionierių balansą. Užveskite pelės žymeklį arba bakstelėkite bet kurią dieną:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Tarnavimo metai Iš viso",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktyvios dienos",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Prieš tikslą",
+    "hm_hint": "Užveskite pelės žymeklį arba bakstelėkite bet kurį dienos kvadratą, kad patikrintumėte",
+    "hm_less": "Mažiau",
+    "hm_more": "Daugiau",
+    "cta_h2": "Jūsų ministerija, teisinga.",
+    "cta_p": "Atsisiųskite „JW Ministry“ nemokamai, skirtus „iPhone“, „iPad“ ir „iPhone Duo“. Palaiko iOS 16 ir naujesnes versijas.",
+    "cta_meta": "Nemokama visam laikui · Nėra skelbimų · 35 ir daugiau kalbų · 100% privatu",
+    "cta_qr_lbl": "Nuskaityti atsisiųsti",
+    "bento_head_t": "Sukurta iki smulkiausių detalių.",
+    "bento_head_s": "„JW Ministry 2.3“ svarbiausi dalykai – greitas, ramus ir apgalvotai sukurtas „Apple“ įrenginiams.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Tarnavimo metų apžvalga",
+        "Interaktyvus 365 dienų veiklos šilumos žemėlapis",
+        "Vienu žvilgsniu peržiūrėkite visus savo tarnybos metus kartu su kredito valandomis ir pirmaujančiomis metinėmis sumomis."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Platesnis palaikymas",
+        "iPhone, iPad ir iPhone Duo",
+        "Vėl pasiekiama daugiau įrenginių su vietine „Dynamic Island“, tiesiogine veikla ir sulankstomu išdėstymu."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Sąsajos kalbos",
+        "Tikrai globali lokalizacija",
+        "Beveik dvigubai daugiau kalbų nei alternatyvų. Valdikliai ir įspėjimai automatiškai atitinka jūsų įrenginį."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Įrenginyje ir neprisijungus",
+        "Privatus pagal dizainą",
+        "Nėra paskyrų, jokių išorinių serverių, nulis stebėjimo priemonių. 1 bakstelėkite JSON + nuotraukų atsarginę kopiją „iCloud Drive“."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Amžinai. Nulis skelbimų.",
+        "Jokių prenumeratų ar mokamų sienų",
+        "Kiekviena funkcija – „Dvasinis sodas“, „Mano užduotys“ ir „Biblijos skaitymo tvarkaraštis“ – yra 100 % nemokama."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Žaidimų keitiklis pionieriams",
+        "Automatiškai susumavus mėnesines suplanuotas valandas kartu su mano faktinėmis praneštomis valandomis, mano 50 valandų tvarkaraštis yra tinkamas.",
+        "Alex · App Store"
+      ],
+      [
+        "Dvasinis sodas ir įpročiai",
+        "Kasdieninio teksto ir Biblijos skaitymo patikrinimas naudojant JW Library nuorodas vienu bakstelėjimu palengvina kasdienę dvasinę veiklą.",
+        "Sarah · App Store"
+      ],
+      [
+        "Švaru, greita ir privatu",
+        "Užrakinimo ekrano tiesioginės veiklos laikmatis ir 1 perbraukimo konvertavimas iš kalendoriaus planų į ataskaitų įrašus veikia sklandžiai.",
+        "Hannah · App Store"
+      ],
+      [
+        "Pakeisti visi popieriaus lapeliai",
+        "Buto generatorius ir teritorijos laikymo laikotarpio stebėjimo priemonė su užrašų valymu vienu paspaudimu yra puikūs.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365 dienų šilumos žemėlapis yra nuostabus",
+        "Paslaugos metų apžvalga 2.2/2.3 versijose atrodo kaip savoji Apple programa ir tikrai skatina nuoseklumą.",
+        "Daniel · App Store"
+      ],
+      [
+        "Nulis skelbimų, 100 % neprisijungus",
+        "Nereikia prisiregistruoti, nėra prenumeratos, veikia rūsiuose be signalo ir atkuriama per kelias sekundes naudojant „iCloud Drive“.",
+        "Rachel · App Store"
+      ],
+      [
+        "Tinkamai atliktos kredito valandos",
+        "Pagaliau programa, kuri įtraukia kredito valandas į pirmaujančias metines sumas ir aiškiai jas išvardija eksportuojant ataskaitas.",
+        "Nathan · App Store"
+      ],
+      [
+        "Puikus iPad",
+        "Vakare „iPad“ peržvelgdamas Biblijos skaitymo tvarkaraštį ir „Mano užduotis“ jaučiuosi ramus ir lengvas.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Pristabdyti judesį",
+    "play_lbl": "▶ Tęsti judėjimą",
+    "pi_lbl1": "Faktinis: 50 val. / 50 val",
+    "pi_lbl2": "Tarnavimo metai: 604 / 600 val",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1 d. · 20:00 — Pateikite ataskaitą",
+    "pi_terr": "Teritorija A-8 · 1 korpusas",
+    "pi_study_b": "Mėgaukitės gyvenimu amžinai!",
+    "pi_study_t": "24 pamoka · 3 skyrius"
   }
 }

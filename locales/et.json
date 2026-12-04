@@ -1,0 +1,579 @@
+{
+  "shot_folder": "English",
+  "html_lang": "et",
+  "og_locale": "et_EE",
+  "name": "Eesti",
+  "flag": "🇪🇪",
+  "title": "JW ministeerium – rakendus Jehoova tunnistajatele: väliteenistus, aruanne ja territooriumid",
+  "description": "Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid.",
+  "keywords": "JW ministeerium, Jehoova, tunnistaja, väliteenistus, aruanne, taimer, pioneer, tunnid, piibel, uurimine, kalender, korduskülastus, territooriumid, vaimsed harjumused, piibli lugemise ajakava, vidin, planeerija, märkmed",
+  "nav_screens": "Rakenduste ekraanid",
+  "nav_features": "Kõik funktsioonid",
+  "nav_languages": "60+ keelt",
+  "nav_privacy": "Privaatsus",
+  "nav_donate": "Toetusprojekt",
+  "nav_faq": "KKK",
+  "badge": "Saadaval iPhone'i ja iPadi jaoks • Versioon 2.3 • 60+ keelt",
+  "hero_title": "Väliteenistus, pioneeritunnid, territooriumid ja piiblilugemine",
+  "hero_sub": "Tasuta 100% privaatne rakendus Jehoova tunnistajatele iPhone'is ja iPadis: reaalajas teenistuse taimer koos vidinatega, kuuaruanne, pioneerikalender, majast majja territooriumid, korduskülastused, piibliuurimised, vaimsed harjumused ja 66-raamatuline piibli lugemise ajakava.",
+  "cta_appstore": "Laadige alla App Store'ist",
+  "cta_donate": "Toetage arendajat",
+  "stat_1_val": "60+",
+  "stat_1_lbl": "Liidese keeled",
+  "stat_2_val": "100%",
+  "stat_2_lbl": "Võrguühenduseta ja privaatsed andmed",
+  "stat_3_val": "iOS & iPad",
+  "stat_3_lbl": "Native SwiftUI disain",
+  "stat_4_val": "0 Ads",
+  "stat_4_lbl": "Tasuta, tellimusi pole",
+  "screens_title": "Avastage JW ministeeriumi kõiki ekraane",
+  "screens_sub": "Tegelikud ekraanipildid rakendusest. Sirvige kõiki 8 ekraani – alates reaalajas teenistustaimest ja piibliõpilaste loendist kuni teerajajate kalendri eesmärkide, territooriumikaartide ja OLED-i tumeda režiimini.",
+  "shots": [
+    [
+      "1.jpg",
+      "1. Käivitage vahekaart ja reaalajas taimer",
+      "Jälgige oma teenistusaega kuni sekundini (08:04:08). Peatage, salvestage teatamiseks või lähtestage ühe puudutusega. Suurendage seansi ajal piibliõpinguid, lisage konkreetsed piibliõpilased (nt Alex), kirjutage seansi märkmeid (territooriumi number, kaaslane) ja vaadake kogu täna veedetud aega."
+    ],
+    [
+      "1-1.jpg",
+      "Vaimsed harjumused ja edusammud",
+      "Jälgige igapäevaseid, iganädalasi ja igakuiseid vaimseid harjumusi (päevatekst, piiblilugemine, koosoleku ettevalmistamine, perejumalateenistus), avage päevatekst otse JW raamatukogus ja lisage kohandatud harjumusi."
+    ],
+    [
+      "1-2.jpg",
+      "Piibli lugemise ajakava",
+      "Interaktiivne ruudustik kõigist 66 piibliraamatust koos 5 lugemisviisiga (klassikaline, kronoloogiline, evangeeliumid enne, tasakaalustatud, lühim enne), valmimiskuupäeva prognoos ja ühe puudutusega lugemine JW raamatukogus."
+    ],
+    [
+      "2.jpg",
+      "2. Piibliõpilaste juht",
+      "Pidage korrastatud nimekirja oma piibliõpilastest. Salvestage täpne õppepublikatsioon, õppetund ja jaotis (näiteks: „Naudi elu igavesti!, 24. õppetund, 3. jaotis”) ja lisage uusi õpilasi sekunditega."
+    ],
+    [
+      "3.jpg",
+      "3. Kasutusaasta ja igakuised aruanded",
+      "Vahetage teenistusaastaid (2025–2026, 2026–2027), jälgige tööaastate kogutunde ja järelejäänud tunde, vaadake iga kuu üksikasjalike seansside logide, õppeloendite ja õpilaste siltidega ning jagage oma igakuist aruannet 1. kuupäeval."
+    ],
+    [
+      "4.jpg",
+      "4. Pioneeri kalender ja eesmärgi edenemine",
+      "Vaadake oma praegust rolli (tavapioneer – 50 h, abiteenistus 15/30 h või väljaandja) ja isiklikku kuueesmärki (nt 55 tundi). Visuaalne edenemisriba näitab selle kuu töötunde, järelejäänud kuutunde ja kogu teenindusaasta saldot koos teie päevakavaga."
+    ],
+    [
+      "5.jpg",
+      "5. Territooriumi kaardid ja uksest ukseni logi",
+      "Lisage fotosid territooriumi kaartidest või hoonetest (nt territoorium A-8), filtreerige aadresse ja logige iga külastus kuupäeva, külastuse olekuga (\"Esimene külastus\", \"Pole kodus\", \"Keeldumine\") ja ukseava märkmed, nagu \"Sisekõne puudub\"."
+    ],
+    [
+      "6.jpg",
+      "6. Paindlikud sätted ja pilvvarundamine",
+      "Eksportige või importige JSON-i täielikud varukoopiad ülemiste pilve nuppude kaudu. Seadistage oma teenindusroll, kohandatud kuutundide sihtmärk, september–august teenindusaasta, kuu 1. aruande meeldetuletused kell 20:00 ja korduskülastuste teatised N päeva pärast."
+    ],
+    [
+      "7.jpg",
+      "7. True Black OLED tume režiim (taimer)",
+      "Mõeldud mugavaks õhtuseks tunnistajaks ja OLED iPhone'ide aku säästmiseks. Suure kontrastsusega lillad aktsendid hoiavad juhtnupud selged igas valgustuses."
+    ],
+    [
+      "8.jpg",
+      "8. OLED-i tume režiim (seaded ja eesmärgid)",
+      "Iga ekraan, leht ja vidin kohandub sujuvalt iOS-i süsteemi heledate ja tumedate välimustega."
+    ]
+  ],
+  "feat_sec_title": "Kõik, mida vajate organiseeritud teenimiseks",
+  "feat_sec_sub": "Loodud spetsiaalselt väljaandjate, abipioneeride, tavapioneeride ja eripioneeride tegeliku töövoo ümber.",
+  "features": [
+    [
+      "⏱️",
+      "Nutikas taimer, vidinad ja reaalajas tegevused",
+      "Käivitage oma ministeeriumi taimer rakendusest, avakuva vidinast või lukustuskuvast. Teie aktiivne taimer jääb dünaamilisel saarel ja lukustuskuval nähtavaks isegi siis, kui teie iPhone on lukus."
+    ],
+    [
+      "📚",
+      "Piibliuurimise ja avaldamise edenemine",
+      "Linkige piibliuuringud otse oma igapäevaste aruannete kirjetega. Jälgige iga õpilase nime ja praegust õppetundi jaotises „Naudi elu igavesti!” või mõni muu õppevahend."
+    ],
+    [
+      "📊",
+      "Teenindusrollid ja isiklikud tunnieesmärgid",
+      "Toetab väljaandjat, abipioneeri (15 või 30 tundi), tavapioneeri (50 tundi), eripioneeri/misjonäri (90/100 tundi) ja kohandatud „isikliku sihtmärgi” alistamist (nt 55 tundi kuus)."
+    ],
+    [
+      "🗓️",
+      "Teenindusaasta (september–aug) ja kalender",
+      "Planeerige kalendrisse teenistuskoosolekud, korduvad ajakavad ja perejumalateenistus. Võrrelge planeeritud ja tegelikke tunde, teisendage kavandatud seansid ühe pühkimisega aruandekirjeteks ja jälgige oma iga-aastast teerajaja eesmärki."
+    ],
+    [
+      "🗺️",
+      "Territooriumid, korterid ja külastuste meeldetuletused",
+      "Looge kaarte territooriumide, mitmekorruseliste kortermajade ja eramajade jaoks. Lisage kaardifotosid, värvikoodikaarte, otsige aadressi või elaniku nime järgi ja saate automaatseid meeldetuletusi korduskülastuste tegemiseks."
+    ],
+    [
+      "🔒",
+      "100% seadmesisene privaatsus ja täielikud varukoopiad",
+      "Pole registreerimist, kontosid, väliseid servereid ja nullanalüüsi. Kõik kirjed ja territooriumi fotod jäävad teie iPhone'i/iPadi lokaalselt, tagades kohese varukoopia eksportimise ja taastamise iCloud Drive'i või failidesse."
+    ]
+  ],
+  "lang_sec_title": "Täielikult lokaliseeritud 60+ keelde",
+  "lang_sec_sub": "Rakenduse liides, vidinad ja märguanded vastavad automaatselt teie seadme keelele:",
+  "donate_badge": "Sõltumatu ja reklaamivaba projekt",
+  "donate_title": "Toetage JW ministeeriumi arengut",
+  "donate_sub": "JW Ministry on isiklikuks kasutamiseks loonud ja hooldanud sõltumatu arendaja. Pole reklaame, tasulisi tasemeid ega tellimusi. Kui rakendus muudab teie ministeeriumi lihtsamaks, saate toetada tulevasi iOS-i värskendusi ja Apple Developeri litsentsi uuendamist.",
+  "card_fiat_title": "Kaardi tugi (ülemaailmne)",
+  "card_fiat_desc": "Kiire ühekordne näpunäide või igakuine tugi mis tahes riigist Boosty või Patreoni kaudu:",
+  "btn_boosty": "Boosty tugi (kaardid / Apple Pay)",
+  "btn_patreon": "Patreoni tugi",
+  "card_crypto_title": "Otsene krüptoülekanne (0% platvormitasu)",
+  "card_crypto_desc": "Vahetu ülekanne otse arendaja rahakotti:",
+  "usdt_label": "USDT (ainult TRC-20 / TRON võrk):",
+  "ton_label": "TON / USDT (TON Network):",
+  "copy_btn": "Kopeeri",
+  "copied_msg": "Kopeeritud!",
+  "crypto_warn": "USDT (TRC-20) puhul saatke varad ainult TRON-võrgu kaudu.",
+  "faq_title": "Korduma kippuvad küsimused",
+  "faqs": [
+    [
+      "Kuidas täiendab JW teenistus JW Library for Jehoova tunnistajate jaoks?",
+      "Kui JW raamatukogu kasutatakse Piibli, väljaannete ja koguduse koosolekute lugemiseks, siis JW teenistus on loodud teie isikliku põlluteenistuse jälgimiseks: põlluteenistuse aruannete tundide registreerimiseks, tava- või abipioneeride ajakava (15, 30, 50 või 100 tundi) kavandamiseks, isiklike territooriumi dokumentide haldamiseks ja piibliõpilaste jälgimiseks."
+    ],
+    [
+      "Kus hoitakse minu ministeeriumi dokumente ja territooriumi märkmeid?",
+      "Ainult teie seadmes (iPhone või iPad). Rakendusel pole välist andmebaasi ega pilveserverit, mis tagab teie isiklike märkmete ja aadresside täieliku konfidentsiaalsuse."
+    ],
+    [
+      "Kuidas oma andmeid uude iPhone'i või iPadi üle kanda?",
+      "Avage vahekaart Seaded ja puudutage ülemises paremas nurgas pilve üleslaadimise ikooni, et eksportida täielik varukoopia (sh territooriumi fotod) iCloud Drive'i või AirDropi. Puudutage oma uues seadmes pilve allalaadimise ikooni, et taastada kõik ühe puudutusega."
+    ],
+    [
+      "Kuidas automaatsed korduskülastuste meeldetuletused töötavad?",
+      "Seadistustes → Teavitused lubage \"Tuleta meelde korduskülastusi aadressidele\" ja määrake intervall (näiteks 3 päeva). Kui te pole selle aja jooksul aadressi järelkülastust loginud, tuletab rakendus teile õrnalt meelde."
+    ],
+    [
+      "Kas rakendus toetab teenindusaastat septembrist augustini?",
+      "Jah! Nii vahekaart Aruanne kui ka kalendri kokkuvõte arvutavad ametliku septembri-augusti teenistusaasta kuu- ja aastatunnid, sealhulgas teie iga-aastase pioneerieesmärgi saavutamiseks jäänud tunnid."
+    ],
+    [
+      "Kas JW Ministry on hea asendaja ServicePlannerile või MyTime'ile iPhone'is?",
+      "Jah! JW Departmenti hooldatakse aktiivselt uusimate iOS-i ja iPadOS-i väljaannete jaoks, mis sisaldavad reaalajas tegevusi lukustuskuval ja dünaamilisel saarel, interaktiivseid avakuva vidinaid, kortermaja generaatorit, planeeritud või tegeliku kalendri jälgimist ja ühe puudutusega iCloud Drive'i varukoopiaid."
+    ],
+    [
+      "Kas rakendus töötab ukselt ukseni teenimise ajal täiesti võrguühenduseta?",
+      "Absoluutselt. Kõik taimerid, territooriumi kaardid, korterite kirjed ja piibliõpilaste märkmed töötavad 100% võrguühenduseta, ilma et oleks vaja mobiilset andmesidet või WiFi-ühendust."
+    ],
+    [
+      "Kas ma saan kalendris kavandatud ministeeriumiürituse teisendada aruande kirjeks?",
+      "Jah. Lihtsalt pühkige kalendris mis tahes kavandatud ministeeriumi seansi peal ja puudutage valikut „Aruanda” – kestus logitakse automaatselt teie kuuaruandesse ja see arvatakse maha teie ülejäänud planeeritud tundidest."
+    ],
+    [
+      "Kas JW ministeerium sisaldab JW raamatukoguga integreeritud piibli lugemise ajakava?",
+      "Jah! Start-ekraani vahekaardil Harjumused leiate interaktiivse 66-raamatulise piibli lugemise ajakava, millel on 5 lugemisteed (klassikaline, kronoloogiline, evangeeliumid enne, tasakaalustatud segu, kõige lühem esikohal), valmimiskuupäeva prognoos ja ühe puudutusega lingid 'Loe JW raamatukogus' järgmise lugemata peatüki ja igapäevase teksti jaoks."
+    ],
+    [
+      "Kuidas vaimsete harjumuste jälgija töötab?",
+      "See võimaldab teil kontrollida igapäevaseid, iganädalasi ja igakuiseid vaimseid harjumusi (igapäevane tekst, piiblilugemine, koosoleku ettevalmistamine, isiklik uurimine, perekonnajumalateenistus, JW ringhääling ja aruannete esitamine) visuaalsete edenemisrõngaste ja kohandatud harjumuste toega."
+    ]
+  ],
+  "footer_privacy": "Privaatsuspoliitika",
+  "footer_issues": "GitHubi tugi ja tagasiside",
+  "footer_contact": "Võtke ühendust arendajaga",
+  "seo_sec_title": "Ehitatud Jehoova tunnistajate väliteenistuse ja pioneeriteenistuse jaoks",
+  "seo_sec_sub": "Kuidas JW teenistus aitab kuulutajatel, abipioneeridel, tavapioneeridel ja eripioneeridel oma teenistusaastat korraldada.",
+  "seo_pillars": [
+    [
+      "Tava- ja eripioneerid (50, 90 ja 100 tundi / 600-tunnine teenistusaasta)",
+      "Tavapioneerina teenimine nõuab nii oma 50-tunnise kuueesmärgi kui ka septembri-augusti teenistusaasta 600-tunnise eesmärgi jälgimist. JW Ministry arvutab automaatselt välja teie täidetud teenimistunnid, kuujäägijäägi ja täisteeninduse aasta edenemise. Seadke kohandatud isiklik kuueesmärk (nt 55 tundi), planeerige kalendris teenistuspäevad ja võrrelge planeeritud tunde tegeliku teatatud ajaga."
+    ],
+    [
+      "Abipioneerid (15 ja 30 tundi) ja koguduse kirjastajad",
+      "Kas liitute abipioneerina erikampaaniaga, ringkonnaülevaataja külaskäiguga või mälestushooajaga? Muutke oma rolliks abipioneer (15 h või 30 h) mõne sekundiga. Koguduse kuulutajad saavad registreerida igapäevaseid teenistustunde, jälgida piibliuurimisi ja lubada iga kuu 1. päeval kell 20.00 automaatse teavituse, et te ei unusta kunagi oma põlluteenistusaruannet esitada."
+    ],
+    [
+      "Majast majja territooriumid, korterite generaator ja külastused",
+      "Asendage paberilipikud korrastatud digitaalsete territooriumikaartidega. Lisage fotosid territooriumi kaartidest, 10 stiilse värviga värvikoodikaarte ja looge ühe puudutusega terveid mitmekorruselisi kortermaju sissepääsude ja korruste järgi. Salvestage olekud \"Esimene külastus\", \"Pole kodus\" või \"Keeldumine\", otsige kõigist territooriumidest tänavaaadressi või elaniku nime järgi ja saate automaatseid meeldetuletusi, kui on aeg teha korduskülastus."
+    ],
+    [
+      "Piibliõpilaste edusammud ja kaasaegne iOS-i asendus pärandrakendustele",
+      "Pidage oma piibliõpilaste üksikasjalikku nimekirja koos nende praeguse uurimisväljaandega (nt „Naudi elu igavesti!”), tunni numbrit ja jaotist. Kinnitage õpilased otse oma taimeriga, nii et teie igakuine õppetöö on alati täpne. Uusimate iPhone'i ja iPadi mudelite jaoks mõeldud SwiftUI-ga loodud JW Ministry on ideaalne kaasaegne alternatiiv sellistele lõpetatud rakendustele nagu ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant ja Ministry Assistant."
+    ]
+  ],
+  "seo_tags_title": "JW ministeeriumi poolt hõlmatud populaarsed väliteenuste otsingud:",
+  "seo_tags": [
+    "Jehoova tunnistajate väliteenistuse rakendus",
+    "Jehoova tunnistajate väliteenistuse aruanne",
+    "Jehoova tunnistaja pioneeritunnid",
+    "jw tavalised pioneeritunnid ja ajakava",
+    "jw abipioneer 15 ja 30 tundi",
+    "jw eripioneeritundide jälgija",
+    "Jehoova tunnistajate teenistusaasta 2026",
+    "jw ja teenindusaasta planeerija",
+    "jw väliteenistuse aruande rakenduse tasuta allalaadimine",
+    "jw territooriumi halduri rakendus iOS",
+    "teenuste planeerija jw ja minu aeg jw alternatiiv",
+    "jw piiblilugemise ajakava rakendus",
+    "igapäevane piiblilugemise jälgija iPhone",
+    "jw vaimsete harjumuste ja rutiini jälgija",
+    "kronoloogiline piiblilugemisplaan iOS"
+  ],
+  "qr_scan_title": "Skannige iPhone'i / iPadiga",
+  "qr_scan_sub": "Suunake kaamera App Store'is avamiseks",
+  "shot_lang_label": "Liidese keel ekraanipiltidel:",
+  "comp_title": "Miks lülituvad väljaandjad ja pioneerid JW ministeeriumile?",
+  "comp_sub": "Kõrvuti võrdlus väliteenuste jälgimiseks, pioneeride ajakava koostamiseks ja territooriumi haldamiseks.",
+  "comp_headers": [
+    "Funktsioon",
+    "Paberist märkmik",
+    "Pärandrakendused",
+    "JW ministeerium 2.3"
+  ],
+  "comp_rows": [
+    [
+      "Reaalajas ministeeriumi taimer lukustuskuval ja dünaamilisel saarel",
+      "Ei",
+      "Ei",
+      "Jah (reaalajas tegevused)"
+    ],
+    [
+      "Pioneeri eesmärkide kalkulaator (15, 30, 50, 100 h) ja 600 tundi kasutusaastat",
+      "Käsitsi arvutamine",
+      "Osaline",
+      "Automaatne + kohandatud eesmärk"
+    ],
+    [
+      "Plaanitud vs. tegelik kalender ja aruande esitamiseks pühkimine",
+      "Ei",
+      "Ei",
+      "Sisseehitatud 1-pühkimisega töövoog"
+    ],
+    [
+      "Korterelamute generaator + territooriumi fotod ja 10 värvimärget",
+      "Paberlipikud",
+      "Ainult tekst",
+      "Täielikud visuaalsed kaardid + otsing"
+    ],
+    [
+      "Korduskülastuste meeldetuletused ja 1. kuu aruande teatis",
+      "Ei",
+      "Põhiline",
+      "Nutikad iOS-i märguanded"
+    ],
+    [
+      "100% seadmesisene privaatsus ja täielik iCloud Drive'i varundamine koos fotodega",
+      "Lihtne kaotada",
+      "Sageli puruneb uuel iOS-il",
+      "Võrguühenduseta ja kiire taastamine"
+    ],
+    [
+      "Tugi uusimate iOS-i, iPadi, OLED-i tumeda režiimi ja 60+ keele jaoks",
+      "—",
+      "Lõpetatud",
+      "Kaasaegne SwiftUI arhitektuur"
+    ]
+  ],
+  "filter_all": "Kõik (10)",
+  "filter_light": "Valgus (8)",
+  "filter_dark": "Tume (2)",
+  "filter_ipad": "iPad",
+  "wn_title": "Mis on uut versioonis 2.0.1?",
+  "wn_items": [
+    "Uus vaimsete harjumuste jälgija vahekaardil Start: igapäevased/nädalased/kuised edenemisrõngad, kohandatud harjumused, perekonnaseisu seadistus perekonnajumalateenistuse jaoks ja kiireloomuline aruande meeldetuletus 5. kuupäeval.",
+    "Piibli lugemise ajakava: 5 lugemismarsruuti, peatükkide jälgimine kõigis 66 raamatus, valmimiskuupäeva prognoos ja ühe puudutusega lingid „Lugege JW raamatukogus”.",
+    "Kahe eesmärgi jälgimine kalendris ja vidinates: vaadake kahes edenemisringis nii oma rollinõuet (nt 30 h / 50 h) kui ka täiendavat isiklikku igakuist eesmärki.",
+    "Täielik adaptiivse paigutuse tugi kokkupandavate iPhone Duo ekraanide ja iPadOS-i jaoks.",
+    "Seadetesse on lisatud lingid „Jaga rakendust” ja „Rakenduse veebisait”."
+  ],
+  "howto_name": "Kuidas jälgida väliteenindustunde ja pioneeride ajakava iPhone'is",
+  "howto_steps": [
+    [
+      "Määrake oma teenindusroll ja igakuine eesmärk",
+      "Valige seadetes Publisher, Auxiliary Pioneer (15/30 h) või Regular Pioneer (50 h) või määrake kohandatud igakuine tunnieesmärk."
+    ],
+    [
+      "Käivitage kalendris reaalajas taimer või ajakava",
+      "Jälgige teenistust lukustuskuval ja dünaamilisel saarel või pühkige ajastatud kalendrisündmused otse oma aruandesse."
+    ],
+    [
+      "Logi territooriumid ja piibliuuringud",
+      "Salvestage majadevahelised külastused, korterite staatused ja lisage piibliõpilased nende käimasoleva õppetunniga."
+    ],
+    [
+      "Jagage oma igakuist väliteenistuse aruannet",
+      "Kuu 1. kuupäeval avage vahekaart Aruanne, et vaadata üle ja jagada oma läbitud tunde ja piibliuurimisi."
+    ]
+  ],
+  "nav_comp": "Võrdlus",
+  "sticky_sub": "iPhone ja iPad • Tasuta",
+  "feature_badges": [
+    "Aja jälgimine • Otsetegevused",
+    "Piibliuurimised • Tunni edenemine",
+    "Teenindusrollid • 15/30/50/100 h",
+    "Teenindusaasta • Plaan vs tegelik",
+    "Territooriumi logi • Otsing ja hoiatused",
+    "Seadmesisene privaatsus • iCloudi varundamine"
+  ],
+  "pillar_badges": [
+    "Tavaline ja eripioneeriteenistus",
+    "Abipioneerid ja -kirjastajad",
+    "Majast majja ja isiklikud territooriumid",
+    "Piibliuuringud ja kaasaegne iOS-i disain"
+  ],
+  "pillar_Checklists": [
+    [
+      "Automaatne 50 h kuus ja 600 h september-august teenindusaasta jälgimine",
+      "Kohandatud igakuise tunni sihtmärgi alistamine (nt 55 tundi kuus)",
+      "Kahekordne edenemisriba, mis võrdleb ajastatud ja teatatud tunde"
+    ],
+    [
+      "Ühe puudutusega lüliti 15 h või 30 h abipioneeriväravatele",
+      "Igakuise aruande kohene vormindamine ja jagamine 1. kuupäeval",
+      "Õrn meeldetuletus iga kuu 1. kuupäeval kell 20:00"
+    ],
+    [
+      "Mitmekorruseline korteri generaator sissepääsude ja korruste järgi",
+      "Territooriumi kaardi fotod, 10 värviteemat ja kiire elanike/aadresside otsing",
+      "Automaatsed korduskülastuste meeldetuletused teie valitud päevade arvu järel"
+    ],
+    [
+      "Jälgige täpseid õppetükke jaotises „Naudi elu igavesti!” iga õpilase jaoks",
+      "Loodud iOS-i ja iPadOS-i jaoks koos Dynamic Islandi ja OLED-i tumeda režiimiga",
+      "Täielik kaasaegne asendus pärandrakendustele ServicePlanner ja MyTime"
+    ]
+  ],
+  "rev_title": "Publishers & Pioneers Worldwide armastatud",
+  "rev_sub": "Tõeline tagasiside vendadelt ja õdedelt, kes kasutavad JW teenistust oma igapäevases väliteenistuses.",
+  "reviews": [
+    [
+      "Alex, tavapioneer",
+      "Kuu planeeritud tundide automaatne liitmine kalendris koos minu tegelike teatatud tundidega muudab minu 50-tunnise ajakava õigel ajal."
+    ],
+    [
+      "Saara, abipioneer",
+      "Lukustuskuva reaalajas aktiivsuse taimer ja ühe pühkimisega teisendamine kalendriplaanidest aruande kirjeteks muudavad jälgimise 15 ja 30 tunniks vaevatuks. Puhas, kiire ja 100% privaatne."
+    ],
+    [
+      "David, koguduse kirjastaja",
+      "Kortermaja generaator ja kiirotsing üle territooriumi märkmed asendasid kõik mu paberilehed. Korduskülastuste meeldetuletused aitavad mul kunagi järelkontrollist ilma jääda."
+    ]
+  ],
+  "privacy_page": {
+    "page_title": "Privacy Policy & User Support — JW Ministry",
+    "meta_desc": "Official Privacy Policy and User Support for the JW Ministry iOS, iPadOS & Android app. 100% local on-device data storage with zero external servers.",
+    "back_home": "Back to Home",
+    "sup_title": "JW Ministry — User Support",
+    "sup_desc": "If you have questions, suggestions for new features, or found a bug in the app, feel free to contact the developer:",
+    "sup_issues": "Report an Issue (GitHub)",
+    "sup_store": " JW Ministry on App Store",
+    "updated": "Last updated: December 5, 2025",
+    "h1": "Privacy Policy for “JW Ministry”",
+    "intro": "This Privacy Policy explains how the <strong>“JW Ministry”</strong> mobile application (“the App”) handles user information. Our core principle is <strong>100% privacy: all records you create are stored exclusively on your device</strong>.",
+    "s1_t": "1. Data Created and Stored in the App",
+    "s1_p": "All data in the App is entered voluntarily by the user for personal field service organization and planning:",
+    "s1_ul": [
+      "<strong>Service time entries & reports:</strong> dates, duration, Bible study counts, and session notes.",
+      "<strong>Calendar schedules:</strong> planned ministry events, dates, times, and recurrence settings.",
+      "<strong>Bible students list:</strong> student names/labels and study publication progress notes.",
+      "<strong>Territories & addresses:</strong> territory names, house/apartment lists, visit history, notes, and territory card photos selected by the user from the Photo Library.",
+      "<strong>App settings:</strong> selected service role, personal monthly hour target, and notification preferences."
+    ],
+    "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
+    "s2_ul": [
+      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "The App requires <strong>no registration</strong> and no user account.",
+      "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
+    ],
+    "s3_t": "3. Device Permissions (Photos & Notifications)",
+    "s3_ul": [
+      "<strong>Photo Library:</strong> requested only when you choose to attach a map or building photo to a territory card. Selected images are stored locally inside the App folder on your device.",
+      "<strong>Notifications:</strong> used exclusively for local on-device reminders (such as the 1st-of-the-month report reminder or return visit reminders)."
+    ],
+    "s4_t": "4. Backups & Data Deletion",
+    "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
+    "s5_t": "5. Contact",
+    "s5_p": "If you have any questions regarding this Privacy Policy or the App, please contact the developer at:"
+  },
+  "filter_duo": "iPhone Duo",
+  "wn_items_18": [
+    "Automaatne igakuine planeeritud tundide koguarv kalendris koos kaheplaanilise ja tegeliku edenemisribaga.",
+    "Iga ajastatud kalendri ministeeriumiseansi teisendamine ühe pühkimisega otse kuuaruande kirjeks.",
+    "Kiire otsing tänavaaadressi või elaniku nime järgi üle territooriumi, lisaks 10 värviteemat territooriumikaartide jaoks.",
+    "Eelseisva teenindusaasta (2026–2027) tugi vahekaardil Aruanne koos elegantse iga-aastase bilansi kokkuvõttega.",
+    "Täielik optimeerimine iOS-i ja iPadOS-i uusimate väljaannete jaoks ning täiustatud seadmesisene varunduskaitse."
+  ],
+  "bible_page": {
+    "title": "6 Piibli lugemise ajakava ja vaimsete harjumuste jälgija | JW ministeerium",
+    "desc": "Mugav igapäevane piiblilugemise ajakava iPhone'i ja iPadi jaoks: kõik 66 raamatut, 6 plaani (klassikaline, kronoloogiline ja palju muud), valmimise prognoos ja JW raamatukogu integreerimine.",
+    "h1": "Piibli lugemise ajakava ja vaimsete harjumuste jälgija",
+    "intro": "Jälgige kõigi 66 piibliraamatu iga peatükki, valige 6 lugemisplaani hulgast, vaadake oma eeldatavat valmimiskuupäeva ja avage järgmine lugemata peatükk või igapäevane tekst otse JW raamatukogus.",
+    "routes_title": "6 sisseehitatud piibli lugemise plaani",
+    "s1_t": "66 raamatut interaktiivne ruudustik",
+    "s1_d": "Vaadake peatükke ja jälgige heebrea ja kristliku kreeka pühakirja edenemist.",
+    "s2_t": "Igapäevased vaimsed harjumused",
+    "s2_d": "Edenemine heliseb päeva, nädala ja kuu jaoks ning ühe puudutusega igapäevane tekst JW raamatukogus.",
+    "routes": [
+      [
+        "1. Klassika",
+        "1. Moosese raamatust Ilmutusraamatuni – kogu Piibli järjestikune lugemine."
+      ],
+      [
+        "2. Kronoloogiline",
+        "Raamatud järjestatud ajaloosündmuste ja kirjutamise järjekorras."
+      ],
+      [
+        "3. Evangeeliumid esiteks",
+        "Alustage kristlike kreeka kirjadega, seejärel liikuge heebrea pühakirjade juurde."
+      ],
+      [
+        "4. Tasakaalustatud segu",
+        "Ajalugu, luule ja evangeeliumid vahelduvad igapäevaseks mitmekesisuseks."
+      ],
+      [
+        "5. Lühim enne",
+        "Lühimatest raamatutest pikimateni, et saada kiiret edusamme."
+      ],
+      [
+        "6. Terve Piibel aastaga",
+        "Lugege kogu Piiblit 365 päevaga – 3–4 peatükki päevas selge igapäevase edenemise jälgijaga."
+      ]
+    ]
+  },
+  "calc_page": {
+    "title": "Pioneeri ajakava kalkulaator (15, 30, 50 ja 600 tundi) | JW ministeerium",
+    "desc": "Tasuta veebipõhine pioneeritundide kalkulaator Jehoova tunnistajatele. Arvutage välja oma iganädalane ja igapäevane väliteenistuse ajakava 15h, 30h abi- või 50h tavapioneeriks (600h teenistusaasta).",
+    "h1": "Pioneeri ajakava kalkulaator",
+    "intro": "Planeerige oma väliteenistustunnid 15-tunnise või 30-tunnise abipioneeri, 50-tunnise tavapioneeri (600 tundi teenistusaasta kohta) või kohandatud eesmärgi jaoks.",
+    "label_goal": "Kuu eesmärk",
+    "opt_15": "Abipioneer — 15 h/kuus",
+    "opt_30": "Abipioneer — 30 h/kuus",
+    "opt_50": "Tavaline Pioneer — 50 h/kuus",
+    "opt_90": "Eripioneer — 90 h/kuus",
+    "opt_100": "Eripioneer — 100 h/kuus",
+    "label_days": "Ministeeriumipäevad nädalas",
+    "res_week": "Tunnid nädalas",
+    "res_day": "Tunnid ministeeriumi päeva kohta",
+    "res_year": "Kasutusaasta kohta",
+    "unit_h": "h",
+    "cta_app": "Raja ajakava JW ministeeriumis",
+    "cta_bible": "Piibli lugemise ajakava"
+  },
+  "wn_title_23": "Mis on uut versioonis 2.3 (sh 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ tugi ja \"Minu ülesanded\":</strong> saadaval taas rohkemates seadmetes; Avakuval kuvatakse kuni 3 eelseisvat ülesannet (kesknädal, nädalavahetus, pluss uus isiklike ülesannete kategooria «Muu») ja taimeriga pillid (+ / −) rakenduvad kohe.",
+    "<strong>Teenuseaasta ülevaade (365-päevane soojuskaart):</strong> interaktiivne 365-päevane tegevuste kaart koos üksikasjaliku iga-aastase ministeeriumi kokkuvõttega.",
+    "<strong>\"Krediiditunnid\" ja puhas väljaandja eksport:</strong> jälgige krediiditunde, mis sisalduvad iga-aastastes teerajajate kogusummades ja on aruannete ekspordis eraldi loetletud, lisaks puhas aruandevorming avaldajatele.",
+    "<strong>Territooriumi hoidmise perioodi jälgija:</strong> automaatne 2-nädalane tagastamise meeldetuletus ja ühe puudutusega märkmete puhastamine (säilitades aadressid ja märgid \"Ära helista\".",
+    "<strong>Interaktiivne \"Vaimne aed\" ja auhinnad:</strong> kasvatage oma aeda, teenige auhindu järjepideva eesmärkide saavutamise eest ning määrake vaimsete harjumuste ja kalendriplaanide kohta nutikaid meeldetuletusi.",
+    "<strong>Täiustatud piibliõpilaste ja JW raamatukogu link:</strong> kordumatu igakuine õpilaste arv, kiire redigeerimine/eemaldamine otse aruandest ja automaatne App Store'i ümbersuunamine, kui JW raamatukogu pole installitud."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Muud makseviisid (krüpto · 0% tasu)",
+    "hm_kicker": "Uus versioonis v2.2 – v2.3 • Interaktiivne eelvaade",
+    "hm_title": "Kogu teie teenistusaasta lühidalt.",
+    "hm_sub": "365-päevase teenindusaasta ülevaate soojuskaart näitab teie igapäevast tempot, krediiditunde ja iga-aastast pioneerijääki. Hõljutage kursorit või puudutage mis tahes päeval:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Teenindusaasta kokku",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Aktiivsed päevad",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Eesmärgi ees",
+    "hm_hint": "Kontrollimiseks hõljutage kursorit või puudutage mis tahes päevaväljakut",
+    "hm_less": "Vähem",
+    "hm_more": "Rohkem",
+    "cta_h2": "Teie ministeerium on õigel teel.",
+    "cta_p": "Laadige JW Ministry tasuta alla iPhone'i, iPadi ja iPhone Duo jaoks. Toetab iOS 16 ja uuemaid versioone.",
+    "cta_meta": "Igavesti tasuta · Reklaame pole · 60+ keelt · 100% privaatne",
+    "cta_qr_lbl": "Skanni allalaadimiseks",
+    "bento_head_t": "Disainitud väikseima detailini.",
+    "bento_head_s": "JW Ministry 2.3 tipphetked – kiire, rahulik ja läbimõeldult Apple'i seadmete jaoks loodud.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Teenusaasta ülevaade",
+        "Interaktiivne 365 päeva tegevuste soojuskaart",
+        "Vaadake lühidalt kogu oma teenistusaastat koos krediiditundide ja teerajaja aasta koguarvuga."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Laiem tugi",
+        "iPhone, iPad ja iPhone Duo",
+        "Taas saadaval rohkemates seadmetes koos loomuliku Dynamic Islandi, reaalajas tegevuste ja kokkupandavate paigutustega."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Liidese keeled",
+        "Tõeliselt globaalne lokaliseerimine",
+        "Peaaegu kaks korda rohkem keeli kui alternatiive. Vidinad ja märguanded sobivad teie seadmega automaatselt."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Seadmes ja võrguühenduseta",
+        "Disainiga privaatne",
+        "Pole kontosid, pole väliseid servereid, pole jälgijaid. 1-puudutage JSON + Photos varundamine iCloud Drive'i."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Igavesti. Null reklaame.",
+        "Ei mingeid tellimusi ega tasumüüre",
+        "Kõik funktsioonid – Spiritual Garden, Minu ülesanded ja Piibli lugemise ajakava – on 100% tasuta."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Mänguvahetaja pioneeridele",
+        "Kuu planeeritud tundide automaatne liitmine koos tegelike teatatud tundidega hoiab minu 50-tunnise ajakava õigel ajal.",
+        "Alex · App Store"
+      ],
+      [
+        "Vaimne aed ja harjumused",
+        "Igapäevase teksti ja piibli lugemise väljalülitamine ühe puudutusega JW Library linkidega muudab igapäevased vaimsed rutiinid vaevatuks.",
+        "Sarah · App Store"
+      ],
+      [
+        "Puhas, kiire ja privaatne",
+        "Lukustuskuva reaalajas tegevuste taimer ja 1-pühkimisega teisendamine kalendriplaanidest aruande kirjeteks toimivad sujuvalt.",
+        "Hannah · App Store"
+      ],
+      [
+        "Vahetatud kõik paberilipikud",
+        "Korteri generaator ja territooriumi hoidmise perioodi jälgija ühe puudutusega märkmete puhastamisega on suurepärased.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-päevane soojuskaart on suurepärane",
+        "Teenuseaasta ülevaade versioonis 2.2/2.3 näeb välja nagu Apple'i algrakendus ja motiveerib tõesti järjepidevust.",
+        "Daniel · App Store"
+      ],
+      [
+        "Null reklaame, 100% võrguühenduseta",
+        "Pole registreerumist ega tellimusi, töötab keldrites ilma signaalita ja taastatakse iCloud Drive'i kaudu sekunditega.",
+        "Rachel · App Store"
+      ],
+      [
+        "Krediiditunnid tehtud õigesti",
+        "Lõpuks rakendus, mis sisaldab krediiditunnid pioneeri aasta kogusummades ja loetleb need aruannete eksportimisel selgelt.",
+        "Nathan · App Store"
+      ],
+      [
+        "Imeilus iPadis",
+        "Õhtuti iPadis piiblilugemisgraafikut ja Minu ülesandeid vaadates tundub rahulik ja pingutuseta.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Peatage liikumine",
+    "play_lbl": "▶ Jätkake liikumist",
+    "pi_lbl1": "Tegelik: 50 h / 50 h",
+    "pi_lbl2": "Kasutusaasta: 604 / 600 h",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1. · 20:00 — Esitage aruanne",
+    "pi_terr": "Territoorium A-8 · 1. hoone",
+    "pi_study_b": "Nautige elu igavesti!",
+    "pi_study_t": "24. õppetund · 3. jagu"
+  }
+}

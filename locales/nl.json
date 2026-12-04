@@ -9,16 +9,16 @@
   "keywords": "JW Ministry, jehovah, getuigen, velddienst, bericht, gebied, pionier, uren, bijbel, bijbelleesschema, studie, nabezoek, kalender, timer, planner, widget, notities",
   "nav_screens": "Schermen",
   "nav_features": "Functies",
-  "nav_languages": "35+ Talen",
+  "nav_languages": "60+ Talen",
   "nav_privacy": "Privacy",
   "nav_donate": "Steunen",
   "nav_faq": "FAQ",
-  "badge": "Voor iPhone & iPad • Versie 2.0.1 • 35+ Talen",
+  "badge": "Voor iPhone & iPad • Versie 2.3 • 60+ Talen",
   "hero_title": "Velddienst, bericht, pioniersuren, gebied & Bijbelleesschema",
   "hero_sub": "Gratis, 100% privé-app voor Jehovah's Getuigen op iPhone en iPad: timer met widgets, maandrapport, pionierskalender, gebiedskaarten, nabezoeken, Bijbelstudies, geestelijke gewoonten en een Bijbelleesschema.",
   "cta_appstore": "Download in de App Store",
   "cta_donate": "Steun de auteur",
-  "stat_1_val": "35+",
+  "stat_1_val": "60+",
   "stat_1_lbl": "Interfacetalen",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokaal en privé",
@@ -198,13 +198,13 @@
   ],
   "qr_scan_title": "Downloaden op iPhone",
   "qr_scan_sub": "Richt de camera van je iPhone op de QR-code",
-  "shot_lang_label": "Taal van schermafbeeldingen in de app (35+):",
+  "shot_lang_label": "Taal van schermafbeeldingen in de app (60+):",
   "comp_title": "Waarom verkondigers en pioniers overstappen op JW Ministry",
   "comp_sub": "Vergelijking tussen een papieren notitieboekje, verouderde apps en JW Ministry 1.8",
   "comp_headers": [
     "Functie",
     "Notitieboekje / Oude apps",
-    "JW Ministry 2.0.1"
+    "JW Ministry 2.3"
   ],
   "comp_rows": [
     [
@@ -365,11 +365,11 @@
     "<strong>Volledig geoptimaliseerd voor de nieuwste iOS & iPadOS:</strong> Vernieuwde voortgangsring, directe synchronisatie met widgets en maximale gegevensbescherming bij een lege batterij of herstart."
   ],
   "bible_page": {
-    "title": "5 Bijbelleesschema's & tracker voor geestelijke gewoonten | JW Ministry",
-    "desc": "Handig dagelijks Bijbelleesschema voor iPhone & iPad: alle 66 boeken, 5 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
+    "title": "6 Bijbelleesschema's & tracker voor geestelijke gewoonten | JW Ministry",
+    "desc": "Handig dagelijks Bijbelleesschema voor iPhone & iPad: alle 66 boeken, 6 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
     "h1": "5 Bijbelleesschema's & tracker voor geestelijke gewoonten",
-    "intro": "Handig dagelijks Bijbelleesschema voor iPhone & iPad: alle 66 boeken, 5 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
-    "routes_title": "5 Ingebouwde Bijbelleesplannen",
+    "intro": "Handig dagelijks Bijbelleesschema voor iPhone & iPad: alle 66 boeken, 6 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
+    "routes_title": "6 Ingebouwde Bijbelleesplannen",
     "s1_t": "66 Boeken Interactief raster",
     "s1_d": "Vink hoofdstukken af en volg de voortgang in de Hebreeuwse en christelijke Griekse Geschriften.",
     "s2_t": "Dagelijkse spirituele gewoonten",
@@ -394,6 +394,10 @@
       [
         "5. Kortste eerst",
         "Van de kortste boeken tot de langste voor een snel gevoel van vooruitgang."
+      ],
+      [
+        "6. De hele Bijbel in een jaar",
+        "Lees de hele Bijbel in 365 dagen – 3 à 4 hoofdstukken per dag met een duidelijke dagelijkse voortgangsmeter."
       ]
     ]
   },
@@ -415,5 +419,127 @@
     "unit_h": "h",
     "cta_app": "Volgschema in JW Ministry",
     "cta_bible": "Bijbelleesschema"
+  },
+  "wn_title_23": "Wat is er nieuw in versie 2.3 (incl. 2.1–2.2)",
+  "wn_items_23": [
+    "<strong>iOS 16+ ondersteuning & «Mijn opdrachten»:</strong> weer beschikbaar op meer apparaten; Het startscherm toont maximaal 3 aankomende opdrachten (midweek, weekend, plus de nieuwe categorie 'Overig' voor persoonlijke taken), en timerpillen (+ / −) zijn onmiddellijk van toepassing.",
+    "<strong>Overzicht dienstjaar (365-dagen-hittekaart):</strong> interactieve 365-daagse activiteiten-hittekaart met een gedetailleerd jaarlijks overzicht van de bediening.",
+    "<strong>«Credit Hours» en schone uitgeversexport:</strong> houd de kredieturen bij die zijn opgenomen in de jaartotalen van Pioneer en afzonderlijk worden vermeld in rapportexports, plus een schoon rapportformaat voor uitgevers.",
+    "<strong>Territory Holding Period Tracker:</strong> automatische terugkeerherinnering van 2 weken en het opschonen van notities met één tik (met behoud van adressen en 'Bel niet'-markeringen).",
+    "<strong>Interactieve «Spirituele Tuin» & Prijzen:</strong> laat uw tuin groeien, verdien prijzen voor het consequent bereiken van doelen en stel slimme herinneringen in voor spirituele gewoonten en kalenderplannen.",
+    "<strong>Verbeterde Bijbelonderzoekers & JW Library Link:</strong> unieke maandelijkse studententelling, snel bewerken/verwijderen rechtstreeks uit het rapport en automatische App Store-omleiding als JW Library niet is geïnstalleerd."
+  ],
+  "v23_ui": {
+    "other_pay_title": "Andere betaalmethoden (Crypto · 0% kosten)",
+    "hm_kicker": "Nieuw in v2.2 – v2.3 • Interactief voorbeeld",
+    "hm_title": "Uw volledige dienstjaar in één oogopslag.",
+    "hm_sub": "De heatmap van het 365-daagse dienstjaaroverzicht toont uw dagelijkse tempo, kredieturen en jaarlijkse pioniersaldo. Beweeg of tik op een willekeurige dag:",
+    "hm_s1_v": "604 h",
+    "hm_s1_l": "Dienstjaar Totaal",
+    "hm_s2_v": "231",
+    "hm_s2_l": "Actieve dagen",
+    "hm_s3_v": "+4.0 h",
+    "hm_s3_l": "Voor op doel",
+    "hm_hint": "Beweeg of tik op een dagvierkant om te inspecteren",
+    "hm_less": "Minder",
+    "hm_more": "Meer",
+    "cta_h2": "Uw bediening, op koers.",
+    "cta_p": "Download JW Ministry gratis voor iPhone, iPad en iPhone Duo. Ondersteunt iOS 16 en hoger.",
+    "cta_meta": "Voor altijd gratis · Geen advertenties · 60+ talen · 100% privé",
+    "cta_qr_lbl": "Scannen om te downloaden",
+    "bento_head_t": "Ontworpen tot in het kleinste detail.",
+    "bento_head_s": "De hoogtepunten van JW Ministry 2.3: snel, rustig en doordacht ontworpen voor Apple-apparaten.",
+    "bento_cards": [
+      [
+        "ab-span-7 ab-accent",
+        "365",
+        "Overzicht dienstjaar",
+        "Interactieve 365-daagse activiteiten-heatmap",
+        "Bekijk in één oogopslag uw hele dienstjaar, compleet met kredieturen en pioniersjaartotalen."
+      ],
+      [
+        "ab-span-5",
+        "iOS 16+",
+        "Bredere ondersteuning",
+        "iPhone, iPad en iPhone Duo",
+        "Opnieuw beschikbaar op meer apparaten met native Dynamic Island, Live-activiteiten en opvouwbare lay-outs."
+      ],
+      [
+        "ab-span-4",
+        "60+",
+        "Interfacetalen",
+        "Echt mondiale lokalisatie",
+        "Bijna twee keer zoveel talen als alternatieven. Widgets en waarschuwingen passen automatisch bij uw apparaat."
+      ],
+      [
+        "ab-span-4",
+        "100%",
+        "Op apparaat en offline",
+        "Privé door ontwerp",
+        "Geen accounts, geen externe servers, geen trackers. 1-tik JSON + Foto's back-up naar iCloud Drive."
+      ],
+      [
+        "ab-span-4",
+        "Free",
+        "Voor altijd. Geen advertenties.",
+        "Geen abonnementen of betaalmuren",
+        "Elke functie – Spirituele Tuin, Mijn opdrachten en Bijbelleesschema – is 100% gratis."
+      ]
+    ],
+    "rev_row1": [
+      [
+        "Gamechanger voor pioniers",
+        "Doordat de maandelijks geplande uren automatisch worden opgeteld naast mijn werkelijk gerapporteerde uren, blijft mijn 50-uursschema op schema.",
+        "Alex · App Store"
+      ],
+      [
+        "Spirituele tuin en gewoonten",
+        "Door dagelijkse tekst- en bijbellezen af te vinken met JW Library-links met één tik, worden dagelijkse geestelijke routines moeiteloos.",
+        "Sarah · App Store"
+      ],
+      [
+        "Schoon, snel en privé",
+        "Live activiteitstimer op vergrendelscherm en conversie met één veegbeweging van agendaplannen naar rapportitems werken naadloos.",
+        "Hannah · App Store"
+      ],
+      [
+        "Alle papierstrookjes vervangen",
+        "De appartementgenerator en de periodetracker voor het bijhouden van territoria met het opschonen van notities met één tik zijn briljant.",
+        "David · App Store"
+      ]
+    ],
+    "rev_row2": [
+      [
+        "365-dagen heatmap is geweldig",
+        "Het servicejaaroverzicht in v2.2/2.3 ziet eruit als een native Apple-app en motiveert echt consistentie.",
+        "Daniel · App Store"
+      ],
+      [
+        "Geen advertenties, 100% offline",
+        "Geen aanmelding, geen abonnementen, werkt in kelders zonder signaal en herstelt binnen enkele seconden via iCloud Drive.",
+        "Rachel · App Store"
+      ],
+      [
+        "Kredieturen goed gedaan",
+        "Eindelijk een app die kredieturen opneemt in de jaartotalen van pioniers en deze overzichtelijk weergeeft bij het exporteren van rapporten.",
+        "Nathan · App Store"
+      ],
+      [
+        "Prachtig op iPad",
+        "'s Avonds mijn Bijbelleesschema en Mijn opdrachten op de iPad doornemen, voelt kalm en moeiteloos.",
+        "Emily · App Store"
+      ]
+    ],
+    "pause_lbl": "❚❚ Beweging pauzeren",
+    "play_lbl": "▶ Hervat de beweging",
+    "pi_lbl1": "Werkelijk: 50 uur / 50 uur",
+    "pi_lbl2": "Dienstjaar: 604 / 600 uur",
+    "pi_plus": "+4 h",
+    "pi_b1": "15 h",
+    "pi_b2": "30 h",
+    "pi_rem": "1e · 20:00 — Rapport indienen",
+    "pi_terr": "Gebied A-8 · Gebouw 1",
+    "pi_study_b": "Geniet voor altijd van het leven!",
+    "pi_study_t": "Les 24 · Sectie 3"
   }
 }

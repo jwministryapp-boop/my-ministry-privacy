@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr">
 <head>
   <script>if(window.location.pathname.endsWith('/index.html')){window.history.replaceState(null,'',window.location.pathname.slice(0,-10)+window.location.search+window.location.hash);}</script>
   <meta charset="UTF-8" />
@@ -48,6 +48,33 @@
   <link rel="alternate" hreflang="ja" href="https://jwministry.org/ja/" />
   <link rel="alternate" hreflang="zh" href="https://jwministry.org/zh/" />
   <link rel="alternate" hreflang="ko" href="https://jwministry.org/ko/" />
+  <link rel="alternate" hreflang="ar" href="https://jwministry.org/ar/" />
+  <link rel="alternate" hreflang="vi" href="https://jwministry.org/vi/" />
+  <link rel="alternate" hreflang="zh-cn" href="https://jwministry.org/zh-cn/" />
+  <link rel="alternate" hreflang="kk" href="https://jwministry.org/kk/" />
+  <link rel="alternate" hreflang="uz" href="https://jwministry.org/uz/" />
+  <link rel="alternate" hreflang="bn" href="https://jwministry.org/bn/" />
+  <link rel="alternate" hreflang="sw" href="https://jwministry.org/sw/" />
+  <link rel="alternate" hreflang="ms" href="https://jwministry.org/ms/" />
+  <link rel="alternate" hreflang="he" href="https://jwministry.org/he/" />
+  <link rel="alternate" hreflang="fa" href="https://jwministry.org/fa/" />
+  <link rel="alternate" hreflang="ur" href="https://jwministry.org/ur/" />
+  <link rel="alternate" hreflang="hy" href="https://jwministry.org/hy/" />
+  <link rel="alternate" hreflang="az" href="https://jwministry.org/az/" />
+  <link rel="alternate" hreflang="am" href="https://jwministry.org/am/" />
+  <link rel="alternate" hreflang="ht" href="https://jwministry.org/ht/" />
+  <link rel="alternate" hreflang="sl" href="https://jwministry.org/sl/" />
+  <link rel="alternate" hreflang="is" href="https://jwministry.org/is/" />
+  <link rel="alternate" hreflang="ca" href="https://jwministry.org/ca/" />
+  <link rel="alternate" hreflang="ky" href="https://jwministry.org/ky/" />
+  <link rel="alternate" hreflang="lv" href="https://jwministry.org/lv/" />
+  <link rel="alternate" hreflang="mk" href="https://jwministry.org/mk/" />
+  <link rel="alternate" hreflang="ml" href="https://jwministry.org/ml/" />
+  <link rel="alternate" hreflang="mt" href="https://jwministry.org/mt/" />
+  <link rel="alternate" hreflang="pa" href="https://jwministry.org/pa/" />
+  <link rel="alternate" hreflang="ta" href="https://jwministry.org/ta/" />
+  <link rel="alternate" hreflang="te" href="https://jwministry.org/te/" />
+  <link rel="alternate" hreflang="et" href="https://jwministry.org/et/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
@@ -107,10 +134,37 @@
       "ka",
       "ja",
       "zh",
-      "ko"
+      "ko",
+      "ar",
+      "vi",
+      "zh-cn",
+      "kk",
+      "uz",
+      "bn",
+      "sw",
+      "ms",
+      "he",
+      "fa",
+      "ur",
+      "hy",
+      "az",
+      "am",
+      "ht",
+      "sl",
+      "is",
+      "ca",
+      "ky",
+      "lv",
+      "mk",
+      "ml",
+      "mt",
+      "pa",
+      "ta",
+      "te",
+      "et"
     ],
     "description": "여호와의 증인을 위한 무료 iPhone·iPad 앱: 봉사 타이머, 월별 보고, 파이오니아 시간, 달력, 성경 읽기 계획표, 영적 습관, 구역 카드 및 성서 연구 관리.",
-    "softwareVersion": "2.0.1",
+    "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Korean/1.jpg",
       "https://jwministry.org/screenshots/Korean/1-1.jpg",
@@ -251,8 +305,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="../index.html" class="brand">
-        <img src="../assets/logo.png" alt="JW Ministry App Icon" class="brand-logo" width="38" height="38" />
-        <span>JW Ministry</span>
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry App Icon" class="brand-logo" width="38" height="38" />
+        <span>JW&nbsp;Ministry</span>
       </a>
 
       <div class="nav-right">
@@ -262,7 +316,7 @@
           <a href="#comparison">기능 비교</a>
           <a href="#languages">35개 이상 언어</a>
           <a href="#faq">FAQ</a>
-          <a href="./privacy-policy.html">개인정보</a>
+          <a href="../privacy-policy.html">개인정보</a>
           <a href="#donate" class="nav-donate-pill">후원하기</a>
         </nav>
 
@@ -272,7 +326,8 @@
             <span>한국어</span>
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8L9.5 4.5"/></svg>
           </button>
-          <div class="lang-menu">
+          <div class="lang-menu" onclick="event.stopPropagation()">
+            <input type="search" id="lang-search-input" class="lang-search-input" placeholder="Search language..." oninput="filterLangMenu(this.value)" autocomplete="off" />
             <a href="../af/index.html" class="lang-pill "><span>🇿🇦</span> Afrikaans</a>
         <a href="../id/index.html" class="lang-pill "><span>🇮🇩</span> Bahasa Indonesia</a>
         <a href="../da/index.html" class="lang-pill "><span>🇩🇰</span> Dansk</a>
@@ -308,6 +363,33 @@
         <a href="../ja/index.html" class="lang-pill "><span>🇯🇵</span> 日本語</a>
         <a href="../zh/index.html" class="lang-pill "><span>🇹🇼</span> 繁體中文</a>
         <a href="../ko/index.html" class="lang-pill active"><span>🇰🇷</span> 한국어</a>
+        <a href="../ar/index.html" class="lang-pill "><span>🇸🇦</span> العربية</a>
+        <a href="../vi/index.html" class="lang-pill "><span>🇻🇳</span> Tiếng Việt</a>
+        <a href="../zh-cn/index.html" class="lang-pill "><span>🇨🇳</span> 简体中文</a>
+        <a href="../kk/index.html" class="lang-pill "><span>🇰🇿</span> Қазақша</a>
+        <a href="../uz/index.html" class="lang-pill "><span>🇺🇿</span> Oʻzbekcha</a>
+        <a href="../bn/index.html" class="lang-pill "><span>🇧🇩</span> বাংলা</a>
+        <a href="../sw/index.html" class="lang-pill "><span>🇰🇪</span> Kiswahili</a>
+        <a href="../ms/index.html" class="lang-pill "><span>🇲🇾</span> Bahasa Melayu</a>
+        <a href="../he/index.html" class="lang-pill "><span>🇮🇱</span> עברית</a>
+        <a href="../fa/index.html" class="lang-pill "><span>🇮🇷</span> فارسی</a>
+        <a href="../ur/index.html" class="lang-pill "><span>🇵🇰</span> اردو</a>
+        <a href="../hy/index.html" class="lang-pill "><span>🇦🇲</span> Հայերեն</a>
+        <a href="../az/index.html" class="lang-pill "><span>🇦🇿</span> Azərbaycan</a>
+        <a href="../am/index.html" class="lang-pill "><span>🇪🇹</span> አማርኛ</a>
+        <a href="../ht/index.html" class="lang-pill "><span>🇭🇹</span> Kreyòl ayisyen</a>
+        <a href="../sl/index.html" class="lang-pill "><span>🇸🇮</span> Slovenščina</a>
+        <a href="../is/index.html" class="lang-pill "><span>🇮🇸</span> Íslenska</a>
+        <a href="../ca/index.html" class="lang-pill "><span>🇪🇸</span> Català</a>
+        <a href="../ky/index.html" class="lang-pill "><span>🇰🇬</span> Кыргызча</a>
+        <a href="../lv/index.html" class="lang-pill "><span>🇱🇻</span> Latviešu</a>
+        <a href="../mk/index.html" class="lang-pill "><span>🇲🇰</span> Македонски</a>
+        <a href="../ml/index.html" class="lang-pill "><span>🇮🇳</span> മലയാളം</a>
+        <a href="../mt/index.html" class="lang-pill "><span>🇲🇹</span> Malti</a>
+        <a href="../pa/index.html" class="lang-pill "><span>🇮🇳</span> ਪੰਜਾਬੀ</a>
+        <a href="../ta/index.html" class="lang-pill "><span>🇮🇳</span> தமிழ்</a>
+        <a href="../te/index.html" class="lang-pill "><span>🇮🇳</span> తెలుగు</a>
+        <a href="../et/index.html" class="lang-pill "><span>🇪🇪</span> Eesti</a>
           </div>
         </div>
 
@@ -325,17 +407,18 @@
         <a href="#comparison" onclick="closeMobileMenu()"><span>기능 비교</span><span>›</span></a>
         <a href="#languages" onclick="closeMobileMenu()"><span>35개 이상 언어</span><span>›</span></a>
         <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="./privacy-policy.html" onclick="closeMobileMenu()"><span>개인정보</span><span>›</span></a>
+        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>개인정보</span><span>›</span></a>
         <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>후원하기</span><span>›</span></a>
       </nav>
     </div>
+      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">iPhone 및 iPad 지원 • 버전 2.0.1 • 35개 이상 언어</span>
+          <span class="badge">iPhone 및 iPad 지원 • 버전 2.3 • 35개 이상 언어</span>
           <h1>야외 봉사 보고, 파이오니아 시간, 구역 관리 및 성경 읽기</h1>
           <p class="lead">여호와의 증인을 위한 무료·완전 비공개 iPhone 및 iPad 앱: 위젯 지원 타이머, 월별 보고, 파이오니아 달력, 구역 카드, 재방문, 성서 연구, 영적 습관 및 66권 성경 읽기 계획표.</p>
           <div class="cta-row">
@@ -346,23 +429,32 @@
               개발자 후원하기
             </a>
           </div>
+          <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
+            <span class="di-dot" id="di-dot"></span>
+            <span class="di-time" id="di-time">00:00:00</span>
+            <div class="di-actions">
+              <button type="button" class="di-btn di-play" id="di-toggle" onclick="toggleDemoTimer()" title="Start / Pause">▶</button>
+              <button type="button" class="di-btn" onclick="addDemoMinutes(15)" title="+15 min">+15m</button>
+              <button type="button" class="di-btn" onclick="resetDemoTimer()" title="Reset">↺</button>
+            </div>
+          </div>
         </div>
 
         <div class="hero-phones">
-          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Korean/4.jpg" alt="Calendar & Pioneer Goal — JW Ministry" width="220" height="475" /></div>
-          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Korean/1.jpg" fetchpriority="high" alt="Ministry Timer — JW Ministry" width="240" height="518" /></div>
-          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Korean/3.jpg" alt="Service Year Report — JW Ministry" width="220" height="475" /></div>
+          <div class="hero-phone"><img data-shot-file="4.jpg" src="../screenshots/Korean/4.jpg" alt="Calendar & Pioneer Goal — JW&nbsp;Ministry" width="220" height="475" /></div>
+          <div class="hero-phone center"><img data-shot-file="1.jpg" src="../screenshots/Korean/1.jpg" fetchpriority="high" alt="Ministry Timer — JW&nbsp;Ministry" width="240" height="518" /></div>
+          <div class="hero-phone"><img data-shot-file="3.jpg" src="../screenshots/Korean/3.jpg" alt="Service Year Report — JW&nbsp;Ministry" width="220" height="475" /></div>
         </div>
       </div>
 
       <div class="container">
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-val">35+</div><div class="stat-lbl">지원 언어</div></div>
+          <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">지원 언어</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">오프라인 개인정보 보호</div></div>
           <div class="stat-box"><div class="stat-val">iPhone & iPad</div><div class="stat-lbl">순정 iOS 디자인</div></div>
           <div class="stat-box"><div class="stat-val">광고 없음</div><div class="stat-lbl">완전 무료</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="카메라로 스캔하여 App Store 열기">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW Ministry" width="80" height="80" loading="lazy" />
+            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
             <div class="stat-qr-text">
               <div class="stat-qr-title">QR App Store</div>
               <div class="stat-lbl">카메라로 스캔하여 App Store 열기</div>
@@ -375,13 +467,25 @@
     <section id="screens">
       <div class="container">
         <div class="sec-head">
-          <h2>JW Ministry의 모든 화면 살펴보기</h2>
+          <h2>JW&nbsp;Ministry의 모든 화면 살펴보기</h2>
           <p>한국어 인터페이스의 실제 앱 화면입니다. 봉사 타이머, 성서 연구생 관리, 파이오니아 캘린더, 구역 카드 및 OLED 다크 모드를 확인해 보세요.</p>
           <div>
             <a href="#languages" class="shot-lang-bar">
               <span>스크린샷 표시 언어:</span>
               <strong id="active-shot-lang-name">한국어</strong>
             </a>
+          </div>
+        </div>
+        <div class="oled-compare-wrap">
+          <div class="oled-compare-box" id="oled-compare-box">
+            <img class="oled-img-base" data-shot-file="1.jpg" src="../screenshots/Korean/1.jpg" alt="Light Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            <div class="oled-img-overlay" id="oled-img-overlay">
+              <img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" alt="OLED Dark Mode — JW&nbsp;Ministry" width="260" height="560" loading="lazy" />
+            </div>
+            <div class="oled-handle" id="oled-handle" aria-hidden="true"><span>↔</span></div>
+            <input type="range" min="5" max="95" value="50" class="oled-range" id="oled-range" aria-label="Compare Light and OLED Dark Mode" oninput="updateOledCompare(this.value)" />
+            <span class="oled-lbl oled-lbl-l">Light</span>
+            <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
         <div class="segmented-wrap">
@@ -395,94 +499,104 @@
         </div>
         <div class="shots-grid">
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Korean/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. 시작 탭 및 실시간 봉사 타이머 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Korean/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. 시작 탭 및 실시간 봉사 타이머 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>1. 시작 탭 및 실시간 봉사 타이머</h3><p>초 단위로 봉사 시간을 기록하고, 성서 연구 횟수와 연구생을 선택하며, 구역 메모를 남겨 보고서에 바로 저장합니다.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Korean/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="영적 습관 및 진행률 링 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Korean/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="영적 습관 및 진행률 링 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>영적 습관 및 진행률 링</h3><p>일일·주간·월간 영적 습관(일용할 성구, 성경 읽기, 집회 준비, 가족 숭배)을 체크하고 JW Library에서 일용할 성구를 바로 열거나 나만의 습관을 추가하세요.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Korean/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="성경 읽기 계획표 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Korean/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="성경 읽기 계획표 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>성경 읽기 계획표</h3><p>성경 66권 전체 그리드와 5가지 읽기 경로(기본, 연대순, 복음서 먼저, 균형 읽기, 짧은 책 먼저), 완독 예상일 및 JW Library 바로가기 지원.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Korean/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. 성서 연구생 관리 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Korean/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. 성서 연구생 관리 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>2. 성서 연구생 관리</h3><p>각 연구생의 교재, 과, 섹션(예: ‘행복한 삶을 영원히 누리십시오!’ 24과 섹션 3)을 한눈에 관리합니다.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Korean/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. 월별 보고서 및 봉사 연도 요약 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Korean/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. 월별 보고서 및 봉사 연도 요약 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>3. 월별 보고서 및 봉사 연도 요약</h3><p>봉사 연도(2025–2026, 2026–2027) 총 시간과 남은 시간을 확인하고 매월 1일에 보고서를 손쉽게 공유합니다.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Korean/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. 파이오니아 캘린더 및 목표 달성률 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Korean/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. 파이오니아 캘린더 및 목표 달성률 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>4. 파이오니아 캘린더 및 목표 달성률</h3><p>정규 파이오니아(50시간), 보조 파이오니아(15/30시간) 또는 개인 월별 목표를 설정하고 계획 대비 실제 시간을 비교합니다.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Korean/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. 구역 카드 및 호별 방문 기록 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Korean/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. 구역 카드 및 호별 방문 기록 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>5. 구역 카드 및 호별 방문 기록</h3><p>구역 지도 사진을 첨부하고 ‘첫 방문’, ‘부재중’, ‘거절’ 상태와 방문 메모를 체계적으로 기록합니다.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Korean/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. 설정, 알림 및 iCloud 백업 — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Korean/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. 설정, 알림 및 iCloud 백업 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>6. 설정, 알림 및 iCloud 백업</h3><p>매월 1일 20:00 보고서 알림과 재방문 알림을 설정하고, iCloud Drive로 전체 데이터를 안전하게 백업 및 복원합니다.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Korean/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED 다크 모드 (타이머) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Korean/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED 다크 모드 (타이머) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>7. OLED 다크 모드 (타이머)</h3><p>저녁 시간대 봉사와 배터리 절약을 위한 고대비 다크 모드.</p></div>
         </article>
           <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Korean/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED 다크 모드 (설정) — JW Ministry" loading="lazy" width="320" height="690" /></div>
+          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Korean/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED 다크 모드 (설정) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
           <div class="shot-meta"><h3>8. OLED 다크 모드 (설정)</h3><p>iOS 시스템 라이트 및 다크 모드와 완벽하게 연동됩니다.</p></div>
         </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card ipad-card" data-theme-shot="ipad">
               <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW Ministry — iPadOS</p></div>
+              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
           <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW Ministry — Adaptive Foldable Layout</p></div>
+              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
+              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
             </article>
         </div>
+      </div>
+    </section>
+
+    <section id="apple-highlights">
+      <div class="container">
+        <div class="sec-head">
+          <h2>가장 작은 디테일까지 디자인되었습니다.</h2>
+          <p>JW&nbsp;Ministry 2.3의 하이라이트 — 빠르고 조용하며 Apple 기기에 맞게 세심하게 제작되었습니다.</p>
+        </div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">봉사연도 개요</span><div class="ab-big-num">365</div></div><div><h3>대화형 365일 활동 히트맵</h3><p>전체 봉사 기간을 한 눈에 확인하고 크레딧 시간과 연간 총액을 확인하세요.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">광범위한 지원</span><div class="ab-big-num">iOS 16+</div></div><div><h3>아이폰, 아이패드, 아이폰 듀오</h3><p>기본 Dynamic Island, 라이브 활동 및 폴더블 레이아웃을 통해 더 많은 장치에서 다시 사용할 수 있습니다.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">인터페이스 언어</span><div class="ab-big-num">60+</div></div><div><h3>진정한 글로벌 현지화</h3><p>대체 언어의 거의 두 배에 달하는 언어입니다. 위젯과 알림은 자동으로 장치와 일치합니다.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">온디바이스 및 오프라인</span><div class="ab-big-num">100%</div></div><div><h3>비공개 디자인</h3><p>계정도 없고, 외부 서버도 없고, 추적기도 없습니다. 1-탭 JSON + 사진을 iCloud Drive에 백업하세요.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">영원히. 제로 광고.</span><div class="ab-big-num">Free</div></div><div><h3>구독이나 페이월이 없습니다.</h3><p>영적 정원, 나의 과제, 성경 읽기 일정 등 모든 기능은 100% 무료입니다.</p></div></article></div>
       </div>
     </section>
 
@@ -545,22 +659,31 @@
         <div class="changelog-box">
           <div class="changelog-head">
             <div>
-              <h3>버전 2.0.1 새로운 기능</h3>
-              <time class="changelog-date" datetime="2026-11">v2.0.1 • iOS, iPadOS & iPhone Duo</time>
+              <h3 id="cl-heading">버전 2.3의 새로운 기능(2.1–2.2 포함)</h3>
+              <time class="changelog-date" datetime="2026-12">v2.3 • iOS 16+, iPadOS & iPhone Duo</time>
             </div>
             <div class="changelog-tabs" role="tablist">
-              <button class="cl-tab active" onclick="switchChangelogTab('201', this)" role="tab">v2.0.1</button>
-              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab">v1.8</button>
+              <button class="cl-tab active" onclick="switchChangelogTab('23', this)" role="tab" aria-selected="true">v2.3</button>
+              <button class="cl-tab" onclick="switchChangelogTab('201', this)" role="tab" aria-selected="false">v2.0.1</button>
+              <button class="cl-tab" onclick="switchChangelogTab('18', this)" role="tab" aria-selected="false">v1.8</button>
             </div>
           </div>
-          <ul class="changelog-list" id="cl-panel-201">
+          <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
+            <li><strong>iOS 16 이상 지원 및 «내 과제»:</strong> 더 많은 장치에서 다시 사용할 수 있습니다. 홈 화면에는 최대 3개의 예정된 과제(주중, 주말 및 개인 작업을 위한 새로운 «기타» 카테고리)가 표시되며 타이머 알약(+ / −)이 즉시 적용됩니다.</li>
+            <li><strong>봉사 연도 개요(365일 히트맵):</strong> 자세한 연간 사역 요약이 포함된 대화형 365일 활동 히트맵.</li>
+            <li><strong>«신용 시간> 및 깨끗한 출판사 내보내기:</strong> 개척자 연간 총계에 포함되고 보고서 내보내기에 별도로 나열되는 신용 시간과 출판사를 위한 깔끔한 보고서 형식을 추적합니다.</li>
+            <li><strong>지역 보유 기간 추적기:</strong> 자동 2주 반환 알림 및 원탭 메모 정리(주소 및 «전화 금지» 표시 유지).</li>
+            <li><strong>대화형 «영적 정원» 및 상:</strong> 정원을 가꾸고, 지속적으로 목표를 달성하여 상을 받고, 영적인 습관과 일정 계획에 대한 스마트 알림을 설정하세요.</li>
+            <li><strong>개선된 성경 연구생 및 JW 라이브러리 링크:</strong> 고유한 월간 학생 수, 보고서에서 바로 빠른 편집/제거, JW 라이브러리가 설치되지 않은 경우 자동 App Store 리디렉션.</li>
+          </ul>
+          <ul class="changelog-list" id="cl-panel-201" data-cl-panel="201" style="display:none;">
             <li>시작 탭에 '영적 습관' 트래커 추가: 일/주/월 진행률 링, 사용자 지정 습관, 가족 숭배 표시 옵션, 매월 5일 미제출 보고서 긴급 알림.</li>
             <li>성경 읽기 계획표: 5가지 경로, 66권 장별 체크, 완독 예상 날짜, 'JW Library에서 읽기' 버튼.</li>
             <li>캘린더 및 위젯 이중 목표: 파이오니아 기준 시간(30/50시간)과 개인 월간 목표를 이중 링으로 동시 표시.</li>
             <li>폴더블 iPhone Duo 화면 및 iPadOS 레이아웃 완벽 최적화.</li>
             <li>설정에 '앱 공유' 및 '공식 웹사이트' 링크 추가.</li>
           </ul>
-          <ul class="changelog-list" id="cl-panel-18" style="display:none;">
+          <ul class="changelog-list" id="cl-panel-18" data-cl-panel="18" style="display:none;">
             <li>캘린더에서 월별 계획 시간 자동 합산 및 ‘계획 vs 실제’ 이중 진행률 표시줄 제공.</li>
             <li>캘린더의 계획된 봉사 일정을 스와이프 한 번으로 보고서 기록으로 즉시 전환.</li>
             <li>모든 구역에서 주소 및 집주인 이름으로 즉시 검색 및 10가지 구역 카드 색상 테마.</li>
@@ -571,14 +694,40 @@
       </div>
     </section>
 
+    <section id="service-year-heatmap">
+      <div class="container">
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <div>
+              <span class="heatmap-kicker">v2.2의 새로운 기능 – v2.3 • 대화형 미리보기</span>
+              <h2>전체 봉사 연도를 한눈에 살펴보세요.</h2>
+              <p>365일 봉사 연도 개요 히트맵에는 일일 활동 속도, 크레딧 시간, 연간 파이오니아 잔액이 표시됩니다. 원하는 날짜에 마우스를 올리거나 탭하세요.</p>
+            </div>
+            <div class="heatmap-stats">
+              <div class="hm-pill"><strong>604 h</strong><span>봉사연도 합계</span></div>
+              <div class="hm-pill"><strong>231</strong><span>활동일수</span></div>
+              <div class="hm-pill"><strong>+4.0 h</strong><span>목표보다 앞서</span></div>
+            </div>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-grid" id="jw-heatmap-grid" aria-label="365-day activity heatmap"></div>
+          </div>
+          <div class="heatmap-footer">
+            <span class="heatmap-readout" id="jw-heatmap-readout">검사하려면 아무 날짜에나 마우스를 올리거나 탭하세요.</span>
+            <span class="heatmap-legend">덜 <i style="background:#ECE8F4"></i><i style="background:#D7C6EB"></i><i style="background:#B18BD9"></i><i style="background:#8A56C2"></i><i style="background:#5B2E8A"></i> 더보기</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="comparison">
       <div class="container">
         <div class="sec-head">
-          <h2>전도인과 파이오니아들이 JW Ministry를 선택하는 이유</h2>
+          <h2>전도인과 파이오니아들이 JW&nbsp;Ministry를 선택하는 이유</h2>
           <p>야외 봉사 보고, 파이오니아 일정 관리 및 구역 기록 기능 비교입니다.</p>
         </div>
         <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">기능</th><th class="">종이 수첩</th><th class="">기존 구형 앱</th><th class="highlight-col">JW Ministry 2.0.1</th></tr></thead><tbody><tr><td class="">잠금 화면 및 다이내믹 아일랜드 실시간 타이머</td><td class="">없음</td><td class="">없음</td><td class="highlight-col">지원 (Live Activities)</td></tr><tr><td class="">파이오니아 목표(15, 30, 50시간) 및 봉사 연도(600시간) 자동 계산</td><td class="">수동 계산</td><td class="">부분 지원</td><td class="highlight-col">자동 계산 + 개인 목표</td></tr><tr><td class="">캘린더 ‘계획 vs 실제’ 비교 및 스와이프로 보고서 전환</td><td class="">없음</td><td class="">없음</td><td class="highlight-col">원터치 전환</td></tr><tr><td class="">아파트 세대 자동 생성 + 구역 사진 및 10가지 색상</td><td class="">종이 구역 카드</td><td class="">텍스트만 가능</td><td class="highlight-col">사진 카드 + 통합 검색</td></tr><tr><td class="">재방문 알림 및 매월 1일 20:00 보고서 제출 알림</td><td class="">없음</td><td class="">제한적</td><td class="highlight-col">스마트 iOS 알림</td></tr><tr><td class="">100% 기기 내 보안 저장 및 사진을 포함한 iCloud 백업</td><td class="">분실 위험</td><td class="">기기 변경 시 오류</td><td class="highlight-col">100% 오프라인 + 완벽 복원</td></tr><tr><td class="">최신 iOS, iPad, OLED 다크 모드 및 35개 이상 언어 지원</td><td class="">—</td><td class="">업데이트 중단</td><td class="highlight-col">네이티브 SwiftUI 디자인</td></tr></tbody></table>
+          <table class="comp-table"><thead><tr><th class="">기능</th><th class="">종이 수첩</th><th class="">기존 구형 앱</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">잠금 화면 및 다이내믹 아일랜드 실시간 타이머</td><td class="">없음</td><td class="">없음</td><td class="highlight-col">지원 (Live Activities)</td></tr><tr><td class="">파이오니아 목표(15, 30, 50시간) 및 봉사 연도(600시간) 자동 계산</td><td class="">수동 계산</td><td class="">부분 지원</td><td class="highlight-col">자동 계산 + 개인 목표</td></tr><tr><td class="">캘린더 ‘계획 vs 실제’ 비교 및 스와이프로 보고서 전환</td><td class="">없음</td><td class="">없음</td><td class="highlight-col">원터치 전환</td></tr><tr><td class="">아파트 세대 자동 생성 + 구역 사진 및 10가지 색상</td><td class="">종이 구역 카드</td><td class="">텍스트만 가능</td><td class="highlight-col">사진 카드 + 통합 검색</td></tr><tr><td class="">재방문 알림 및 매월 1일 20:00 보고서 제출 알림</td><td class="">없음</td><td class="">제한적</td><td class="highlight-col">스마트 iOS 알림</td></tr><tr><td class="">100% 기기 내 보안 저장 및 사진을 포함한 iCloud 백업</td><td class="">분실 위험</td><td class="">기기 변경 시 오류</td><td class="highlight-col">100% 오프라인 + 완벽 복원</td></tr><tr><td class="">최신 iOS, iPad, OLED 다크 모드 및 35개 이상 언어 지원</td><td class="">—</td><td class="">업데이트 중단</td><td class="highlight-col">네이티브 SwiftUI 디자인</td></tr></tbody></table>
         </div>
       </div>
     </section>
@@ -593,31 +742,58 @@
           <article class="seo-card">
           <span class="pillar-kicker">정규 및 특별 파이오니아</span>
           <h3>정규 및 특별 파이오니아 (월 50, 90, 100시간 / 봉사 연도 600시간)</h3>
+          <div class="pi-viz pi-bars">
+            <div class="pi-row"><span>실제: 50시간 / 50시간</span><strong>100%</strong></div>
+            <div class="pi-track"><div class="pi-fill" style="--w:94%"></div></div>
+            <div class="pi-row"><span>서비스 연도: 604 / 600h</span><strong>+4 h</strong></div>
+            <div class="pi-track"><div class="pi-fill pi-fill-soft" style="--w:100%"></div></div>
+          </div>
           <p>9월부터 8월까지의 봉사 연도 동안 월 50시간 목표와 연간 600시간 진행률을 자동으로 계산합니다. 개인 월별 목표(예: 55시간)를 설정하고 캘린더에서 계획 시간과 실제 시간을 비교해 보세요.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>월 50시간 및 봉사 연도 600시간 자동 합산 및 잔여 시간 계산</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>맞춤형 개인 월별 목표 시간(예: 55시간) 설정</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>계획된 시간과 실제 보고 시간을 비교하는 이중 진행 바</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">보조 파이오니아 및 전도인</span>
           <h3>보조 파이오니아 (15 및 30시간) 및 회중 전도인</h3>
+          <div class="pi-viz pi-aux">
+            <div class="pi-chips"><span class="pi-chip">15 h</span><span class="pi-chip active">30 h</span></div>
+            <div class="pi-notif"><span class="pi-dot"></span><span>1일 · 20:00 — 보고서 제출</span></div>
+          </div>
           <p>특별 활동월, 순회 감독자 방문 또는 기념식 철에 보조 파이오니아(15시간 또는 30시간)로 간편하게 전환하세요. 매월 1일 오후 8시 알림으로 야외 봉사 보고를 잊지 않고 제출할 수 있습니다.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>15시간 및 30시간 보조 파이오니아 목표 원터치 전환</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>매월 1일 간편한 월별 봉사 보고서 공유</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>매월 1일 20:00 보고서 제출 알림</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">호별 방문 및 개인 구역</span>
           <h3>호별 방문 구역, 아파트 세대 생성 및 재방문 기록</h3>
+          <div class="pi-viz pi-terr">
+            <div class="pi-terr-head"><span>영역 A-8 · 건물 1</span><strong>12 / 16</strong></div>
+            <div class="pi-apts">
+              <i class="a-ok"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+              <i class="a-rv"></i><i class="a-ok"></i><i class="a-nh"></i><i class="a-ok"></i>
+            </div>
+          </div>
           <p>구역 지도 사진을 첨부하고 아파트 동·층·호수를 한 번에 생성하세요. ‘첫 방문’, ‘부재중’, ‘거절’ 상태와 인터폰 번호 등 메모를 남기고 주소나 이름으로 즉시 검색할 수 있습니다.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>아파트 동·층·호수 자동 생성기</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>구역 지도 사진, 10가지 색상 및 이름/주소 통합 검색</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>지정한 일수 경과 후 자동 재방문 알림</span></li></ul>
         </article>
           <article class="seo-card">
           <span class="pillar-kicker">성서 연구 및 최신 iOS 환경</span>
           <h3>성서 연구생 진도 관리 및 구형 앱의 최신 대체재</h3>
+          <div class="pi-viz pi-study">
+        <div class="pi-study-top"><strong>영원히 인생을 즐기세요!</strong><span>24과 · 섹션 3</span></div>
+        <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
+      </div>
           <p>연구생별로 ‘행복한 삶을 영원히 누리십시오!’ 교재의 과와 섹션을 기록하세요. ServicePlanner나 MyTime을 대체할 최신 iPhone 및 iPad용 네이티브 앱입니다.</p>
           <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>‘행복한 삶을 영원히 누리십시오!’ 과 및 섹션 진도 기록</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>위젯, 다이내믹 아일랜드 및 OLED 다크 모드 완벽 지원</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>ServicePlanner 및 MyTime을 대체하는 현대적인 iOS 앱</span></li></ul>
         </article>
         </div>
-        <div class="seo-tags-wrap">
-          <div class="seo-tags-title">JW Ministry 관련 주요 검색어:</div>
-          <div class="seo-tags-cloud">
+                <div class="seo-spotlight-wrap">
+          <div class="seo-spotlight-label">JW&nbsp;Ministry 관련 주요 검색어:</div>
+          <div class="seo-spotlight-bar">
+            <svg class="sp-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="sp-query" id="sp-live-query">JW&nbsp;Ministry</span>
+            <span class="sp-cursor" aria-hidden="true"></span>
+            <button type="button" class="sp-toggle-btn" onclick="toggleSpotlightTags(this)" aria-expanded="false">•••</button>
+          </div>
+          <div class="sp-tags-drawer" id="sp-tags-drawer">
             <span class="seo-tag">여호와의 증인 야외 봉사 및 전파 활동</span>
             <span class="seo-tag">야외 봉사 보고 JW iPhone</span>
             <span class="seo-tag">정규 파이오니아 (50시간 / 연간 600시간)</span>
@@ -625,7 +801,7 @@
             <span class="seo-tag">봉사 연도 (9월~8월) 2026–2027</span>
             <span class="seo-tag">개인 구역 및 재방문 기록</span>
             <span class="seo-tag">성서 연구 (‘행복한 삶을 영원히 누리십시오!’)</span>
-            <span class="seo-tag">JW Ministry App Store</span>
+            <span class="seo-tag">JW&nbsp;Ministry App Store</span>
           </div>
         </div>
       </div>
@@ -635,12 +811,20 @@
       <div class="container">
         <div class="sec-head">
           <h2>전도인 및 파이오니아 사용자 후기</h2>
-          <p>매일 야외 봉사에서 JW Ministry를 사용하는 형제 자매들의 후기입니다.</p>
+          <p>매일 야외 봉사에서 JW&nbsp;Ministry를 사용하는 형제 자매들의 후기입니다.</p>
         </div>
-        <div class="reviews-grid">
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“캘린더에서 이번 달 계획한 시간과 실제 봉사 시간을 한눈에 비교할 수 있어서 50시간 일정을 맞추기가 정말 편해졌습니다.”</p><div class="review-author">정규 파이오니아 형제</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“잠금 화면 실시간 타이머와 캘린더 일정을 스와이프해서 바로 보고서로 넘기는 기능이 최고예요. 광고도 없고 깔끔합니다.”</p><div class="review-author">보조 파이오니아 자매</div></article>
-          <article class="review-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-text">“아파트 호수 자동 생성 기능과 구역 내 이름 검색 덕분에 종이 수첩 없이도 부재중과 재방문을 완벽하게 관리하고 있습니다.”</p><div class="review-author">회중 전도인</div></article>
+        <div class="reviews-marquee-wrap" id="reviews-marquee-wrap">
+          <div class="marquee-bar">
+            <button class="marquee-pause-btn" type="button" data-pause="❚❚ 동작 일시 중지" data-play="▶ 모션 재개" onclick="toggleReviewsMarquee(this)" aria-pressed="false">❚❚ 동작 일시 중지</button>
+          </div>
+          <div class="marquee-rows">
+            <div class="marquee-row">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">개척자를 위한 게임 체인저</div><p class="rev-pro-body">실제 보고된 시간과 함께 월간 계획 시간이 자동으로 합산되므로 50시간 일정이 순조롭게 유지됩니다.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">영적 정원 및 습관</div><p class="rev-pro-body">탭 한 번으로 JW 라이브러리 링크로 일일 성구와 성경 읽기를 확인하면 매일의 영적 일과가 수월해집니다.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">깨끗하고 빠르며 비공개입니다.</div><p class="rev-pro-body">잠금 화면 실시간 활동 타이머와 캘린더 계획에서 보고서 항목으로의 원스와이프 변환이 원활하게 작동합니다.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">모든 종이 전표를 교체했습니다.</div><p class="rev-pro-body">탭 한 번으로 메모를 정리할 수 있는 아파트 생성기 및 영토 보유 기간 추적기는 훌륭합니다.</p></div><div class="rev-pro-meta">David · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">개척자를 위한 게임 체인저</div><p class="rev-pro-body">실제 보고된 시간과 함께 월간 계획 시간이 자동으로 합산되므로 50시간 일정이 순조롭게 유지됩니다.</p></div><div class="rev-pro-meta">Alex · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">영적 정원 및 습관</div><p class="rev-pro-body">탭 한 번으로 JW 라이브러리 링크로 일일 성구와 성경 읽기를 확인하면 매일의 영적 일과가 수월해집니다.</p></div><div class="rev-pro-meta">Sarah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">깨끗하고 빠르며 비공개입니다.</div><p class="rev-pro-body">잠금 화면 실시간 활동 타이머와 캘린더 계획에서 보고서 항목으로의 원스와이프 변환이 원활하게 작동합니다.</p></div><div class="rev-pro-meta">Hannah · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">모든 종이 전표를 교체했습니다.</div><p class="rev-pro-body">탭 한 번으로 메모를 정리할 수 있는 아파트 생성기 및 영토 보유 기간 추적기는 훌륭합니다.</p></div><div class="rev-pro-meta">David · App Store</div></article></div>
+            </div>
+            <div class="marquee-row reverse">
+              <div class="marquee-track"><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365일 히트맵이 최고네요</div><p class="rev-pro-body">v2.2/2.3의 서비스 연도 개요는 기본 Apple 앱처럼 보이며 일관성을 유지하도록 동기를 부여합니다.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">광고 없음, 100% 오프라인</div><p class="rev-pro-body">가입이나 구독이 필요 없으며 신호가 없는 지하실에서도 작동하고 iCloud Drive를 통해 몇 초 만에 복원됩니다.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">신용 시간이 올바르게 완료되었습니다.</div><p class="rev-pro-body">마지막으로 개척자 연간 총계에 신용 시간을 포함하고 보고서를 내보낼 때 이를 깔끔하게 나열하는 앱입니다.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">iPad에서 멋지게</div><p class="rev-pro-body">저녁에 iPad로 성경 읽기 일정과 내 과제를 검토하는 것은 차분하고 수월한 느낌입니다.</p></div><div class="rev-pro-meta">Emily · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">365일 히트맵이 최고네요</div><p class="rev-pro-body">v2.2/2.3의 서비스 연도 개요는 기본 Apple 앱처럼 보이며 일관성을 유지하도록 동기를 부여합니다.</p></div><div class="rev-pro-meta">Daniel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">광고 없음, 100% 오프라인</div><p class="rev-pro-body">가입이나 구독이 필요 없으며 신호가 없는 지하실에서도 작동하고 iCloud Drive를 통해 몇 초 만에 복원됩니다.</p></div><div class="rev-pro-meta">Rachel · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">신용 시간이 올바르게 완료되었습니다.</div><p class="rev-pro-body">마지막으로 개척자 연간 총계에 신용 시간을 포함하고 보고서를 내보낼 때 이를 깔끔하게 나열하는 앱입니다.</p></div><div class="rev-pro-meta">Nathan · App Store</div></article><article class="rev-pro-card"><div><div class="rev-pro-stars" aria-label="5 out of 5 stars">★★★★★</div><div class="rev-pro-title">iPad에서 멋지게</div><p class="rev-pro-body">저녁에 iPad로 성경 읽기 일정과 내 과제를 검토하는 것은 차분하고 수월한 느낌입니다.</p></div><div class="rev-pro-meta">Emily · App Store</div></article></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -686,6 +870,33 @@
             <span class="loc-badge " onclick="switchScreenshotLanguage('Finnish', 'Suomi', this)" title="Preview Suomi screenshots">Suomi</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Afrikaans', 'Afrikaans', this)" title="Preview Afrikaans screenshots">Afrikaans</span>
             <span class="loc-badge " onclick="switchScreenshotLanguage('Kinyarwanda', 'Ikinyarwanda', this)" title="Preview Ikinyarwanda screenshots">Ikinyarwanda</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'العربية', this)" title="Preview العربية screenshots">العربية</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Tiếng Việt', this)" title="Preview Tiếng Việt screenshots">Tiếng Việt</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', '简体中文', this)" title="Preview 简体中文 screenshots">简体中文</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Қазақша', this)" title="Preview Қазақша screenshots">Қазақша</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Oʻzbekcha', this)" title="Preview Oʻzbekcha screenshots">Oʻzbekcha</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'বাংলা', this)" title="Preview বাংলা screenshots">বাংলা</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kiswahili', this)" title="Preview Kiswahili screenshots">Kiswahili</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Bahasa Melayu', this)" title="Preview Bahasa Melayu screenshots">Bahasa Melayu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'עברית', this)" title="Preview עברית screenshots">עברית</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'فارسی', this)" title="Preview فارسی screenshots">فارسی</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'اردو', this)" title="Preview اردو screenshots">اردو</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Հայերեն', this)" title="Preview Հայերեն screenshots">Հայերեն</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Azərbaycan', this)" title="Preview Azərbaycan screenshots">Azərbaycan</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'አማርኛ', this)" title="Preview አማርኛ screenshots">አማርኛ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Kreyòl ayisyen', this)" title="Preview Kreyòl ayisyen screenshots">Kreyòl ayisyen</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Slovenščina', this)" title="Preview Slovenščina screenshots">Slovenščina</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Íslenska', this)" title="Preview Íslenska screenshots">Íslenska</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Català', this)" title="Preview Català screenshots">Català</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Кыргызча', this)" title="Preview Кыргызча screenshots">Кыргызча</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Latviešu', this)" title="Preview Latviešu screenshots">Latviešu</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Македонски', this)" title="Preview Македонски screenshots">Македонски</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'മലയാളം', this)" title="Preview മലയാളം screenshots">മലയാളം</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Malti', this)" title="Preview Malti screenshots">Malti</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'ਪੰਜਾਬੀ', this)" title="Preview ਪੰਜਾਬੀ screenshots">ਪੰਜਾਬੀ</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'தமிழ்', this)" title="Preview தமிழ் screenshots">தமிழ்</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'తెలుగు', this)" title="Preview తెలుగు screenshots">తెలుగు</span>
+            <span class="loc-badge " onclick="switchScreenshotLanguage('English', 'Eesti', this)" title="Preview Eesti screenshots">Eesti</span>
           </div>
         </div>
       </div>
@@ -696,48 +907,53 @@
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">광고 및 구독이 없는 독립 개발 프로젝트</span>
-            <h2>JW Ministry 개발 후원하기</h2>
-            <p>JW Ministry는 광고나 유료 결제 없이 무료로 제공됩니다. 이 앱이 봉사에 도움이 된다면 향후 iOS 업데이트와 Apple Developer 연간 라이선스 유지를 후원해 주실 수 있습니다:</p>
+            <h2>JW&nbsp;Ministry 개발 후원하기</h2>
+            <p>JW&nbsp;Ministry는 광고나 유료 결제 없이 무료로 제공됩니다. 이 앱이 봉사에 도움이 된다면 향후 iOS 업데이트와 Apple Developer 연간 라이선스 유지를 후원해 주실 수 있습니다:</p>
           </div>
-          <div class="donate-grid">
-            <div class="donate-card">
+          <div class="donate-single-col">
+            <div class="donate-card donate-card-main">
               <h3>카드로 후원하기 (전 세계)</h3>
               <p>Boosty 또는 Patreon을 통한 간편 후원:</p>
               <div class="donate-btns">
                 <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Boosty에서 후원하기</a>
                 <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Patreon에서 후원하기</a>
               </div>
-            </div>
 
-            <div class="donate-card">
-              <h3>암호화폐 직접 후원 (수수료 0%)</h3>
-              <p>개발자 지갑으로 즉시 전송:</p>
-              <div class="wallet-box">
-                <span class="wallet-lbl">USDT (TRC-20 / TRON 네트워크 전용):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                    <button class="copy-btn" data-copied="복사됨!" onclick="copyWalletText('usdt-addr', this)">복사</button>
+              <details class="crypto-accordion">
+                <summary>
+                  <span>기타 결제수단(암호화·수수료 0%)</span>
+                  <span class="crypto-acc-chevron">▾</span>
+                </summary>
+                <div class="crypto-acc-body">
+                  <p class="crypto-acc-desc">개발자 지갑으로 즉시 전송:</p>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">USDT (TRC-20 / TRON 네트워크 전용):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
+                        <button class="copy-btn" data-copied="복사됨!" onclick="copyWalletText('usdt-addr', this)">복사</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-usdt">
+                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="wallet-box">
+                    <span class="wallet-lbl">TON / USDT (TON 네트워크):</span>
+                    <div class="wallet-row">
+                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
+                      <div style="display:flex; gap:6px;">
+                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
+                        <button class="copy-btn" data-copied="복사됨!" onclick="copyWalletText('ton-addr', this)">복사</button>
+                      </div>
+                    </div>
+                    <div class="wallet-qr-pop" id="qr-ton">
+                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
+                    </div>
                   </div>
                 </div>
-                <div class="wallet-qr-pop" id="qr-usdt">
-                  <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                </div>
-              </div>
-              <div class="wallet-box">
-                <span class="wallet-lbl">TON / USDT (TON 네트워크):</span>
-                <div class="wallet-row">
-                  <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                  <div style="display:flex; gap:6px;">
-                    <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                    <button class="copy-btn" data-copied="복사됨!" onclick="copyWalletText('ton-addr', this)">복사</button>
-                  </div>
-                </div>
-                <div class="wallet-qr-pop" id="qr-ton">
-                  <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -750,27 +966,65 @@
           <h2>자주 묻는 질문 (FAQ)</h2>
         </div>
         <div class="faq-list">
-          <details class="faq-item"><summary>JW Ministry를 JW Library 앱과 어떻게 함께 사용하나요?</summary><p>공식 JW Library 앱으로 성경과 출판물을 읽고 집회 준비를 하는 동안, JW Ministry는 개인 야외 봉사 시간 측정, 파이오니아 일정 관리(15, 30, 50시간), 개인 구역 및 재방문 기록, 성서 연구생 진도 관리를 담당합니다.</p></details>
+          <details class="faq-item"><summary>JW&nbsp;Ministry를 JW Library 앱과 어떻게 함께 사용하나요?</summary><p>공식 JW Library 앱으로 성경과 출판물을 읽고 집회 준비를 하는 동안, JW&nbsp;Ministry는 개인 야외 봉사 시간 측정, 파이오니아 일정 관리(15, 30, 50시간), 개인 구역 및 재방문 기록, 성서 연구생 진도 관리를 담당합니다.</p></details>
           <details class="faq-item"><summary>봉사 보고와 구역 메모는 어디에 저장되나요?</summary><p>오직 사용자의 iPhone 또는 iPad 내부에만 저장됩니다. 외부 서버로 어떠한 데이터도 전송되지 않으므로 개인 메모가 안전하게 보호됩니다.</p></details>
           <details class="faq-item"><summary>새 iPhone으로 데이터를 옮기려면 어떻게 하나요?</summary><p>‘설정’ 탭 오른쪽 위의 구름 업로드 아이콘을 눌러 iCloud Drive에 전체 백업 파일을 저장한 뒤, 새 기기에서 구름 다운로드 아이콘을 눌러 한 번에 복원할 수 있습니다.</p></details>
           <details class="faq-item"><summary>봉사 중에 인터넷이 안 되어도 작동하나요?</summary><p>네, 100% 오프라인으로 작동합니다. 모바일 데이터나 Wi-Fi 없이도 모든 기능을 사용할 수 있습니다.</p></details>
         </div>
       </div>
     </section>
+    <section id="final-cta">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-left">
+            <div class="final-cta-brand">
+              <img src="../assets/logo.png" alt="JW&nbsp;Ministry" width="52" height="52" loading="lazy" />
+              <strong>JW&nbsp;Ministry v2.3</strong>
+            </div>
+            <h2>당신의 사역은 순조롭게 진행되고 있습니다.</h2>
+            <p>iPhone, iPad, iPhone Duo용 JW&nbsp;Ministry를 무료로 다운로드하세요. iOS 16 이상을 지원합니다.</p>
+            <div class="cta-row">
+              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> App Store에서 다운로드</a>
+            </div>
+            <div class="final-cta-meta">영원히 무료 · 광고 없음 · 35개 이상의 언어 · 100% 비공개</div>
+          </div>
+          <div class="final-cta-qr">
+            <img src="../assets/img/qr-appstore.png" alt="QR App Store JW&nbsp;Ministry" width="120" height="120" loading="lazy" />
+            <span>스캔하여 다운로드</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   
-  <section class="jw-tools-bar" style="max-width:960px;margin:0 auto 36px;padding:0 20px;text-align:center;">
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
-      <a href="/ko/bible-reading-schedule/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">📖 성경읽기 일정 →</a>
-      <a href="/ko/pioneer-calculator/" style="display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;background:rgba(107,66,176,0.08);border:1px solid rgba(107,66,176,0.22);color:#4A2588;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s ease;">⏱ 개척자 일정 계산기 →</a>
+  <section class="jw-tools-bar">
+    <div class="container">
+      <div class="tools-cards-grid">
+        <a href="/ko/bible-reading-schedule/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>성경읽기 일정</strong>
+            <span>66 / 6</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+        <a href="/ko/pioneer-calculator/" class="tool-card">
+          <div class="tool-card-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+          <div class="tool-card-txt">
+            <strong>개척자 일정 계산기</strong>
+            <span>15 · 30 · 50 · 600</span>
+          </div>
+          <span class="tool-card-arr">›</span>
+        </a>
+      </div>
     </div>
   </section>
 <footer>
     <div class="container footer-inner">
-      <div>© 2025–2026 JW Ministry. All rights reserved.</div>
+      <div>© 2025–2026 JW&nbsp;Ministry. All rights reserved.</div>
       <div class="footer-links">
-        <a href="./privacy-policy.html">개인정보 처리방침</a>
+        <a href="../privacy-policy.html">개인정보 처리방침</a>
         <a href="https://github.com/jwministryapp-boop/my-ministry-privacy/issues" target="_blank" rel="noopener">GitHub 지원</a>
         <a href="mailto:jwministry.app@outlook.com">개발자에게 문의 (jwministry.app@outlook.com)</a>
       </div>
@@ -780,9 +1034,9 @@
   <!-- Mobile Sticky Bar -->
   <div class="sticky-mobile-bar">
     <div class="sticky-mobile-info">
-      <img src="../assets/logo.png" alt="JW Ministry" class="sticky-logo" width="36" height="36" />
+      <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
-        <div class="sticky-mobile-title">JW Ministry</div>
+        <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
         <div class="sticky-mobile-sub">iPhone 및 iPad • 무료</div>
       </div>
     </div>
