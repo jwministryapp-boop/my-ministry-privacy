@@ -560,5 +560,28 @@
     "pi_terr": "A-8 terület · 1. épület",
     "pi_study_b": "Élvezze az életet örökké!",
     "pi_study_t": "24. lecke · 3. rész"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PRÓBÁLJA KI ÉLŐBEN",
+    "lab_title": "Interaktív v2.3 játszótér",
+    "lab_sub": "Koppintson és csúsztassa az alábbiakat – tapasztalja meg, milyen könnyed érzés a JW Ministry iPhone-on.",
+    "g_tag": "ÚJ A V2.3-BAN",
+    "g_title": "Spirituális kert",
+    "g_desc": "Tekintse át a mai szokásokat, és figyelje kertje virágzását:",
+    "g_t1": "Napi szöveg",
+    "g_t2": "Bibliaolvasás",
+    "g_t3": "Minisztérium",
+    "g_done": "Teljes virágzás! Ma 100%-ban elkészült",
+    "g_hint": "Jelölje be a fenti feladatokat",
+    "a_tag": "ÉPÜLET GENERÁTOR",
+    "a_title": "Papírmentes területek",
+    "a_desc": "Húzza el a csúszkákat, és érintse meg bármelyik lakást az állapotának módosításához:",
+    "a_ent": "Bejáratok",
+    "a_flr": "Padlók",
+    "a_l1": "Nem otthon",
+    "a_l2": "Beszélgetés",
+    "a_l3": "Visszalátogatás",
+    "vs_kicker": "ELŐTT ÉS UTÁNA",
+    "vs_title": "Paper Notebook kontra JW Minisztérium"
   }
 }

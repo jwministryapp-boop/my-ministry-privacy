@@ -575,5 +575,28 @@
     "pi_terr": "Teritoryo A-8 · Gusali 1",
     "pi_study_b": "Tangkilikin ang Buhay Magpakailanman!",
     "pi_study_t": "Aralin 24 · Seksyon 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "SUBUKAN ITO NG LIVE",
+    "lab_title": "Interactive v2.3 Palaruan",
+    "lab_sub": "I-tap at i-slide sa ibaba — maranasan kung gaano kahirap ang pakiramdam ng JW Ministry sa iPhone.",
+    "g_tag": "BAGO SA v2.3",
+    "g_title": "Espirituwal na Hardin",
+    "g_desc": "Suriin ang mga gawi ngayon at panoorin ang iyong hardin na namumulaklak:",
+    "g_t1": "Pang-araw-araw na Teksto",
+    "g_t2": "Pagbabasa ng Bibliya",
+    "g_t3": "Ministeryo",
+    "g_done": "Buong pamumulaklak! 100% natapos ngayon",
+    "g_hint": "Lagyan ng check ang mga gawain sa itaas",
+    "a_tag": "BUILDING GENERATOR",
+    "a_title": "Mga Teritoryong Walang Papel",
+    "a_desc": "I-drag ang mga slider at i-tap ang anumang apartment upang iikot ang katayuan nito:",
+    "a_ent": "Mga pasukan",
+    "a_flr": "Mga sahig",
+    "a_l1": "Wala sa bahay",
+    "a_l2": "Pag-uusap",
+    "a_l3": "Balik-bisita",
+    "vs_kicker": "BAGO at PAGKATAPOS",
+    "vs_title": "Paper Notebook kumpara sa JW Ministry"
   }
 }

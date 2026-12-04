@@ -575,5 +575,28 @@
     "pi_terr": "Teritwa A-8 · Bilding 1",
     "pi_study_b": "Jwi lavi pou tout tan!",
     "pi_study_t": "Leson 24 · Seksyon 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "ESEYE LI LIVE",
+    "lab_title": "Entèaktif v2.3 Lakou rekreyasyon",
+    "lab_sub": "Tape epi glise anba a — fè eksperyans jan JW Ministry santi l san efò sou iPhone.",
+    "g_tag": "NOUVO NAN v2.3",
+    "g_title": "Jaden espirityèl",
+    "g_desc": "Tcheke abitid jodi a epi gade jaden ou ap fleri:",
+    "g_t1": "Tèks chak jou",
+    "g_t2": "Lekti Bib la",
+    "g_t3": "Ministè",
+    "g_done": "Plen fleri! 100% fini jodi a",
+    "g_hint": "Tcheke travay ki anwo yo",
+    "a_tag": "GENERATOR BILDI",
+    "a_title": "Teritwa san papye",
+    "a_desc": "Trennen koulis yo epi tape nenpòt apatman pou sikile estati li yo:",
+    "a_ent": "Antre",
+    "a_flr": "Planche yo",
+    "a_l1": "Pa nan kay la",
+    "a_l2": "Konvèsasyon",
+    "a_l3": "Retounen vizit",
+    "vs_kicker": "ANVAN & APRÈ",
+    "vs_title": "Kaye papye vs Ministè JW"
   }
 }

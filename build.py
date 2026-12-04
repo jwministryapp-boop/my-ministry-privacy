@@ -333,6 +333,25 @@ def build_ultra_ui_sections(code, d, prefix):
       </div>
     </div>'''
 
+    ui_u = d.get("ultra_ui") or LANGS["en"].get("ultra_ui") or {}
+    lab_kicker = ui_u.get("lab_kicker", lab_kicker)
+    lab_title = ui_u.get("lab_title", lab_title)
+    lab_sub = ui_u.get("lab_sub", lab_sub)
+    g_tag = ui_u.get("g_tag", g_tag)
+    g_title = ui_u.get("g_title", g_title)
+    g_desc = ui_u.get("g_desc", g_desc)
+    g_tasks = [ui_u.get("g_t1", g_tasks[0]), ui_u.get("g_t2", g_tasks[1]), ui_u.get("g_t3", g_tasks[2])]
+    g_done = ui_u.get("g_done", g_done)
+    g_hint = ui_u.get("g_hint", g_hint)
+    a_tag = ui_u.get("a_tag", a_tag)
+    a_title = ui_u.get("a_title", a_title)
+    a_desc = ui_u.get("a_desc", a_desc)
+    a_ent = ui_u.get("a_ent", a_ent)
+    a_flr = ui_u.get("a_flr", a_flr)
+    a_leg = [ui_u.get("a_l1", a_leg[0]), ui_u.get("a_l2", a_leg[1]), ui_u.get("a_l3", a_leg[2])]
+    vs_kicker = ui_u.get("vs_kicker", vs_kicker)
+    vs_title = ui_u.get("vs_title", vs_title)
+
     tasks_html = ""
     for i, t in enumerate(g_tasks):
         tasks_html += f'''

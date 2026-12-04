@@ -575,5 +575,28 @@
     "pi_terr": "Ərazi A-8 · Bina 1",
     "pi_study_b": "Əbədi həyatdan həzz alın!",
     "pi_study_t": "Dərs 24 · Bölmə 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "CANLI KEÇİN",
+    "lab_title": "İnteraktiv v2.3 Oyun Meydançası",
+    "lab_sub": "Aşağıya toxunun və sürüşdürün – JW Nazirliyinin iPhone-da necə rahat hiss etdiyini hiss edin.",
+    "g_tag": "v2.3-də YENİ",
+    "g_title": "Ruhani Bağ",
+    "g_desc": "Bugünkü vərdişləri yoxlayın və bağınızın çiçəklənməsinə baxın:",
+    "g_t1": "Gündəlik Mətn",
+    "g_t2": "Müqəddəs Kitabın oxunması",
+    "g_t3": "Nazirlik",
+    "g_done": "Tam çiçəklənmə! Bu gün 100% tamamlandı",
+    "g_hint": "Yuxarıdakı tapşırıqları yoxlayın",
+    "a_tag": "BİNA GENERATÖRÜ",
+    "a_title": "Kağızsız ərazilər",
+    "a_desc": "Sürgüləri sürüşdürün və statusunu dəyişmək üçün istənilən mənzilə toxunun:",
+    "a_ent": "Girişlər",
+    "a_flr": "Mərtəbələr",
+    "a_l1": "Evdə yox",
+    "a_l2": "Söhbət",
+    "a_l3": "Qayıdış ziyarəti",
+    "vs_kicker": "ƏVVƏL VƏ SONRA",
+    "vs_title": "Kağız dəftər JW Nazirliyinə qarşı"
   }
 }

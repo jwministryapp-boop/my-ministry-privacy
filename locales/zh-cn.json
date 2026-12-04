@@ -575,5 +575,28 @@
     "pi_terr": "Territory A-8 · Building 1",
     "pi_study_b": "Enjoy Life Forever!",
     "pi_study_t": "Lesson 24 · Section 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "现场尝试",
+    "lab_title": "互动游乐场 v2.3",
+    "lab_sub": "点击并滑动下方 — 体验在 iPhone 上 JW Ministry 有多么轻松的感觉。",
+    "g_tag": "v2.3 中的新功能",
+    "g_title": "心灵花园",
+    "g_desc": "检查今天的习惯并观察你的花园绽放：",
+    "g_t1": "每日文字",
+    "g_t2": "圣经阅读",
+    "g_t3": "部委",
+    "g_done": "全面绽放！今天100%完成",
+    "g_hint": "勾选上面的任务",
+    "a_tag": "建筑发电机",
+    "a_title": "无纸化领土",
+    "a_desc": "拖动滑块并点击任何公寓以循环其状态：",
+    "a_ent": "入口",
+    "a_flr": "楼层",
+    "a_l1": "不在家",
+    "a_l2": "对话",
+    "a_l3": "回访",
+    "vs_kicker": "之前和之后",
+    "vs_title": "纸质笔记本 vs JW Ministry"
   }
 }

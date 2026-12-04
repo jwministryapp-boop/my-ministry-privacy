@@ -575,5 +575,28 @@
     "pi_terr": "Teritorija A-8 · 1 korpusas",
     "pi_study_b": "Mėgaukitės gyvenimu amžinai!",
     "pi_study_t": "24 pamoka · 3 skyrius"
+  },
+  "ultra_ui": {
+    "lab_kicker": "IŠBANDYKITE GYVAI",
+    "lab_title": "Interaktyvi v2.3 žaidimų aikštelė",
+    "lab_sub": "Bakstelėkite ir slyskite žemiau – patirkite, kaip lengvai jaučiasi „JW Ministry“ su „iPhone“.",
+    "g_tag": "NAUJIENA V2.3",
+    "g_title": "Dvasinis sodas",
+    "g_desc": "Patikrinkite šiandienos įpročius ir stebėkite, kaip jūsų sodas žydi:",
+    "g_t1": "Dienos tekstas",
+    "g_t2": "Biblijos skaitymas",
+    "g_t3": "ministerija",
+    "g_done": "Pilnas žydėjimas! 100% šiandien baigta",
+    "g_hint": "Pažymėkite aukščiau esančias užduotis",
+    "a_tag": "PASTATO GENERATORIAUS",
+    "a_title": "Nepopierinės teritorijos",
+    "a_desc": "Vilkite slankiklius ir bakstelėkite bet kurį butą, kad pakeistumėte jo būseną:",
+    "a_ent": "Įėjimai",
+    "a_flr": "Grindys",
+    "a_l1": "Ne namie",
+    "a_l2": "Pokalbis",
+    "a_l3": "Atgalinis apsilankymas",
+    "vs_kicker": "PRIEŠ IR PO",
+    "vs_title": "Popierinis užrašų knygelė prieš JW ministeriją"
   }
 }

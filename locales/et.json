@@ -575,5 +575,28 @@
     "pi_terr": "Territoorium A-8 · 1. hoone",
     "pi_study_b": "Nautige elu igavesti!",
     "pi_study_t": "24. õppetund · 3. jagu"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROOVI OTSELT",
+    "lab_title": "Interaktiivne mänguväljak v2.3",
+    "lab_sub": "Puudutage ja libistage allpool – kogege, kui vaevatu tunneb end JW Ministry iPhone'is.",
+    "g_tag": "UUS V2.3",
+    "g_title": "Vaimne aed",
+    "g_desc": "Vaadake üle tänased harjumused ja jälgige oma aia õitsemist:",
+    "g_t1": "Igapäevane tekst",
+    "g_t2": "Piibli lugemine",
+    "g_t3": "ministeerium",
+    "g_done": "Täielik õitsemine! Tänaseks 100% valmis",
+    "g_hint": "Märkige ülaltoodud ülesanded",
+    "a_tag": "HOONE GENERAATOR",
+    "a_title": "Paberivabad territooriumid",
+    "a_desc": "Lohistage liugureid ja puudutage mis tahes korterit, et muuta selle olekut.",
+    "a_ent": "Sissepääsud",
+    "a_flr": "Põrandad",
+    "a_l1": "Mitte kodus",
+    "a_l2": "Vestlus",
+    "a_l3": "Korduskülastus",
+    "vs_kicker": "ENNE & PÄRAST",
+    "vs_title": "Pabermärkmik vs JW ministeerium"
   }
 }

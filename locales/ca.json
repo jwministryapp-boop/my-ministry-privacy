@@ -575,5 +575,28 @@
     "pi_terr": "Territori A-8 · Edifici 1",
     "pi_study_b": "Gaudeix de la vida per sempre!",
     "pi_study_t": "Lliçó 24 · Secció 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROVA-HO EN DIRECTE",
+    "lab_title": "Pati interactiu v2.3",
+    "lab_sub": "Toca i fes lliscar a continuació: experimenta com se sent sense esforç JW Ministry a l'iPhone.",
+    "g_tag": "NOVETAT A la v2.3",
+    "g_title": "Jardí espiritual",
+    "g_desc": "Comproveu els hàbits d'avui i mireu que el vostre jardí floreix:",
+    "g_t1": "Text diari",
+    "g_t2": "Lectura de la Bíblia",
+    "g_t3": "Ministeri",
+    "g_done": "Plena floració! 100% completat avui",
+    "g_hint": "Marqueu les tasques anteriors",
+    "a_tag": "GENERADOR D'EDIFICI",
+    "a_title": "Territoris sense paper",
+    "a_desc": "Arrossegueu els controls lliscants i toqueu qualsevol apartament per ciclar el seu estat:",
+    "a_ent": "Entrades",
+    "a_flr": "Pisos",
+    "a_l1": "No a casa",
+    "a_l2": "Conversa",
+    "a_l3": "Visita de tornada",
+    "vs_kicker": "ABANS I DESPRÉS",
+    "vs_title": "Paper Notebook vs JW Ministry"
   }
 }

@@ -575,5 +575,28 @@
     "pi_terr": "Territori A-8 · Ndërtesa 1",
     "pi_study_b": "Shijoje jetën përgjithmonë!",
     "pi_study_t": "Mësimi 24 · Seksioni 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROVOJE LIVE",
+    "lab_title": "Shesh lojërash interaktive v2.3",
+    "lab_sub": "Prekni dhe rrëshqitni më poshtë — provoni sa e lehtë ndihet JW Ministry në iPhone.",
+    "g_tag": "E RE NË v2.3",
+    "g_title": "Kopshti shpirtëror",
+    "g_desc": "Hiqni dorë nga zakonet e sotme dhe shikoni lulëzimin e kopshtit tuaj:",
+    "g_t1": "Teksti ditor",
+    "g_t2": "Leximi i Biblës",
+    "g_t3": "Ministria",
+    "g_done": "Lulëzim i plotë! 100% e përfunduar sot",
+    "g_hint": "Kontrolloni detyrat e mësipërme",
+    "a_tag": "GJENERATOR NDERTESA",
+    "a_title": "Territoret pa letra",
+    "a_desc": "Zvarritni rrëshqitësit dhe trokitni lehtë mbi çdo apartament për të cikluar statusin e tij:",
+    "a_ent": "Hyrjet",
+    "a_flr": "Dyshemetë",
+    "a_l1": "Jo në shtëpi",
+    "a_l2": "bashkëbisedim",
+    "a_l3": "Vizita e kthimit",
+    "vs_kicker": "PARA & PAS",
+    "vs_title": "Fletore letre kundrejt Ministrisë së JW"
   }
 }

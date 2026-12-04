@@ -560,5 +560,28 @@
     "pi_terr": "Teritoriul A-8 · Clădirea 1",
     "pi_study_b": "Bucură-te de viață pentru totdeauna!",
     "pi_study_t": "Lecția 24 · Secțiunea 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "ÎNCERCAȚI LIVE",
+    "lab_title": "Loc de joacă interactiv v2.3",
+    "lab_sub": "Atingeți și glisați mai jos - experimentați cât de simplu se simte JW Ministry pe iPhone.",
+    "g_tag": "NOU ÎN v2.3",
+    "g_title": "Grădina spirituală",
+    "g_desc": "Verificați obiceiurile de astăzi și urmăriți-vă grădina înflorind:",
+    "g_t1": "Text zilnic",
+    "g_t2": "Citirea Bibliei",
+    "g_t3": "minister",
+    "g_done": "Înflorire plină! 100% finalizat astăzi",
+    "g_hint": "Bifați sarcinile de mai sus",
+    "a_tag": "GENERATOR DE CLĂDIRI",
+    "a_title": "Teritorii fără hârtie",
+    "a_desc": "Trageți glisoarele și atingeți orice apartament pentru a-și parcurge starea:",
+    "a_ent": "Intrări",
+    "a_flr": "Podele",
+    "a_l1": "Nu acasă",
+    "a_l2": "Conversație",
+    "a_l3": "Vizită de întoarcere",
+    "vs_kicker": "ÎNAINTE ȘI DUPĂ",
+    "vs_title": "Caiet de hârtie vs JW Ministry"
   }
 }

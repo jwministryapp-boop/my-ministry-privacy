@@ -556,5 +556,28 @@
     "pi_terr": "Território A-8 · Edifício 1",
     "pi_study_b": "Aproveite a vida para sempre!",
     "pi_study_t": "Lição 24 · Seção 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "EXPERIMENTE AO VIVO",
+    "lab_title": "Parque interativo v2.3",
+    "lab_sub": "Toque e deslize abaixo - experimente como o JW Ministry é fácil no iPhone.",
+    "g_tag": "NOVO NA v2.3",
+    "g_title": "Jardim Espiritual",
+    "g_desc": "Marque os hábitos de hoje e veja o seu jardim florescer:",
+    "g_t1": "Texto Diário",
+    "g_t2": "Leitura da Bíblia",
+    "g_t3": "Ministério",
+    "g_done": "Plena floração! 100% concluído hoje",
+    "g_hint": "Marque as tarefas acima",
+    "a_tag": "GERADOR DE EDIFÍCIO",
+    "a_title": "Territórios sem papel",
+    "a_desc": "Arraste os controles deslizantes e toque em qualquer apartamento para alternar seu status:",
+    "a_ent": "Entradas",
+    "a_flr": "Pisos",
+    "a_l1": "Não em casa",
+    "a_l2": "Conversa",
+    "a_l3": "Visita de retorno",
+    "vs_kicker": "ANTES E DEPOIS",
+    "vs_title": "Caderno de papel vs Ministério JW"
   }
 }

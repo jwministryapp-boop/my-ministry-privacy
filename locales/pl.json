@@ -544,5 +544,28 @@
     "pi_terr": "Terytorium A-8 · Budynek 1",
     "pi_study_b": "Ciesz się życiem na zawsze!",
     "pi_study_t": "Lekcja 24 · Sekcja 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "WYPRÓBUJ NA ŻYWO",
+    "lab_title": "Interaktywny plac zabaw v2.3",
+    "lab_sub": "Stuknij i przesuń poniżej — przekonaj się, jak łatwo działa JW Ministry na iPhonie.",
+    "g_tag": "NOWOŚĆ w wersji 2.3",
+    "g_title": "Duchowy Ogród",
+    "g_desc": "Sprawdź dzisiejsze nawyki i zobacz, jak kwitnie Twój ogród:",
+    "g_t1": "Tekst dzienny",
+    "g_t2": "Czytanie Biblii",
+    "g_t3": "Ministerstwo",
+    "g_done": "Pełny rozkwit! Dziś ukończone w 100%.",
+    "g_hint": "Zaznacz zadania powyżej",
+    "a_tag": "GENERATOR BUDYNKU",
+    "a_title": "Terytoria bez papieru",
+    "a_desc": "Przeciągnij suwaki i dotknij dowolnego mieszkania, aby zmienić jego status:",
+    "a_ent": "Wejścia",
+    "a_flr": "Podłogi",
+    "a_l1": "Nie w domu",
+    "a_l2": "Rozmowa",
+    "a_l3": "Ponowna wizyta",
+    "vs_kicker": "PRZED I PO",
+    "vs_title": "Notatnik papierowy kontra Ministerstwo JW"
   }
 }

@@ -575,5 +575,28 @@
     "pi_terr": "Teritorija A-8 · 1. ēka",
     "pi_study_b": "Izbaudi dzīvi mūžīgi!",
     "pi_study_t": "24. nodarbība · 3. sadaļa"
+  },
+  "ultra_ui": {
+    "lab_kicker": "IZMĒĢINI TIEŠRAIDĒ",
+    "lab_title": "Interaktīvs v2.3 rotaļu laukums",
+    "lab_sub": "Pieskarieties un slīdiet tālāk — izbaudiet, cik bez piepūles jūtas JW Ministry, izmantojot iPhone.",
+    "g_tag": "JAUNUMI V2.3",
+    "g_title": "Garīgais dārzs",
+    "g_desc": "Pārbaudiet šodienas ieradumus un vērojiet, kā jūsu dārzs zied:",
+    "g_t1": "Ikdienas teksts",
+    "g_t2": "Bībeles lasīšana",
+    "g_t3": "Ministrija",
+    "g_done": "Pilnīga ziedēšana! 100% pabeigts šodien",
+    "g_hint": "Iepriekš atzīmējiet uzdevumus",
+    "a_tag": "ĒKAS ĢENERATORS",
+    "a_title": "Bezpapīra teritorijas",
+    "a_desc": "Velciet slīdņus un pieskarieties jebkuram dzīvoklim, lai mainītu tā statusu:",
+    "a_ent": "Ieejas",
+    "a_flr": "Grīdas",
+    "a_l1": "Nevis mājās",
+    "a_l2": "Saruna",
+    "a_l3": "Atkārtota vizīte",
+    "vs_kicker": "PIRMS UN PĒC",
+    "vs_title": "Papīra piezīmju grāmatiņa pret JW ministriju"
   }
 }

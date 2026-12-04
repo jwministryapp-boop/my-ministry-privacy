@@ -556,5 +556,28 @@
     "pi_terr": "Gebiet A-8 · Gebäude 1",
     "pi_study_b": "Genieße das Leben für immer!",
     "pi_study_t": "Lektion 24 · Abschnitt 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROBIEREN SIE ES LIVE",
+    "lab_title": "Interaktiver v2.3-Spielplatz",
+    "lab_sub": "Tippen und schieben Sie unten – erleben Sie, wie mühelos sich JW Ministry auf dem iPhone anfühlt.",
+    "g_tag": "NEU IN v2.3",
+    "g_title": "Spiritueller Garten",
+    "g_desc": "Haken Sie die heutigen Gewohnheiten ab und beobachten Sie, wie Ihr Garten erblüht:",
+    "g_t1": "Täglicher Text",
+    "g_t2": "Bibellesen",
+    "g_t3": "Ministerium",
+    "g_done": "Volle Blüte! Heute zu 100 % fertiggestellt",
+    "g_hint": "Aufgaben oben abhaken",
+    "a_tag": "GEBÄUDE-GENERATOR",
+    "a_title": "Papierlose Gebiete",
+    "a_desc": "Ziehen Sie die Schieberegler und tippen Sie auf eine beliebige Wohnung, um deren Status zu ändern:",
+    "a_ent": "Eingänge",
+    "a_flr": "Böden",
+    "a_l1": "Nicht zu Hause",
+    "a_l2": "Gespräch",
+    "a_l3": "Gegenbesuch",
+    "vs_kicker": "VORHER & NACHHER",
+    "vs_title": "Paper Notebook vs. JW Ministry"
   }
 }

@@ -575,5 +575,28 @@
     "pi_terr": "A-8 hududi · 1-bino",
     "pi_study_b": "Hayotdan abadiy rohatlaning!",
     "pi_study_t": "24-dars · 3-bo‘lim"
+  },
+  "ultra_ui": {
+    "lab_kicker": "JONLI EHTIYORDA KOʻRING",
+    "lab_title": "Interaktiv v2.3 Playground",
+    "lab_sub": "Pastga bosing va suring — JW vazirligining iPhone’da qanchalik oson his qilishini his eting.",
+    "g_tag": "YANGI V2.3",
+    "g_title": "Ruhiy bog'",
+    "g_desc": "Bugungi odatlarni tekshiring va bog'ingizning gullashini tomosha qiling:",
+    "g_t1": "Kundalik matn",
+    "g_t2": "Injil o'qish",
+    "g_t3": "vazirligi",
+    "g_done": "To'liq gullash! Bugun 100% bajarildi",
+    "g_hint": "Yuqoridagi vazifalarni belgilang",
+    "a_tag": "QURILISH generatori",
+    "a_title": "Qog'ozsiz hududlar",
+    "a_desc": "Slayderlarni torting va uning holatini aylantirish uchun istalgan kvartiraga teging:",
+    "a_ent": "Kirishlar",
+    "a_flr": "Qavatlar",
+    "a_l1": "Uyda emas",
+    "a_l2": "Suhbat",
+    "a_l3": "Qaytish tashrifi",
+    "vs_kicker": "OLDIN VA KEYIN",
+    "vs_title": "Qog'oz daftar va JW vazirligi"
   }
 }

@@ -544,5 +544,28 @@
     "pi_terr": "Territorio A-8 · Edificio 1",
     "pi_study_b": "Goditi la vita per sempre!",
     "pi_study_t": "Lezione 24 · Sezione 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROVALO DAL VIVO",
+    "lab_title": "Parco giochi interattivo v2.3",
+    "lab_sub": "Tocca e scorri di seguito: prova la semplicità di JW Ministry su iPhone.",
+    "g_tag": "NOVITÀ v2.3",
+    "g_title": "Giardino spirituale",
+    "g_desc": "Scopri le abitudini di oggi e guarda il tuo giardino fiorire:",
+    "g_t1": "Testo quotidiano",
+    "g_t2": "Lettura della Bibbia",
+    "g_t3": "Ministero",
+    "g_done": "Piena fioritura! Completato al 100% oggi",
+    "g_hint": "Seleziona le attività sopra",
+    "a_tag": "GENERATORE EDILIZIO",
+    "a_title": "Territori senza carta",
+    "a_desc": "Trascina i cursori e tocca qualsiasi appartamento per cambiarne lo stato:",
+    "a_ent": "Ingressi",
+    "a_flr": "Pavimenti",
+    "a_l1": "Non a casa",
+    "a_l2": "Conversazione",
+    "a_l3": "Visita di ritorno",
+    "vs_kicker": "PRIMA E DOPO",
+    "vs_title": "Taccuino di carta contro Ministero TdG"
   }
 }

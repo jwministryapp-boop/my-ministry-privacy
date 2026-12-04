@@ -575,5 +575,28 @@
     "pi_terr": "Territorju A-8 · Bini 1",
     "pi_study_b": "Igawdu l-Ħajja Għal Dejjem!",
     "pi_study_t": "Lezzjoni 24 · Taqsima 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "IPPROVA LIVE",
+    "lab_title": "Playground interattiv v2.3",
+    "lab_sub": "Tektek u żżerżaq hawn taħt — esperjenza kemm iħossu mingħajr sforz JW Ministry fuq l-iPhone.",
+    "g_tag": "ĠODDA FIL-v2.3",
+    "g_title": "Ġnien Spiritwali",
+    "g_desc": "Iċċekkja d-drawwiet tal-lum u ara l-ġnien tiegħek jiffjorixxi:",
+    "g_t1": "Test ta 'Kuljum",
+    "g_t2": "Qari tal-Bibbja",
+    "g_t3": "Ministeru",
+    "g_done": "Fjur sħiħ! 100% komplut illum",
+    "g_hint": "Iċċekkja l-kompiti hawn fuq",
+    "a_tag": "ĠENERATOR TAL-BINI",
+    "a_title": "Territorji bla karti",
+    "a_desc": "Iddreggja s-sliders u tektek kwalunkwe appartament biex iċċekkja l-istatus tiegħu:",
+    "a_ent": "Daħliet",
+    "a_flr": "Pavimenti",
+    "a_l1": "Mhux id-dar",
+    "a_l2": "Konversazzjoni",
+    "a_l3": "Żjara lura",
+    "vs_kicker": "QABEL U WARA",
+    "vs_title": "Paper Notebook vs JW Ministry"
   }
 }

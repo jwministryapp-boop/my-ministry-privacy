@@ -544,5 +544,28 @@
     "pi_terr": "Territorium A-8 · Bygning 1",
     "pi_study_b": "Nyd livet for evigt!",
     "pi_study_t": "Lektion 24 · Afsnit 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PRØV DET LIVE",
+    "lab_title": "Interaktiv v2.3 Legeplads",
+    "lab_sub": "Tryk og skub nedenfor - oplev, hvor ubesværet JW Ministry føles på iPhone.",
+    "g_tag": "NYT I v2.3",
+    "g_title": "Åndelig Have",
+    "g_desc": "Tjek dagens vaner og se din have blomstre:",
+    "g_t1": "Daglig tekst",
+    "g_t2": "Bibellæsning",
+    "g_t3": "Ministeriet",
+    "g_done": "Fuldt flor! 100% gennemført i dag",
+    "g_hint": "Markér opgaver ovenfor",
+    "a_tag": "BYGNINGSGENERATOR",
+    "a_title": "Papirløse territorier",
+    "a_desc": "Træk skyderne og tryk på en hvilken som helst lejlighed for at skifte mellem dens status:",
+    "a_ent": "Indgange",
+    "a_flr": "Gulve",
+    "a_l1": "Ikke hjemme",
+    "a_l2": "Samtale",
+    "a_l3": "Genbesøg",
+    "vs_kicker": "FØR & EFTER",
+    "vs_title": "Paper Notebook vs JW Ministry"
   }
 }

@@ -541,5 +541,28 @@
     "pi_terr": "Gebied A-8 · Gebouw 1",
     "pi_study_b": "Geniet voor altijd van het leven!",
     "pi_study_t": "Les 24 · Sectie 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROBEER HET LIVE",
+    "lab_title": "Interactieve v2.3 speeltuin",
+    "lab_sub": "Tik en schuif hieronder - ervaar hoe moeiteloos JW Ministry voelt op de iPhone.",
+    "g_tag": "NIEUW IN v2.3",
+    "g_title": "Spirituele tuin",
+    "g_desc": "Bekijk de gewoontes van vandaag en zie hoe uw tuin bloeit:",
+    "g_t1": "Dagelijkse tekst",
+    "g_t2": "Bijbel lezen",
+    "g_t3": "Ministerie",
+    "g_done": "Volle bloei! Vandaag 100% afgerond",
+    "g_hint": "Vink bovenstaande taken af",
+    "a_tag": "GEBOUWGENERATOR",
+    "a_title": "Papierloze gebieden",
+    "a_desc": "Versleep de schuifregelaars en tik op een appartement om de status ervan te doorlopen:",
+    "a_ent": "Ingangen",
+    "a_flr": "Vloeren",
+    "a_l1": "Niet thuis",
+    "a_l2": "Gesprek",
+    "a_l3": "Terugbezoek",
+    "vs_kicker": "VOOR & NA",
+    "vs_title": "Papieren notitieboekje versus JW Ministry"
   }
 }

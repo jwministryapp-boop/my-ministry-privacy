@@ -544,5 +544,28 @@
     "pi_terr": "Bölge A-8 · Bina 1",
     "pi_study_b": "Sonsuza Kadar Hayatın Tadını Çıkarın!",
     "pi_study_t": "Ders 24 · Bölüm 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "CANLI DENEYİN",
+    "lab_title": "İnteraktif v2.3 Oyun Alanı",
+    "lab_sub": "Aşağıya dokunun ve kaydırın; JW Minister'in iPhone'da ne kadar zahmetsiz hissettiğini deneyimleyin.",
+    "g_tag": "v2.3'DE YENİ",
+    "g_title": "Manevi Bahçe",
+    "g_desc": "Bugünün alışkanlıklarına bir göz atın ve bahçenizin çiçek açmasını izleyin:",
+    "g_t1": "Günlük Mesaj",
+    "g_t2": "İncil Okuması",
+    "g_t3": "Bakanlık",
+    "g_done": "Tam çiçeklenme! Bugün %100 tamamlandı",
+    "g_hint": "Yukarıdaki görevleri işaretleyin",
+    "a_tag": "BİNA JENERATÖRÜ",
+    "a_title": "Kağıtsız Bölgeler",
+    "a_desc": "Kaydırıcıları sürükleyin ve durumunu değiştirmek için herhangi bir daireye dokunun:",
+    "a_ent": "Girişler",
+    "a_flr": "Zeminler",
+    "a_l1": "evde değil",
+    "a_l2": "Konuşma",
+    "a_l3": "Tekrar ziyaret",
+    "vs_kicker": "ÖNCE & SONRA",
+    "vs_title": "Kağıt Defter vs JW Bakanlığı"
   }
 }

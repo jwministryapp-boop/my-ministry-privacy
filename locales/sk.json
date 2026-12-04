@@ -560,5 +560,28 @@
     "pi_terr": "Územie A-8 · Budova 1",
     "pi_study_b": "Užite si život navždy!",
     "pi_study_t": "Lekcia 24 · Sekcia 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "VYSKÚŠAJTE TO NAŽIVO",
+    "lab_title": "Interaktívne ihrisko v2.3",
+    "lab_sub": "Ťuknite a posuňte nižšie — vyskúšajte, ako jednoducho sa JW Ministry cíti na iPhone.",
+    "g_tag": "NOVINKA VO verzii 2.3",
+    "g_title": "Duchovná záhrada",
+    "g_desc": "Skontrolujte dnešné zvyky a sledujte, ako vaša záhrada kvitne:",
+    "g_t1": "Denný text",
+    "g_t2": "Čítanie Biblie",
+    "g_t3": "ministerstvo",
+    "g_done": "Plný rozkvet! Dnes dokončené na 100%.",
+    "g_hint": "Začiarknite úlohy vyššie",
+    "a_tag": "STAVEBNÝ GENERÁTOR",
+    "a_title": "Bezpapierové územia",
+    "a_desc": "Potiahnite posúvače a klepnite na ľubovoľný byt, aby ste prešli jeho stav:",
+    "a_ent": "Vchody",
+    "a_flr": "Podlahy",
+    "a_l1": "Nie doma",
+    "a_l2": "Konverzácia",
+    "a_l3": "Spätná návšteva",
+    "vs_kicker": "PRED A PO",
+    "vs_title": "Papierový notebook vs JW Ministry"
   }
 }

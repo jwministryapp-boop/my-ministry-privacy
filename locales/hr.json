@@ -544,5 +544,28 @@
     "pi_terr": "Teritorij A-8 · Zgrada 1",
     "pi_study_b": "Zauvijek uživajte u životu!",
     "pi_study_t": "Lekcija 24 · Odjeljak 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PROBAJ UŽIVO",
+    "lab_title": "Interaktivno igralište v2.3",
+    "lab_sub": "Dodirnite i kliznite ispod — doživite lagani osjećaj JW Ministry na iPhoneu.",
+    "g_tag": "NOVO U v2.3",
+    "g_title": "Duhovni vrt",
+    "g_desc": "Provjerite današnje navike i gledajte kako vaš vrt cvjeta:",
+    "g_t1": "Dnevni tekst",
+    "g_t2": "Čitanje Biblije",
+    "g_t3": "Ministarstvo",
+    "g_done": "Puni cvijet! Danas 100% dovršeno",
+    "g_hint": "Označite gore navedene zadatke",
+    "a_tag": "ZGRADA GENERATOR",
+    "a_title": "Teritorije bez papira",
+    "a_desc": "Povucite klizače i dodirnite bilo koji stan da biste kružili njegovim statusom:",
+    "a_ent": "Ulazi",
+    "a_flr": "Podovi",
+    "a_l1": "Ne kod kuće",
+    "a_l2": "Razgovor",
+    "a_l3": "Uzvratni posjet",
+    "vs_kicker": "PRIJE & POSLIJE",
+    "vs_title": "Papirnata bilježnica protiv JW Ministarstva"
   }
 }

@@ -575,5 +575,28 @@
     "pi_terr": "Lãnh thổ A-8 · Tòa nhà 1",
     "pi_study_b": "Tận hưởng cuộc sống mãi mãi!",
     "pi_study_t": "Bài 24 · Phần 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "THỬ TRỰC TIẾP",
+    "lab_title": "Sân chơi tương tác v2.3",
+    "lab_sub": "Nhấn và trượt bên dưới — trải nghiệm cảm giác dễ dàng của JW Ministry trên iPhone.",
+    "g_tag": "MỚI TRONG v2.3",
+    "g_title": "Khu vườn tâm linh",
+    "g_desc": "Kiểm tra thói quen ngày nay và xem khu vườn của bạn nở hoa:",
+    "g_t1": "Tin nhắn hàng ngày",
+    "g_t2": "Đọc Kinh Thánh",
+    "g_t3": "Bộ",
+    "g_done": "nở rộ! Hôm nay hoàn thành 100%",
+    "g_hint": "Đánh dấu các nhiệm vụ trên",
+    "a_tag": "MÁY PHÁT ĐIỆN XÂY DỰNG",
+    "a_title": "Lãnh thổ không giấy tờ",
+    "a_desc": "Kéo thanh trượt và nhấn vào bất kỳ căn hộ nào để xoay vòng trạng thái của căn hộ đó:",
+    "a_ent": "Lối vào",
+    "a_flr": "Tầng",
+    "a_l1": "không ở nhà",
+    "a_l2": "Cuộc trò chuyện",
+    "a_l3": "Chuyến thăm trở lại",
+    "vs_kicker": "TRƯỚC & SAU",
+    "vs_title": "Sổ tay giấy vs Bộ JW"
   }
 }

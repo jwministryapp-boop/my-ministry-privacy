@@ -544,5 +544,28 @@
     "pi_terr": "Wilayah A-8 · Gedung 1",
     "pi_study_b": "Nikmati Hidup Selamanya!",
     "pi_study_t": "Pelajaran 24 · Bagian 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "COBA LANGSUNG",
+    "lab_title": "Taman Bermain Interaktif v2.3",
+    "lab_sub": "Ketuk dan geser ke bawah — rasakan betapa mudahnya JW Ministry di iPhone.",
+    "g_tag": "BARU DI v2.3",
+    "g_title": "Taman Rohani",
+    "g_desc": "Periksa kebiasaan hari ini dan saksikan taman Anda mekar:",
+    "g_t1": "Teks Harian",
+    "g_t2": "Pembacaan Alkitab",
+    "g_t3": "Kementerian",
+    "g_done": "Mekar penuh! 100% selesai hari ini",
+    "g_hint": "Centang tugas di atas",
+    "a_tag": "PEMBANGUNAN GENERATOR",
+    "a_title": "Wilayah Tanpa Kertas",
+    "a_desc": "Seret penggeser dan ketuk apartemen mana pun untuk memutar statusnya:",
+    "a_ent": "Pintu masuk",
+    "a_flr": "Lantai",
+    "a_l1": "Tidak di rumah",
+    "a_l2": "Percakapan",
+    "a_l3": "Kunjungan kembali",
+    "vs_kicker": "SEBELUM & SETELAH",
+    "vs_title": "Buku Catatan Kertas vs Pelayanan JW"
   }
 }

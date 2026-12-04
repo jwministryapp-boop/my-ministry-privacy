@@ -575,5 +575,28 @@
     "pi_terr": "Svæði A-8 · Bygging 1",
     "pi_study_b": "Njóttu lífsins að eilífu!",
     "pi_study_t": "Lexía 24 · Kafli 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "PRÓFIÐ ÞAÐ Í BEINNI",
+    "lab_title": "Gagnvirkur v2.3 leikvöllur",
+    "lab_sub": "Bankaðu og renndu fyrir neðan - upplifðu hversu áreynslulaust JW Ministry líður á iPhone.",
+    "g_tag": "NÝTT Í v2.3",
+    "g_title": "Andlegur garður",
+    "g_desc": "Athugaðu venjur dagsins í dag og horfðu á garðinn þinn blómstra:",
+    "g_t1": "Daglegur texti",
+    "g_t2": "Biblíulestur",
+    "g_t3": "Ráðuneyti",
+    "g_done": "Fullur blóma! 100% lokið í dag",
+    "g_hint": "Hakaðu við verkefni hér að ofan",
+    "a_tag": "BYGGINGARRAFA",
+    "a_title": "Pappírslaus svæði",
+    "a_desc": "Dragðu rennibrautina og pikkaðu á hvaða íbúð sem er til að skipta um stöðu hennar:",
+    "a_ent": "Inngangar",
+    "a_flr": "Gólf",
+    "a_l1": "Ekki heima",
+    "a_l2": "Samtal",
+    "a_l3": "Endurheimsókn",
+    "vs_kicker": "FYRIR & EFTIR",
+    "vs_title": "Paper Notebook vs JW Ministry"
   }
 }

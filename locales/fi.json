@@ -544,5 +544,28 @@
     "pi_terr": "Alue A-8 · Rakennus 1",
     "pi_study_b": "Nauti elämästä ikuisesti!",
     "pi_study_t": "Oppitunti 24 · Osa 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "KOKEILE LIVE",
+    "lab_title": "Interaktiivinen v2.3 leikkikenttä",
+    "lab_sub": "Napauta ja liu'uta alla – koe kuinka vaivaton JW Ministry tuntuu iPhonessa.",
+    "g_tag": "UUTTA V2.3:ssa",
+    "g_title": "Henkinen puutarha",
+    "g_desc": "Tarkista tämän päivän tottumukset ja seuraa puutarhasi kukkimista:",
+    "g_t1": "Päivittäinen teksti",
+    "g_t2": "Raamatun lukeminen",
+    "g_t3": "ministeriö",
+    "g_done": "Täysi kukinta! 100% valmis tänään",
+    "g_hint": "Tarkista tehtävät yllä",
+    "a_tag": "RAKENNUSGENERAATTORI",
+    "a_title": "Paperittomat alueet",
+    "a_desc": "Vedä liukusäätimiä ja napauta mitä tahansa asuntoa vaihtaaksesi sen tilan:",
+    "a_ent": "Sisäänkäynnit",
+    "a_flr": "Lattiat",
+    "a_l1": "Ei kotona",
+    "a_l2": "Keskustelu",
+    "a_l3": "Paluukäynti",
+    "vs_kicker": "ENNEN & JÄLKEEN",
+    "vs_title": "Paperinen muistikirja vs JW Ministeriö"
   }
 }

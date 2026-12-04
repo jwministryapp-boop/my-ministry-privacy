@@ -575,5 +575,28 @@
     "pi_terr": "Territory A-8 · Building 1",
     "pi_study_b": "Enjoy Life Forever!",
     "pi_study_t": "Lesson 24 · Section 3"
+  },
+  "ultra_ui": {
+    "lab_kicker": "TRY IT LIVE",
+    "lab_title": "Interactive v2.3 Playground",
+    "lab_sub": "Tap and slide below — experience how effortless JW Ministry feels on iPhone.",
+    "g_tag": "NEW IN v2.3",
+    "g_title": "Spiritual Garden",
+    "g_desc": "Check off today's habits and watch your garden bloom:",
+    "g_t1": "Daily Text",
+    "g_t2": "Bible Reading",
+    "g_t3": "Ministry",
+    "g_done": "Full bloom! 100% completed today",
+    "g_hint": "Check off tasks above",
+    "a_tag": "BUILDING GENERATOR",
+    "a_title": "Paperless Territories",
+    "a_desc": "Drag the sliders and tap any apartment to cycle its status:",
+    "a_ent": "Entrances",
+    "a_flr": "Floors",
+    "a_l1": "Not at home",
+    "a_l2": "Conversation",
+    "a_l3": "Return visit",
+    "vs_kicker": "BEFORE & AFTER",
+    "vs_title": "Paper Notebook vs JW Ministry"
   }
 }
