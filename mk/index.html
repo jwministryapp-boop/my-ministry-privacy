@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">Сите (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">Светло (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">Темно (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. Стартувајте ја картичката и тајмерот во живо</h3>
+          <p>Следете го времето на служење до второто (08:04:08). Паузирајте, зачувајте за да пријавите или ресетирајте со еден допир. Зголемете ги библиските студии за време на сесијата, прикачете конкретни библиски студенти (на пр., Алекс), пишувајте белешки за сесијата (број на територија, придружник) и видете го вкупното време поминато денес.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/English/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Стартувајте ја картичката и тајмерот во живо — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. Стартувајте ја картичката и тајмерот во живо</h3><p>Следете го времето на служење до второто (08:04:08). Паузирајте, зачувајте за да пријавите или ресетирајте со еден допир. Зголемете ги библиските студии за време на сесијата, прикачете конкретни библиски студенти (на пр., Алекс), пишувајте белешки за сесијата (број на територија, придружник) и видете го вкупното време поминато денес.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/English/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Духовни навики и прстени за напредок — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Духовни навики и прстени за напредок</h3><p>Следете ги дневните, неделните и месечните духовни навики (Дневен текст, читање на Библијата, подготовка за состаноци, Семејно обожавање), отворете го Дневен текст директно во JW Library и додајте сопствени навики.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/English/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Распоред за читање на Библијата — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Распоред за читање на Библијата</h3><p>Интерактивна мрежа од сите 66 библиски книги со 5 правци за читање (класичен, хронолошки, прво евангелија, балансиран, прво најкраток), прогноза за датумот на завршување и читање со 1 допир во JW Library.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/English/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Менаџер за студенти на Библијата — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. Менаџер за студенти на Библијата</h3><p>Чувајте организиран список на вашите библиски студенти. Запишете ја точната публикација, лекција и дел од студијата (на пример: „Уживајте во животот засекогаш!, лекција 24, дел 3“) и додајте нови студенти за неколку секунди.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/English/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Години на услуга и месечни извештаи — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. Години на услуга и месечни извештаи</h3><p>Префрлете се помеѓу годините на услугата (2025–2026, 2026–2027), следете ги вкупните часови на услугата година и преостанатите часови, прегледувајте секој месец со детални дневници на сесии, брои на студии, ознаки за студенти и споделете го вашиот месечен извештај на 1-ви.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/English/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Календар на Pioneer и напредок на целта — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. Календар на Pioneer и напредок на целта</h3><p>Видете ја вашата моментална улога (редовен пионер – 50 часа, помошен 15/30 часа или издавач) и лична месечна цел (на пр., 55 часа). Визуелната лента за напредок ги прикажува часовите завршени овој месец, преостанатите месечни часови и салдото на целосната година на услуга заедно со вашиот дневен распоред.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/English/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Картички за територија и дневник од врата до врата — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. Картички за територија и дневник од врата до врата</h3><p>Прикачете фотографии од мапи на територии или згради (на пр., Територија А-8), филтрирајте ги адресите и евидентирајте ја секоја посета со датум, статус на посета („Прва посета“, „Не дома“, „Одбивање“) и белешки на вратата како „Без домофон“.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/English/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Флексибилни поставки и резервна копија во облак — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. Флексибилни поставки и резервна копија во облак</h3><p>Извезете или увезете целосни резервни копии на JSON преку горните копчиња за облак. Конфигурирајте ја вашата услужна улога, приспособена месечна цел на час, сервисна година од септември-август, потсетници за извештај од првиот месец во 20:00 часот и известувања за повратна посета по N дена.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Вистински црн OLED темен режим (тајмер) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. Вистински црн OLED темен режим (тајмер)</h3><p>Дизајниран за удобност за време на вечерното сведочење и заштеда на батерија на OLED iPhone-и. Виолетовите акценти со висок контраст ги одржуваат контролите јасни при секое осветлување.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/English/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED темен режим (поставки и цели) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. OLED темен режим (поставки и цели)</h3><p>Секој екран, лист и графичка контрола беспрекорно се прилагодуваат на светлите и темните појави на системот iOS.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>Духовни навики и прстени за напредок</h3>
+          <p>Следете ги дневните, неделните и месечните духовни навики (Дневен текст, читање на Библијата, подготовка за состаноци, Семејно обожавање), отворете го Дневен текст директно во JW Library и додајте сопствени навики.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>Распоред за читање на Библијата</h3>
+          <p>Интерактивна мрежа од сите 66 библиски книги со 5 правци за читање (класичен, хронолошки, прво евангелија, балансиран, прво најкраток), прогноза за датумот на завршување и читање со 1 допир во JW Library.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. Менаџер за студенти на Библијата</h3>
+          <p>Чувајте организиран список на вашите библиски студенти. Запишете ја точната публикација, лекција и дел од студијата (на пример: „Уживајте во животот засекогаш!, лекција 24, дел 3“) и додајте нови студенти за неколку секунди.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. Години на услуга и месечни извештаи</h3>
+          <p>Префрлете се помеѓу годините на услугата (2025–2026, 2026–2027), следете ги вкупните часови на услугата година и преостанатите часови, прегледувајте секој месец со детални дневници на сесии, брои на студии, ознаки за студенти и споделете го вашиот месечен извештај на 1-ви.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. Календар на Pioneer и напредок на целта</h3>
+          <p>Видете ја вашата моментална улога (редовен пионер – 50 часа, помошен 15/30 часа или издавач) и лична месечна цел (на пр., 55 часа). Визуелната лента за напредок ги прикажува часовите завршени овој месец, преостанатите месечни часови и салдото на целосната година на услуга заедно со вашиот дневен распоред.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. Картички за територија и дневник од врата до врата</h3>
+          <p>Прикачете фотографии од мапи на територии или згради (на пр., Територија А-8), филтрирајте ги адресите и евидентирајте ја секоја посета со датум, статус на посета („Прва посета“, „Не дома“, „Одбивање“) и белешки на вратата како „Без домофон“.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. Флексибилни поставки и резервна копија во облак</h3>
+          <p>Извезете или увезете целосни резервни копии на JSON преку горните копчиња за облак. Конфигурирајте ја вашата услужна улога, приспособена месечна цел на час, сервисна година од септември-август, потсетници за извештај од првиот месец во 20:00 часот и известувања за повратна посета по N дена.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. Вистински црн OLED темен режим (тајмер)</h3>
+          <p>Дизајниран за удобност за време на вечерното сведочење и заштеда на батерија на OLED iPhone-и. Виолетовите акценти со висок контраст ги одржуваат контролите јасни при секое осветлување.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. OLED темен режим (поставки и цели)</h3>
+          <p>Секој екран, лист и графичка контрола беспрекорно се прилагодуваат на светлите и темните појави на системот iOS.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/English/1.jpg" alt="1. Стартувајте ја картичката и тајмерот во живо" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/English/1-1.jpg" alt="Духовни навики и прстени за напредок" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/English/1-2.jpg" alt="Распоред за читање на Библијата" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/English/2.jpg" alt="2. Менаџер за студенти на Библијата" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/English/3.jpg" alt="3. Години на услуга и месечни извештаи" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/English/4.jpg" alt="4. Календар на Pioneer и напредок на целта" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/English/5.jpg" alt="5. Картички за територија и дневник од врата до врата" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/English/6.jpg" alt="6. Флексибилни поставки и резервна копија во облак" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/English/7.jpg" alt="7. Вистински црн OLED темен режим (тајмер)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/English/8.jpg" alt="8. OLED темен режим (поставки и цели)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Зошто издавачите и пионерите се префрлаат на JW&nbsp;Ministry</h2>
-          <p>Споредба рамо до рамо за следење на службата на терен, распоред на пионерите и управување со територија.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Карактеристика</th><th class="">Тетратка од хартија</th><th class="">Наследни апликации</th><th class="highlight-col">JW Министерство 2.3</th></tr></thead><tbody><tr><td class="">Тајмер за служба во живо на заклучен екран и динамички остров</td><td class="">бр</td><td class="">бр</td><td class="highlight-col">Да (Активности во живо)</td></tr><tr><td class="">Калкулатор за цели на Pioneer (15, 30, 50, 100 часа) и 600 часа услуга Година</td><td class="">Рачна пресметка</td><td class="">Делумно</td><td class="highlight-col">Автоматски + Прилагодена цел</td></tr><tr><td class="">Планирано наспроти вистински Календар и конверзија со лизгање за да пријавите</td><td class="">бр</td><td class="">бр</td><td class="highlight-col">Вграден работен тек со 1 повлекување</td></tr><tr><td class="">Генератор на станбена зграда + фотографии од територија и 10 ознаки во боја</td><td class="">Се лизга хартија</td><td class="">Само текст</td><td class="highlight-col">Целосни визуелни картички + пребарување</td></tr><tr><td class="">Потсетници за повратна посета и известување за извештај за првиот месец</td><td class="">бр</td><td class="">Основни</td><td class="highlight-col">Паметни известувања за iOS</td></tr><tr><td class="">100% приватност на уредот и целосна копија на iCloud Drive со фотографии</td><td class="">Лесно се губи</td><td class="">Често се прекинува на новиот iOS</td><td class="highlight-col">Офлајн и инстант обновување</td></tr><tr><td class="">Мајчин поддршка за најновите iOS, iPad, OLED Dark Mode и 60+ јазици</td><td class="">—</td><td class="">Прекинато</td><td class="highlight-col">Модерна SwiftUI архитектура</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">Наследни апликации</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW Министерство 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>Тајмер за служба во живо на заклучен екран и динамички остров</strong><span>бр</span></div><div class="vs-item vs-old-item"><strong>Калкулатор за цели на Pioneer (15, 30, 50, 100 часа) и 600 часа услуга Година</strong><span>Делумно</span></div><div class="vs-item vs-old-item"><strong>Планирано наспроти вистински Календар и конверзија со лизгање за да пријавите</strong><span>бр</span></div><div class="vs-item vs-old-item"><strong>Генератор на станбена зграда + фотографии од територија и 10 ознаки во боја</strong><span>Само текст</span></div><div class="vs-item vs-old-item"><strong>Потсетници за повратна посета и известување за извештај за првиот месец</strong><span>Основни</span></div><div class="vs-item vs-old-item"><strong>100% приватност на уредот и целосна копија на iCloud Drive со фотографии</strong><span>Често се прекинува на новиот iOS</span></div><div class="vs-item vs-old-item"><strong>Мајчин поддршка за најновите iOS, iPad, OLED Dark Mode и 60+ јазици</strong><span>Прекинато</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>Тајмер за служба во живо на заклучен екран и динамички остров</strong><span>Да (Активности во живо)</span></div><div class="vs-item vs-new-item"><strong>Калкулатор за цели на Pioneer (15, 30, 50, 100 часа) и 600 часа услуга Година</strong><span>Автоматски + Прилагодена цел</span></div><div class="vs-item vs-new-item"><strong>Планирано наспроти вистински Календар и конверзија со лизгање за да пријавите</strong><span>Вграден работен тек со 1 повлекување</span></div><div class="vs-item vs-new-item"><strong>Генератор на станбена зграда + фотографии од територија и 10 ознаки во боја</strong><span>Целосни визуелни картички + пребарување</span></div><div class="vs-item vs-new-item"><strong>Потсетници за повратна посета и известување за извештај за првиот месец</strong><span>Паметни известувања за iOS</span></div><div class="vs-item vs-new-item"><strong>100% приватност на уредот и целосна копија на iCloud Drive со фотографии</strong><span>Офлајн и инстант обновување</span></div><div class="vs-item vs-new-item"><strong>Мајчин поддршка за најновите iOS, iPad, OLED Dark Mode и 60+ јазици</strong><span>Модерна SwiftUI архитектура</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

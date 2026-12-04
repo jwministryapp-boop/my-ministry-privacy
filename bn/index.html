@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">সব (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">আলো (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">অন্ধকার (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. ট্যাব এবং লাইভ টাইমার শুরু করুন</h3>
+          <p>আপনার মন্ত্রিত্বের সময়টি দ্বিতীয় পর্যন্ত ট্র্যাক করুন (08:04:08)। বিরাম দিন, রিপোর্ট করতে সংরক্ষণ করুন বা এক ট্যাপে রিসেট করুন। অধিবেশন চলাকালীন বাইবেল অধ্যয়ন বৃদ্ধি করুন, নির্দিষ্ট বাইবেল ছাত্রদের সংযুক্ত করুন (যেমন, অ্যালেক্স), অধিবেশন নোট লিখুন (অঞ্চল সংখ্যা, সহচর), এবং আজ ব্যয় করা মোট সময় দেখুন।</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/English/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. ট্যাব এবং লাইভ টাইমার শুরু করুন — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. ট্যাব এবং লাইভ টাইমার শুরু করুন</h3><p>আপনার মন্ত্রিত্বের সময়টি দ্বিতীয় পর্যন্ত ট্র্যাক করুন (08:04:08)। বিরাম দিন, রিপোর্ট করতে সংরক্ষণ করুন বা এক ট্যাপে রিসেট করুন। অধিবেশন চলাকালীন বাইবেল অধ্যয়ন বৃদ্ধি করুন, নির্দিষ্ট বাইবেল ছাত্রদের সংযুক্ত করুন (যেমন, অ্যালেক্স), অধিবেশন নোট লিখুন (অঞ্চল সংখ্যা, সহচর), এবং আজ ব্যয় করা মোট সময় দেখুন।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/English/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="আধ্যাত্মিক অভ্যাস এবং অগ্রগতি রিং — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>আধ্যাত্মিক অভ্যাস এবং অগ্রগতি রিং</h3><p>দৈনিক, সাপ্তাহিক এবং মাসিক আধ্যাত্মিক অভ্যাস ট্র্যাক করুন (দৈনিক পাঠ্য, বাইবেল পাঠ, মিটিং প্রস্তুতি, পারিবারিক উপাসনা), সরাসরি JW লাইব্রেরিতে দৈনিক পাঠ্য খুলুন এবং কাস্টম অভ্যাস যোগ করুন।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/English/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="বাইবেল পড়ার সময়সূচী — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>বাইবেল পড়ার সময়সূচী</h3><p>5টি পড়ার রুট সহ 66টি বাইবেল বইয়ের ইন্টারেক্টিভ গ্রিড (ক্লাসিক, কালানুক্রমিক, গসপেল ফার্স্ট, ব্যালেন্সড, শর্টেস্ট ফার্স্ট), সমাপ্তির তারিখের পূর্বাভাস এবং JW লাইব্রেরিতে 1-ট্যাপ রিডিং।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/English/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. বাইবেল স্টুডেন্টস ম্যানেজার — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. বাইবেল স্টুডেন্টস ম্যানেজার</h3><p>আপনার বাইবেল ছাত্রদের একটি সংগঠিত তালিকা রাখুন। সঠিক অধ্যয়নের প্রকাশনা, পাঠ এবং বিভাগটি রেকর্ড করুন (উদাহরণস্বরূপ: 'জীবনের জন্য চিরকাল উপভোগ করুন!, পাঠ 24, বিভাগ 3') এবং সেকেন্ডের মধ্যে নতুন ছাত্রদের যোগ করুন।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/English/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. পরিষেবার বছর এবং মাসিক রিপোর্ট — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. পরিষেবার বছর এবং মাসিক রিপোর্ট</h3><p>পরিষেবা বছরের মধ্যে পরিবর্তন করুন (2025-2026, 2026-2027), মোট পরিষেবা বছরের ঘন্টা এবং অবশিষ্ট সময় নিরীক্ষণ করুন, বিশদ সেশন লগ, অধ্যয়নের সংখ্যা, ছাত্র ট্যাগ সহ প্রতি মাসে পর্যালোচনা করুন এবং 1 তারিখে আপনার মাসিক রিপোর্ট শেয়ার করুন।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/English/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. অগ্রগামী ক্যালেন্ডার এবং লক্ষ্য অগ্রগতি — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. অগ্রগামী ক্যালেন্ডার এবং লক্ষ্য অগ্রগতি</h3><p>আপনার বর্তমান ভূমিকা দেখুন (নিয়মিত অগ্রগামী – 50 ঘন্টা, সহায়ক 15/30 ঘন্টা, বা প্রকাশক) এবং ব্যক্তিগত মাসিক লক্ষ্য (যেমন, 55 ঘন্টা)। ভিজ্যুয়াল প্রগ্রেস বার আপনার দৈনিক সময়সূচীর সাথে এই মাসে সম্পূর্ণ হওয়া ঘন্টা, বাকি মাসিক ঘন্টা এবং পুরো পরিষেবা বছরের ব্যালেন্স দেখায়।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/English/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. টেরিটরি কার্ড এবং ডোর-টু-ডোর লগ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. টেরিটরি কার্ড এবং ডোর-টু-ডোর লগ</h3><p>টেরিটরি ম্যাপ বা বিল্ডিং এর ছবি সংযুক্ত করুন (যেমন, টেরিটরি A-8), ঠিকানা ফিল্টার করুন এবং প্রতিটি ভিজিটের তারিখ, ভিজিট স্ট্যাটাস ('প্রথম দেখা', 'বাড়িতে নেই', 'প্রত্যাখ্যান') এবং 'নো ইন্টারকম'-এর মতো ডোরওয়ে নোটের সাথে লগ করুন।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/English/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. নমনীয় সেটিংস এবং ক্লাউড ব্যাকআপ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. নমনীয় সেটিংস এবং ক্লাউড ব্যাকআপ</h3><p>শীর্ষ ক্লাউড বোতামগুলির মাধ্যমে সম্পূর্ণ JSON ব্যাকআপগুলি রপ্তানি বা আমদানি করুন৷ আপনার পরিষেবার ভূমিকা কনফিগার করুন, কাস্টম মাসিক ঘন্টার লক্ষ্য, সেপ্টেম্বর-আগস্ট পরিষেবা বছর, 20:00-এ মাসের প্রথম রিপোর্ট অনুস্মারক, এবং N দিন পরে ফিরে আসার বিজ্ঞপ্তিগুলি।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. সত্যিকারের কালো OLED ডার্ক মোড (টাইমার) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. সত্যিকারের কালো OLED ডার্ক মোড (টাইমার)</h3><p>সন্ধ্যায় সাক্ষ্য দেওয়ার সময় আরামের জন্য এবং OLED আইফোনগুলিতে ব্যাটারি সাশ্রয়ের জন্য ডিজাইন করা হয়েছে৷ উচ্চ-কনট্রাস্ট বেগুনি অ্যাকসেন্ট যেকোনো আলোতে নিয়ন্ত্রণকে পরিষ্কার রাখে।</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/English/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED ডার্ক মোড (সেটিংস এবং লক্ষ্য) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. OLED ডার্ক মোড (সেটিংস এবং লক্ষ্য)</h3><p>প্রতিটি স্ক্রীন, শীট, এবং উইজেট নির্বিঘ্নে iOS সিস্টেমের হালকা এবং অন্ধকার উপস্থিতির সাথে খাপ খায়।</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>আধ্যাত্মিক অভ্যাস এবং অগ্রগতি রিং</h3>
+          <p>দৈনিক, সাপ্তাহিক এবং মাসিক আধ্যাত্মিক অভ্যাস ট্র্যাক করুন (দৈনিক পাঠ্য, বাইবেল পাঠ, মিটিং প্রস্তুতি, পারিবারিক উপাসনা), সরাসরি JW লাইব্রেরিতে দৈনিক পাঠ্য খুলুন এবং কাস্টম অভ্যাস যোগ করুন।</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>বাইবেল পড়ার সময়সূচী</h3>
+          <p>5টি পড়ার রুট সহ 66টি বাইবেল বইয়ের ইন্টারেক্টিভ গ্রিড (ক্লাসিক, কালানুক্রমিক, গসপেল ফার্স্ট, ব্যালেন্সড, শর্টেস্ট ফার্স্ট), সমাপ্তির তারিখের পূর্বাভাস এবং JW লাইব্রেরিতে 1-ট্যাপ রিডিং।</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. বাইবেল স্টুডেন্টস ম্যানেজার</h3>
+          <p>আপনার বাইবেল ছাত্রদের একটি সংগঠিত তালিকা রাখুন। সঠিক অধ্যয়নের প্রকাশনা, পাঠ এবং বিভাগটি রেকর্ড করুন (উদাহরণস্বরূপ: 'জীবনের জন্য চিরকাল উপভোগ করুন!, পাঠ 24, বিভাগ 3') এবং সেকেন্ডের মধ্যে নতুন ছাত্রদের যোগ করুন।</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. পরিষেবার বছর এবং মাসিক রিপোর্ট</h3>
+          <p>পরিষেবা বছরের মধ্যে পরিবর্তন করুন (2025-2026, 2026-2027), মোট পরিষেবা বছরের ঘন্টা এবং অবশিষ্ট সময় নিরীক্ষণ করুন, বিশদ সেশন লগ, অধ্যয়নের সংখ্যা, ছাত্র ট্যাগ সহ প্রতি মাসে পর্যালোচনা করুন এবং 1 তারিখে আপনার মাসিক রিপোর্ট শেয়ার করুন।</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. অগ্রগামী ক্যালেন্ডার এবং লক্ষ্য অগ্রগতি</h3>
+          <p>আপনার বর্তমান ভূমিকা দেখুন (নিয়মিত অগ্রগামী – 50 ঘন্টা, সহায়ক 15/30 ঘন্টা, বা প্রকাশক) এবং ব্যক্তিগত মাসিক লক্ষ্য (যেমন, 55 ঘন্টা)। ভিজ্যুয়াল প্রগ্রেস বার আপনার দৈনিক সময়সূচীর সাথে এই মাসে সম্পূর্ণ হওয়া ঘন্টা, বাকি মাসিক ঘন্টা এবং পুরো পরিষেবা বছরের ব্যালেন্স দেখায়।</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. টেরিটরি কার্ড এবং ডোর-টু-ডোর লগ</h3>
+          <p>টেরিটরি ম্যাপ বা বিল্ডিং এর ছবি সংযুক্ত করুন (যেমন, টেরিটরি A-8), ঠিকানা ফিল্টার করুন এবং প্রতিটি ভিজিটের তারিখ, ভিজিট স্ট্যাটাস ('প্রথম দেখা', 'বাড়িতে নেই', 'প্রত্যাখ্যান') এবং 'নো ইন্টারকম'-এর মতো ডোরওয়ে নোটের সাথে লগ করুন।</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. নমনীয় সেটিংস এবং ক্লাউড ব্যাকআপ</h3>
+          <p>শীর্ষ ক্লাউড বোতামগুলির মাধ্যমে সম্পূর্ণ JSON ব্যাকআপগুলি রপ্তানি বা আমদানি করুন৷ আপনার পরিষেবার ভূমিকা কনফিগার করুন, কাস্টম মাসিক ঘন্টার লক্ষ্য, সেপ্টেম্বর-আগস্ট পরিষেবা বছর, 20:00-এ মাসের প্রথম রিপোর্ট অনুস্মারক, এবং N দিন পরে ফিরে আসার বিজ্ঞপ্তিগুলি।</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. সত্যিকারের কালো OLED ডার্ক মোড (টাইমার)</h3>
+          <p>সন্ধ্যায় সাক্ষ্য দেওয়ার সময় আরামের জন্য এবং OLED আইফোনগুলিতে ব্যাটারি সাশ্রয়ের জন্য ডিজাইন করা হয়েছে৷ উচ্চ-কনট্রাস্ট বেগুনি অ্যাকসেন্ট যেকোনো আলোতে নিয়ন্ত্রণকে পরিষ্কার রাখে।</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. OLED ডার্ক মোড (সেটিংস এবং লক্ষ্য)</h3>
+          <p>প্রতিটি স্ক্রীন, শীট, এবং উইজেট নির্বিঘ্নে iOS সিস্টেমের হালকা এবং অন্ধকার উপস্থিতির সাথে খাপ খায়।</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/English/1.jpg" alt="1. ট্যাব এবং লাইভ টাইমার শুরু করুন" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/English/1-1.jpg" alt="আধ্যাত্মিক অভ্যাস এবং অগ্রগতি রিং" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/English/1-2.jpg" alt="বাইবেল পড়ার সময়সূচী" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/English/2.jpg" alt="2. বাইবেল স্টুডেন্টস ম্যানেজার" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/English/3.jpg" alt="3. পরিষেবার বছর এবং মাসিক রিপোর্ট" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/English/4.jpg" alt="4. অগ্রগামী ক্যালেন্ডার এবং লক্ষ্য অগ্রগতি" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/English/5.jpg" alt="5. টেরিটরি কার্ড এবং ডোর-টু-ডোর লগ" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/English/6.jpg" alt="6. নমনীয় সেটিংস এবং ক্লাউড ব্যাকআপ" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/English/7.jpg" alt="7. সত্যিকারের কালো OLED ডার্ক মোড (টাইমার)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/English/8.jpg" alt="8. OLED ডার্ক মোড (সেটিংস এবং লক্ষ্য)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>কেন প্রকাশক এবং অগ্রগামীরা JW মন্ত্রণালয়ে যান</h2>
-          <p>ফিল্ড সার্ভিস ট্র্যাকিং, অগ্রগামী সময়সূচী এবং অঞ্চল পরিচালনার জন্য পাশাপাশি তুলনা।</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">বৈশিষ্ট্য</th><th class="">কাগজের নোটবুক</th><th class="">লিগ্যাসি অ্যাপস</th><th class="highlight-col">JW মন্ত্রণালয় 2.3</th></tr></thead><tbody><tr><td class="">লক স্ক্রীন এবং ডায়নামিক আইল্যান্ডে লাইভ মিনিস্ট্রি টাইমার</td><td class="">না</td><td class="">না</td><td class="highlight-col">হ্যাঁ (লাইভ কার্যকলাপ)</td></tr><tr><td class="">পাইওনিয়ার গোল ক্যালকুলেটর (15, 30, 50, 100 ঘন্টা) এবং 600 ঘন্টা পরিষেবা বছর</td><td class="">ম্যানুয়াল গণনা</td><td class="">আংশিক</td><td class="highlight-col">স্বয়ংক্রিয় + কাস্টম লক্ষ্য</td></tr><tr><td class="">পরিকল্পিত বনাম প্রকৃত ক্যালেন্ডার এবং সোয়াইপ-টু-রিপোর্ট রূপান্তর</td><td class="">না</td><td class="">না</td><td class="highlight-col">অন্তর্নির্মিত 1-সোয়াইপ ওয়ার্কফ্লো</td></tr><tr><td class="">অ্যাপার্টমেন্ট বিল্ডিং জেনারেটর + টেরিটরি ফটো এবং 10 রঙের ট্যাগ</td><td class="">কাগজের স্লিপ</td><td class="">শুধুমাত্র পাঠ্য</td><td class="highlight-col">সম্পূর্ণ ভিজ্যুয়াল কার্ড + অনুসন্ধান</td></tr><tr><td class="">রিটার্ন ভিজিট রিমাইন্ডার এবং মাসের ১ম রিপোর্ট বিজ্ঞপ্তি</td><td class="">না</td><td class="">মৌলিক</td><td class="highlight-col">স্মার্ট iOS বিজ্ঞপ্তি</td></tr><tr><td class="">100% অন-ডিভাইস গোপনীয়তা এবং ফটো সহ সম্পূর্ণ iCloud ড্রাইভ ব্যাকআপ</td><td class="">হারানো সহজ</td><td class="">প্রায়ই নতুন iOS এ বিরতি</td><td class="highlight-col">অফলাইন এবং তাত্ক্ষণিক পুনরুদ্ধার</td></tr><tr><td class="">সর্বশেষ iOS, iPad, OLED ডার্ক মোড এবং 60+ ভাষার জন্য স্থানীয় সমর্থন</td><td class="">—</td><td class="">বন্ধ</td><td class="highlight-col">আধুনিক সুইফটইউআই আর্কিটেকচার</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">লিগ্যাসি অ্যাপস</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW মন্ত্রণালয় 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>লক স্ক্রীন এবং ডায়নামিক আইল্যান্ডে লাইভ মিনিস্ট্রি টাইমার</strong><span>না</span></div><div class="vs-item vs-old-item"><strong>পাইওনিয়ার গোল ক্যালকুলেটর (15, 30, 50, 100 ঘন্টা) এবং 600 ঘন্টা পরিষেবা বছর</strong><span>আংশিক</span></div><div class="vs-item vs-old-item"><strong>পরিকল্পিত বনাম প্রকৃত ক্যালেন্ডার এবং সোয়াইপ-টু-রিপোর্ট রূপান্তর</strong><span>না</span></div><div class="vs-item vs-old-item"><strong>অ্যাপার্টমেন্ট বিল্ডিং জেনারেটর + টেরিটরি ফটো এবং 10 রঙের ট্যাগ</strong><span>শুধুমাত্র পাঠ্য</span></div><div class="vs-item vs-old-item"><strong>রিটার্ন ভিজিট রিমাইন্ডার এবং মাসের ১ম রিপোর্ট বিজ্ঞপ্তি</strong><span>মৌলিক</span></div><div class="vs-item vs-old-item"><strong>100% অন-ডিভাইস গোপনীয়তা এবং ফটো সহ সম্পূর্ণ iCloud ড্রাইভ ব্যাকআপ</strong><span>প্রায়ই নতুন iOS এ বিরতি</span></div><div class="vs-item vs-old-item"><strong>সর্বশেষ iOS, iPad, OLED ডার্ক মোড এবং 60+ ভাষার জন্য স্থানীয় সমর্থন</strong><span>বন্ধ</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>লক স্ক্রীন এবং ডায়নামিক আইল্যান্ডে লাইভ মিনিস্ট্রি টাইমার</strong><span>হ্যাঁ (লাইভ কার্যকলাপ)</span></div><div class="vs-item vs-new-item"><strong>পাইওনিয়ার গোল ক্যালকুলেটর (15, 30, 50, 100 ঘন্টা) এবং 600 ঘন্টা পরিষেবা বছর</strong><span>স্বয়ংক্রিয় + কাস্টম লক্ষ্য</span></div><div class="vs-item vs-new-item"><strong>পরিকল্পিত বনাম প্রকৃত ক্যালেন্ডার এবং সোয়াইপ-টু-রিপোর্ট রূপান্তর</strong><span>অন্তর্নির্মিত 1-সোয়াইপ ওয়ার্কফ্লো</span></div><div class="vs-item vs-new-item"><strong>অ্যাপার্টমেন্ট বিল্ডিং জেনারেটর + টেরিটরি ফটো এবং 10 রঙের ট্যাগ</strong><span>সম্পূর্ণ ভিজ্যুয়াল কার্ড + অনুসন্ধান</span></div><div class="vs-item vs-new-item"><strong>রিটার্ন ভিজিট রিমাইন্ডার এবং মাসের ১ম রিপোর্ট বিজ্ঞপ্তি</strong><span>স্মার্ট iOS বিজ্ঞপ্তি</span></div><div class="vs-item vs-new-item"><strong>100% অন-ডিভাইস গোপনীয়তা এবং ফটো সহ সম্পূর্ণ iCloud ড্রাইভ ব্যাকআপ</strong><span>অফলাইন এবং তাত্ক্ষণিক পুনরুদ্ধার</span></div><div class="vs-item vs-new-item"><strong>সর্বশেষ iOS, iPad, OLED ডার্ক মোড এবং 60+ ভাষার জন্য স্থানীয় সমর্থন</strong><span>আধুনিক সুইফটইউআই আর্কিটেকচার</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

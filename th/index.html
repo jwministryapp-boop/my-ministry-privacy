@@ -488,107 +488,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">ทั้งหมด (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">โหมดสว่าง (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">โหมดมืด (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. แท็บเริ่มต้นและตัวจับเวลาการรับใช้</h3>
+          <p>จับเวลาการประกาศอย่างแม่นยำ เพิ่มจำนวนการศึกษาคัมภีร์ไบเบิล เลือกนักศึกษา และจดบันทึกเขตประกาศ</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Thai/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. แท็บเริ่มต้นและตัวจับเวลาการรับใช้ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. แท็บเริ่มต้นและตัวจับเวลาการรับใช้</h3><p>จับเวลาการประกาศอย่างแม่นยำ เพิ่มจำนวนการศึกษาคัมภีร์ไบเบิล เลือกนักศึกษา และจดบันทึกเขตประกาศ</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Thai/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="กิจวัตรฝ่ายวิญญาณและวงแหวนความคืบหน้า — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>กิจวัตรฝ่ายวิญญาณและวงแหวนความคืบหน้า</h3><p>ติดตามกิจวัตรรายวัน รายสัปดาห์ และรายเดือน (ข้อพระคัมภีร์ประจำวัน การอ่านคัมภีร์ไบเบิล การเตรียมการประชุม การนมัสการประจำครอบครัว) เปิดอ่านใน JW Library ได้ทันที และเพิ่มกิจวัตรส่วนตัวได้</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Thai/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="ตารางการอ่านคัมภีร์ไบเบิล — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>ตารางการอ่านคัมภีร์ไบเบิล</h3><p>ตารางแบบโต้ตอบครบทั้ง 66 พระธรรม พร้อม 5 เส้นทางการอ่าน (คลาสสิก ตามลำดับเวลา เริ่มจากกิตติคุณ สมดุล และเริ่มจากพระธรรมสั้น) คาดการณ์วันอ่านจบ และเปิดใน JW Library ได้ในแตะเดียว</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Thai/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. จัดการรายชื่อนักศึกษาคัมภีร์ไบเบิล — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. จัดการรายชื่อนักศึกษาคัมภีร์ไบเบิล</h3><p>บันทึกชื่อนักศึกษาพร้อมหนังสือ บทเรียน และหัวข้อปัจจุบัน (เช่น “ชีวิตที่มีความสุขตลอดไป! บทที่ 24”)</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Thai/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. รายงานประจำเดือนและปีการรับใช้ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. รายงานประจำเดือนและปีการรับใช้</h3><p>สลับดูปีการรับใช้ (2025–2026, 2026–2027) ดูชั่วโมงรวมและแชร์รายงานในวันที่ 1 ของเดือน</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Thai/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. ปฏิทินและเป้าหมายชั่วโมงไพโอเนียร์ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. ปฏิทินและเป้าหมายชั่วโมงไพโอเนียร์</h3><p>เลือกหน้าที่รับใช้ (ไพโอเนียร์ประจำ – 50 ชม., สมทบ – 15/30 ชม. หรือผู้ประกาศ) หรือตั้งเป้าหมายรายเดือนส่วนตัว</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Thai/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. บัตรเขตประกาศและบันทึกตามบ้าน — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. บัตรเขตประกาศและบันทึกตามบ้าน</h3><p>แนบรูปแผนที่เขตประกาศ กรองที่อยู่ และบันทึกการเยี่ยมแต่ละครั้ง (“เยี่ยมครั้งแรก”, “ไม่อยู่บ้าน”, “ปฏิเสธ”)</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Thai/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. การตั้งค่า การแจ้งเตือน และสำรองข้อมูล iCloud — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. การตั้งค่า การแจ้งเตือน และสำรองข้อมูล iCloud</h3><p>ส่งออกและนำเข้าไฟล์สำรองข้อมูล ตั้งเตือนส่งรายงานวันที่ 1 เวลา 20:00 น. และแจ้งเตือนการกลับไปเยี่ยม</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Thai/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. โหมดมืด OLED (ตัวจับเวลา) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. โหมดมืด OLED (ตัวจับเวลา)</h3><p>โทนสีมืดสบายตาสำหรับการประกาศช่วงเย็นและประหยัดแบตเตอรี่</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Thai/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. โหมดมืด OLED (การตั้งค่า) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. โหมดมืด OLED (การตั้งค่า)</h3><p>รองรับโหมดสว่างและโหมดมืดของระบบ iOS อย่างสมบูรณ์</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>กิจวัตรฝ่ายวิญญาณและวงแหวนความคืบหน้า</h3>
+          <p>ติดตามกิจวัตรรายวัน รายสัปดาห์ และรายเดือน (ข้อพระคัมภีร์ประจำวัน การอ่านคัมภีร์ไบเบิล การเตรียมการประชุม การนมัสการประจำครอบครัว) เปิดอ่านใน JW Library ได้ทันที และเพิ่มกิจวัตรส่วนตัวได้</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>ตารางการอ่านคัมภีร์ไบเบิล</h3>
+          <p>ตารางแบบโต้ตอบครบทั้ง 66 พระธรรม พร้อม 5 เส้นทางการอ่าน (คลาสสิก ตามลำดับเวลา เริ่มจากกิตติคุณ สมดุล และเริ่มจากพระธรรมสั้น) คาดการณ์วันอ่านจบ และเปิดใน JW Library ได้ในแตะเดียว</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. จัดการรายชื่อนักศึกษาคัมภีร์ไบเบิล</h3>
+          <p>บันทึกชื่อนักศึกษาพร้อมหนังสือ บทเรียน และหัวข้อปัจจุบัน (เช่น “ชีวิตที่มีความสุขตลอดไป! บทที่ 24”)</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. รายงานประจำเดือนและปีการรับใช้</h3>
+          <p>สลับดูปีการรับใช้ (2025–2026, 2026–2027) ดูชั่วโมงรวมและแชร์รายงานในวันที่ 1 ของเดือน</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. ปฏิทินและเป้าหมายชั่วโมงไพโอเนียร์</h3>
+          <p>เลือกหน้าที่รับใช้ (ไพโอเนียร์ประจำ – 50 ชม., สมทบ – 15/30 ชม. หรือผู้ประกาศ) หรือตั้งเป้าหมายรายเดือนส่วนตัว</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. บัตรเขตประกาศและบันทึกตามบ้าน</h3>
+          <p>แนบรูปแผนที่เขตประกาศ กรองที่อยู่ และบันทึกการเยี่ยมแต่ละครั้ง (“เยี่ยมครั้งแรก”, “ไม่อยู่บ้าน”, “ปฏิเสธ”)</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. การตั้งค่า การแจ้งเตือน และสำรองข้อมูล iCloud</h3>
+          <p>ส่งออกและนำเข้าไฟล์สำรองข้อมูล ตั้งเตือนส่งรายงานวันที่ 1 เวลา 20:00 น. และแจ้งเตือนการกลับไปเยี่ยม</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. โหมดมืด OLED (ตัวจับเวลา)</h3>
+          <p>โทนสีมืดสบายตาสำหรับการประกาศช่วงเย็นและประหยัดแบตเตอรี่</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. โหมดมืด OLED (การตั้งค่า)</h3>
+          <p>รองรับโหมดสว่างและโหมดมืดของระบบ iOS อย่างสมบูรณ์</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/Thai/1.jpg" alt="1. แท็บเริ่มต้นและตัวจับเวลาการรับใช้" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/Thai/1-1.jpg" alt="กิจวัตรฝ่ายวิญญาณและวงแหวนความคืบหน้า" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/Thai/1-2.jpg" alt="ตารางการอ่านคัมภีร์ไบเบิล" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/Thai/2.jpg" alt="2. จัดการรายชื่อนักศึกษาคัมภีร์ไบเบิล" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/Thai/3.jpg" alt="3. รายงานประจำเดือนและปีการรับใช้" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/Thai/4.jpg" alt="4. ปฏิทินและเป้าหมายชั่วโมงไพโอเนียร์" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/Thai/5.jpg" alt="5. บัตรเขตประกาศและบันทึกตามบ้าน" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/Thai/6.jpg" alt="6. การตั้งค่า การแจ้งเตือน และสำรองข้อมูล iCloud" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/Thai/7.jpg" alt="7. โหมดมืด OLED (ตัวจับเวลา)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/Thai/8.jpg" alt="8. โหมดมืด OLED (การตั้งค่า)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -720,17 +686,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>ทำไมผู้ประกาศและไพโอเนียร์จึงเลือก JW&nbsp;Ministry</h2>
-          <p>เปรียบเทียบฟีเจอร์สำหรับการจดรายงาน ตารางเวลาไพโอเนียร์ และการดูแลเขตประกาศ</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">ฟีเจอร์</th><th class="">สมุดจดกระดาษ</th><th class="">แอปแบบเก่า</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">ตัวจับเวลาสดบนหน้าจอล็อกและ Dynamic Island</td><td class="">ไม่มี</td><td class="">ไม่มี</td><td class="highlight-col">มี (Live Activities)</td></tr><tr><td class="">คำนวณชั่วโมงไพโอเนียร์ (15, 30, 50 ชม.) และปีการรับใช้ (600 ชม.)</td><td class="">คิดเลขเอง</td><td class="">บางส่วน</td><td class="highlight-col">อัตโนมัติ + เป้าหมายส่วนตัว</td></tr><tr><td class="">เปรียบเทียบ แผน vs เวลาจริง ในปฏิทินและปัดเข้าสู่รายงาน</td><td class="">ไม่มี</td><td class="">ไม่มี</td><td class="highlight-col">ปัดครั้งเดียว</td></tr><tr><td class="">ตัวสร้างห้องอาคารชุด + รูปแผนที่เขตประกาศและ 10 สี</td><td class="">กระดาษโน้ต</td><td class="">ข้อความเท่านั้น</td><td class="highlight-col">บัตรพร้อมรูป + ค้นหาด่วน</td></tr><tr><td class="">แจ้งเตือนการกลับไปเยี่ยมและเตือนส่งรายงานวันที่ 1 ของเดือน</td><td class="">ไม่มี</td><td class="">พื้นฐาน</td><td class="highlight-col">การแจ้งเตือนอัจฉริยะ iOS</td></tr><tr><td class="">เก็บในเครื่อง 100% และสำรองข้อมูลพร้อมรูปไปยัง iCloud Drive</td><td class="">หายง่าย</td><td class="">ข้อมูลหายเมื่อเปลี่ยนเครื่อง</td><td class="highlight-col">ออฟไลน์ 100% และปลอดภัย</td></tr><tr><td class="">รองรับ iOS ล่าสุด, iPad, โหมดมืด OLED และกว่า 35 ภาษา</td><td class="">—</td><td class="">หยุดอัปเดต</td><td class="highlight-col">ดีไซน์มาตรฐาน SwiftUI</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">แอปแบบเก่า</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW&nbsp;Ministry 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>ตัวจับเวลาสดบนหน้าจอล็อกและ Dynamic Island</strong><span>ไม่มี</span></div><div class="vs-item vs-old-item"><strong>คำนวณชั่วโมงไพโอเนียร์ (15, 30, 50 ชม.) และปีการรับใช้ (600 ชม.)</strong><span>บางส่วน</span></div><div class="vs-item vs-old-item"><strong>เปรียบเทียบ แผน vs เวลาจริง ในปฏิทินและปัดเข้าสู่รายงาน</strong><span>ไม่มี</span></div><div class="vs-item vs-old-item"><strong>ตัวสร้างห้องอาคารชุด + รูปแผนที่เขตประกาศและ 10 สี</strong><span>ข้อความเท่านั้น</span></div><div class="vs-item vs-old-item"><strong>แจ้งเตือนการกลับไปเยี่ยมและเตือนส่งรายงานวันที่ 1 ของเดือน</strong><span>พื้นฐาน</span></div><div class="vs-item vs-old-item"><strong>เก็บในเครื่อง 100% และสำรองข้อมูลพร้อมรูปไปยัง iCloud Drive</strong><span>ข้อมูลหายเมื่อเปลี่ยนเครื่อง</span></div><div class="vs-item vs-old-item"><strong>รองรับ iOS ล่าสุด, iPad, โหมดมืด OLED และกว่า 35 ภาษา</strong><span>หยุดอัปเดต</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>ตัวจับเวลาสดบนหน้าจอล็อกและ Dynamic Island</strong><span>มี (Live Activities)</span></div><div class="vs-item vs-new-item"><strong>คำนวณชั่วโมงไพโอเนียร์ (15, 30, 50 ชม.) และปีการรับใช้ (600 ชม.)</strong><span>อัตโนมัติ + เป้าหมายส่วนตัว</span></div><div class="vs-item vs-new-item"><strong>เปรียบเทียบ แผน vs เวลาจริง ในปฏิทินและปัดเข้าสู่รายงาน</strong><span>ปัดครั้งเดียว</span></div><div class="vs-item vs-new-item"><strong>ตัวสร้างห้องอาคารชุด + รูปแผนที่เขตประกาศและ 10 สี</strong><span>บัตรพร้อมรูป + ค้นหาด่วน</span></div><div class="vs-item vs-new-item"><strong>แจ้งเตือนการกลับไปเยี่ยมและเตือนส่งรายงานวันที่ 1 ของเดือน</strong><span>การแจ้งเตือนอัจฉริยะ iOS</span></div><div class="vs-item vs-new-item"><strong>เก็บในเครื่อง 100% และสำรองข้อมูลพร้อมรูปไปยัง iCloud Drive</strong><span>ออฟไลน์ 100% และปลอดภัย</span></div><div class="vs-item vs-new-item"><strong>รองรับ iOS ล่าสุด, iPad, โหมดมืด OLED และกว่า 35 ภาษา</strong><span>ดีไซน์มาตรฐาน SwiftUI</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

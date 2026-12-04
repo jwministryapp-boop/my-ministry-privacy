@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">همه (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">نور (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">تاریک (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. Tab & Live Timer را شروع کنید</h3>
+          <p>زمان خدمت خود را تا دوم (08:04:08) دنبال کنید. مکث، ذخیره برای گزارش، یا بازنشانی با یک ضربه. مطالعات کتاب مقدس را در طول جلسه افزایش دهید، دانش‌آموزان خاص کتاب مقدس (مانند الکس) را پیوست کنید، یادداشت‌های جلسه را بنویسید (شماره منطقه، همراه)، و کل زمان صرف شده امروز را مشاهده کنید.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/English/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Tab & Live Timer را شروع کنید — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. Tab & Live Timer را شروع کنید</h3><p>زمان خدمت خود را تا دوم (08:04:08) دنبال کنید. مکث، ذخیره برای گزارش، یا بازنشانی با یک ضربه. مطالعات کتاب مقدس را در طول جلسه افزایش دهید، دانش‌آموزان خاص کتاب مقدس (مانند الکس) را پیوست کنید، یادداشت‌های جلسه را بنویسید (شماره منطقه، همراه)، و کل زمان صرف شده امروز را مشاهده کنید.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/English/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="حلقه های عادات معنوی و پیشرفت — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>حلقه های عادات معنوی و پیشرفت</h3><p>عادات معنوی روزانه، هفتگی و ماهانه (متن روزانه، خواندن کتاب مقدس، آمادگی جلسه، عبادت خانوادگی) را دنبال کنید، متن روزانه را مستقیماً در کتابخانه JW باز کنید و عادات سفارشی را اضافه کنید.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/English/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="برنامه خواندن کتاب مقدس — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>برنامه خواندن کتاب مقدس</h3><p>شبکه تعاملی همه 66 کتاب کتاب مقدس با 5 مسیر خواندن (کلاسیک، کرونیولوژیک، انجیل اول، متعادل، اولین کوتاه ترین)، پیش بینی تاریخ اتمام، و خواندن با یک ضربه در کتابخانه JW.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/English/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. مدیر دانشجویان کتاب مقدس — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. مدیر دانشجویان کتاب مقدس</h3><p>فهرستی سازماندهی شده از دانش آموزان کتاب مقدس خود را نگه دارید. انتشار، درس و بخش دقیق مطالعه را ضبط کنید (به عنوان مثال: «از زندگی برای همیشه لذت ببرید!، درس 24، بخش 3») و دانش آموزان جدید را در چند ثانیه اضافه کنید.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/English/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. سال خدمات و گزارش های ماهانه — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. سال خدمات و گزارش های ماهانه</h3><p>بین سال‌های خدمت (2025–2026، 2026–2027) جابه‌جا شوید، کل ساعات سال خدمات و ساعات باقی‌مانده را بررسی کنید، هر ماه را با گزارش‌های جزئیات جلسه، تعداد مطالعه، برچسب‌های دانش‌آموز مرور کنید و گزارش ماهانه خود را در روز اول به اشتراک بگذارید.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/English/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. تقویم پیشگام و پیشرفت هدف — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. تقویم پیشگام و پیشرفت هدف</h3><p>نقش فعلی خود (پیشگام معمولی - 50 ساعت، کمکی 15/30 ساعت، یا ناشر) و هدف ماهانه شخصی (مثلاً 55 ساعت) را ببینید. نوار پیشرفت بصری ساعات تکمیل شده در این ماه، ساعات باقیمانده ماهانه و موجودی کامل سال خدمات را در کنار برنامه روزانه شما نشان می دهد.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/English/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. کارت های قلمرو و ورود به سیستم خانه به در — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. کارت های قلمرو و ورود به سیستم خانه به در</h3><p>عکس‌های نقشه‌های قلمرو یا ساختمان‌ها (مثلاً قلمرو A-8)، آدرس‌ها را فیلتر کنید، و هر بازدید را با تاریخ، وضعیت بازدید («اولین بازدید»، «در خانه نیستم»، «رد کردن») و یادداشت‌های ورودی مانند «بدون اینترکام» ثبت کنید.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/English/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. تنظیمات انعطاف پذیر و پشتیبان گیری ابری — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. تنظیمات انعطاف پذیر و پشتیبان گیری ابری</h3><p>نسخه‌های پشتیبان کامل JSON را از طریق دکمه‌های ابری بالا صادر یا وارد کنید. نقش خدمات خود، هدف ساعت سفارشی ماهانه، سال خدمات سپتامبر تا آگوست، یادآوری‌های گزارش اول ماه در ساعت 20:00، و اعلان‌های بازدید مجدد پس از N روز را پیکربندی کنید.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. حالت تاریک OLED واقعی مشکی (تایمر) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. حالت تاریک OLED واقعی مشکی (تایمر)</h3><p>برای راحتی در هنگام شهادت عصرگاهی و صرفه جویی در باتری در آیفون های OLED طراحی شده است. لهجه‌های بنفش با کنتراست بالا، کنترل‌ها را در هر نوری واضح نگه می‌دارند.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/English/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. حالت تاریک OLED (تنظیمات و اهداف) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. حالت تاریک OLED (تنظیمات و اهداف)</h3><p>هر صفحه، صفحه، و ویجت یکپارچه با ظاهر روشن و تاریک سیستم iOS سازگار است.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>حلقه های عادات معنوی و پیشرفت</h3>
+          <p>عادات معنوی روزانه، هفتگی و ماهانه (متن روزانه، خواندن کتاب مقدس، آمادگی جلسه، عبادت خانوادگی) را دنبال کنید، متن روزانه را مستقیماً در کتابخانه JW باز کنید و عادات سفارشی را اضافه کنید.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>برنامه خواندن کتاب مقدس</h3>
+          <p>شبکه تعاملی همه 66 کتاب کتاب مقدس با 5 مسیر خواندن (کلاسیک، کرونیولوژیک، انجیل اول، متعادل، اولین کوتاه ترین)، پیش بینی تاریخ اتمام، و خواندن با یک ضربه در کتابخانه JW.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. مدیر دانشجویان کتاب مقدس</h3>
+          <p>فهرستی سازماندهی شده از دانش آموزان کتاب مقدس خود را نگه دارید. انتشار، درس و بخش دقیق مطالعه را ضبط کنید (به عنوان مثال: «از زندگی برای همیشه لذت ببرید!، درس 24، بخش 3») و دانش آموزان جدید را در چند ثانیه اضافه کنید.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. سال خدمات و گزارش های ماهانه</h3>
+          <p>بین سال‌های خدمت (2025–2026، 2026–2027) جابه‌جا شوید، کل ساعات سال خدمات و ساعات باقی‌مانده را بررسی کنید، هر ماه را با گزارش‌های جزئیات جلسه، تعداد مطالعه، برچسب‌های دانش‌آموز مرور کنید و گزارش ماهانه خود را در روز اول به اشتراک بگذارید.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. تقویم پیشگام و پیشرفت هدف</h3>
+          <p>نقش فعلی خود (پیشگام معمولی - 50 ساعت، کمکی 15/30 ساعت، یا ناشر) و هدف ماهانه شخصی (مثلاً 55 ساعت) را ببینید. نوار پیشرفت بصری ساعات تکمیل شده در این ماه، ساعات باقیمانده ماهانه و موجودی کامل سال خدمات را در کنار برنامه روزانه شما نشان می دهد.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. کارت های قلمرو و ورود به سیستم خانه به در</h3>
+          <p>عکس‌های نقشه‌های قلمرو یا ساختمان‌ها (مثلاً قلمرو A-8)، آدرس‌ها را فیلتر کنید، و هر بازدید را با تاریخ، وضعیت بازدید («اولین بازدید»، «در خانه نیستم»، «رد کردن») و یادداشت‌های ورودی مانند «بدون اینترکام» ثبت کنید.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. تنظیمات انعطاف پذیر و پشتیبان گیری ابری</h3>
+          <p>نسخه‌های پشتیبان کامل JSON را از طریق دکمه‌های ابری بالا صادر یا وارد کنید. نقش خدمات خود، هدف ساعت سفارشی ماهانه، سال خدمات سپتامبر تا آگوست، یادآوری‌های گزارش اول ماه در ساعت 20:00، و اعلان‌های بازدید مجدد پس از N روز را پیکربندی کنید.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. حالت تاریک OLED واقعی مشکی (تایمر)</h3>
+          <p>برای راحتی در هنگام شهادت عصرگاهی و صرفه جویی در باتری در آیفون های OLED طراحی شده است. لهجه‌های بنفش با کنتراست بالا، کنترل‌ها را در هر نوری واضح نگه می‌دارند.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. حالت تاریک OLED (تنظیمات و اهداف)</h3>
+          <p>هر صفحه، صفحه، و ویجت یکپارچه با ظاهر روشن و تاریک سیستم iOS سازگار است.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/English/1.jpg" alt="1. Tab & Live Timer را شروع کنید" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/English/1-1.jpg" alt="حلقه های عادات معنوی و پیشرفت" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/English/1-2.jpg" alt="برنامه خواندن کتاب مقدس" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/English/2.jpg" alt="2. مدیر دانشجویان کتاب مقدس" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/English/3.jpg" alt="3. سال خدمات و گزارش های ماهانه" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/English/4.jpg" alt="4. تقویم پیشگام و پیشرفت هدف" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/English/5.jpg" alt="5. کارت های قلمرو و ورود به سیستم خانه به در" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/English/6.jpg" alt="6. تنظیمات انعطاف پذیر و پشتیبان گیری ابری" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/English/7.jpg" alt="7. حالت تاریک OLED واقعی مشکی (تایمر)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/English/8.jpg" alt="8. حالت تاریک OLED (تنظیمات و اهداف)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>چرا ناشران و پیشگامان به وزارت JW تغییر می‌کنند</h2>
-          <p>مقایسه کنار هم برای ردیابی خدمات صحرایی، زمان‌بندی پیشگام، و مدیریت قلمرو.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">ویژگی</th><th class="">دفترچه کاغذی</th><th class="">برنامه های قدیمی</th><th class="highlight-col">وزارت JW 2.3</th></tr></thead><tbody><tr><td class="">تایمر وزارت زنده در صفحه قفل و جزیره پویا</td><td class="">خیر</td><td class="">خیر</td><td class="highlight-col">بله (فعالیت های زنده)</td></tr><tr><td class="">ماشین حساب هدف پایونیر (15، 30، 50، 100 ساعت) و سال خدمات 600 ساعت</td><td class="">محاسبه دستی</td><td class="">جزئی</td><td class="highlight-col">خودکار + هدف سفارشی</td></tr><tr><td class="">تبدیل برنامه‌ریزی‌شده در مقابل تقویم واقعی و تند کشیدن به گزارش</td><td class="">خیر</td><td class="">خیر</td><td class="highlight-col">گردش کار 1-سوایپ داخلی</td></tr><tr><td class="">ژنراتور ساختمان آپارتمان + عکس قلمرو و 10 برچسب رنگ</td><td class="">کاغذ لیز می شود</td><td class="">فقط متن</td><td class="highlight-col">کارت های ویژوال کامل + جستجو</td></tr><tr><td class="">یادآوری‌های بازدید برگشت و اعلان گزارش اول ماه</td><td class="">خیر</td><td class="">اساسی</td><td class="highlight-col">اعلان های هوشمند iOS</td></tr><tr><td class="">100٪ حریم خصوصی روی دستگاه و پشتیبان گیری کامل iCloud Drive با عکس</td><td class="">راحت از دست دادن</td><td class="">اغلب در iOS جدید خراب می شود</td><td class="highlight-col">بازیابی آفلاین و فوری</td></tr><tr><td class="">پشتیبانی بومی از جدیدترین iOS، iPad، حالت تاریک OLED و بیش از 35 زبان</td><td class="">—</td><td class="">متوقف شد</td><td class="highlight-col">معماری مدرن SwiftUI</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">برنامه های قدیمی</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">وزارت JW 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>تایمر وزارت زنده در صفحه قفل و جزیره پویا</strong><span>خیر</span></div><div class="vs-item vs-old-item"><strong>ماشین حساب هدف پایونیر (15، 30، 50، 100 ساعت) و سال خدمات 600 ساعت</strong><span>جزئی</span></div><div class="vs-item vs-old-item"><strong>تبدیل برنامه‌ریزی‌شده در مقابل تقویم واقعی و تند کشیدن به گزارش</strong><span>خیر</span></div><div class="vs-item vs-old-item"><strong>ژنراتور ساختمان آپارتمان + عکس قلمرو و 10 برچسب رنگ</strong><span>فقط متن</span></div><div class="vs-item vs-old-item"><strong>یادآوری‌های بازدید برگشت و اعلان گزارش اول ماه</strong><span>اساسی</span></div><div class="vs-item vs-old-item"><strong>100٪ حریم خصوصی روی دستگاه و پشتیبان گیری کامل iCloud Drive با عکس</strong><span>اغلب در iOS جدید خراب می شود</span></div><div class="vs-item vs-old-item"><strong>پشتیبانی بومی از جدیدترین iOS، iPad، حالت تاریک OLED و بیش از 35 زبان</strong><span>متوقف شد</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>تایمر وزارت زنده در صفحه قفل و جزیره پویا</strong><span>بله (فعالیت های زنده)</span></div><div class="vs-item vs-new-item"><strong>ماشین حساب هدف پایونیر (15، 30، 50، 100 ساعت) و سال خدمات 600 ساعت</strong><span>خودکار + هدف سفارشی</span></div><div class="vs-item vs-new-item"><strong>تبدیل برنامه‌ریزی‌شده در مقابل تقویم واقعی و تند کشیدن به گزارش</strong><span>گردش کار 1-سوایپ داخلی</span></div><div class="vs-item vs-new-item"><strong>ژنراتور ساختمان آپارتمان + عکس قلمرو و 10 برچسب رنگ</strong><span>کارت های ویژوال کامل + جستجو</span></div><div class="vs-item vs-new-item"><strong>یادآوری‌های بازدید برگشت و اعلان گزارش اول ماه</strong><span>اعلان های هوشمند iOS</span></div><div class="vs-item vs-new-item"><strong>100٪ حریم خصوصی روی دستگاه و پشتیبان گیری کامل iCloud Drive با عکس</strong><span>بازیابی آفلاین و فوری</span></div><div class="vs-item vs-new-item"><strong>پشتیبانی بومی از جدیدترین iOS، iPad، حالت تاریک OLED و بیش از 35 زبان</strong><span>معماری مدرن SwiftUI</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

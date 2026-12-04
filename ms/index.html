@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">Semua (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">Cahaya (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">Gelap (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. Tab Mula & Pemasa Langsung</h3>
+          <p>Jejaki masa kementerian anda hingga ke detik (08:04:08). Jeda, simpan untuk melaporkan atau tetapkan semula dalam satu ketikan. Tambah pelajaran Bible semasa sesi, lampirkan pelajar Bible tertentu (cth., Alex), tulis nota sesi (nombor wilayah, teman), dan lihat jumlah masa yang dihabiskan hari ini.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/English/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Tab Mula & Pemasa Langsung — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. Tab Mula & Pemasa Langsung</h3><p>Jejaki masa kementerian anda hingga ke detik (08:04:08). Jeda, simpan untuk melaporkan atau tetapkan semula dalam satu ketikan. Tambah pelajaran Bible semasa sesi, lampirkan pelajar Bible tertentu (cth., Alex), tulis nota sesi (nombor wilayah, teman), dan lihat jumlah masa yang dihabiskan hari ini.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/English/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Tabiat Rohani & Kemajuan Cincin — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Tabiat Rohani & Kemajuan Cincin</h3><p>Jejaki tabiat rohani harian, mingguan, dan bulanan (Teks Harian, bacaan Bible, persediaan mesyuarat, Ibadah Keluarga), buka Teks Harian terus di Perpustakaan JW, dan tambahkan tabiat tersuai.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/English/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Jadual Pembacaan Bible — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Jadual Pembacaan Bible</h3><p>Grid interaktif semua 66 buku Bible dengan 5 laluan bacaan (Klasik, Kronologi, Injil Didahulukan, Seimbang, Terpendek Didahulukan), ramalan tarikh siap, dan bacaan 1 ketik di Perpustakaan JW.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/English/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Pengurus Pelajar Bible — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. Pengurus Pelajar Bible</h3><p>Simpan senarai pelajar Bible anda yang teratur. Catatkan penerbitan kajian, pelajaran dan bahagian yang tepat (contohnya: 'Nikmati Kehidupan Selamanya!, pelajaran 24, bahagian 3') dan tambah pelajar baharu dalam beberapa saat.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/English/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Laporan Tahun Perkhidmatan & Bulanan — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. Laporan Tahun Perkhidmatan & Bulanan</h3><p>Beralih antara tahun perkhidmatan (2025–2026, 2026–2027), pantau jumlah jam perkhidmatan tahun dan baki jam, semak setiap bulan dengan log sesi terperinci, kiraan kajian, tag pelajar dan kongsi laporan bulanan anda pada 1hb.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/English/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendar Perintis & Kemajuan Matlamat — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. Kalendar Perintis & Kemajuan Matlamat</h3><p>Lihat peranan semasa anda (Perintis tetap – 50 j, Auxiliary 15/30 h, atau Penerbit) dan sasaran bulanan peribadi (cth., 55 h). Bar kemajuan visual menunjukkan jam disiapkan bulan ini, baki jam bulanan dan baki tahun perkhidmatan penuh bersama jadual harian anda.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/English/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kad Wilayah & Log Pintu ke Pintu — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. Kad Wilayah & Log Pintu ke Pintu</h3><p>Lampirkan foto peta wilayah atau bangunan (cth. Wilayah A-8), alamat penapis dan log setiap lawatan dengan tarikh, status lawatan ('Lawatan pertama', 'Tiada di rumah', 'Penolakan') dan nota pintu seperti 'Tiada interkom'.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/English/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Tetapan Fleksibel & Sandaran Awan — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. Tetapan Fleksibel & Sandaran Awan</h3><p>Eksport atau import sandaran JSON penuh melalui butang awan teratas. Konfigurasikan peranan perkhidmatan anda, sasaran jam bulanan tersuai, tahun perkhidmatan September–Ogos, peringatan laporan 1 bulan pada jam 20:00 dan pemberitahuan lawatan balik selepas N hari.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Mod Gelap OLED Hitam Benar (Pemasa) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. Mod Gelap OLED Hitam Benar (Pemasa)</h3><p>Direka bentuk untuk keselesaan semasa menyaksikan malam dan penjimatan bateri pada iPhone OLED. Aksen ungu kontras tinggi memastikan kawalan jelas dalam sebarang pencahayaan.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/English/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Mod Gelap OLED (Tetapan & Matlamat) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. Mod Gelap OLED (Tetapan & Matlamat)</h3><p>Setiap skrin, helaian dan widget menyesuaikan diri dengan lancar pada sistem iOS penampilan Terang dan Gelap.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>Tabiat Rohani & Kemajuan Cincin</h3>
+          <p>Jejaki tabiat rohani harian, mingguan, dan bulanan (Teks Harian, bacaan Bible, persediaan mesyuarat, Ibadah Keluarga), buka Teks Harian terus di Perpustakaan JW, dan tambahkan tabiat tersuai.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>Jadual Pembacaan Bible</h3>
+          <p>Grid interaktif semua 66 buku Bible dengan 5 laluan bacaan (Klasik, Kronologi, Injil Didahulukan, Seimbang, Terpendek Didahulukan), ramalan tarikh siap, dan bacaan 1 ketik di Perpustakaan JW.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. Pengurus Pelajar Bible</h3>
+          <p>Simpan senarai pelajar Bible anda yang teratur. Catatkan penerbitan kajian, pelajaran dan bahagian yang tepat (contohnya: 'Nikmati Kehidupan Selamanya!, pelajaran 24, bahagian 3') dan tambah pelajar baharu dalam beberapa saat.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. Laporan Tahun Perkhidmatan & Bulanan</h3>
+          <p>Beralih antara tahun perkhidmatan (2025–2026, 2026–2027), pantau jumlah jam perkhidmatan tahun dan baki jam, semak setiap bulan dengan log sesi terperinci, kiraan kajian, tag pelajar dan kongsi laporan bulanan anda pada 1hb.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. Kalendar Perintis & Kemajuan Matlamat</h3>
+          <p>Lihat peranan semasa anda (Perintis tetap – 50 j, Auxiliary 15/30 h, atau Penerbit) dan sasaran bulanan peribadi (cth., 55 h). Bar kemajuan visual menunjukkan jam disiapkan bulan ini, baki jam bulanan dan baki tahun perkhidmatan penuh bersama jadual harian anda.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. Kad Wilayah & Log Pintu ke Pintu</h3>
+          <p>Lampirkan foto peta wilayah atau bangunan (cth. Wilayah A-8), alamat penapis dan log setiap lawatan dengan tarikh, status lawatan ('Lawatan pertama', 'Tiada di rumah', 'Penolakan') dan nota pintu seperti 'Tiada interkom'.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. Tetapan Fleksibel & Sandaran Awan</h3>
+          <p>Eksport atau import sandaran JSON penuh melalui butang awan teratas. Konfigurasikan peranan perkhidmatan anda, sasaran jam bulanan tersuai, tahun perkhidmatan September–Ogos, peringatan laporan 1 bulan pada jam 20:00 dan pemberitahuan lawatan balik selepas N hari.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. Mod Gelap OLED Hitam Benar (Pemasa)</h3>
+          <p>Direka bentuk untuk keselesaan semasa menyaksikan malam dan penjimatan bateri pada iPhone OLED. Aksen ungu kontras tinggi memastikan kawalan jelas dalam sebarang pencahayaan.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. Mod Gelap OLED (Tetapan & Matlamat)</h3>
+          <p>Setiap skrin, helaian dan widget menyesuaikan diri dengan lancar pada sistem iOS penampilan Terang dan Gelap.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/English/1.jpg" alt="1. Tab Mula & Pemasa Langsung" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/English/1-1.jpg" alt="Tabiat Rohani & Kemajuan Cincin" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/English/1-2.jpg" alt="Jadual Pembacaan Bible" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/English/2.jpg" alt="2. Pengurus Pelajar Bible" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/English/3.jpg" alt="3. Laporan Tahun Perkhidmatan & Bulanan" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/English/4.jpg" alt="4. Kalendar Perintis & Kemajuan Matlamat" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/English/5.jpg" alt="5. Kad Wilayah & Log Pintu ke Pintu" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/English/6.jpg" alt="6. Tetapan Fleksibel & Sandaran Awan" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/English/7.jpg" alt="7. Mod Gelap OLED Hitam Benar (Pemasa)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/English/8.jpg" alt="8. Mod Gelap OLED (Tetapan & Matlamat)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Mengapa Penerbit & Perintis Bertukar kepada JW&nbsp;Ministry</h2>
-          <p>Perbandingan sebelah menyebelah untuk penjejakan khidmat lapangan, penjadualan perintis, dan pengurusan wilayah.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Ciri</th><th class="">Buku Nota Kertas</th><th class="">Apl Warisan</th><th class="highlight-col">JW Kementerian 2.3</th></tr></thead><tbody><tr><td class="">Pemasa Kementerian Langsung pada Skrin Kunci & Pulau Dinamik</td><td class="">Tidak</td><td class="">Tidak</td><td class="highlight-col">Ya (Aktiviti Langsung)</td></tr><tr><td class="">Kalkulator Matlamat Perintis (15, 30, 50, 100j) & 600j Tahun Perkhidmatan</td><td class="">Pengiraan manual</td><td class="">separa</td><td class="highlight-col">Automatik + Matlamat Tersuai</td></tr><tr><td class="">Dirancang lwn. Kalendar Sebenar & Penukaran Leret ke Laporan</td><td class="">Tidak</td><td class="">Tidak</td><td class="highlight-col">Aliran Kerja 1 Leret Terbina dalam</td></tr><tr><td class="">Penjana Bangunan Pangsapuri + Foto Wilayah & 10 Tag Warna</td><td class="">Slip kertas</td><td class="">Teks sahaja</td><td class="highlight-col">Kad Visual Penuh + Carian</td></tr><tr><td class="">Peringatan Lawatan Balik & Pemberitahuan Laporan Bulan Pertama</td><td class="">Tidak</td><td class="">asas</td><td class="highlight-col">Pemberitahuan iOS Pintar</td></tr><tr><td class="">100% Privasi Pada Peranti & Sandaran Penuh Drive iCloud dengan Foto</td><td class="">Mudah hilang</td><td class="">Selalunya rosak pada iOS baharu</td><td class="highlight-col">Luar Talian & Pemulihan Segera</td></tr><tr><td class="">Sokongan Asli untuk iOS Terkini, iPad, Mod Gelap OLED & 60+ Bahasa</td><td class="">—</td><td class="">Dihentikan</td><td class="highlight-col">Seni Bina SwiftUI Moden</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">Apl Warisan</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW Kementerian 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>Pemasa Kementerian Langsung pada Skrin Kunci & Pulau Dinamik</strong><span>Tidak</span></div><div class="vs-item vs-old-item"><strong>Kalkulator Matlamat Perintis (15, 30, 50, 100j) & 600j Tahun Perkhidmatan</strong><span>separa</span></div><div class="vs-item vs-old-item"><strong>Dirancang lwn. Kalendar Sebenar & Penukaran Leret ke Laporan</strong><span>Tidak</span></div><div class="vs-item vs-old-item"><strong>Penjana Bangunan Pangsapuri + Foto Wilayah & 10 Tag Warna</strong><span>Teks sahaja</span></div><div class="vs-item vs-old-item"><strong>Peringatan Lawatan Balik & Pemberitahuan Laporan Bulan Pertama</strong><span>asas</span></div><div class="vs-item vs-old-item"><strong>100% Privasi Pada Peranti & Sandaran Penuh Drive iCloud dengan Foto</strong><span>Selalunya rosak pada iOS baharu</span></div><div class="vs-item vs-old-item"><strong>Sokongan Asli untuk iOS Terkini, iPad, Mod Gelap OLED & 60+ Bahasa</strong><span>Dihentikan</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>Pemasa Kementerian Langsung pada Skrin Kunci & Pulau Dinamik</strong><span>Ya (Aktiviti Langsung)</span></div><div class="vs-item vs-new-item"><strong>Kalkulator Matlamat Perintis (15, 30, 50, 100j) & 600j Tahun Perkhidmatan</strong><span>Automatik + Matlamat Tersuai</span></div><div class="vs-item vs-new-item"><strong>Dirancang lwn. Kalendar Sebenar & Penukaran Leret ke Laporan</strong><span>Aliran Kerja 1 Leret Terbina dalam</span></div><div class="vs-item vs-new-item"><strong>Penjana Bangunan Pangsapuri + Foto Wilayah & 10 Tag Warna</strong><span>Kad Visual Penuh + Carian</span></div><div class="vs-item vs-new-item"><strong>Peringatan Lawatan Balik & Pemberitahuan Laporan Bulan Pertama</strong><span>Pemberitahuan iOS Pintar</span></div><div class="vs-item vs-new-item"><strong>100% Privasi Pada Peranti & Sandaran Penuh Drive iCloud dengan Foto</strong><span>Luar Talian & Pemulihan Segera</span></div><div class="vs-item vs-new-item"><strong>Sokongan Asli untuk iOS Terkini, iPad, Mod Gelap OLED & 60+ Bahasa</strong><span>Seni Bina SwiftUI Moden</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

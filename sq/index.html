@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">Të gjitha (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">Dritë (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">E errët (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. Filloni Tab & Live Timer</h3>
+          <p>Ndiqni kohën tuaj të shërbimit deri në të dytën (08:04:08). Ndalo, ruaj për të raportuar ose rivendos me një trokitje. Shtoni studimet e Biblës gjatë sesionit, bashkëngjitni studentë të veçantë të Biblës (p.sh., Alex), shkruani shënimet e sesionit (numri i territorit, shoqëruesi) dhe shikoni kohën totale të kaluar sot.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Albanian/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Filloni Tab & Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. Filloni Tab & Live Timer</h3><p>Ndiqni kohën tuaj të shërbimit deri në të dytën (08:04:08). Ndalo, ruaj për të raportuar ose rivendos me një trokitje. Shtoni studimet e Biblës gjatë sesionit, bashkëngjitni studentë të veçantë të Biblës (p.sh., Alex), shkruani shënimet e sesionit (numri i territorit, shoqëruesi) dhe shikoni kohën totale të kaluar sot.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Albanian/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Zakonet shpirtërore dhe Unazat e Përparimit — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Zakonet shpirtërore dhe Unazat e Përparimit</h3><p>Gjurmoni zakonet shpirtërore ditore, javore dhe mujore (Teksti ditor, leximi i Biblës, përgatitja e mbledhjeve, Adhurimi Familjar), hapni Tekstin Ditor direkt në JW Library dhe shtoni zakone të personalizuara.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Albanian/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Orari i leximit të Biblës — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Orari i leximit të Biblës</h3><p>Rrjeti ndërveprues i të 66 librave të Biblës me 5 rrugë leximi (klasike, kronologjike, Ungjijtë e parë, balancuar, më e shkurtra e para), parashikimi i datës së përfundimit dhe leximi me 1 prekje në JW Library.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Albanian/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Menaxher i Studentëve të Biblës — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. Menaxher i Studentëve të Biblës</h3><p>Mbani një listë të organizuar të studentëve tuaj të Biblës. Regjistroni botimin, mësimin dhe pjesën e saktë të studimit (për shembull: 'Gëzojeni jetën përgjithmonë!, mësimi 24, pjesa 3') dhe shtoni studentë të rinj në sekonda.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Albanian/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Raportet mujore dhe viti i shërbimit — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. Raportet mujore dhe viti i shërbimit</h3><p>Kaloni midis viteve të shërbimit (2025–2026, 2026–2027), monitoroni orët totale të vitit të shërbimit dhe orët e mbetura, rishikoni çdo muaj me regjistrat e detajuar të sesioneve, numërimin e studimeve, etiketat e studentëve dhe ndani raportin tuaj mujor në datën 1.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Albanian/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendari Pioneer & Progresi i Objektivit — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. Kalendari Pioneer & Progresi i Objektivit</h3><p>Shihni rolin tuaj aktual (Pioner i rregullt – 50 orë, Ndihmës 15/30 orë ose Botues) dhe objektivin personal mujor (p.sh., 55 orë). Shiriti vizual i progresit tregon orët e përfunduara këtë muaj, orët e mbetura mujore dhe bilancin e plotë të vitit të shërbimit, së bashku me orarin tuaj ditor.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Albanian/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Kartat e territorit dhe regjistri derë më derë — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. Kartat e territorit dhe regjistri derë më derë</h3><p>Bashkangjit fotografi të hartave të territorit ose ndërtesave (p.sh., Territori A-8), filtro adresat dhe regjistro çdo vizitë me datën, statusin e vizitës ("Vizita e parë", "Jo në shtëpi", "Refuzimi") dhe shënimet e hyrjes si "Nuk ka interfon".</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Albanian/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike</h3><p>Eksportoni ose importoni kopje rezervë të plotë JSON përmes butonave të sipërm të resë kompjuterike. Konfiguro rolin tënd të shërbimit, objektivin e personalizuar të orës mujore, vitin e shërbimit shtator-gusht, rikujtuesit e raportit të 1-rë të muajit në orën 20:00 dhe njoftimet e vizitës së kthimit pas N ditësh.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Albanian/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Modaliteti i errët OLED i vërtetë i zi (Timer) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. Modaliteti i errët OLED i vërtetë i zi (Timer)</h3><p>Projektuar për rehati gjatë dëshmisë në mbrëmje dhe kursim të baterisë në iPhone OLED. Thekset vjollce me kontrast të lartë i mbajnë kontrollet të qarta në çdo ndriçim.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Albanian/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Modaliteti i errët OLED (Cilësimet dhe objektivat) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. Modaliteti i errët OLED (Cilësimet dhe objektivat)</h3><p>Çdo ekran, fletë dhe miniaplikacion përshtatet pa probleme me paraqitjet e lehta dhe të errëta të sistemit iOS.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>Zakonet shpirtërore dhe Unazat e Përparimit</h3>
+          <p>Gjurmoni zakonet shpirtërore ditore, javore dhe mujore (Teksti ditor, leximi i Biblës, përgatitja e mbledhjeve, Adhurimi Familjar), hapni Tekstin Ditor direkt në JW Library dhe shtoni zakone të personalizuara.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>Orari i leximit të Biblës</h3>
+          <p>Rrjeti ndërveprues i të 66 librave të Biblës me 5 rrugë leximi (klasike, kronologjike, Ungjijtë e parë, balancuar, më e shkurtra e para), parashikimi i datës së përfundimit dhe leximi me 1 prekje në JW Library.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. Menaxher i Studentëve të Biblës</h3>
+          <p>Mbani një listë të organizuar të studentëve tuaj të Biblës. Regjistroni botimin, mësimin dhe pjesën e saktë të studimit (për shembull: 'Gëzojeni jetën përgjithmonë!, mësimi 24, pjesa 3') dhe shtoni studentë të rinj në sekonda.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. Raportet mujore dhe viti i shërbimit</h3>
+          <p>Kaloni midis viteve të shërbimit (2025–2026, 2026–2027), monitoroni orët totale të vitit të shërbimit dhe orët e mbetura, rishikoni çdo muaj me regjistrat e detajuar të sesioneve, numërimin e studimeve, etiketat e studentëve dhe ndani raportin tuaj mujor në datën 1.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. Kalendari Pioneer & Progresi i Objektivit</h3>
+          <p>Shihni rolin tuaj aktual (Pioner i rregullt – 50 orë, Ndihmës 15/30 orë ose Botues) dhe objektivin personal mujor (p.sh., 55 orë). Shiriti vizual i progresit tregon orët e përfunduara këtë muaj, orët e mbetura mujore dhe bilancin e plotë të vitit të shërbimit, së bashku me orarin tuaj ditor.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. Kartat e territorit dhe regjistri derë më derë</h3>
+          <p>Bashkangjit fotografi të hartave të territorit ose ndërtesave (p.sh., Territori A-8), filtro adresat dhe regjistro çdo vizitë me datën, statusin e vizitës ("Vizita e parë", "Jo në shtëpi", "Refuzimi") dhe shënimet e hyrjes si "Nuk ka interfon".</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike</h3>
+          <p>Eksportoni ose importoni kopje rezervë të plotë JSON përmes butonave të sipërm të resë kompjuterike. Konfiguro rolin tënd të shërbimit, objektivin e personalizuar të orës mujore, vitin e shërbimit shtator-gusht, rikujtuesit e raportit të 1-rë të muajit në orën 20:00 dhe njoftimet e vizitës së kthimit pas N ditësh.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. Modaliteti i errët OLED i vërtetë i zi (Timer)</h3>
+          <p>Projektuar për rehati gjatë dëshmisë në mbrëmje dhe kursim të baterisë në iPhone OLED. Thekset vjollce me kontrast të lartë i mbajnë kontrollet të qarta në çdo ndriçim.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. Modaliteti i errët OLED (Cilësimet dhe objektivat)</h3>
+          <p>Çdo ekran, fletë dhe miniaplikacion përshtatet pa probleme me paraqitjet e lehta dhe të errëta të sistemit iOS.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/Albanian/1.jpg" alt="1. Filloni Tab & Live Timer" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/Albanian/1-1.jpg" alt="Zakonet shpirtërore dhe Unazat e Përparimit" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/Albanian/1-2.jpg" alt="Orari i leximit të Biblës" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/Albanian/2.jpg" alt="2. Menaxher i Studentëve të Biblës" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/Albanian/3.jpg" alt="3. Raportet mujore dhe viti i shërbimit" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/Albanian/4.jpg" alt="4. Kalendari Pioneer & Progresi i Objektivit" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/Albanian/5.jpg" alt="5. Kartat e territorit dhe regjistri derë më derë" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/Albanian/6.jpg" alt="6. Cilësimet fleksibël dhe kopje rezervë në renë kompjuterike" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/Albanian/7.jpg" alt="7. Modaliteti i errët OLED i vërtetë i zi (Timer)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/Albanian/8.jpg" alt="8. Modaliteti i errët OLED (Cilësimet dhe objektivat)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Pse botuesit dhe pionierët kalojnë në JW&nbsp;Ministry</h2>
-          <p>Krahasimi krah për krah për gjurmimin e shërbimit në terren, planifikimin e pionierëve dhe menaxhimin e territorit.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Veçori</th><th class="">Fletore letre</th><th class="">Aplikacionet e trashëgimisë</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Kohëmatësi i drejtpërdrejtë i ministrisë në ekranin e kyçjes dhe Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Po (Aktivitete të drejtpërdrejta)</td></tr><tr><td class="">Llogaritësi i objektivave të Pioneer (15, 30, 50, 100 orë) dhe 600 orë Viti i shërbimit</td><td class="">Llogaritja manuale</td><td class="">I pjesshëm</td><td class="highlight-col">Automatik + Qëllimi i personalizuar</td></tr><tr><td class="">Konvertimi i planifikuar kundrejt kalendarit aktual dhe rrëshqitjes për të raportuar</td><td class="">No</td><td class="">No</td><td class="highlight-col">Rrjedha e punës e integruar me 1 rrëshqitje</td></tr><tr><td class="">Gjenerator i Ndërtesës së Apartamentit + Fotografitë e territorit dhe 10 etiketa me ngjyra</td><td class="">Rrëshqitjet e letrës</td><td class="">Vetëm tekst</td><td class="highlight-col">Kartat e plota vizuale + kërkimi</td></tr><tr><td class="">Rikujtuesit e vizitës së kthimit dhe njoftimi i raportit të muajit të parë</td><td class="">No</td><td class="">bazë</td><td class="highlight-col">Njoftimet inteligjente iOS</td></tr><tr><td class="">100% privatësi në pajisje dhe rezervim i plotë i iCloud Drive me fotografi</td><td class="">Lehtë për tu humbur</td><td class="">Shpesh prishet në iOS të ri</td><td class="highlight-col">Rivendosja jashtë linje dhe e menjëhershme</td></tr><tr><td class="">Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 60+ gjuhë</td><td class="">—</td><td class="">Ndërprerë</td><td class="highlight-col">Arkitektura moderne SwiftUI</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">Aplikacionet e trashëgimisë</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW&nbsp;Ministry 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>Kohëmatësi i drejtpërdrejtë i ministrisë në ekranin e kyçjes dhe Dynamic Island</strong><span>No</span></div><div class="vs-item vs-old-item"><strong>Llogaritësi i objektivave të Pioneer (15, 30, 50, 100 orë) dhe 600 orë Viti i shërbimit</strong><span>I pjesshëm</span></div><div class="vs-item vs-old-item"><strong>Konvertimi i planifikuar kundrejt kalendarit aktual dhe rrëshqitjes për të raportuar</strong><span>No</span></div><div class="vs-item vs-old-item"><strong>Gjenerator i Ndërtesës së Apartamentit + Fotografitë e territorit dhe 10 etiketa me ngjyra</strong><span>Vetëm tekst</span></div><div class="vs-item vs-old-item"><strong>Rikujtuesit e vizitës së kthimit dhe njoftimi i raportit të muajit të parë</strong><span>bazë</span></div><div class="vs-item vs-old-item"><strong>100% privatësi në pajisje dhe rezervim i plotë i iCloud Drive me fotografi</strong><span>Shpesh prishet në iOS të ri</span></div><div class="vs-item vs-old-item"><strong>Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 60+ gjuhë</strong><span>Ndërprerë</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>Kohëmatësi i drejtpërdrejtë i ministrisë në ekranin e kyçjes dhe Dynamic Island</strong><span>Po (Aktivitete të drejtpërdrejta)</span></div><div class="vs-item vs-new-item"><strong>Llogaritësi i objektivave të Pioneer (15, 30, 50, 100 orë) dhe 600 orë Viti i shërbimit</strong><span>Automatik + Qëllimi i personalizuar</span></div><div class="vs-item vs-new-item"><strong>Konvertimi i planifikuar kundrejt kalendarit aktual dhe rrëshqitjes për të raportuar</strong><span>Rrjedha e punës e integruar me 1 rrëshqitje</span></div><div class="vs-item vs-new-item"><strong>Gjenerator i Ndërtesës së Apartamentit + Fotografitë e territorit dhe 10 etiketa me ngjyra</strong><span>Kartat e plota vizuale + kërkimi</span></div><div class="vs-item vs-new-item"><strong>Rikujtuesit e vizitës së kthimit dhe njoftimi i raportit të muajit të parë</strong><span>Njoftimet inteligjente iOS</span></div><div class="vs-item vs-new-item"><strong>100% privatësi në pajisje dhe rezervim i plotë i iCloud Drive me fotografi</strong><span>Rivendosja jashtë linje dhe e menjëhershme</span></div><div class="vs-item vs-new-item"><strong>Mbështetje origjinale për iOS më të fundit, iPad, modalitetin e errët OLED dhe 60+ gjuhë</strong><span>Arkitektura moderne SwiftUI</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

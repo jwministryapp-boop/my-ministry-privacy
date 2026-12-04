@@ -506,107 +506,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">Alle (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">Licht thema (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">Donker OLED (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>Velddiensttimer & Doelen</h3>
+          <p>Nauwkeurige timer met Dynamic Island, bijbelstudieteller, notities en dubbele voortgangsring voor maand en dienstjaar.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Dutch/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="Velddiensttimer & Doelen — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Velddiensttimer & Doelen</h3><p>Nauwkeurige timer met Dynamic Island, bijbelstudieteller, notities en dubbele voortgangsring voor maand en dienstjaar.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Dutch/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Geestelijke gewoonten & voortgangsringen — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Geestelijke gewoonten & voortgangsringen</h3><p>Houd dagelijkse, wekelijkse en maandelijkse gewoonten bij (dagtekst, Bijbellezen, vergaderingsvoorbereiding, gezinsaanbidding), open de dagtekst direct in JW Library en voeg eigen gewoonten toe.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Dutch/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Bijbelleesschema — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Bijbelleesschema</h3><p>Interactief overzicht van alle 66 Bijbelboeken met 5 leesroutes (Klassiek, Chronologisch, Evangeliën eerst, Gebalanceerd, Korte boeken eerst), geschatte einddatum en directe link naar JW Library.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Dutch/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="Bijbelstudies & Nabezoeken — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Bijbelstudies & Nabezoeken</h3><p>Overzicht van studenten met voortgang in het boek 'Gelukkig leven — nu en voor altijd!', les- en paragraafnummers en bezoekgeschiedenis.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Dutch/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="Rapport voor het dienstjaar — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Rapport voor het dienstjaar</h3><p>Overzichtelijke statistieken per maand en voor het hele dienstjaar (2025–2026 en 2026–2027) en direct delen van je rapport.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Dutch/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="Kalender: Plan vs. Werkelijk — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Kalender: Plan vs. Werkelijk</h3><p>Pioniersschema (15, 30, 50 of 100 uur), automatische som van geplande uren per maand en omzetten van afspraken naar het rapport.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Dutch/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="Gebieden & Huis-aan-huiskaarten — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Gebieden & Huis-aan-huiskaarten</h3><p>Slimme generator voor appartementen per verdieping, bezoekstatussen, opmerkingen bij deuren en zoeken op adres of naam.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Dutch/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="Instellingen & iCloud-back-up — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Instellingen & iCloud-back-up</h3><p>Rolselectie (verkondiger, hulppionier, gewone of speciale pionier), herinnering op de 1e van de maand en volledige JSON-back-up.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Dutch/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="Donkere OLED-modus — Start — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Donkere OLED-modus — Start</h3><p>Comfortabel donker thema met hoog contrast voor de avonduren en maximale batterijbesparing op iPhone.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Dutch/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="Donkere OLED-modus — Gebieden — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Donkere OLED-modus — Gebieden</h3><p>Duidelijke kleurcodering van gebieden en appartementen, zowel in het lichte als in het donkere systeemthema.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>Geestelijke gewoonten & voortgangsringen</h3>
+          <p>Houd dagelijkse, wekelijkse en maandelijkse gewoonten bij (dagtekst, Bijbellezen, vergaderingsvoorbereiding, gezinsaanbidding), open de dagtekst direct in JW Library en voeg eigen gewoonten toe.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>Bijbelleesschema</h3>
+          <p>Interactief overzicht van alle 66 Bijbelboeken met 5 leesroutes (Klassiek, Chronologisch, Evangeliën eerst, Gebalanceerd, Korte boeken eerst), geschatte einddatum en directe link naar JW Library.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>Bijbelstudies & Nabezoeken</h3>
+          <p>Overzicht van studenten met voortgang in het boek 'Gelukkig leven — nu en voor altijd!', les- en paragraafnummers en bezoekgeschiedenis.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>Rapport voor het dienstjaar</h3>
+          <p>Overzichtelijke statistieken per maand en voor het hele dienstjaar (2025–2026 en 2026–2027) en direct delen van je rapport.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>Kalender: Plan vs. Werkelijk</h3>
+          <p>Pioniersschema (15, 30, 50 of 100 uur), automatische som van geplande uren per maand en omzetten van afspraken naar het rapport.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>Gebieden & Huis-aan-huiskaarten</h3>
+          <p>Slimme generator voor appartementen per verdieping, bezoekstatussen, opmerkingen bij deuren en zoeken op adres of naam.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>Instellingen & iCloud-back-up</h3>
+          <p>Rolselectie (verkondiger, hulppionier, gewone of speciale pionier), herinnering op de 1e van de maand en volledige JSON-back-up.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>Donkere OLED-modus — Start</h3>
+          <p>Comfortabel donker thema met hoog contrast voor de avonduren en maximale batterijbesparing op iPhone.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>Donkere OLED-modus — Gebieden</h3>
+          <p>Duidelijke kleurcodering van gebieden en appartementen, zowel in het lichte als in het donkere systeemthema.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/Dutch/1.jpg" alt="Velddiensttimer & Doelen" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/Dutch/1-1.jpg" alt="Geestelijke gewoonten & voortgangsringen" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/Dutch/1-2.jpg" alt="Bijbelleesschema" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/Dutch/2.jpg" alt="Bijbelstudies & Nabezoeken" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/Dutch/3.jpg" alt="Rapport voor het dienstjaar" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/Dutch/4.jpg" alt="Kalender: Plan vs. Werkelijk" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/Dutch/5.jpg" alt="Gebieden & Huis-aan-huiskaarten" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/Dutch/6.jpg" alt="Instellingen & iCloud-back-up" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/Dutch/7.jpg" alt="Donkere OLED-modus — Start" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/Dutch/8.jpg" alt="Donkere OLED-modus — Gebieden" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -737,17 +703,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Waarom verkondigers en pioniers overstappen op JW&nbsp;Ministry</h2>
-          <p>Vergelijking tussen een papieren notitieboekje, verouderde apps en JW&nbsp;Ministry 1.8</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Functie</th><th class="">Notitieboekje / Oude apps</th><th class="">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Velddiensttimer op het toegangsscherm & Dynamic Island</td><td class="">Handmatig tellen of timer stopt op de achtergrond</td><td class="">Live Activities + widgets op het beginscherm</td></tr><tr><td class="">Controle van 15 / 30 / 50 uur & 600 uur voor het dienstjaar</td><td class="">Zelf uitrekenen met een rekenmachine</td><td class="">Dubbele voortgangsring (maand + dienstjaar Sept–Aug)</td></tr><tr><td class="">Kalender: som van geplande uren vs. werkelijke uren</td><td class="">Geen koppeling tussen agenda en rapport</td><td class="">Automatische som per maand + omzetten met één veeg</td></tr><tr><td class="">Huis-aan-huiskaarten & appartementgenerator</td><td class="">Papieren kaarten of handmatig elk huisnummer typen</td><td class="">Generator op verdiepingen, foto's, 10 kleuren & zoeken</td></tr><tr><td class="">Komend dienstjaar (2026–2027) vooruit plannen</td><td class="">Alleen de huidige maand beschikbaar</td><td class="">Volledige ondersteuning voor vorig, huidig en komend jaar</td></tr><tr><td class="">Privacy & gegevensbehoud bij overstap naar nieuwe iPhone</td><td class="">Risico op verlies van notities of verlopen cloud</td><td class="">100% lokaal op het apparaat + volledige JSON-back-up in iCloud</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">Notitieboekje / Oude apps</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW&nbsp;Ministry 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>Velddiensttimer op het toegangsscherm & Dynamic Island</strong><span>Handmatig tellen of timer stopt op de achtergrond</span></div><div class="vs-item vs-old-item"><strong>Controle van 15 / 30 / 50 uur & 600 uur voor het dienstjaar</strong><span>Zelf uitrekenen met een rekenmachine</span></div><div class="vs-item vs-old-item"><strong>Kalender: som van geplande uren vs. werkelijke uren</strong><span>Geen koppeling tussen agenda en rapport</span></div><div class="vs-item vs-old-item"><strong>Huis-aan-huiskaarten & appartementgenerator</strong><span>Papieren kaarten of handmatig elk huisnummer typen</span></div><div class="vs-item vs-old-item"><strong>Komend dienstjaar (2026–2027) vooruit plannen</strong><span>Alleen de huidige maand beschikbaar</span></div><div class="vs-item vs-old-item"><strong>Privacy & gegevensbehoud bij overstap naar nieuwe iPhone</strong><span>Risico op verlies van notities of verlopen cloud</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>Velddiensttimer op het toegangsscherm & Dynamic Island</strong><span>Live Activities + widgets op het beginscherm</span></div><div class="vs-item vs-new-item"><strong>Controle van 15 / 30 / 50 uur & 600 uur voor het dienstjaar</strong><span>Dubbele voortgangsring (maand + dienstjaar Sept–Aug)</span></div><div class="vs-item vs-new-item"><strong>Kalender: som van geplande uren vs. werkelijke uren</strong><span>Automatische som per maand + omzetten met één veeg</span></div><div class="vs-item vs-new-item"><strong>Huis-aan-huiskaarten & appartementgenerator</strong><span>Generator op verdiepingen, foto's, 10 kleuren & zoeken</span></div><div class="vs-item vs-new-item"><strong>Komend dienstjaar (2026–2027) vooruit plannen</strong><span>Volledige ondersteuning voor vorig, huidig en komend jaar</span></div><div class="vs-item vs-new-item"><strong>Privacy & gegevensbehoud bij overstap naar nieuwe iPhone</strong><span>100% lokaal op het apparaat + volledige JSON-back-up in iCloud</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

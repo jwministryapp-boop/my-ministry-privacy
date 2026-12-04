@@ -488,107 +488,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">전체 (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">라이트 (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">다크 (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. 시작 탭 및 실시간 봉사 타이머</h3>
+          <p>초 단위로 봉사 시간을 기록하고, 성서 연구 횟수와 연구생을 선택하며, 구역 메모를 남겨 보고서에 바로 저장합니다.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Korean/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. 시작 탭 및 실시간 봉사 타이머 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. 시작 탭 및 실시간 봉사 타이머</h3><p>초 단위로 봉사 시간을 기록하고, 성서 연구 횟수와 연구생을 선택하며, 구역 메모를 남겨 보고서에 바로 저장합니다.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Korean/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="영적 습관 및 진행률 링 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>영적 습관 및 진행률 링</h3><p>일일·주간·월간 영적 습관(일용할 성구, 성경 읽기, 집회 준비, 가족 숭배)을 체크하고 JW Library에서 일용할 성구를 바로 열거나 나만의 습관을 추가하세요.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Korean/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="성경 읽기 계획표 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>성경 읽기 계획표</h3><p>성경 66권 전체 그리드와 5가지 읽기 경로(기본, 연대순, 복음서 먼저, 균형 읽기, 짧은 책 먼저), 완독 예상일 및 JW Library 바로가기 지원.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Korean/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. 성서 연구생 관리 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. 성서 연구생 관리</h3><p>각 연구생의 교재, 과, 섹션(예: ‘행복한 삶을 영원히 누리십시오!’ 24과 섹션 3)을 한눈에 관리합니다.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Korean/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. 월별 보고서 및 봉사 연도 요약 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. 월별 보고서 및 봉사 연도 요약</h3><p>봉사 연도(2025–2026, 2026–2027) 총 시간과 남은 시간을 확인하고 매월 1일에 보고서를 손쉽게 공유합니다.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Korean/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. 파이오니아 캘린더 및 목표 달성률 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. 파이오니아 캘린더 및 목표 달성률</h3><p>정규 파이오니아(50시간), 보조 파이오니아(15/30시간) 또는 개인 월별 목표를 설정하고 계획 대비 실제 시간을 비교합니다.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Korean/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. 구역 카드 및 호별 방문 기록 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. 구역 카드 및 호별 방문 기록</h3><p>구역 지도 사진을 첨부하고 ‘첫 방문’, ‘부재중’, ‘거절’ 상태와 방문 메모를 체계적으로 기록합니다.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Korean/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. 설정, 알림 및 iCloud 백업 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. 설정, 알림 및 iCloud 백업</h3><p>매월 1일 20:00 보고서 알림과 재방문 알림을 설정하고, iCloud Drive로 전체 데이터를 안전하게 백업 및 복원합니다.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Korean/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. OLED 다크 모드 (타이머) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. OLED 다크 모드 (타이머)</h3><p>저녁 시간대 봉사와 배터리 절약을 위한 고대비 다크 모드.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Korean/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED 다크 모드 (설정) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. OLED 다크 모드 (설정)</h3><p>iOS 시스템 라이트 및 다크 모드와 완벽하게 연동됩니다.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>영적 습관 및 진행률 링</h3>
+          <p>일일·주간·월간 영적 습관(일용할 성구, 성경 읽기, 집회 준비, 가족 숭배)을 체크하고 JW Library에서 일용할 성구를 바로 열거나 나만의 습관을 추가하세요.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>성경 읽기 계획표</h3>
+          <p>성경 66권 전체 그리드와 5가지 읽기 경로(기본, 연대순, 복음서 먼저, 균형 읽기, 짧은 책 먼저), 완독 예상일 및 JW Library 바로가기 지원.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. 성서 연구생 관리</h3>
+          <p>각 연구생의 교재, 과, 섹션(예: ‘행복한 삶을 영원히 누리십시오!’ 24과 섹션 3)을 한눈에 관리합니다.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. 월별 보고서 및 봉사 연도 요약</h3>
+          <p>봉사 연도(2025–2026, 2026–2027) 총 시간과 남은 시간을 확인하고 매월 1일에 보고서를 손쉽게 공유합니다.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. 파이오니아 캘린더 및 목표 달성률</h3>
+          <p>정규 파이오니아(50시간), 보조 파이오니아(15/30시간) 또는 개인 월별 목표를 설정하고 계획 대비 실제 시간을 비교합니다.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. 구역 카드 및 호별 방문 기록</h3>
+          <p>구역 지도 사진을 첨부하고 ‘첫 방문’, ‘부재중’, ‘거절’ 상태와 방문 메모를 체계적으로 기록합니다.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. 설정, 알림 및 iCloud 백업</h3>
+          <p>매월 1일 20:00 보고서 알림과 재방문 알림을 설정하고, iCloud Drive로 전체 데이터를 안전하게 백업 및 복원합니다.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. OLED 다크 모드 (타이머)</h3>
+          <p>저녁 시간대 봉사와 배터리 절약을 위한 고대비 다크 모드.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. OLED 다크 모드 (설정)</h3>
+          <p>iOS 시스템 라이트 및 다크 모드와 완벽하게 연동됩니다.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/Korean/1.jpg" alt="1. 시작 탭 및 실시간 봉사 타이머" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/Korean/1-1.jpg" alt="영적 습관 및 진행률 링" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/Korean/1-2.jpg" alt="성경 읽기 계획표" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/Korean/2.jpg" alt="2. 성서 연구생 관리" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/Korean/3.jpg" alt="3. 월별 보고서 및 봉사 연도 요약" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/Korean/4.jpg" alt="4. 파이오니아 캘린더 및 목표 달성률" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/Korean/5.jpg" alt="5. 구역 카드 및 호별 방문 기록" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/Korean/6.jpg" alt="6. 설정, 알림 및 iCloud 백업" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/Korean/7.jpg" alt="7. OLED 다크 모드 (타이머)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/Korean/8.jpg" alt="8. OLED 다크 모드 (설정)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -720,17 +686,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>전도인과 파이오니아들이 JW&nbsp;Ministry를 선택하는 이유</h2>
-          <p>야외 봉사 보고, 파이오니아 일정 관리 및 구역 기록 기능 비교입니다.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">기능</th><th class="">종이 수첩</th><th class="">기존 구형 앱</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">잠금 화면 및 다이내믹 아일랜드 실시간 타이머</td><td class="">없음</td><td class="">없음</td><td class="highlight-col">지원 (Live Activities)</td></tr><tr><td class="">파이오니아 목표(15, 30, 50시간) 및 봉사 연도(600시간) 자동 계산</td><td class="">수동 계산</td><td class="">부분 지원</td><td class="highlight-col">자동 계산 + 개인 목표</td></tr><tr><td class="">캘린더 ‘계획 vs 실제’ 비교 및 스와이프로 보고서 전환</td><td class="">없음</td><td class="">없음</td><td class="highlight-col">원터치 전환</td></tr><tr><td class="">아파트 세대 자동 생성 + 구역 사진 및 10가지 색상</td><td class="">종이 구역 카드</td><td class="">텍스트만 가능</td><td class="highlight-col">사진 카드 + 통합 검색</td></tr><tr><td class="">재방문 알림 및 매월 1일 20:00 보고서 제출 알림</td><td class="">없음</td><td class="">제한적</td><td class="highlight-col">스마트 iOS 알림</td></tr><tr><td class="">100% 기기 내 보안 저장 및 사진을 포함한 iCloud 백업</td><td class="">분실 위험</td><td class="">기기 변경 시 오류</td><td class="highlight-col">100% 오프라인 + 완벽 복원</td></tr><tr><td class="">최신 iOS, iPad, OLED 다크 모드 및 35개 이상 언어 지원</td><td class="">—</td><td class="">업데이트 중단</td><td class="highlight-col">네이티브 SwiftUI 디자인</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">기존 구형 앱</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW&nbsp;Ministry 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>잠금 화면 및 다이내믹 아일랜드 실시간 타이머</strong><span>없음</span></div><div class="vs-item vs-old-item"><strong>파이오니아 목표(15, 30, 50시간) 및 봉사 연도(600시간) 자동 계산</strong><span>부분 지원</span></div><div class="vs-item vs-old-item"><strong>캘린더 ‘계획 vs 실제’ 비교 및 스와이프로 보고서 전환</strong><span>없음</span></div><div class="vs-item vs-old-item"><strong>아파트 세대 자동 생성 + 구역 사진 및 10가지 색상</strong><span>텍스트만 가능</span></div><div class="vs-item vs-old-item"><strong>재방문 알림 및 매월 1일 20:00 보고서 제출 알림</strong><span>제한적</span></div><div class="vs-item vs-old-item"><strong>100% 기기 내 보안 저장 및 사진을 포함한 iCloud 백업</strong><span>기기 변경 시 오류</span></div><div class="vs-item vs-old-item"><strong>최신 iOS, iPad, OLED 다크 모드 및 35개 이상 언어 지원</strong><span>업데이트 중단</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>잠금 화면 및 다이내믹 아일랜드 실시간 타이머</strong><span>지원 (Live Activities)</span></div><div class="vs-item vs-new-item"><strong>파이오니아 목표(15, 30, 50시간) 및 봉사 연도(600시간) 자동 계산</strong><span>자동 계산 + 개인 목표</span></div><div class="vs-item vs-new-item"><strong>캘린더 ‘계획 vs 실제’ 비교 및 스와이프로 보고서 전환</strong><span>원터치 전환</span></div><div class="vs-item vs-new-item"><strong>아파트 세대 자동 생성 + 구역 사진 및 10가지 색상</strong><span>사진 카드 + 통합 검색</span></div><div class="vs-item vs-new-item"><strong>재방문 알림 및 매월 1일 20:00 보고서 제출 알림</strong><span>스마트 iOS 알림</span></div><div class="vs-item vs-new-item"><strong>100% 기기 내 보안 저장 및 사진을 포함한 iCloud 백업</strong><span>100% 오프라인 + 완벽 복원</span></div><div class="vs-item vs-new-item"><strong>최신 iOS, iPad, OLED 다크 모드 및 35개 이상 언어 지원</strong><span>네이티브 SwiftUI 디자인</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

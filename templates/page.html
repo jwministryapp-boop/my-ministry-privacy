@@ -160,22 +160,10 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">{{FILTER_ALL}}</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">{{FILTER_LIGHT}}</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">{{FILTER_DARK}}</button>
-            {{IPAD_FILTER_BTN}}
-            {{DUO_FILTER_BTN}}
-          </div>
-        </div>
-        <div class="shots-grid">
-          {{SHOTS_GRID}}
-          {{IPAD_SHOTS_GRID}}
-          {{DUO_SHOTS_GRID}}
-        </div>
-      </div>
-    </section>
+        
+    {{SCREENS_STORY_HTML}}
+  </div>
+</section>
 
     {{SECTION_APPLE_BENTO}}
 
@@ -215,17 +203,8 @@
 
     {{SECTION_HEATMAP_SPOTLIGHT}}
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>{{COMP_TITLE}}</h2>
-          <p>{{COMP_SUB}}</p>
-        </div>
-        <div class="comp-wrap">
-          {{COMPARISON_TABLE}}
-        </div>
-      </div>
-    </section>
+    {{SECTION_INTERACTIVE_LAB}}
+
 
     <section id="guide">
       <div class="container">

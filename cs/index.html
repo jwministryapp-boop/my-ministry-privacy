@@ -520,107 +520,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">Vše (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">Světlý (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">Tmavý (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. Spusťte kartu & Live Timer</h3>
+          <p>Sledujte čas své služby až na sekundu (08:04:08). Pozastavit, uložit, nahlásit nebo resetovat jedním klepnutím. Během sezení rozšiřujte biblická studia, připojte konkrétní studenty Bible (např. Alexe), pište poznámky k sezení (číslo území, společníka) a sledujte celkový čas strávený dnes.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/Czech/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Spusťte kartu & Live Timer — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. Spusťte kartu & Live Timer</h3><p>Sledujte čas své služby až na sekundu (08:04:08). Pozastavit, uložit, nahlásit nebo resetovat jedním klepnutím. Během sezení rozšiřujte biblická studia, připojte konkrétní studenty Bible (např. Alexe), pište poznámky k sezení (číslo území, společníka) a sledujte celkový čas strávený dnes.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/Czech/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Duchovní návyky a kruhy pokroku — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Duchovní návyky a kruhy pokroku</h3><p>Sledujte denní, týdenní a měsíční návyky (denní text, čtení Bible, příprava na shromáždění, rodinné uctívání), otevírejte denní text přímo v JW Library a přidávejte vlastní návyky.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/Czech/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Plán čtení Bible — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Plán čtení Bible</h3><p>Interaktivní přehled všech 66 biblických knih s 5 plány čtení (Klasický, Chronologický, Nejdříve evangelia, Vyvážený, Nejdříve krátké), odhadem dokončení a odkazem do JW Library.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/Czech/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Manažer studentů Bible — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. Manažer studentů Bible</h3><p>Mějte uspořádaný seznam svých studentů Bible. Zaznamenejte si přesnou studijní publikaci, lekci a sekci (například: 'Užijte si život navždy!, lekce 24, část 3') a během několika sekund přidejte nové studenty.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/Czech/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Servisní rok a měsíční zprávy — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. Servisní rok a měsíční zprávy</h3><p>Přepínejte mezi roky služby (2025–2026, 2026–2027), sledujte celkový počet hodin v roce služby a zbývající hodiny, kontrolujte každý měsíc podrobné protokoly relací, počty studií, značky studentů a sdílejte svůj měsíční přehled 1.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/Czech/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Kalendář Pioneer a plnění cílů — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. Kalendář Pioneer a plnění cílů</h3><p>Podívejte se na svou aktuální roli (Pravidelný průkopník – 50 h, Pomocný 15/30 h nebo Vydavatel) a osobní měsíční cíl (např. 55 h). Vizuální ukazatel průběhu zobrazuje hodiny dokončené v tomto měsíci, zbývající měsíční hodiny a celkový zůstatek za rok služby vedle vašeho denního plánu.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/Czech/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Karty území a protokol od dveří ke dveřím — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. Karty území a protokol od dveří ke dveřím</h3><p>Připojte fotografie map území nebo budov (např. území A-8), filtrujte adresy a zaznamenejte každou návštěvu s datem, stavem návštěvy („První návštěva“, „Nejsem doma“, „Odmítnutí“) a poznámkami ke dveřím, jako je „Žádný interkom“.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/Czech/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Flexibilní nastavení a zálohování do cloudu — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. Flexibilní nastavení a zálohování do cloudu</h3><p>Exportujte nebo importujte úplné zálohy JSON pomocí horních cloudových tlačítek. Nakonfigurujte svou servisní roli, vlastní měsíční cílovou hodinu, servisní rok září–srpen, připomenutí zpráv o prvním měsíci v 20:00 a upozornění na návrat po N dnech.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/Czech/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Tmavý režim True Black OLED (časovač) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. Tmavý režim True Black OLED (časovač)</h3><p>Navrženo pro pohodlí při večerním svědectví a úsporu baterie na OLED iPhonech. Vysoce kontrastní fialové akcenty udržují ovládání jasné při jakémkoli osvětlení.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/Czech/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Tmavý režim OLED (Nastavení a cíle) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. Tmavý režim OLED (Nastavení a cíle)</h3><p>Každá obrazovka, list a widget se bez problémů přizpůsobí vzhledu světlého a tmavého systému iOS.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>Duchovní návyky a kruhy pokroku</h3>
+          <p>Sledujte denní, týdenní a měsíční návyky (denní text, čtení Bible, příprava na shromáždění, rodinné uctívání), otevírejte denní text přímo v JW Library a přidávejte vlastní návyky.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>Plán čtení Bible</h3>
+          <p>Interaktivní přehled všech 66 biblických knih s 5 plány čtení (Klasický, Chronologický, Nejdříve evangelia, Vyvážený, Nejdříve krátké), odhadem dokončení a odkazem do JW Library.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. Manažer studentů Bible</h3>
+          <p>Mějte uspořádaný seznam svých studentů Bible. Zaznamenejte si přesnou studijní publikaci, lekci a sekci (například: 'Užijte si život navždy!, lekce 24, část 3') a během několika sekund přidejte nové studenty.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. Servisní rok a měsíční zprávy</h3>
+          <p>Přepínejte mezi roky služby (2025–2026, 2026–2027), sledujte celkový počet hodin v roce služby a zbývající hodiny, kontrolujte každý měsíc podrobné protokoly relací, počty studií, značky studentů a sdílejte svůj měsíční přehled 1.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. Kalendář Pioneer a plnění cílů</h3>
+          <p>Podívejte se na svou aktuální roli (Pravidelný průkopník – 50 h, Pomocný 15/30 h nebo Vydavatel) a osobní měsíční cíl (např. 55 h). Vizuální ukazatel průběhu zobrazuje hodiny dokončené v tomto měsíci, zbývající měsíční hodiny a celkový zůstatek za rok služby vedle vašeho denního plánu.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. Karty území a protokol od dveří ke dveřím</h3>
+          <p>Připojte fotografie map území nebo budov (např. území A-8), filtrujte adresy a zaznamenejte každou návštěvu s datem, stavem návštěvy („První návštěva“, „Nejsem doma“, „Odmítnutí“) a poznámkami ke dveřím, jako je „Žádný interkom“.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. Flexibilní nastavení a zálohování do cloudu</h3>
+          <p>Exportujte nebo importujte úplné zálohy JSON pomocí horních cloudových tlačítek. Nakonfigurujte svou servisní roli, vlastní měsíční cílovou hodinu, servisní rok září–srpen, připomenutí zpráv o prvním měsíci v 20:00 a upozornění na návrat po N dnech.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. Tmavý režim True Black OLED (časovač)</h3>
+          <p>Navrženo pro pohodlí při večerním svědectví a úsporu baterie na OLED iPhonech. Vysoce kontrastní fialové akcenty udržují ovládání jasné při jakémkoli osvětlení.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. Tmavý režim OLED (Nastavení a cíle)</h3>
+          <p>Každá obrazovka, list a widget se bez problémů přizpůsobí vzhledu světlého a tmavého systému iOS.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/Czech/1.jpg" alt="1. Spusťte kartu & Live Timer" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/Czech/1-1.jpg" alt="Duchovní návyky a kruhy pokroku" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/Czech/1-2.jpg" alt="Plán čtení Bible" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/Czech/2.jpg" alt="2. Manažer studentů Bible" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/Czech/3.jpg" alt="3. Servisní rok a měsíční zprávy" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/Czech/4.jpg" alt="4. Kalendář Pioneer a plnění cílů" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/Czech/5.jpg" alt="5. Karty území a protokol od dveří ke dveřím" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/Czech/6.jpg" alt="6. Flexibilní nastavení a zálohování do cloudu" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/Czech/7.jpg" alt="7. Tmavý režim True Black OLED (časovač)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/Czech/8.jpg" alt="8. Tmavý režim OLED (Nastavení a cíle)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -752,17 +718,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Proč zvěstovatelé a průkopníci volí JW&nbsp;Ministry</h2>
-          <p>Srovnání možností při plánování služby, vedení obvodů a odevzdávání zprávy.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Funkce</th><th class="">Papírové poznámky</th><th class="">Starší aplikace</th><th class="highlight-col">JW&nbsp;Ministry 2.3</th></tr></thead><tbody><tr><td class="">Živý časovač ministerstva na uzamčené obrazovce a Dynamic Island</td><td class="">No</td><td class="">No</td><td class="highlight-col">Ano (živé aktivity)</td></tr><tr><td class="">Kalkulačka cílů Pioneer (15, 30, 50, 100 h) a 600 h služebního roku</td><td class="">Ruční výpočet</td><td class="">Částečný</td><td class="highlight-col">Automatický + vlastní cíl</td></tr><tr><td class="">Plánovaný vs. skutečný kalendář a konverze po přejetí prstem do přehledu</td><td class="">No</td><td class="">No</td><td class="highlight-col">Vestavěný pracovní postup jedním přetažením</td></tr><tr><td class="">Generátor bytových domů + fotky území a 10 barevných štítků</td><td class="">Papírky</td><td class="">Pouze text</td><td class="highlight-col">Kompletní vizuální karty + vyhledávání</td></tr><tr><td class="">Připomenutí zpětné návštěvy a oznámení o prvním hlášení v měsíci</td><td class="">No</td><td class="">Základní</td><td class="highlight-col">Chytrá upozornění pro iOS</td></tr><tr><td class="">100% soukromí na zařízení a úplná záloha na iCloud Drive s fotografiemi</td><td class="">Snadno ztratit</td><td class="">Na novém iOS se často pokazí</td><td class="highlight-col">Offline a okamžité obnovení</td></tr><tr><td class="">Nativní podpora pro nejnovější iOS, iPad, tmavý režim OLED a 60+ jazyků</td><td class="">—</td><td class="">Přerušeno</td><td class="highlight-col">Moderní architektura SwiftUI</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">Starší aplikace</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW&nbsp;Ministry 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>Živý časovač ministerstva na uzamčené obrazovce a Dynamic Island</strong><span>No</span></div><div class="vs-item vs-old-item"><strong>Kalkulačka cílů Pioneer (15, 30, 50, 100 h) a 600 h služebního roku</strong><span>Částečný</span></div><div class="vs-item vs-old-item"><strong>Plánovaný vs. skutečný kalendář a konverze po přejetí prstem do přehledu</strong><span>No</span></div><div class="vs-item vs-old-item"><strong>Generátor bytových domů + fotky území a 10 barevných štítků</strong><span>Pouze text</span></div><div class="vs-item vs-old-item"><strong>Připomenutí zpětné návštěvy a oznámení o prvním hlášení v měsíci</strong><span>Základní</span></div><div class="vs-item vs-old-item"><strong>100% soukromí na zařízení a úplná záloha na iCloud Drive s fotografiemi</strong><span>Na novém iOS se často pokazí</span></div><div class="vs-item vs-old-item"><strong>Nativní podpora pro nejnovější iOS, iPad, tmavý režim OLED a 60+ jazyků</strong><span>Přerušeno</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>Živý časovač ministerstva na uzamčené obrazovce a Dynamic Island</strong><span>Ano (živé aktivity)</span></div><div class="vs-item vs-new-item"><strong>Kalkulačka cílů Pioneer (15, 30, 50, 100 h) a 600 h služebního roku</strong><span>Automatický + vlastní cíl</span></div><div class="vs-item vs-new-item"><strong>Plánovaný vs. skutečný kalendář a konverze po přejetí prstem do přehledu</strong><span>Vestavěný pracovní postup jedním přetažením</span></div><div class="vs-item vs-new-item"><strong>Generátor bytových domů + fotky území a 10 barevných štítků</strong><span>Kompletní vizuální karty + vyhledávání</span></div><div class="vs-item vs-new-item"><strong>Připomenutí zpětné návštěvy a oznámení o prvním hlášení v měsíci</strong><span>Chytrá upozornění pro iOS</span></div><div class="vs-item vs-new-item"><strong>100% soukromí na zařízení a úplná záloha na iCloud Drive s fotografiemi</strong><span>Offline a okamžité obnovení</span></div><div class="vs-item vs-new-item"><strong>Nativní podpora pro nejnovější iOS, iPad, tmavý režim OLED a 60+ jazyků</strong><span>Moderní architektura SwiftUI</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

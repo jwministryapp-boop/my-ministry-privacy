@@ -346,3 +346,230 @@ document.addEventListener('DOMContentLoaded', function() {
     }, { passive: true });
   }
 });
+
+/* === ULTRA UI PACK JS === */
+function updateGardenUI() {
+  const cbs = document.querySelectorAll('.garden-cb');
+  if (!cbs.length) return;
+  let checked = 0;
+  cbs.forEach(cb => { if (cb.checked) checked++; });
+  const ring = document.getElementById('garden-ring');
+  const plant = document.getElementById('garden-plant');
+  const status = document.getElementById('garden-status');
+  const circ = 427.2;
+  if (ring) ring.style.strokeDashoffset = String(circ - (circ * checked / cbs.length));
+  if (plant) {
+    plant.classList.remove('lvl-1', 'lvl-2', 'lvl-3');
+    if (checked > 0) plant.classList.add('lvl-' + checked);
+  }
+  if (status) {
+    status.textContent = checked === cbs.length ? status.dataset.done : (checked + ' / ' + cbs.length);
+    if (checked === 0) status.textContent = status.dataset.hint;
+  }
+}
+
+function renderAptDemo() {
+  const entEl = document.getElementById('apt-ent');
+  const flrEl = document.getElementById('apt-flr');
+  const grid = document.getElementById('apt-demo-grid');
+  if (!entEl || !flrEl || !grid) return;
+  const ent = parseInt(entEl.value, 10);
+  const flr = parseInt(flrEl.value, 10);
+  const ev = document.getElementById('apt-ent-val');
+  const fv = document.getElementById('apt-flr-val');
+  if (ev) ev.textContent = ent;
+  if (fv) fv.textContent = flr;
+  const total = ent * flr * 2;
+  grid.innerHTML = '';
+  for (let i = 1; i <= total; i++) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    const st = (i % 7 === 0) ? 2 : ((i % 3 === 0) ? 1 : 0);
+    btn.className = 'apt-cell st-' + st;
+    btn.dataset.st = String(st);
+    btn.textContent = String(i);
+    btn.onclick = function() {
+      const next = (parseInt(this.dataset.st, 10) + 1) % 3;
+      this.dataset.st = String(next);
+      this.className = 'apt-cell st-' + next;
+    };
+    grid.appendChild(btn);
+  }
+}
+
+function setVsMode(mode) {
+  const card = document.getElementById('vs-toggle-card');
+  if (!card) return;
+  card.querySelectorAll('.vs-btn').forEach(b => b.classList.toggle('active', b.dataset.vs === mode));
+  const oldP = card.querySelector('.vs-panel-old');
+  const newP = card.querySelector('.vs-panel-new');
+  if (oldP) oldP.classList.toggle('active', mode === 'old');
+  if (newP) newP.classList.toggle('active', mode === 'new');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  renderAptDemo();
+
+  // #6 Sticky iPhone Scroll Storytelling
+  const steps = document.querySelectorAll('.story-step');
+  const screens = document.querySelectorAll('.story-screen');
+  function activateStep(idx) {
+    steps.forEach(s => s.classList.toggle('active', Number(s.dataset.step) === idx));
+    screens.forEach(sc => sc.classList.toggle('active', Number(sc.dataset.screen) === idx));
+  }
+  steps.forEach(s => s.addEventListener('click', () => activateStep(Number(s.dataset.step))));
+  if (steps.length && 'IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) activateStep(Number(e.target.dataset.step));
+      });
+    }, { rootMargin: '-38% 0px -38% 0px', threshold: 0.1 });
+    steps.forEach(s => obs.observe(s));
+  }
+
+  // #7 Magnetic Buttons (desktop hover only)
+  if (window.matchMedia('(hover: hover)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.btn-primary, .btn-secondary').forEach(btn => {
+      btn.addEventListener('mousemove', function(e) {
+        const r = this.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width / 2)) * 0.14;
+        const dy = (e.clientY - (r.top + r.height / 2)) * 0.18;
+        this.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+      });
+      btn.addEventListener('mouseleave', function() {
+        this.style.transform = '';
+      });
+    });
+  }
+});
+
+/* === Mobile Story Sync & Lang Preview Sync === */
+document.addEventListener('DOMContentLoaded', function() {
+  // 1. Синхронизация горизонтального скролла карточек на мобильных с экраном iPhone
+  const stepsWrap = document.querySelector('#screens .story-steps');
+  const steps = document.querySelectorAll('#screens .story-step');
+  const screens = document.querySelectorAll('#screens .story-screen');
+
+  function setActiveStory(idx) {
+    steps.forEach(s => s.classList.toggle('active', Number(s.dataset.step) === idx));
+    screens.forEach(sc => sc.classList.toggle('active', Number(sc.dataset.screen) === idx));
+  }
+
+  if (stepsWrap && steps.length) {
+    let scrollTimer;
+    stepsWrap.addEventListener('scroll', function() {
+      if (window.innerWidth > 860) return;
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(function() {
+        const wrapRect = stepsWrap.getBoundingClientRect();
+        const center = wrapRect.left + wrapRect.width / 2;
+        let bestIdx = 0;
+        let bestDist = Infinity;
+        steps.forEach(s => {
+          const r = s.getBoundingClientRect();
+          const dist = Math.abs((r.left + r.width / 2) - center);
+          if (dist < bestDist) {
+            bestDist = dist;
+            bestIdx = Number(s.dataset.step);
+          }
+        });
+        setActiveStory(bestIdx);
+      }, 60);
+    }, { passive: true });
+
+    steps.forEach(s => {
+      s.addEventListener('click', function() {
+        const idx = Number(this.dataset.step);
+        setActiveStory(idx);
+        if (window.innerWidth <= 860) {
+          this.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      });
+    });
+  }
+
+  // 2. Переключение языка скриншотов в блоке "Полная локализация" -> обновляем .story-screen
+  document.addEventListener('click', function(e) {
+    const btn = e.target.closest('[data-folder], [data-lang-folder], .lang-pill, .lang-btn, .lang-chip');
+    if (!btn) return;
+    const folder = btn.getAttribute('data-folder') || btn.getAttribute('data-lang-folder');
+    if (!folder) return;
+    document.querySelectorAll('.story-screen').forEach(img => {
+      const src = img.getAttribute('src') || '';
+      if (src.includes('/screenshots/') || src.startsWith('screenshots/')) {
+        img.setAttribute('src', src.replace(/(screenshots\/)[^\/]+(\/)/, '$1' + folder + '$2'));
+      }
+    });
+  });
+});
+
+/* === Mobile Story Arrows & Counter === */
+function updateStoryCounter(idx, total) {
+  const el = document.getElementById('story-nav-counter');
+  if (el) el.textContent = (idx + 1) + ' / ' + total;
+}
+function stepStoryMobile(delta) {
+  const steps = Array.from(document.querySelectorAll('#screens .story-step'));
+  if (!steps.length) return;
+  let cur = steps.findIndex(s => s.classList.contains('active'));
+  if (cur < 0) cur = 0;
+  const next = (cur + delta + steps.length) % steps.length;
+  steps[next].click();
+}
+document.addEventListener('DOMContentLoaded', function() {
+  const steps = document.querySelectorAll('#screens .story-step');
+  if (!steps.length) return;
+  const obs = new MutationObserver(function() {
+    steps.forEach((s, i) => {
+      if (s.classList.contains('active')) updateStoryCounter(i, steps.length);
+    });
+  });
+  steps.forEach(s => obs.observe(s, { attributes: true, attributeFilter: ['class'] }));
+});
+
+/* === Mobile Swipe + Auto Lang Sync via MutationObserver === */
+document.addEventListener('DOMContentLoaded', function() {
+  // 1. Свайп пальцем влево/вправо по блоку #screens-story-tour на мобильном
+  const tour = document.getElementById('screens-story-tour');
+  if (tour) {
+    let sx = 0, sy = 0;
+    tour.addEventListener('touchstart', function(e) {
+      if (e.touches.length === 1) {
+        sx = e.touches[0].clientX;
+        sy = e.touches[0].clientY;
+      }
+    }, { passive: true });
+    tour.addEventListener('touchend', function(e) {
+      if (window.innerWidth > 860 || !e.changedTouches.length) return;
+      const dx = e.changedTouches[0].clientX - sx;
+      const dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) {
+        stepStoryMobile(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+  }
+
+  // 2. Следим за сменой src у картинок в шторке Light/OLED и синхронизируем все .story-screen
+  function syncStoryLangFromSrc(src) {
+    const m = (src || '').match(/screenshots\/([^\/]+)\//);
+    if (!m) return;
+    const folder = m[1];
+    document.querySelectorAll('.story-screen').forEach(img => {
+      const cur = img.getAttribute('src') || '';
+      const updated = cur.replace(/(screenshots\/)[^\/]+(\/)/, '$1' + folder + '$2');
+      if (updated !== cur) img.setAttribute('src', updated);
+    });
+  }
+
+  const oledImgs = document.querySelectorAll('#screens img[src*="screenshots/"]:not(.story-screen)');
+  if (oledImgs.length && 'MutationObserver' in window) {
+    const mo = new MutationObserver(function(muts) {
+      muts.forEach(m => {
+        if (m.type === 'attributes' && m.attributeName === 'src') {
+          syncStoryLangFromSrc(m.target.getAttribute('src'));
+        }
+      });
+    });
+    oledImgs.forEach(img => mo.observe(img, { attributes: true, attributeFilter: ['src'] }));
+  }
+});

@@ -184,6 +184,272 @@ def get_pillar_infographic(idx, code):
         <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
       </div>"""
 
+
+def build_ultra_ui_sections(code, d, prefix):
+    is_ru = (code == "ru")
+    sf = d.get("shot_folder", "English")
+    base_img = f"{prefix}/screenshots/{sf}" if prefix else f"screenshots/{sf}"
+
+    if is_ru:
+        st_kicker = "СКРОЛЛ-ТУР ПО ПРИЛОЖЕНИЮ"
+        st_title = "Всё служение — в одном касании"
+        st_steps = [
+            ("01 · Таймер и Live Activities", "Запускайте служение прямо с экрана блокировки", "Live Activities и Dynamic Island считают минуты с точностью до секунды, а кнопки + / − позволяют мгновенно поправить время.", f"{base_img}/1.jpg"),
+            ("02 · Календарь пионера", "Умная цель 15, 30, 50 или 100 часов", "Приложение само распределяет норму по дням, учитывает часы в зачёт и показывает ваш запас на весь служебный год.", f"{base_img}/2.jpg"),
+            ("03 · Ежемесячный отчёт", "Готовый отчёт в одно касание", "Автоматический подсчёт часов, минут и часов в зачёт с мягким напоминанием 1-го числа месяца.", f"{base_img}/3.jpg"),
+            ("04 · Участки и дома", "Многоквартирные дома без бумажных записок", "Создавайте подъезды за пару секунд, отмечайте квартиры и получайте напоминание за 2 недели до сдачи участка.", f"{base_img}/4.jpg"),
+            ("05 · Повторные посещения", "Вся история бесед всегда под рукой", "Сохраняйте адреса, заметки и темы прошлых разговоров — всё хранится локально и работает 100% офлайн.", f"{base_img}/5.jpg"),
+            ("06 · Чтение Библии", "66 книг и 6 маршрутов, включая «За год»", "Отмечайте прочитанные главы, следите за духовными привычками и открывайте нужный стих прямо в JW Library.", f"{base_img}/6.jpg"),
+            ("07 · OLED Тёмная тема", "Комфорт для глаз днём и вечером", "Настоящий чёрный цвет для OLED-экранов iPhone экономит заряд батареи и выглядит безупречно.", f"{base_img}/7.jpg"),
+            ("08 · Статистика и цели", "Вся картина служебного года", "Тепловая карта активности за 365 дней, «Духовный сад» и наглядный темп выполнения годовой нормы.", f"{base_img}/8.jpg"),
+        ]
+        lab_kicker = "ПОПРОБУЙТЕ ПРЯМО СЕЙЧАС"
+        lab_title = "Интерактивные фишки v2.3"
+        lab_sub = "Понажимайте на элементы ниже — точно так же легко и приятно всё работает на iPhone."
+        g_tag = "НОВОЕ В v2.3"
+        g_title = "Духовный сад"
+        g_desc = "Отметьте дела на сегодня и посмотрите, как оживает ваш прогресс:"
+        g_tasks = ["Стих на день", "Чтение Библии", "Служение"]
+        g_done = "Сад расцвёл! 100% на сегодня"
+        g_hint = "Отметьте задачи выше"
+        a_tag = "ГЕНЕРАТОР ДОМОВ"
+        a_title = "Участки без бумаги"
+        a_desc = "Подвигайте ползунки и нажмите на любую квартиру, чтобы сменить статус:"
+        a_ent = "Подъезды"
+        a_flr = "Этажи"
+        a_leg = ["Не было дома", "Беседа", "Повторный визит"]
+        vs_kicker = "ДО И ПОСЛЕ"
+        vs_title = "Бумажный блокнот vs JW Ministry"
+        vs_btn_old = "Раньше (Блокнот)"
+        vs_btn_new = "JW Ministry"
+        vs_old_items = [
+            ("Записки в кармане", "Легко потерять адрес или забыть, на каком уроке остановились"),
+            ("Подсчёт на калькуляторе", "В конце месяца приходится складывать минуты вручную"),
+            ("Забытый отчёт", "Вспоминаете про отчёт только после напоминания"),
+            ("Нет общей картины", "Сложно понять, успеваете ли выполнить годовую норму пионера")
+        ]
+        vs_new_items = [
+            ("Всё в iPhone и iPad", "Участки, визиты и изучающие всегда под рукой — даже без интернета"),
+            ("Отчёт в 1 касание", "Автоматический подсчёт часов, минут и часов в зачёт"),
+            ("Умные напоминания", "Мягкое уведомление 1-го числа — отчёт готов за 2 секунды"),
+            ("Тепловая карта 365 дней", "Наглядный прогресс служебного года и прогноз темпа")
+        ]
+    else:
+        st_kicker = "INTERACTIVE WALKTHROUGH"
+        st_title = "Your entire ministry, one tap away"
+        st_steps = [
+            ("01 · Timer & Live Activities", "Track service right from the Lock Screen", "Live Activities and Dynamic Island keep your time accurate, while instant + / − buttons let you adjust minutes effortlessly.", f"{base_img}/1.jpg"),
+            ("02 · Pioneer Calendar", "Smart 15, 30, 50 or 100-hour goals", "Automatically paces your daily target, tracks credit hours, and shows your exact surplus for the service year.", f"{base_img}/2.jpg"),
+            ("03 · Monthly Report", "Ready to share in one tap", "Automatic totals for hours, minutes, and credit hours with a gentle 1st-of-month reminder.", f"{base_img}/3.jpg"),
+            ("04 · Territories & Buildings", "Apartment grids without paper notes", "Generate multi-story buildings in seconds, track doors, and get reminded 2 weeks before a territory is due.", f"{base_img}/4.jpg"),
+            ("05 · Return Visits & Studies", "Every conversation right at your fingertips", "Keep addresses, notes, and study lessons organized — stored privately on your device, 100% offline.", f"{base_img}/5.jpg"),
+            ("06 · Bible Reading", "66 books & 6 plans including 1-Year", "Check off chapters, build daily spiritual habits, and jump straight to the verse in JW Library.", f"{base_img}/6.jpg"),
+            ("07 · True OLED Dark Mode", "Easy on the eyes, day and night", "Pure black OLED design saves battery and feels completely native to iOS.", f"{base_img}/7.jpg"),
+            ("08 · Service Year Stats", "Your entire year at a glance", "365-day activity heatmap, Spiritual Garden, and clear pacing toward your annual pioneer goal.", f"{base_img}/8.jpg"),
+        ]
+        lab_kicker = "TRY IT LIVE"
+        lab_title = "Interactive v2.3 Playground"
+        lab_sub = "Tap and slide below — experience how effortless JW Ministry feels on iPhone."
+        g_tag = "NEW IN v2.3"
+        g_title = "Spiritual Garden"
+        g_desc = "Check off today's habits and watch your garden bloom:"
+        g_tasks = ["Daily Text", "Bible Reading", "Ministry"]
+        g_done = "Full bloom! 100% completed today"
+        g_hint = "Check off tasks above"
+        a_tag = "BUILDING GENERATOR"
+        a_title = "Paperless Territories"
+        a_desc = "Drag the sliders and tap any apartment to cycle its status:"
+        a_ent = "Entrances"
+        a_flr = "Floors"
+        a_leg = ["Not at home", "Conversation", "Return visit"]
+        vs_kicker = "BEFORE & AFTER"
+        vs_title = "Paper Notebook vs JW Ministry"
+        vs_btn_old = "Before (Paper)"
+        vs_btn_new = "JW Ministry"
+        vs_old_items = [
+            ("Scattered sticky notes", "Easy to misplace an address or forget the last study lesson"),
+            ("Manual calculator math", "Adding up hours and minutes by hand at month-end"),
+            ("Last-minute reports", "Remembering to send your report only after a reminder"),
+            ("No yearly overview", "Hard to tell if you are on pace for your pioneer goal")
+        ]
+        vs_new_items = [
+            ("Everything on iPhone & iPad", "Territories, return visits, and studies always with you — 100% offline"),
+            ("1-tap monthly report", "Automatic totals for hours, minutes, and credit hours"),
+            ("Gentle reminders", "Smart 1st-of-month alert — share your report in 2 seconds"),
+            ("365-day activity heatmap", "Crystal-clear service year pace and visual streaks")
+        ]
+
+    sf = d.get("shot_folder", "English")
+    base_img = f"{prefix}/screenshots/{sf}" if prefix else f"screenshots/{sf}"
+
+    # Берём оригинальные переведённые подписи из d["shots"] (работает на всех 62 языках)
+    raw_shots = d.get("shots") or LANGS["en"].get("shots") or []
+    st_steps = []
+    for idx, item in enumerate(raw_shots, 1):
+        num = f"{idx:02d}"
+        if isinstance(item, dict):
+            fn = item.get("file") or item.get("img") or f"{idx}.jpg"
+            title = item.get("title") or item.get("t") or item.get("alt") or f"Screen {idx}"
+            desc = item.get("desc") or item.get("d") or item.get("caption") or ""
+            cat = item.get("cat") or item.get("tag") or ""
+            img_src = fn if ("/" in str(fn)) else f"{base_img}/{fn}"
+        elif isinstance(item, (list, tuple)):
+            fn = item[0] if len(item) > 0 else f"{idx}.jpg"
+            title = item[1] if len(item) > 1 else f"Screen {idx}"
+            desc = item[2] if len(item) > 2 else ""
+            cat = item[3] if len(item) > 3 else ""
+            img_src = fn if ("/" in str(fn)) else f"{base_img}/{fn}"
+        else:
+            continue
+        if img_src.startswith("screenshots/") and prefix:
+            img_src = f"{prefix}/{img_src}"
+        kicker = f"{num} · {cat}" if cat else num
+        st_steps.append((kicker, title, desc, img_src))
+
+    steps_html = ""
+    imgs_html = ""
+    for i, (k, t, desc, img_src) in enumerate(st_steps):
+        act = " active" if i == 0 else ""
+        steps_html += f'''
+        <div class="story-step{act}" data-step="{i}">
+          <span class="story-kicker">{k}</span>
+          <h3>{t}</h3>
+          <p>{desc}</p>
+        </div>'''
+        imgs_html += f'<img src="{img_src}" alt="{t}" class="story-screen{act}" data-screen="{i}" loading="lazy" />'
+
+    sec_story = f'''<div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / {len(st_steps)}</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">{steps_html}</div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap">{imgs_html}</div>
+        </div>
+      </div>
+    </div>'''
+
+    tasks_html = ""
+    for i, t in enumerate(g_tasks):
+        tasks_html += f'''
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="{i}" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">{t}</span>
+        </label>'''
+
+    # Автоматически находим колонки JW Ministry и Бумажные записи в comp_headers/comp_rows
+    comp_rows = d.get("comp_rows") or LANGS["en"].get("comp_rows") or []
+    comp_headers = d.get("comp_headers") or LANGS["en"].get("comp_headers") or []
+    if comp_rows and comp_headers:
+        jw_idx = None
+        for ci, h in enumerate(comp_headers):
+            if "jw" in str(h).lower() or "ministry" in str(h).lower():
+                jw_idx = ci
+                break
+        if jw_idx is None:
+            jw_idx = len(comp_headers) - 1
+        # Выбираем колонку для сравнения (предпочитаем последнюю не-JW колонку, обычно "Бумажные записи")
+        other_idxs = [ci for ci in range(1, len(comp_headers)) if ci != jw_idx]
+        old_idx = other_idxs[-1] if other_idxs else (1 if jw_idx != 1 else 2)
+
+        vs_btn_new = str(comp_headers[jw_idx])
+        vs_btn_old = str(comp_headers[old_idx])
+        vs_new_items = []
+        vs_old_items = []
+        for row in comp_rows:
+            if isinstance(row, (list, tuple)) and len(row) > max(jw_idx, old_idx):
+                vs_new_items.append((str(row[0]), str(row[jw_idx])))
+                vs_old_items.append((str(row[0]), str(row[old_idx])))
+    old_cards = "".join(f'<div class="vs-item vs-old-item"><strong>{t}</strong><span>{d_}</span></div>' for t, d_ in vs_old_items)
+    new_cards = "".join(f'<div class="vs-item vs-new-item"><strong>{t}</strong><span>{d_}</span></div>' for t, d_ in vs_new_items)
+
+    sec_lab = f'''<section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">{lab_kicker}</div>
+      <h2>{lab_title}</h2>
+      <p class="sec-sub">{lab_sub}</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">{g_tag}</span>
+        <h3>{g_title}</h3>
+        <p class="lab-desc">{g_desc}</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="{g_done}" data-hint="{g_hint}">{g_hint}</div>
+        </div>
+        <div class="garden-tasks">{tasks_html}</div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">{a_tag}</span>
+        <h3>{a_title}</h3>
+        <p class="lab-desc">{a_desc}</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>{a_ent}: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>{a_flr}: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>{a_leg[0]}</span>
+          <span><i class="lg-dot st-1"></i>{a_leg[1]}</span>
+          <span><i class="lg-dot st-2"></i>{a_leg[2]}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">{vs_kicker}</div>
+          <h3>{vs_title}</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">{vs_btn_old}</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">{vs_btn_new}</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old">{old_cards}</div>
+        <div class="vs-panel vs-panel-new active">{new_cards}</div>
+      </div>
+    </div>
+  </div>
+</section>'''
+
+    return sec_story, sec_lab
+
 def render(code, d, is_root=False):
     prefix = "." if is_root else ".."
     base_url = CFG["base_url"]
@@ -304,6 +570,7 @@ def render(code, d, is_root=False):
     wn_items_23_html = [f"<li>{item}</li>" for item in d.get("wn_items_23", d.get("wn_items", []))]
     wn_items_html = [f"<li>{item}</li>" for item in d.get("wn_items", [])]
     sec_hm, sec_cta = build_clean_v23_sections(code, d, prefix)
+    sec_story, sec_lab = build_ultra_ui_sections(code, d, prefix)
     sec_apple, marquee_html = build_apple_and_reviews(code, d)
     wn_items_18_html = [f"<li>{item}</li>" for item in d.get("wn_items_18", [])]
 
@@ -380,6 +647,9 @@ def render(code, d, is_root=False):
         "{{WN_LIST_ITEMS}}": "\n            ".join(wn_items_html),
         "{{SECTION_HEATMAP_SPOTLIGHT}}": sec_hm,
         "{{SECTION_FINAL_CTA}}": sec_cta,
+        "{{SECTION_STORY_IPHONE}}": "",
+        "{{SCREENS_STORY_HTML}}": sec_story,
+        "{{SECTION_INTERACTIVE_LAB}}": sec_lab,
         "{{SECTION_APPLE_BENTO}}": sec_apple,
         "{{REVIEWS_MARQUEE_HTML}}": marquee_html,
         "{{WN_LIST_ITEMS_18}}": "\n            ".join(wn_items_18_html),

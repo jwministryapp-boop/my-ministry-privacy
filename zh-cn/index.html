@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">全部 (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">光 (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">黑暗 (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. 开始选项卡和实时计时器</h3>
+          <p>跟踪您的事工时间精确到秒 (08:04:08)。一键暂停、保存到报告或重置。在会议期间增加圣经研究，附加特定的圣经学生（例如，亚历克斯），写会议笔记（地区编号，同伴），并查看今天花费的总时间。</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/English/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. 开始选项卡和实时计时器 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. 开始选项卡和实时计时器</h3><p>跟踪您的事工时间精确到秒 (08:04:08)。一键暂停、保存到报告或重置。在会议期间增加圣经研究，附加特定的圣经学生（例如，亚历克斯），写会议笔记（地区编号，同伴），并查看今天花费的总时间。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/English/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="精神习惯和进步戒指 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>精神习惯和进步戒指</h3><p>跟踪每日、每周和每月的灵性习惯（每日文本、圣经阅读、会议准备、家庭崇拜），直接在 JW 图书馆中打开每日文本，并添加自定义习惯。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/English/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="圣经阅读时间表 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>圣经阅读时间表</h3><p>所有 66 本圣经书籍的交互式网格，具有 5 种阅读路线（经典、时间顺序、福音书优先、平衡、最短优先）、完成日期预测和 JW 图书馆中的一键阅读。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/English/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. 圣经学生经理 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. 圣经学生经理</h3><p>保留一份有条理的圣经学生名单。记录确切的研究出版物、课程和部分（例如：“永远享受生活！，第 24 课，第 3 部分”）并在几秒钟内添加新学生。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/English/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. 服务年报及月报 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. 服务年报及月报</h3><p>在服务年份（2025-2026、2026-2027）之间切换，监控总服务年份时间和剩余时间，每月查看详细的会话日志、学习计数、学生标签，并在第一天分享您的月度报告。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/English/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. 先锋日历和目标进度 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. 先锋日历和目标进度</h3><p>查看您当前的角色（常规先驱 – 50 小时、辅助 15/30 小时或发布者）和个人每月目标（例如 55 小时）。可视化进度条显示本月完成的小时数、每月剩余小时数以及完整服务年度余额以及每日计划。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/English/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. 领地卡和上门日志 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. 领地卡和上门日志</h3><p>附上领土地图或建筑物的照片（例如领土 A-8）、过滤地址，并记录每次访问的日期、访问状态（“首次访问”、“不在家”、“拒绝”）以及门口注释（例如“无对讲机”）。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/English/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. 灵活设置&云备份 — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. 灵活设置&云备份</h3><p>通过顶部云按钮导出或导入完整的 JSON 备份。配置您的服务角色、自定义每月工作时间目标、9 月至 8 月的服务年份、每月 1 日 20:00 的报告提醒以及 N 天后的回访通知。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. True Black OLED 深色模式（定时器） — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. True Black OLED 深色模式（定时器）</h3><p>专为夜间见证时的舒适度和 OLED iPhone 的省电而设计。高对比度的紫色装饰使控件在任何光线下都保持清晰。</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/English/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. OLED 深色模式（设置和目标） — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. OLED 深色模式（设置和目标）</h3><p>每个屏幕、工作表和小部件都无缝适应 iOS 系统的浅色和深色外观。</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>精神习惯和进步戒指</h3>
+          <p>跟踪每日、每周和每月的灵性习惯（每日文本、圣经阅读、会议准备、家庭崇拜），直接在 JW 图书馆中打开每日文本，并添加自定义习惯。</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>圣经阅读时间表</h3>
+          <p>所有 66 本圣经书籍的交互式网格，具有 5 种阅读路线（经典、时间顺序、福音书优先、平衡、最短优先）、完成日期预测和 JW 图书馆中的一键阅读。</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. 圣经学生经理</h3>
+          <p>保留一份有条理的圣经学生名单。记录确切的研究出版物、课程和部分（例如：“永远享受生活！，第 24 课，第 3 部分”）并在几秒钟内添加新学生。</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. 服务年报及月报</h3>
+          <p>在服务年份（2025-2026、2026-2027）之间切换，监控总服务年份时间和剩余时间，每月查看详细的会话日志、学习计数、学生标签，并在第一天分享您的月度报告。</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. 先锋日历和目标进度</h3>
+          <p>查看您当前的角色（常规先驱 – 50 小时、辅助 15/30 小时或发布者）和个人每月目标（例如 55 小时）。可视化进度条显示本月完成的小时数、每月剩余小时数以及完整服务年度余额以及每日计划。</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. 领地卡和上门日志</h3>
+          <p>附上领土地图或建筑物的照片（例如领土 A-8）、过滤地址，并记录每次访问的日期、访问状态（“首次访问”、“不在家”、“拒绝”）以及门口注释（例如“无对讲机”）。</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. 灵活设置&云备份</h3>
+          <p>通过顶部云按钮导出或导入完整的 JSON 备份。配置您的服务角色、自定义每月工作时间目标、9 月至 8 月的服务年份、每月 1 日 20:00 的报告提醒以及 N 天后的回访通知。</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. True Black OLED 深色模式（定时器）</h3>
+          <p>专为夜间见证时的舒适度和 OLED iPhone 的省电而设计。高对比度的紫色装饰使控件在任何光线下都保持清晰。</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. OLED 深色模式（设置和目标）</h3>
+          <p>每个屏幕、工作表和小部件都无缝适应 iOS 系统的浅色和深色外观。</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/English/1.jpg" alt="1. 开始选项卡和实时计时器" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/English/1-1.jpg" alt="精神习惯和进步戒指" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/English/1-2.jpg" alt="圣经阅读时间表" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/English/2.jpg" alt="2. 圣经学生经理" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/English/3.jpg" alt="3. 服务年报及月报" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/English/4.jpg" alt="4. 先锋日历和目标进度" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/English/5.jpg" alt="5. 领地卡和上门日志" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/English/6.jpg" alt="6. 灵活设置&云备份" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/English/7.jpg" alt="7. True Black OLED 深色模式（定时器）" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/English/8.jpg" alt="8. OLED 深色模式（设置和目标）" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>为什么出版商和先驱转向 JW&nbsp;Ministry</h2>
-          <p>现场服务跟踪、先锋调度和区域管理的并排比较。</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">特征</th><th class="">纸质笔记本</th><th class="">旧版应用程序</th><th class="highlight-col">JW部2.3</th></tr></thead><tbody><tr><td class="">锁屏和动态岛上的实时事工计时器</td><td class="">否</td><td class="">否</td><td class="highlight-col">是（现场活动）</td></tr><tr><td class="">先锋目标计算器（15、30、50、100 小时）和 600 小时服务年</td><td class="">手动计算</td><td class="">部分</td><td class="highlight-col">自动+自定义目标</td></tr><tr><td class="">计划日历与实际日历以及滑动到报告的转换</td><td class="">否</td><td class="">否</td><td class="highlight-col">内置 1 次滑动工作流程</td></tr><tr><td class="">公寓楼生成器 + 领土照片和 10 个颜色标签</td><td class="">纸条</td><td class="">仅文本</td><td class="highlight-col">完整的视觉卡+搜索</td></tr><tr><td class="">回访提醒和第一个月报告通知</td><td class="">否</td><td class="">基础</td><td class="highlight-col">智能 iOS 通知</td></tr><tr><td class="">100% 设备内隐私和带照片的完整 iCloud 驱动器备份</td><td class="">容易丢失</td><td class="">在新的 iOS 上经常崩溃</td><td class="highlight-col">离线和即时恢复</td></tr><tr><td class="">对最新 iOS、iPad、OLED 深色模式和 35 种以上语言的本机支持</td><td class="">—</td><td class="">停产</td><td class="highlight-col">现代 SwiftUI 架构</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">旧版应用程序</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">JW部2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>锁屏和动态岛上的实时事工计时器</strong><span>否</span></div><div class="vs-item vs-old-item"><strong>先锋目标计算器（15、30、50、100 小时）和 600 小时服务年</strong><span>部分</span></div><div class="vs-item vs-old-item"><strong>计划日历与实际日历以及滑动到报告的转换</strong><span>否</span></div><div class="vs-item vs-old-item"><strong>公寓楼生成器 + 领土照片和 10 个颜色标签</strong><span>仅文本</span></div><div class="vs-item vs-old-item"><strong>回访提醒和第一个月报告通知</strong><span>基础</span></div><div class="vs-item vs-old-item"><strong>100% 设备内隐私和带照片的完整 iCloud 驱动器备份</strong><span>在新的 iOS 上经常崩溃</span></div><div class="vs-item vs-old-item"><strong>对最新 iOS、iPad、OLED 深色模式和 35 种以上语言的本机支持</strong><span>停产</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>锁屏和动态岛上的实时事工计时器</strong><span>是（现场活动）</span></div><div class="vs-item vs-new-item"><strong>先锋目标计算器（15、30、50、100 小时）和 600 小时服务年</strong><span>自动+自定义目标</span></div><div class="vs-item vs-new-item"><strong>计划日历与实际日历以及滑动到报告的转换</strong><span>内置 1 次滑动工作流程</span></div><div class="vs-item vs-new-item"><strong>公寓楼生成器 + 领土照片和 10 个颜色标签</strong><span>完整的视觉卡+搜索</span></div><div class="vs-item vs-new-item"><strong>回访提醒和第一个月报告通知</strong><span>智能 iOS 通知</span></div><div class="vs-item vs-new-item"><strong>100% 设备内隐私和带照片的完整 iCloud 驱动器备份</strong><span>离线和即时恢复</span></div><div class="vs-item vs-new-item"><strong>对最新 iOS、iPad、OLED 深色模式和 35 种以上语言的本机支持</strong><span>现代 SwiftUI 架构</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">

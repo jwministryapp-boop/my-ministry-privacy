@@ -536,107 +536,73 @@
             <span class="oled-lbl oled-lbl-r">OLED</span>
           </div>
         </div>
-        <div class="segmented-wrap">
-          <div class="filter-bar">
-            <button class="filter-btn active" onclick="filterScreenshots('all', this)">Tất cả (10)</button>
-            <button class="filter-btn" onclick="filterScreenshots('light', this)">Ánh sáng (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('dark', this)">Bóng tối (2)</button>
-            <button class="filter-btn" onclick="filterScreenshots('ipad', this)">iPad (8)</button>
-            <button class="filter-btn" onclick="filterScreenshots('duo', this)">iPhone Duo (4)</button>
-          </div>
+        
+    <div class="story-grid" id="screens-story-tour">
+      <div class="story-mobile-nav">
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(-1)" aria-label="Previous">‹</button>
+        <span class="story-nav-counter" id="story-nav-counter">1 / 10</span>
+        <button type="button" class="story-nav-btn" onclick="stepStoryMobile(1)" aria-label="Next">›</button>
+      </div>
+      <div class="story-steps">
+        <div class="story-step active" data-step="0">
+          <span class="story-kicker">01</span>
+          <h3>1. Tab Bắt đầu & Hẹn giờ trực tiếp</h3>
+          <p>Theo dõi thời gian mục vụ của bạn đến từng giây (08:04:08). Tạm dừng, lưu để báo cáo hoặc đặt lại chỉ bằng một lần nhấn. Tăng cường nghiên cứu Kinh Thánh trong suốt buổi học, đính kèm những học viên Kinh Thánh cụ thể (ví dụ: Alex), viết ghi chú cho buổi học (số lãnh thổ, bạn đồng hành) và xem tổng thời gian dành cho ngày hôm nay.</p>
         </div>
-        <div class="shots-grid">
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1.jpg" src="../screenshots/English/1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1.jpg';" alt="1. Tab Bắt đầu & Hẹn giờ trực tiếp — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>1. Tab Bắt đầu & Hẹn giờ trực tiếp</h3><p>Theo dõi thời gian mục vụ của bạn đến từng giây (08:04:08). Tạm dừng, lưu để báo cáo hoặc đặt lại chỉ bằng một lần nhấn. Tăng cường nghiên cứu Kinh Thánh trong suốt buổi học, đính kèm những học viên Kinh Thánh cụ thể (ví dụ: Alex), viết ghi chú cho buổi học (số lãnh thổ, bạn đồng hành) và xem tổng thời gian dành cho ngày hôm nay.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-1.jpg" src="../screenshots/English/1-1.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-1.jpg';" alt="Thói quen tâm linh & Nhẫn tiến bộ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Thói quen tâm linh & Nhẫn tiến bộ</h3><p>Theo dõi các thói quen tâm linh hàng ngày, hàng tuần và hàng tháng (Văn bản hàng ngày, đọc Kinh thánh, chuẩn bị cho cuộc họp, Thờ phượng gia đình), mở Văn bản hàng ngày trực tiếp trong Thư viện JW và thêm các thói quen tùy chỉnh.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="1-2.jpg" src="../screenshots/English/1-2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/1-2.jpg';" alt="Lịch đọc Kinh Thánh — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>Lịch đọc Kinh Thánh</h3><p>Lưới tương tác gồm tất cả 66 sách Kinh Thánh với 5 lộ trình đọc (Cổ điển, Theo trình tự thời gian, Phúc âm trước, Cân bằng, Ngắn nhất trước), dự báo ngày hoàn thành và đọc 1 lần nhấn trong Thư viện JW.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="2.jpg" src="../screenshots/English/2.jpg" onerror="this.onerror=null;this.src='../screenshots/English/2.jpg';" alt="2. Người quản lý Học viên Kinh Thánh — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>2. Người quản lý Học viên Kinh Thánh</h3><p>Giữ một danh sách có tổ chức các học viên Kinh Thánh của bạn. Ghi lại ấn phẩm, bài học và phần nghiên cứu chính xác (ví dụ: 'Tận hưởng cuộc sống mãi mãi!, bài 24, phần 3') và thêm học sinh mới sau vài giây.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="3.jpg" src="../screenshots/English/3.jpg" onerror="this.onerror=null;this.src='../screenshots/English/3.jpg';" alt="3. Báo cáo năm và hàng tháng của dịch vụ — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>3. Báo cáo năm và hàng tháng của dịch vụ</h3><p>Chuyển đổi giữa các năm phục vụ (2025–2026, 2026–2027), theo dõi tổng số giờ trong năm phục vụ và số giờ còn lại, xem xét hàng tháng với nhật ký phiên chi tiết, số lượng học tập, thẻ sinh viên và chia sẻ báo cáo hàng tháng của bạn vào ngày 1.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="4.jpg" src="../screenshots/English/4.jpg" onerror="this.onerror=null;this.src='../screenshots/English/4.jpg';" alt="4. Lịch Tiên phong & Tiến độ Mục tiêu — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>4. Lịch Tiên phong & Tiến độ Mục tiêu</h3><p>Xem vai trò hiện tại của bạn (Tiên phong đều đều – 50 giờ, Phụ tá 15/30 giờ hoặc Nhà xuất bản) và mục tiêu cá nhân hàng tháng (ví dụ: 55 giờ). Thanh tiến trình trực quan hiển thị số giờ đã hoàn thành trong tháng này, số giờ còn lại hàng tháng và số dư trong năm dịch vụ cùng với lịch trình hàng ngày của bạn.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="5.jpg" src="../screenshots/English/5.jpg" onerror="this.onerror=null;this.src='../screenshots/English/5.jpg';" alt="5. Thẻ lãnh thổ & Nhật ký từng nhà — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>5. Thẻ lãnh thổ & Nhật ký từng nhà</h3><p>Đính kèm ảnh chụp bản đồ lãnh thổ hoặc các tòa nhà (ví dụ: Lãnh thổ A-8), lọc địa chỉ và ghi lại ngày tháng, trạng thái chuyến thăm mỗi lần ghé thăm ('Chuyến thăm đầu tiên', 'Không có ở nhà', 'Từ chối') và các ghi chú ở ô cửa như 'Không có máy liên lạc'.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="light">
-          <div class="iphone-frame"><img data-shot-file="6.jpg" src="../screenshots/English/6.jpg" onerror="this.onerror=null;this.src='../screenshots/English/6.jpg';" alt="6. Cài đặt linh hoạt & Sao lưu đám mây — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>6. Cài đặt linh hoạt & Sao lưu đám mây</h3><p>Xuất hoặc nhập bản sao lưu JSON đầy đủ thông qua các nút trên đám mây. Định cấu hình vai trò dịch vụ của bạn, mục tiêu giờ tùy chỉnh hàng tháng, năm dịch vụ từ tháng 9 đến tháng 8, lời nhắc báo cáo ngày đầu tiên lúc 20:00 và quay lại thông báo truy cập sau N ngày.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="7.jpg" src="../screenshots/English/7.jpg" onerror="this.onerror=null;this.src='../screenshots/English/7.jpg';" alt="7. Chế độ tối OLED đen thực sự (Hẹn giờ) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>7. Chế độ tối OLED đen thực sự (Hẹn giờ)</h3><p>Được thiết kế để mang lại sự thoải mái khi làm chứng vào buổi tối và tiết kiệm pin trên iPhone OLED. Các điểm nhấn màu tím có độ tương phản cao giúp điều khiển rõ ràng trong mọi điều kiện ánh sáng.</p></div>
-        </article>
-          <article class="shot-card" data-theme-shot="dark">
-          <div class="iphone-frame"><img data-shot-file="8.jpg" src="../screenshots/English/8.jpg" onerror="this.onerror=null;this.src='../screenshots/English/8.jpg';" alt="8. Chế độ tối OLED (Cài đặt & Mục tiêu) — JW&nbsp;Ministry" loading="lazy" width="320" height="690" /></div>
-          <div class="shot-meta"><h3>8. Chế độ tối OLED (Cài đặt & Mục tiêu)</h3><p>Mọi màn hình, trang tính và tiện ích đều thích ứng liền mạch với giao diện Sáng và Tối của hệ thống iOS.</p></div>
-        </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/1.png" alt="iPad — #1 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #1</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/2.png" alt="iPad — #2 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #2</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/3.png" alt="iPad — #3 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #3</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/4.png" alt="iPad — #4 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #4</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/5.png" alt="iPad — #5 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #5</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/6.png" alt="iPad — #6 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #6</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/7.png" alt="iPad — #7 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #7</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card ipad-card" data-theme-shot="ipad">
-              <div class="ipad-frame"><img src="../screenshots/iPad/8.png" alt="iPad — #8 — iPad" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPad • iPad — #8</h3><p>JW&nbsp;Ministry — iPadOS</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-1.jpg" alt="iPhone Duo — #1 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #1</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-2.jpg" alt="iPhone Duo — #2 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #2</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-3.jpg" alt="iPhone Duo — #3 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #3</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
-          <article class="shot-card duo-card" data-theme-shot="duo">
-              <div class="duo-frame"><img src="../screenshots/Duo/duo-4.jpg" alt="iPhone Duo — #4 — JW&nbsp;Ministry" loading="lazy" /></div>
-              <div class="shot-meta"><h3>iPhone Duo • #4</h3><p>JW&nbsp;Ministry — Adaptive Foldable Layout</p></div>
-            </article>
+        <div class="story-step" data-step="1">
+          <span class="story-kicker">02</span>
+          <h3>Thói quen tâm linh & Nhẫn tiến bộ</h3>
+          <p>Theo dõi các thói quen tâm linh hàng ngày, hàng tuần và hàng tháng (Văn bản hàng ngày, đọc Kinh thánh, chuẩn bị cho cuộc họp, Thờ phượng gia đình), mở Văn bản hàng ngày trực tiếp trong Thư viện JW và thêm các thói quen tùy chỉnh.</p>
+        </div>
+        <div class="story-step" data-step="2">
+          <span class="story-kicker">03</span>
+          <h3>Lịch đọc Kinh Thánh</h3>
+          <p>Lưới tương tác gồm tất cả 66 sách Kinh Thánh với 5 lộ trình đọc (Cổ điển, Theo trình tự thời gian, Phúc âm trước, Cân bằng, Ngắn nhất trước), dự báo ngày hoàn thành và đọc 1 lần nhấn trong Thư viện JW.</p>
+        </div>
+        <div class="story-step" data-step="3">
+          <span class="story-kicker">04</span>
+          <h3>2. Người quản lý Học viên Kinh Thánh</h3>
+          <p>Giữ một danh sách có tổ chức các học viên Kinh Thánh của bạn. Ghi lại ấn phẩm, bài học và phần nghiên cứu chính xác (ví dụ: 'Tận hưởng cuộc sống mãi mãi!, bài 24, phần 3') và thêm học sinh mới sau vài giây.</p>
+        </div>
+        <div class="story-step" data-step="4">
+          <span class="story-kicker">05</span>
+          <h3>3. Báo cáo năm và hàng tháng của dịch vụ</h3>
+          <p>Chuyển đổi giữa các năm phục vụ (2025–2026, 2026–2027), theo dõi tổng số giờ trong năm phục vụ và số giờ còn lại, xem xét hàng tháng với nhật ký phiên chi tiết, số lượng học tập, thẻ sinh viên và chia sẻ báo cáo hàng tháng của bạn vào ngày 1.</p>
+        </div>
+        <div class="story-step" data-step="5">
+          <span class="story-kicker">06</span>
+          <h3>4. Lịch Tiên phong & Tiến độ Mục tiêu</h3>
+          <p>Xem vai trò hiện tại của bạn (Tiên phong đều đều – 50 giờ, Phụ tá 15/30 giờ hoặc Nhà xuất bản) và mục tiêu cá nhân hàng tháng (ví dụ: 55 giờ). Thanh tiến trình trực quan hiển thị số giờ đã hoàn thành trong tháng này, số giờ còn lại hàng tháng và số dư trong năm dịch vụ cùng với lịch trình hàng ngày của bạn.</p>
+        </div>
+        <div class="story-step" data-step="6">
+          <span class="story-kicker">07</span>
+          <h3>5. Thẻ lãnh thổ & Nhật ký từng nhà</h3>
+          <p>Đính kèm ảnh chụp bản đồ lãnh thổ hoặc các tòa nhà (ví dụ: Lãnh thổ A-8), lọc địa chỉ và ghi lại ngày tháng, trạng thái chuyến thăm mỗi lần ghé thăm ('Chuyến thăm đầu tiên', 'Không có ở nhà', 'Từ chối') và các ghi chú ở ô cửa như 'Không có máy liên lạc'.</p>
+        </div>
+        <div class="story-step" data-step="7">
+          <span class="story-kicker">08</span>
+          <h3>6. Cài đặt linh hoạt & Sao lưu đám mây</h3>
+          <p>Xuất hoặc nhập bản sao lưu JSON đầy đủ thông qua các nút trên đám mây. Định cấu hình vai trò dịch vụ của bạn, mục tiêu giờ tùy chỉnh hàng tháng, năm dịch vụ từ tháng 9 đến tháng 8, lời nhắc báo cáo ngày đầu tiên lúc 20:00 và quay lại thông báo truy cập sau N ngày.</p>
+        </div>
+        <div class="story-step" data-step="8">
+          <span class="story-kicker">09</span>
+          <h3>7. Chế độ tối OLED đen thực sự (Hẹn giờ)</h3>
+          <p>Được thiết kế để mang lại sự thoải mái khi làm chứng vào buổi tối và tiết kiệm pin trên iPhone OLED. Các điểm nhấn màu tím có độ tương phản cao giúp điều khiển rõ ràng trong mọi điều kiện ánh sáng.</p>
+        </div>
+        <div class="story-step" data-step="9">
+          <span class="story-kicker">10</span>
+          <h3>8. Chế độ tối OLED (Cài đặt & Mục tiêu)</h3>
+          <p>Mọi màn hình, trang tính và tiện ích đều thích ứng liền mạch với giao diện Sáng và Tối của hệ thống iOS.</p>
+        </div></div>
+      <div class="story-sticky-col">
+        <div class="story-iphone-frame">
+          <div class="story-notch"></div>
+          <div class="story-screen-wrap"><img src="../screenshots/English/1.jpg" alt="1. Tab Bắt đầu & Hẹn giờ trực tiếp" class="story-screen active" data-screen="0" loading="lazy" /><img src="../screenshots/English/1-1.jpg" alt="Thói quen tâm linh & Nhẫn tiến bộ" class="story-screen" data-screen="1" loading="lazy" /><img src="../screenshots/English/1-2.jpg" alt="Lịch đọc Kinh Thánh" class="story-screen" data-screen="2" loading="lazy" /><img src="../screenshots/English/2.jpg" alt="2. Người quản lý Học viên Kinh Thánh" class="story-screen" data-screen="3" loading="lazy" /><img src="../screenshots/English/3.jpg" alt="3. Báo cáo năm và hàng tháng của dịch vụ" class="story-screen" data-screen="4" loading="lazy" /><img src="../screenshots/English/4.jpg" alt="4. Lịch Tiên phong & Tiến độ Mục tiêu" class="story-screen" data-screen="5" loading="lazy" /><img src="../screenshots/English/5.jpg" alt="5. Thẻ lãnh thổ & Nhật ký từng nhà" class="story-screen" data-screen="6" loading="lazy" /><img src="../screenshots/English/6.jpg" alt="6. Cài đặt linh hoạt & Sao lưu đám mây" class="story-screen" data-screen="7" loading="lazy" /><img src="../screenshots/English/7.jpg" alt="7. Chế độ tối OLED đen thực sự (Hẹn giờ)" class="story-screen" data-screen="8" loading="lazy" /><img src="../screenshots/English/8.jpg" alt="8. Chế độ tối OLED (Cài đặt & Mục tiêu)" class="story-screen" data-screen="9" loading="lazy" /></div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
     <section id="apple-highlights">
       <div class="container">
@@ -768,17 +734,101 @@
       </div>
     </section>
 
-    <section id="comparison">
-      <div class="container">
-        <div class="sec-head">
-          <h2>Tại sao Nhà xuất bản & Người tiên phong chuyển sang Bộ JW</h2>
-          <p>So sánh song song về theo dõi dịch vụ tại hiện trường, lập kế hoạch tiên phong và quản lý lãnh thổ.</p>
+    <section id="interactive-lab" class="lab-sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="hm-kicker">TRY IT LIVE</div>
+      <h2>Interactive v2.3 Playground</h2>
+      <p class="sec-sub">Tap and slide below — experience how effortless JW&nbsp;Ministry feels on iPhone.</p>
+    </div>
+
+    <div class="lab-grid">
+      <!-- 3. Живой Духовный сад -->
+      <div class="lab-card garden-card">
+        <span class="lab-badge">NEW IN v2.3</span>
+        <h3>Spiritual Garden</h3>
+        <p class="lab-desc">Check off today's habits and watch your garden bloom:</p>
+        <div class="garden-stage">
+          <svg class="garden-svg" viewBox="0 0 160 160" width="148" height="148" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" fill="none" stroke="#ECE8F4" stroke-width="8"/>
+            <circle id="garden-ring" cx="80" cy="80" r="68" fill="none" stroke="#6C418F" stroke-width="8"
+              stroke-linecap="round" stroke-dasharray="427.2" stroke-dashoffset="427.2" transform="rotate(-90 80 80)"/>
+            <g class="garden-plant" id="garden-plant">
+              <path class="g-stem" d="M80 124 Q80 96 80 68" fill="none" stroke="#4D8B55" stroke-width="4" stroke-linecap="round"/>
+              <path class="g-leaf g-leaf-1" d="M80 106 Q56 98 54 84 Q70 84 80 100" fill="#6BBF73"/>
+              <path class="g-leaf g-leaf-2" d="M80 94 Q104 86 106 72 Q90 72 80 88" fill="#52A35B"/>
+              <g class="g-bloom">
+                <circle cx="80" cy="58" r="11" fill="#A982D6"/>
+                <circle cx="69" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="91" cy="64" r="9" fill="#8A56B8"/>
+                <circle cx="80" cy="64" r="6" fill="#FFD166"/>
+              </g>
+            </g>
+          </svg>
+          <div class="garden-status" id="garden-status" data-done="Full bloom! 100% completed today" data-hint="Check off tasks above">Check off tasks above</div>
         </div>
-        <div class="comp-wrap">
-          <table class="comp-table"><thead><tr><th class="">Tính năng</th><th class="">Sổ tay giấy</th><th class="">Ứng dụng kế thừa</th><th class="highlight-col">Bộ JW 2.3</th></tr></thead><tbody><tr><td class="">Bộ hẹn giờ trực tiếp trên màn hình khóa & Đảo động</td><td class="">Không</td><td class="">Không</td><td class="highlight-col">Có (Hoạt động trực tiếp)</td></tr><tr><td class="">Máy tính mục tiêu Pioneer (15, 30, 50, 100h) & Năm phục vụ 600h</td><td class="">Tính toán thủ công</td><td class="">một phần</td><td class="highlight-col">Mục tiêu tự động + tùy chỉnh</td></tr><tr><td class="">Chuyển đổi theo kế hoạch so với Lịch thực tế & Chuyển đổi vuốt để báo cáo</td><td class="">Không</td><td class="">Không</td><td class="highlight-col">Quy trình làm việc 1 lần vuốt tích hợp</td></tr><tr><td class="">Máy phát điện tòa nhà chung cư + Ảnh lãnh thổ & Thẻ 10 màu</td><td class="">Phiếu giấy</td><td class="">Chỉ văn bản</td><td class="highlight-col">Thẻ hình ảnh đầy đủ + Tìm kiếm</td></tr><tr><td class="">Lời nhắc thăm lại & Thông báo báo cáo đầu tháng</td><td class="">Không</td><td class="">Cơ bản</td><td class="highlight-col">Thông báo iOS thông minh</td></tr><tr><td class="">100% quyền riêng tư trên thiết bị & Sao lưu toàn bộ iCloud Drive kèm theo ảnh</td><td class="">Dễ bị mất</td><td class="">Thường bị hỏng trên iOS mới</td><td class="highlight-col">Khôi phục ngoại tuyến và tức thì</td></tr><tr><td class="">Hỗ trợ gốc cho iOS, iPad, Chế độ tối OLED mới nhất và hơn 35 ngôn ngữ</td><td class="">—</td><td class="">Đã ngừng sản xuất</td><td class="highlight-col">Kiến trúc SwiftUI hiện đại</td></tr></tbody></table>
+        <div class="garden-tasks">
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="0" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Daily Text</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="1" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Bible Reading</span>
+        </label>
+        <label class="garden-task">
+          <input type="checkbox" class="garden-cb" data-idx="2" onchange="updateGardenUI()" />
+          <span class="garden-check"></span>
+          <span class="garden-lbl">Ministry</span>
+        </label></div>
+      </div>
+
+      <!-- 4. Интерактивный генератор многоквартирного дома -->
+      <div class="lab-card apt-card">
+        <span class="lab-badge">BUILDING GENERATOR</span>
+        <h3>Paperless Territories</h3>
+        <p class="lab-desc">Drag the sliders and tap any apartment to cycle its status:</p>
+        <div class="apt-controls">
+          <div class="apt-ctrl">
+            <label>Entrances: <strong id="apt-ent-val">2</strong></label>
+            <input type="range" id="apt-ent" min="1" max="3" value="2" oninput="renderAptDemo()" />
+          </div>
+          <div class="apt-ctrl">
+            <label>Floors: <strong id="apt-flr-val">4</strong></label>
+            <input type="range" id="apt-flr" min="2" max="5" value="4" oninput="renderAptDemo()" />
+          </div>
+        </div>
+        <div class="apt-demo-grid" id="apt-demo-grid"></div>
+        <div class="apt-legend">
+          <span><i class="lg-dot st-0"></i>Not at home</span>
+          <span><i class="lg-dot st-1"></i>Conversation</span>
+          <span><i class="lg-dot st-2"></i>Return visit</span>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- 10. Переключатель Бумажный блокнот vs JW&nbsp;Ministry -->
+    <div class="vs-card" id="vs-toggle-card" data-mode="new">
+      <div class="vs-head">
+        <div>
+          <div class="hm-kicker">BEFORE & AFTER</div>
+          <h3>Paper Notebook vs JW&nbsp;Ministry</h3>
+        </div>
+        <div class="vs-switch" role="tablist">
+          <button type="button" class="vs-btn" data-vs="old" onclick="setVsMode('old')">Ứng dụng kế thừa</button>
+          <button type="button" class="vs-btn active" data-vs="new" onclick="setVsMode('new')">Bộ JW 2.3</button>
+        </div>
+      </div>
+      <div class="vs-body">
+        <div class="vs-panel vs-panel-old"><div class="vs-item vs-old-item"><strong>Bộ hẹn giờ trực tiếp trên màn hình khóa & Đảo động</strong><span>Không</span></div><div class="vs-item vs-old-item"><strong>Máy tính mục tiêu Pioneer (15, 30, 50, 100h) & Năm phục vụ 600h</strong><span>một phần</span></div><div class="vs-item vs-old-item"><strong>Chuyển đổi theo kế hoạch so với Lịch thực tế & Chuyển đổi vuốt để báo cáo</strong><span>Không</span></div><div class="vs-item vs-old-item"><strong>Máy phát điện tòa nhà chung cư + Ảnh lãnh thổ & Thẻ 10 màu</strong><span>Chỉ văn bản</span></div><div class="vs-item vs-old-item"><strong>Lời nhắc thăm lại & Thông báo báo cáo đầu tháng</strong><span>Cơ bản</span></div><div class="vs-item vs-old-item"><strong>100% quyền riêng tư trên thiết bị & Sao lưu toàn bộ iCloud Drive kèm theo ảnh</strong><span>Thường bị hỏng trên iOS mới</span></div><div class="vs-item vs-old-item"><strong>Hỗ trợ gốc cho iOS, iPad, Chế độ tối OLED mới nhất và hơn 35 ngôn ngữ</strong><span>Đã ngừng sản xuất</span></div></div>
+        <div class="vs-panel vs-panel-new active"><div class="vs-item vs-new-item"><strong>Bộ hẹn giờ trực tiếp trên màn hình khóa & Đảo động</strong><span>Có (Hoạt động trực tiếp)</span></div><div class="vs-item vs-new-item"><strong>Máy tính mục tiêu Pioneer (15, 30, 50, 100h) & Năm phục vụ 600h</strong><span>Mục tiêu tự động + tùy chỉnh</span></div><div class="vs-item vs-new-item"><strong>Chuyển đổi theo kế hoạch so với Lịch thực tế & Chuyển đổi vuốt để báo cáo</strong><span>Quy trình làm việc 1 lần vuốt tích hợp</span></div><div class="vs-item vs-new-item"><strong>Máy phát điện tòa nhà chung cư + Ảnh lãnh thổ & Thẻ 10 màu</strong><span>Thẻ hình ảnh đầy đủ + Tìm kiếm</span></div><div class="vs-item vs-new-item"><strong>Lời nhắc thăm lại & Thông báo báo cáo đầu tháng</strong><span>Thông báo iOS thông minh</span></div><div class="vs-item vs-new-item"><strong>100% quyền riêng tư trên thiết bị & Sao lưu toàn bộ iCloud Drive kèm theo ảnh</strong><span>Khôi phục ngoại tuyến và tức thì</span></div><div class="vs-item vs-new-item"><strong>Hỗ trợ gốc cho iOS, iPad, Chế độ tối OLED mới nhất và hơn 35 ngôn ngữ</strong><span>Kiến trúc SwiftUI hiện đại</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <section id="guide">
       <div class="container">
