@@ -3913,29 +3913,34 @@ header .container,
 .site-header .container,
 .topbar .container,
 .nav-inner {
-  max-width: 1320px !important;
+  max-width: 1220px !important;
   width: 100%;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
   box-sizing: border-box;
-  gap: clamp(8px, 1.2vw, 20px) !important;
+  gap: clamp(8px, 1vw, 16px) !important;
 }
 header nav,
 .nav-links,
 .header-nav {
   display: flex;
   align-items: center;
-  flex-wrap: nowrap;
-  gap: clamp(8px, 1vw, 18px) !important;
+  justify-content: center;
+  gap: clamp(8px, 1vw, 16px) !important;
   min-width: 0;
   flex: 1 1 auto;
-  justify-content: center;
 }
 header nav a,
 .nav-links a,
 .header-nav a {
-  font-size: clamp(12px, 0.92vw, 14px) !important;
-  white-space: nowrap;
-  padding-left: clamp(4px, 0.4vw, 8px);
-  padding-right: clamp(4px, 0.4vw, 8px);
+  font-size: 13px !important;
+  line-height: 1.18 !important;
+  white-space: normal !important;
+  text-align: center;
+  max-width: 132px;
+  padding: 4px 4px !important;
 }
 header .brand,
 header .logo,
@@ -3946,21 +3951,11 @@ header .logo,
 header .btn-donate,
 header .nav-donate,
 header a[href*="#donate"] {
-  font-size: clamp(12px, 0.92vw, 13.5px) !important;
-  padding: 7px clamp(10px, 1vw, 15px) !important;
-  white-space: nowrap;
+  font-size: 13px !important;
+  line-height: 1.18 !important;
+  padding: 7px 14px !important;
+  white-space: normal !important;
+  text-align: center;
+  max-width: 155px;
   flex-shrink: 0;
-}
-@media (max-width: 1180px) and (min-width: 861px) {
-  header nav a,
-  .nav-links a,
-  .header-nav a {
-    font-size: 12px !important;
-    letter-spacing: -0.01em;
-  }
-  header .container,
-  .nav-inner {
-    padding-left: 14px !important;
-    padding-right: 14px !important;
-  }
 }
