@@ -73,6 +73,116 @@
   }
 }
 </style>
+<style id="jw-calc-modern-ui">
+/* Скрываем скучные нативные select, когда активен современный UI */
+.jw-modern-enhanced select {
+  display: none !important;
+}
+.jw-goal-pills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+@media (max-width: 640px) {
+  .jw-goal-pills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.jw-goal-pill {
+  appearance: none;
+  border: 1.5px solid rgba(108, 65, 143, 0.16);
+  background: #FAF8FC;
+  color: #2A163D;
+  border-radius: 14px;
+  padding: 11px 12px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.jw-goal-pill:hover {
+  border-color: rgba(108, 65, 143, 0.45);
+  background: #F4EEFA;
+  transform: translateY(-1px);
+}
+.jw-goal-pill.active {
+  background: linear-gradient(135deg, #7A4BA1, #5B327E);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 8px 20px rgba(108, 65, 143, 0.32);
+}
+.jw-goal-pill .gp-hours {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.jw-goal-pill .gp-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  opacity: 0.78;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.jw-goal-pill.active .gp-label {
+  opacity: 0.9;
+}
+
+/* Сегментный выбор дней недели 1..7 */
+.jw-days-segment {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+  background: #F4F1F8;
+  padding: 5px;
+  border-radius: 14px;
+  border: 1px solid rgba(108, 65, 143, 0.1);
+}
+.jw-day-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #4A3B5C;
+  height: 40px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.jw-day-btn:hover {
+  background: rgba(108, 65, 143, 0.1);
+  color: #2A163D;
+}
+.jw-day-btn.active {
+  background: #FFFFFF;
+  color: #6C418F;
+  box-shadow: 0 4px 12px rgba(42, 22, 61, 0.14);
+}
+
+/* Ползунок для "Своя цель" */
+.jw-custom-range-wrap {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.jw-custom-range {
+  flex: 1;
+  accent-color: #6C418F;
+  height: 6px;
+  cursor: pointer;
+}
+</style>
 </head>
 <body>
   <header class="topbar">
@@ -247,5 +357,93 @@
     calcPioneer();
   </script>
 <script>document.addEventListener('click',function(){var m=document.getElementById('calc-lang-dd');if(m)m.style.display='none';var s=document.querySelector('.lang-picker svg');if(s)s.style.transform='rotate(0deg)';});</script>
+<script id="jw-calc-modern-js">
+document.addEventListener('DOMContentLoaded', function () {
+  var selects = document.querySelectorAll('main select, .calc-card select, section select');
+  if (selects.length < 2) return;
+
+  var goalSelect = selects[0];
+  var daysSelect = selects[1];
+  var card = goalSelect.closest('.calc-card, form, section, main') || document.body;
+  card.classList.add('jw-modern-enhanced');
+
+  // 1. Красивые карточки-пилюли для выбора месячной цели
+  var goalWrap = document.createElement('div');
+  goalWrap.className = 'jw-goal-pills';
+  var goalBtns = [];
+
+  Array.from(goalSelect.options).forEach(function (opt) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'jw-goal-pill' + (opt.selected ? ' active' : '');
+    btn.dataset.val = opt.value;
+
+    var rawText = opt.textContent.trim();
+    var parts = rawText.split(/—|-|–/);
+    if (parts.length >= 2 && opt.value !== 'custom') {
+      btn.innerHTML =
+        '<span class="gp-hours">' + parts[parts.length - 1].trim() + '</span>' +
+        '<span class="gp-label">' + parts[0].trim() + '</span>';
+    } else {
+      btn.innerHTML =
+        '<span class="gp-hours">' + (opt.value === 'custom' ? '✎' : opt.value) + '</span>' +
+        '<span class="gp-label">' + rawText + '</span>';
+    }
+
+    btn.addEventListener('click', function () {
+      goalSelect.value = opt.value;
+      goalSelect.dispatchEvent(new Event('change', { bubbles: true }));
+      goalBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+    });
+
+    goalBtns.push(btn);
+    goalWrap.appendChild(btn);
+  });
+  goalSelect.insertAdjacentElement('afterend', goalWrap);
+
+  // 2. Сегментный переключатель 1..7 для дней служения в неделю
+  var daysWrap = document.createElement('div');
+  daysWrap.className = 'jw-days-segment';
+  var dayBtns = [];
+
+  Array.from(daysSelect.options).forEach(function (opt) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'jw-day-btn' + (opt.selected ? ' active' : '');
+    btn.textContent = opt.textContent.trim();
+    btn.dataset.val = opt.value;
+
+    btn.addEventListener('click', function () {
+      daysSelect.value = opt.value;
+      daysSelect.dispatchEvent(new Event('change', { bubbles: true }));
+      dayBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+    });
+
+    dayBtns.push(btn);
+    daysWrap.appendChild(btn);
+  });
+  daysSelect.insertAdjacentElement('afterend', daysWrap);
+
+  // 3. Добавляем плавный ползунок рядом с полем "Своя цель", если оно есть
+  var customInput = document.querySelector('input[type="number"]');
+  if (customInput) {
+    var range = document.createElement('input');
+    range.type = 'range';
+    range.min = '5';
+    range.max = '150';
+    range.step = '1';
+    range.value = customInput.value || '40';
+    range.className = 'jw-custom-range';
+    range.addEventListener('input', function () {
+      customInput.value = range.value;
+      customInput.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    customInput.addEventListener('input', function () {
+      if (customInput.value) range.value = customInput.value;
+    });
+    customInput.insertAdjacentElement('afterend', range);
+  }
+});
+</script>
 </body>
 </html>
