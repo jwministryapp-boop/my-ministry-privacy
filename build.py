@@ -1038,3 +1038,38 @@ for code in CFG["supported_langs"]:
                 _hf.write(_html)
 print(f"✅ Перелинковка на График чтения и Калькулятор добавлена на все {len(CFG['supported_langs'])} главных страниц!")
 # === End Internal Linking Bar ===
+
+# === JWMINISTRY_SITEMAP_ALL_TOOLS ===
+def _append_all_tool_urls_to_sitemap():
+    from pathlib import Path
+    import xml.etree.ElementTree as ET
+    sm_path = Path("sitemap.xml")
+    if not sm_path.exists():
+        return
+    sm = sm_path.read_text(encoding="utf-8")
+    today = date.today().isoformat()
+    base = CFG["base_url"].rstrip("/")
+    extra = []
+    for lc in CFG["supported_langs"]:
+        for slug in ("bible-reading-schedule", "pioneer-calculator"):
+            local_file = Path(lc) / slug / "index.html"
+            if not local_file.exists():
+                continue
+            url = f"{base}/{lc}/{slug}/"
+            if f"<loc>{url}</loc>" in sm:
+                continue
+            extra.append(
+                f"  <url>\n"
+                f"    <loc>{url}</loc>\n"
+                f"    <lastmod>{today}</lastmod>\n"
+                f"    <changefreq>monthly</changefreq>\n"
+                f"    <priority>0.8</priority>\n"
+                f"  </url>"
+            )
+    if extra:
+        sm = sm.replace("</urlset>", "\n".join(extra) + "\n</urlset>", 1)
+        ET.fromstring(sm)  # проверка валидности XML
+        sm_path.write_text(sm, encoding="utf-8")
+        print(f"✔ В sitemap.xml добавлено языковых страниц инструментов: {len(extra)}")
+
+_append_all_tool_urls_to_sitemap()
