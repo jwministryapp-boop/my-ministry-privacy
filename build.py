@@ -804,7 +804,8 @@ def render_privacy(code, d, is_root=False):
         "{{CONTACT_EMAIL}}": CFG["contact_email"],
         "{{GITHUB_ISSUES_URL}}": CFG["github_issues_url"],
         "{{APP_STORE_URL}}": CFG["app_store_url"],
-        "{{GA_SCRIPT}}": get_ga_script()
+        "{{GOOGLE_PLAY_URL}}": CFG.get("google_play_url", ""),
+        "{{GA_SCRIPT}}": get_ga_script(),
     }
     html = PRIV_TPL
     for k, v in rep.items():
@@ -881,7 +882,8 @@ def render_bible_page(code, d, is_root=False):
         "{{SHOT1_T}}": bp["s1_t"], "{{SHOT1_D}}": bp["s1_d"],
         "{{SHOT2_T}}": bp["s2_t"], "{{SHOT2_D}}": bp["s2_d"],
         "{{ROUTES_TITLE}}": bp["routes_title"], "{{ROUTES_CARDS}}": cards,
-        "{{APP_STORE_URL}}": CFG["app_store_url"], "{{GA_SCRIPT}}": get_ga_script()
+        "{{APP_STORE_URL}}": CFG["app_store_url"], "{{GA_SCRIPT}}": get_ga_script(),
+        "{{GOOGLE_PLAY_URL}}": CFG.get("google_play_url", ""),
     }
     for k, v in reps.items():
         html = html.replace(k, v)
@@ -960,6 +962,7 @@ if os.path.exists(calc_tpl_file):
             "{{PRIV_URL}}": priv_url,
             "{{PRIV_LABEL}}": d.get("footer_privacy", "Privacy Policy"),
             "{{APP_STORE_URL}}": CFG.get("app_store_url", "https://apps.apple.com/us/app/jw-ministry/id6756040136"),
+            "{{GOOGLE_PLAY_URL}}": CFG.get("google_play_url", ""),
             "{{CURRENT_LANG_LABEL}}": f'{d.get("flag","")} {d.get("name", code)}',
             "{{LANG_LINKS}}": "\n".join(lang_links),
             "{{BADGE}}": f"JW Ministry • v{CFG['version']}",
