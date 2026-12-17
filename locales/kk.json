@@ -5,7 +5,7 @@
   "name": "Қазақша",
   "flag": "🇰🇿",
   "title": "JW Ministry — App for Jehovah's Witnesses: Field Service, Report & Territories",
-  "description": "Free Jehovah's Witnesses app for iPhone & iPad: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories.",
+  "description": "Free Jehovah's Witnesses app for iPhone, iPad & Android: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories.",
   "keywords": "JW Ministry, jehovah, witness, field service, report, timer, pioneer, hours, bible, study, calendar, return visit, territories, spiritual habits, bible reading schedule, widget, planner, notes",
   "nav_screens": "App Screens",
   "nav_features": "All Features",
@@ -13,16 +13,16 @@
   "nav_privacy": "Privacy",
   "nav_donate": "Support Project",
   "nav_faq": "FAQ",
-  "badge": "Available for iPhone & iPad • Version 2.3 • 60+ Languages",
+  "badge": "Available for iPhone, iPad & Android • Version 2.3 • 60+ Languages",
   "hero_title": "Field Service, Pioneer Hours, Territories & Bible Reading",
-  "hero_sub": "Free, 100% private app for Jehovah's Witnesses on iPhone and iPad: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.",
-  "cta_appstore": "Download on the App Store",
+  "hero_sub": "Free, 100% private app for Jehovah's Witnesses on iPhone, iPad and Android: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.",
+  "cta_appstore": "Download on the App Store & Google Play",
   "cta_donate": "Support the Developer",
   "stat_1_val": "60+",
   "stat_1_lbl": "Interface Languages",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline & Private Data",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Native SwiftUI Design",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Free, No Subscriptions",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% құрылғыдағы құпиялылық және толық сақтық көшірмелер",
-      "Тіркеу, тіркелгілер, сыртқы серверлер және нөлдік аналитика. Барлық жазбалар мен аумақтық фотосуреттер iPhone/iPad құрылғысында жергілікті түрде сақталады, резервтік көшірме iCloud Drive немесе Files файлдарына жылдам экспортталады және қалпына келтіріледі."
+      "Тіркеу, тіркелгілер, сыртқы серверлер және нөлдік аналитика. Барлық жазбалар мен аумақтық фотосуреттер iOS & Android құрылғысында жергілікті түрде сақталады, резервтік көшірме iCloud Drive немесе Files файлдарына жылдам экспортталады және қалпына келтіріледі."
     ]
   ],
   "lang_sec_title": "60+ тілге толығымен локализацияланған",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "2.3 нұсқасындағы жаңалық (2.1–2.2 қоса)",
   "wn_items_23": [
-    "<strong>iOS 16+ қолдауы және «Менің тапсырмаларым»:</strong> тағы басқа құрылғыларда қолжетімді; Негізгі экран 3-ке дейін алдағы тапсырманы көрсетеді (апта ортасы, демалыс күндері, сонымен қатар жеке тапсырмаларға арналған жаңа «Басқа» категориясы) және таймер таблеткалары (+ / −) дереу қолданылады.",
+    "<strong>iOS 16+ & Android қолдауы және «Менің тапсырмаларым»:</strong> тағы басқа құрылғыларда қолжетімді; Негізгі экран 3-ке дейін алдағы тапсырманы көрсетеді (апта ортасы, демалыс күндері, сонымен қатар жеке тапсырмаларға арналған жаңа «Басқа» категориясы) және таймер таблеткалары (+ / −) дереу қолданылады.",
     "<strong>Қызмет көрсету жылына шолу (365 күндік жылу картасы):</strong> министрліктің егжей-тегжейлі жылдық қорытындысы бар 365 күндік әрекеттің интерактивті жылу картасы.",
     "<strong>«Несие сағаттары» және баспагердің таза экспорты:</strong> жыл сайынғы алғашқы жиынтыққа енгізілген және есеп экспортында бөлек тізімделген несие сағаттарын, сонымен қатар Publishers үшін таза есеп пішімін қадағалаңыз.",
     "<strong>Аумақты ұстау мерзімін бақылау құралы:</strong> автоматты 2 апталық қайтару туралы еске салғыш және бір рет түрту арқылы жазбаны тазалау (мекенжайлар мен «Қоңырау шалмау» белгілерін сақтай отырып).",
@@ -478,7 +478,7 @@
     "hm_less": "Аз",
     "hm_more": "Көбірек",
     "cta_h2": "Сіздің министрлік жолда.",
-    "cta_p": "iPhone, iPad және iPhone Duo үшін JW министрлігін тегін жүктеп алыңыз. iOS 16 және одан кейінгі нұсқаларды қолдайды.",
+    "cta_p": "iPhone, iPad & Android және iPhone Duo үшін JW министрлігін тегін жүктеп алыңыз. iOS 16 және одан кейінгі нұсқаларды қолдайды.",
     "cta_meta": "Мәңгі тегін · Жарнамасыз · 60+ тіл · 100% жеке",
     "cta_qr_lbl": "Жүктеп алу үшін сканерлеңіз",
     "bento_head_t": "Ең кішкентай бөлшектерге дейін жобаланған.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Кеңірек қолдау",
-        "iPhone, iPad және iPhone Duo",
+        "iPhone, iPad & Android және iPhone Duo",
         "Жергілікті Динамикалық аралы, Live әрекеттері және жиналмалы орналасулары бар көбірек құрылғыларда қайтадан қолжетімді."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Қайтару сапары",
     "vs_kicker": "ДЕЙІН ЖӘНЕ КЕЙІН",
     "vs_title": "Қағаз дәптері және JW министрлігі"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> · App Store және Google Play-де 100+ пікір",
+  "support_rate_title": "Қолданбаны қолдаудың ең жақсы жолы",
+  "support_rate_desc": "App Store немесе Google Play-де 5 жұлдыз қойыңыз — бұл басқа жариялаушыларға JW Ministry-ді табуға көмектеседі.",
+  "support_dev_desc": "Әзірлеуші аккаунтының жылдық жазылымын төлеуге көмектескіңіз келсе, поштаға жазыңыз:",
+  "support_email_btn": "Хат жазу"
 }

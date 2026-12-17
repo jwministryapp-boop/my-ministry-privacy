@@ -5,7 +5,7 @@
   "name": "Suomi",
   "flag": "🇫🇮",
   "title": "JW Ministry — Sovellus Jehovan todistajille: kenttäpalvelus, raportti ja alueet",
-  "description": "Ilmainen sovellus Jehovan todistajille iPhonelle ja iPadille: ajastin, kuukausiraportti, tienraivaajan tunnit, kalenteri, Raamatun lukemisaikataulu, tavat ja aluekortit.",
+  "description": "Ilmainen sovellus Jehovan todistajille iPhonelle ja iPadille: ajastin, kuukausiraportti, tienraivaajan tunnit, kalenteri, Raamatun lukemisaikataulu, tavat ja aluekortit (iOS & Android).",
   "keywords": "JW Ministry, jehovan, todistajat, kenttäpalvelus, alueet, raportti, tienraivaaja, tunnit, raamattu, tutkistelu, uusintakäynti, kalenteri, ajastin",
   "nav_screens": "Näyttökuvat",
   "nav_features": "Ominaisuudet",
@@ -13,7 +13,7 @@
   "nav_privacy": "Tietosuoja",
   "nav_donate": "Tue",
   "nav_faq": "UKK",
-  "badge": "Saatavilla iPhonelle ja iPadille • Versio 2.3 • 60+ Kieltä",
+  "badge": "Saatavilla iPhonelle ja iPadille • Versio 2.3 • 60+ Kieltä • Android",
   "hero_title": "Kenttäpalvelus, raportti, tienraivaus, alueet ja Raamatun lukeminen",
   "hero_sub": "Ilmainen ja yksityinen sovellus Jehovan todistajille iPhonelle ja iPadille: ajastin widgeteillä, kuukausiraportti, tienraivaajan kalenteri, aluekortit, uusintakäynnit, raamattukurssit, hengelliset tavat ja lukemisaikataulu.",
   "cta_appstore": "Lataa App Storesta",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Kieltä",
   "stat_2_val": "100%",
   "stat_2_lbl": "Paikallinen & Yksityinen",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Aito iOS-ulkoasu",
   "stat_4_val": "0 Mainoksia",
   "stat_4_lbl": "Täysin ilmainen",
@@ -425,7 +425,7 @@
   },
   "wn_title_23": "Mitä uutta versiossa 2.3 (sis. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ -tuki ja «Omat tehtävät»:</strong> saatavilla taas useammille laitteille; Aloitusnäyttö näyttää jopa 3 tulevaa tehtävää (keskiviikko, viikonloppu sekä uusi «Muu»-luokka henkilökohtaisiin tehtäviin), ja ajastinpillerit (+ / −) ovat voimassa välittömästi.",
+    "<strong>iOS 16+ & Android -tuki ja «Omat tehtävät»:</strong> saatavilla taas useammille laitteille; Aloitusnäyttö näyttää jopa 3 tulevaa tehtävää (keskiviikko, viikonloppu sekä uusi «Muu»-luokka henkilökohtaisiin tehtäviin), ja ajastinpillerit (+ / −) ovat voimassa välittömästi.",
     "<strong>Palveluvuoden yleiskatsaus (365 päivän lämpökartta):</strong> interaktiivinen 365 päivän toiminnan lämpökartta, jossa on yksityiskohtainen vuotuinen ministeriön yhteenveto.",
     "<strong>«Luottotunnit» ja puhdas julkaisijavienti:</strong> Seuraa luottotunnit, jotka sisältyvät pioneerien vuosittaisiin kokonaismääriin ja lueteltu erikseen raporttien viennissä, sekä puhdas raporttimuoto julkaisijoille.",
     "<strong>Territory Holding Period Tracker:</strong> automaattinen 2 viikon palautusmuistutus ja muistiinpanojen puhdistus yhdellä napautuksella (säilyttäen osoitteet ja \"Älä soita\" -merkit).",
@@ -462,9 +462,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Laajempi tuki",
-        "iPhone, iPad ja iPhone Duo",
+        "iPhone, iPad & Android ja iPhone Duo",
         "Saatavilla taas useammille laitteille alkuperäisen Dynamic Islandin, Live-aktiviteetin ja taitettavan asettelun ansiosta."
       ],
       [
@@ -567,5 +567,10 @@
     "a_l3": "Paluukäynti",
     "vs_kicker": "ENNEN & JÄLKEEN",
     "vs_title": "Paperinen muistikirja vs JW Ministeriö"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> yli 100 arvostelusta App Storessa ja Google Playssa",
+  "support_rate_title": "Paras tapa tukea sovellusta",
+  "support_rate_desc": "Anna 5 tähden arvio App Storessa tai Google Playssa — se auttaa muita julistajia löytämään JW Ministryn.",
+  "support_dev_desc": "Jos haluat auttaa kattamaan vuotuisen kehittäjätilin maksun, lähetä sähköpostia:",
+  "support_email_btn": "Lähetä sähköpostia"
 }

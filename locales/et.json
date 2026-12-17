@@ -5,7 +5,7 @@
   "name": "Eesti",
   "flag": "🇪🇪",
   "title": "JW ministeerium – rakendus Jehoova tunnistajatele: väliteenistus, aruanne ja territooriumid",
-  "description": "Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid.",
+  "description": "Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid (iOS & Android).",
   "keywords": "JW ministeerium, Jehoova, tunnistaja, väliteenistus, aruanne, taimer, pioneer, tunnid, piibel, uurimine, kalender, korduskülastus, territooriumid, vaimsed harjumused, piibli lugemise ajakava, vidin, planeerija, märkmed",
   "nav_screens": "Rakenduste ekraanid",
   "nav_features": "Kõik funktsioonid",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privaatsus",
   "nav_donate": "Toetusprojekt",
   "nav_faq": "KKK",
-  "badge": "Saadaval iPhone'i ja iPadi jaoks • Versioon 2.3 • 60+ keelt",
+  "badge": "Saadaval iPhone'i ja iPadi jaoks • Versioon 2.3 • 60+ keelt • Android",
   "hero_title": "Väliteenistus, pioneeritunnid, territooriumid ja piiblilugemine",
   "hero_sub": "Tasuta 100% privaatne rakendus Jehoova tunnistajatele iPhone'is ja iPadis: reaalajas teenistuse taimer koos vidinatega, kuuaruanne, pioneerikalender, majast majja territooriumid, korduskülastused, piibliuurimised, vaimsed harjumused ja 66-raamatuline piibli lugemise ajakava.",
   "cta_appstore": "Laadige alla App Store'ist",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Liidese keeled",
   "stat_2_val": "100%",
   "stat_2_lbl": "Võrguühenduseta ja privaatsed andmed",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Native SwiftUI disain",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Tasuta, tellimusi pole",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Mis on uut versioonis 2.3 (sh 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ tugi ja \"Minu ülesanded\":</strong> saadaval taas rohkemates seadmetes; Avakuval kuvatakse kuni 3 eelseisvat ülesannet (kesknädal, nädalavahetus, pluss uus isiklike ülesannete kategooria «Muu») ja taimeriga pillid (+ / −) rakenduvad kohe.",
+    "<strong>iOS 16+ & Android tugi ja \"Minu ülesanded\":</strong> saadaval taas rohkemates seadmetes; Avakuval kuvatakse kuni 3 eelseisvat ülesannet (kesknädal, nädalavahetus, pluss uus isiklike ülesannete kategooria «Muu») ja taimeriga pillid (+ / −) rakenduvad kohe.",
     "<strong>Teenuseaasta ülevaade (365-päevane soojuskaart):</strong> interaktiivne 365-päevane tegevuste kaart koos üksikasjaliku iga-aastase ministeeriumi kokkuvõttega.",
     "<strong>\"Krediiditunnid\" ja puhas väljaandja eksport:</strong> jälgige krediiditunde, mis sisalduvad iga-aastastes teerajajate kogusummades ja on aruannete ekspordis eraldi loetletud, lisaks puhas aruandevorming avaldajatele.",
     "<strong>Territooriumi hoidmise perioodi jälgija:</strong> automaatne 2-nädalane tagastamise meeldetuletus ja ühe puudutusega märkmete puhastamine (säilitades aadressid ja märgid \"Ära helista\".",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Laiem tugi",
-        "iPhone, iPad ja iPhone Duo",
+        "iPhone, iPad & Android ja iPhone Duo",
         "Taas saadaval rohkemates seadmetes koos loomuliku Dynamic Islandi, reaalajas tegevuste ja kokkupandavate paigutustega."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Korduskülastus",
     "vs_kicker": "ENNE & PÄRAST",
     "vs_title": "Pabermärkmik vs JW ministeerium"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> enam kui 100 hinnangust App Store'is ja Google Plays",
+  "support_rate_title": "Parim viis rakenduse toetamiseks",
+  "support_rate_desc": "Jäta App Store'is või Google Plays 5 tärni hinnang — see aitab teistel kuulutajatel JW Ministry üles leida.",
+  "support_dev_desc": "Kui soovid aidata katta iga-aastase arendajakonto tasu, kirjuta palun e-posti aadressile:",
+  "support_email_btn": "Saada e-kiri"
 }

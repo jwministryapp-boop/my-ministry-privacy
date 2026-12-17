@@ -5,7 +5,7 @@
   "name": "Afrikaans",
   "flag": "🇿🇦",
   "title": "JW Ministry — Toepassing vir Jehovah se Getuies: Velddiens, Verslag en Gebiede",
-  "description": "Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede.",
+  "description": "Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede (iOS & Android).",
   "keywords": "JW Ministry, jehovah, getuienis, velddiens, verslag, tydhouer, pionier, ure, bybel, studie, kalender, herbesoek, gebiede, geestelike gewoontes, bybelleesrooster, legstuk, beplanner, notas",
   "nav_screens": "App skerms",
   "nav_features": "Alle kenmerke",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privaatheid",
   "nav_donate": "Ondersteuningsprojek",
   "nav_faq": "Gereelde vrae",
-  "badge": "Beskikbaar vir iPhone en iPad • Weergawe 2.3 • 60+ tale",
+  "badge": "Beskikbaar vir iPhone en iPad • Weergawe 2.3 • 60+ tale • Android",
   "hero_title": "Velddiens, Pionier-ure, Gebiede en Bybellees",
   "hero_sub": "Gratis, 100% privaat toepassing vir Jehovah se Getuies op iPhone en iPad: regstreekse dienstydhouer met legstukke, maandelikse verslag, pionierkalender, huis-tot-huis-gebiede, herbesoeke, Bybelstudies, geestelike gewoontes en 'n Bybelleesskedule van 66 boeke.",
   "cta_appstore": "Laai af op die App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Interface Tale",
   "stat_2_val": "100%",
   "stat_2_lbl": "Vanlyn en privaat data",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Inheemse SwiftUI-ontwerp",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Gratis, geen intekeninge nie",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% privaatheid op die toestel en volledige rugsteun",
-      "Geen registrasie, geen rekeninge, geen eksterne bedieners en geen ontledings nie. Alle rekords en gebiedfoto's bly plaaslik op jou iPhone/iPad, met onmiddellike rugsteunuitvoer en herstel na iCloud Drive of lêers."
+      "Geen registrasie, geen rekeninge, geen eksterne bedieners en geen ontledings nie. Alle rekords en gebiedfoto's bly plaaslik op jou iOS & Android, met onmiddellike rugsteunuitvoer en herstel na iCloud Drive of lêers."
     ]
   ],
   "lang_sec_title": "Ten volle gelokaliseer in 60+ tale",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Vergelyking",
-  "sticky_sub": "iPhone & iPad • Gratis",
+  "sticky_sub": "iPhone, iPad & Android • Gratis",
   "feature_badges": [
     "Tydopsporing • Regstreekse aktiwiteite",
     "Bybelstudies • Lesvordering",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Plaaslike berging op die toestel en geen deling deur derdepartye nie",
     "s2_ul": [
-      "Alle data word <strong>slegs op jou iPhone, iPad of Android</strong> in die veilige iOS / iPadOS / Android-berginghouer gestoor.",
+      "Alle data word <strong>slegs op jou iPhone, iPad & Android of Android</strong> in die veilige iOS / iPadOS / Android-berginghouer gestoor.",
       "Die toepassing vereis <strong>geen registrasie</strong> en geen gebruikersrekening nie.",
       "Die ontwikkelaar het <strong>geen toegang</strong> tot jou rekords nie, samel geen ontleding of liggingdata in nie, en <strong>stuur of deel</strong> nooit enige data met eksterne bedieners of derde partye nie."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Wat is nuut in weergawe 2.3 (insluitend 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ Ondersteuning & «My Opdragte»:</strong> weer beskikbaar op meer toestelle; Tuisskerm wys tot 3 komende opdragte (midweek, naweek, plus nuwe «Ander»-kategorie vir persoonlike take), en timerpille (+ / −) is onmiddellik van toepassing.",
+    "<strong>iOS 16+ & Android Ondersteuning & «My Opdragte»:</strong> weer beskikbaar op meer toestelle; Tuisskerm wys tot 3 komende opdragte (midweek, naweek, plus nuwe «Ander»-kategorie vir persoonlike take), en timerpille (+ / −) is onmiddellik van toepassing.",
     "<strong>Diensjaaroorsig (365-dae hittekaart):</strong> interaktiewe 365-dae aktiwiteithittekaart met 'n gedetailleerde jaarlikse bedieningsopsomming.",
     "<strong>«Kredieture» & Skoon Uitgewer Uitvoer:</strong> Volg kredieture wat ingesluit is by jaarlikse pionierstotale en afsonderlik in verslaguitvoere gelys, plus 'n skoon verslagformaat vir Uitgewers.",
     "<strong>Territory Holding Period Tracker:</strong> outomatiese 2-week-terugstuurherinnering en een-tik-nootopruiming (terwyl adresse en «Moenie bel nie»-merke gehou word).",
@@ -478,7 +478,7 @@
     "hm_less": "Minder",
     "hm_more": "Meer",
     "cta_h2": "Jou bediening, op koers.",
-    "cta_p": "Laai JW Ministry gratis af vir iPhone, iPad en iPhone Duo. Ondersteun iOS 16 en later.",
+    "cta_p": "Laai JW Ministry gratis af vir iPhone, iPad & Android en iPhone Duo. Ondersteun iOS 16 en later.",
     "cta_meta": "Vir ewig gratis · Geen advertensies · 60+ tale · 100% privaat",
     "cta_qr_lbl": "Skandeer om af te laai",
     "bento_head_t": "Ontwerp tot in die kleinste detail.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Breër ondersteuning",
-        "iPhone, iPad en iPhone Duo",
+        "iPhone, iPad & Android en iPhone Duo",
         "Weer beskikbaar op meer toestelle met inheemse Dynamic Island, Live Activities, en opvoubare uitlegte."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Herbesoek",
     "vs_kicker": "VOOR & NA",
     "vs_title": "Papier Notaboek vs JW Ministerie"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> uit 100+ graderings in App Store & Google Play",
+  "support_rate_title": "Die beste manier om die app te ondersteun",
+  "support_rate_desc": "Gee 'n 5-ster-gradering in die App Store of Google Play — dit help ander verkondigers om JW Ministry te vind.",
+  "support_dev_desc": "As jy wil help om die jaarlikse ontwikkelaarrekening-intekening te dek, stuur asseblief 'n e-pos:",
+  "support_email_btn": "Stuur 'n e-pos"
 }

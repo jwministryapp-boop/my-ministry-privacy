@@ -1,5 +1,5 @@
-from datetime import date
 #!/usr/bin/env python3
+from datetime import date
 import os
 import re
 import json
@@ -103,7 +103,7 @@ def build_clean_v23_sections(code, d, prefix):
             <h2>{ui.get("cta_h2", "")}</h2>
             <p>{ui.get("cta_p", "")}</p>
             <div class="cta-row">
-              <a href="{CFG["app_store_url"]}" class="btn btn-primary" target="_blank" rel="noopener"> {d.get("cta_appstore", "Download on the App Store")}</a>
+              <div class="store-badges-row store-badges-center"><a href="{CFG["app_store_url"]}" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="{CFG["google_play_url"]}" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">{ui.get("cta_meta", "")}</div>
           </div>
@@ -598,16 +598,16 @@ def render(code, d, is_root=False):
             "@context": "https://schema.org",
             "@type": "MobileApplication",
             "name": "JW Ministry",
-            "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+            "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
             "applicationCategory": "LifestyleApplication",
             "url": canonical,
-            "downloadUrl": CFG["app_store_url"],
+            "downloadUrl": [CFG["app_store_url"], CFG.get("google_play_url", "")],
             "inLanguage": CFG["supported_langs"],
             "description": d["description"],
             "softwareVersion": CFG["version"],
             "screenshot": schema_shots,
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-            "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "bestRating": "5", "ratingCount": "28"}
+            "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "100"}
         },
         {
             "@context": "https://schema.org",
@@ -675,6 +675,14 @@ def render(code, d, is_root=False):
         "{{GA_SCRIPT}}": get_ga_script(),
         "{{APP_STORE_ID}}": CFG["app_store_id"],
         "{{APP_STORE_URL}}": CFG["app_store_url"],
+        "{{GOOGLE_PLAY_ID}}": CFG.get("google_play_id", ""),
+        "{{GOOGLE_PLAY_URL}}": CFG.get("google_play_url", ""),
+        "{{CTA_GOOGLE_PLAY}}": d.get("cta_google_play", "Google Play"),
+        "{{RATING_TEXT}}": d.get("rating_text", "<strong>4.9</strong> from 100+ ratings on App Store & Google Play"),
+        "{{SUPPORT_RATE_TITLE}}": d.get("support_rate_title", "The best way to support the app"),
+        "{{SUPPORT_RATE_DESC}}": d.get("support_rate_desc", "Leave a 5-star rating in the App Store or Google Play."), 
+        "{{SUPPORT_DEV_DESC}}": d.get("support_dev_desc", "If you would like to help cover the annual developer account subscription fee, please email:"),
+        "{{SUPPORT_EMAIL_BTN}}": d.get("support_email_btn", "Send an Email"),
         "{{APP_STORE_URL_ENCODED}}": quote(CFG["app_store_url"], safe=""),
         "{{BOOSTY_URL}}": CFG["boosty_url"],
         "{{PATREON_URL}}": CFG["patreon_url"],

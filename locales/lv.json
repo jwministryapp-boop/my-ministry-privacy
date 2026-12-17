@@ -5,7 +5,7 @@
   "name": "Latviešu",
   "flag": "🇱🇻",
   "title": "JW ministrija — lietotne Jehovas lieciniekiem: lauka dienests, ziņojumi un teritorijas",
-  "description": "Bezmaksas Jehovas liecinieku lietotne iPhone un iPad ierīcēm: lauka dienesta taimeris, ikmēneša atskaite, pionieru stundas, kalendārs, Bībeles lasīšanas grafiks, garīgie ieradumi un teritorijas.",
+  "description": "Bezmaksas Jehovas liecinieku lietotne iPhone un iPad ierīcēm: lauka dienesta taimeris, ikmēneša atskaite, pionieru stundas, kalendārs, Bībeles lasīšanas grafiks, garīgie ieradumi un teritorijas (iOS & Android).",
   "keywords": "JW ministrija, Jehova, liecinieks, lauka dienests, ziņojums, taimeris, pionieris, stundas, Bībele, studijas, kalendārs, atkārtota vizīte, teritorijas, garīgie ieradumi, Bībeles lasīšanas grafiks, logrīks, plānotājs, piezīmes",
   "nav_screens": "Lietotņu ekrāni",
   "nav_features": "Visas funkcijas",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privātums",
   "nav_donate": "Atbalsta projekts",
   "nav_faq": "FAQ",
-  "badge": "Pieejams iPhone un iPad • Versija 2.3 • 60+ valodas",
+  "badge": "Pieejams iPhone un iPad • Versija 2.3 • 60+ valodas • Android",
   "hero_title": "Lauku dienests, pionieru stundas, teritorijas un Bībeles lasīšana",
   "hero_sub": "Bezmaksas, 100% privāta lietotne Jehovas lieciniekiem iPhone un iPad ierīcēs: tiešraides taimeris ar logrīkiem, ikmēneša atskaite, pionieru kalendārs, mājas uz māju, atkārtotas vizītes, Bībeles nodarbības, garīgie ieradumi un 66 grāmatu Bībeles lasīšanas grafiks.",
   "cta_appstore": "Lejupielādējiet no App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Interfeisa valodas",
   "stat_2_val": "100%",
   "stat_2_lbl": "Bezsaistes un privātie dati",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Vietējais SwiftUI dizains",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Bezmaksas, bez abonementiem",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% konfidencialitāte ierīcē un pilnīgas dublējumkopijas",
-      "Bez reģistrācijas, bez kontiem, bez ārējiem serveriem un nulles analītikas. Visi ieraksti un teritorijas fotoattēli tiek saglabāti lokāli jūsu iPhone/iPad ierīcē, ar tūlītēju dublējumu eksportēšanu un atjaunošanu iCloud diskā vai failos."
+      "Bez reģistrācijas, bez kontiem, bez ārējiem serveriem un nulles analītikas. Visi ieraksti un teritorijas fotoattēli tiek saglabāti lokāli jūsu iOS & Android ierīcē, ar tūlītēju dublējumu eksportēšanu un atjaunošanu iCloud diskā vai failos."
     ]
   ],
   "lang_sec_title": "Pilnībā lokalizēts 60+ valodās",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -478,7 +478,7 @@
     "hm_less": "Mazāk",
     "hm_more": "Vairāk",
     "cta_h2": "Jūsu ministrija uz pareizā ceļa.",
-    "cta_p": "Lejupielādējiet JW Ministry bez maksas iPhone, iPad un iPhone Duo. Atbalsta iOS 16 un jaunākas versijas.",
+    "cta_p": "Lejupielādējiet JW Ministry bez maksas iPhone, iPad & Android un iPhone Duo. Atbalsta iOS 16 un jaunākas versijas.",
     "cta_meta": "Bezmaksas uz visiem laikiem · Bez reklāmām · 60+ valodas · 100% privāts",
     "cta_qr_lbl": "Skenējiet, lai lejupielādētu",
     "bento_head_t": "Izstrādāts līdz mazākajai detaļai.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Plašāks atbalsts",
-        "iPhone, iPad un iPhone Duo",
+        "iPhone, iPad & Android un iPhone Duo",
         "Atkal pieejams vairākās ierīcēs ar vietējo Dynamic Island, tiešraides aktivitātēm un salokāmiem izkārtojumiem."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Atkārtota vizīte",
     "vs_kicker": "PIRMS UN PĒC",
     "vs_title": "Papīra piezīmju grāmatiņa pret JW ministriju"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> no 100+ vērtējumiem App Store un Google Play",
+  "support_rate_title": "Labākais veids, kā atbalstīt lietotni",
+  "support_rate_desc": "Atstājiet 5 zvaigžņu vērtējumu App Store vai Google Play — tas palīdz citiem sludinātājiem atrast JW Ministry.",
+  "support_dev_desc": "Ja vēlaties palīdzēt segt ikgadējo izstrādātāja konta abonementu, lūdzu, rakstiet uz e-pastu:",
+  "support_email_btn": "Nosūtīt e-pastu"
 }

@@ -5,7 +5,7 @@
   "name": "한국어",
   "flag": "🇰🇷",
   "title": "JW Ministry — 여호와의 증인용 앱: 야외 봉사, 보고 및 구역 관리",
-  "description": "여호와의 증인을 위한 무료 iPhone·iPad 앱: 봉사 타이머, 월별 보고, 파이오니아 시간, 달력, 성경 읽기 계획표, 영적 습관, 구역 카드 및 성서 연구 관리.",
+  "description": "여호와의 증인을 위한 무료 iPhone·iPad 앱: 봉사 타이머, 월별 보고, 파이오니아 시간, 달력, 성경 읽기 계획표, 영적 습관, 구역 카드 및 성서 연구 관리 (iOS & Android).",
   "keywords": "JW Ministry, 여호와의증인, 봉사보고, 파이오니아, 시간, 성서연구, 성경읽기, 재방문, 달력, 일정, 메모, 위젯, 플래너",
   "nav_screens": "스크린샷",
   "nav_features": "주요 기능",
@@ -13,7 +13,7 @@
   "nav_privacy": "개인정보",
   "nav_donate": "후원하기",
   "nav_faq": "FAQ",
-  "badge": "iPhone 및 iPad 지원 • 버전 2.3 • 35개 이상 언어",
+  "badge": "iPhone 및 iPad 지원 • 버전 2.3 • 35개 이상 언어 • Android",
   "hero_title": "야외 봉사 보고, 파이오니아 시간, 구역 관리 및 성경 읽기",
   "hero_sub": "여호와의 증인을 위한 무료·완전 비공개 iPhone 및 iPad 앱: 위젯 지원 타이머, 월별 보고, 파이오니아 달력, 구역 카드, 재방문, 성서 연구, 영적 습관 및 66권 성경 읽기 계획표.",
   "cta_appstore": "App Store에서 다운로드",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "지원 언어",
   "stat_2_val": "100%",
   "stat_2_lbl": "오프라인 개인정보 보호",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "순정 iOS 디자인",
   "stat_4_val": "광고 없음",
   "stat_4_lbl": "완전 무료",
@@ -447,7 +447,7 @@
     "hm_less": "덜",
     "hm_more": "더보기",
     "cta_h2": "당신의 사역은 순조롭게 진행되고 있습니다.",
-    "cta_p": "iPhone, iPad, iPhone Duo용 JW Ministry를 무료로 다운로드하세요. iOS 16 이상을 지원합니다.",
+    "cta_p": "iPhone, iPad & Android, iPhone Duo용 JW Ministry를 무료로 다운로드하세요. iOS 16 이상을 지원합니다.",
     "cta_meta": "영원히 무료 · 광고 없음 · 35개 이상의 언어 · 100% 비공개",
     "cta_qr_lbl": "스캔하여 다운로드",
     "bento_head_t": "가장 작은 디테일까지 디자인되었습니다.",
@@ -462,7 +462,7 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "광범위한 지원",
         "아이폰, 아이패드, 아이폰 듀오",
         "기본 Dynamic Island, 라이브 활동 및 폴더블 레이아웃을 통해 더 많은 장치에서 다시 사용할 수 있습니다."
@@ -567,5 +567,10 @@
     "a_l3": "재방문",
     "vs_kicker": "전 & 후",
     "vs_title": "종이 노트 vs JW 사역"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> · App Store 및 Google Play 100+ 평가",
+  "support_rate_title": "앱을 응원하는 가장 좋은 방법",
+  "support_rate_desc": "App Store 또는 Google Play에 별 5개 평가를 남겨 주세요. 다른 전도인들이 JW Ministry를 찾는 데 큰 도움이 됩니다.",
+  "support_dev_desc": "연간 개발자 계정 구독료 후원을 원하시면 이메일로 연락해 주세요:",
+  "support_email_btn": "이메일 보내기"
 }

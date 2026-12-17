@@ -5,7 +5,7 @@
   "name": "Tiếng Việt",
   "flag": "🇻🇳",
   "title": "JW Ministry — Ứng dụng dành cho Nhân Chứng Giê-hô-va: Dịch vụ thực địa, Báo cáo & Lãnh thổ",
-  "description": "Ứng dụng Nhân Chứng Giê-hô-va miễn phí dành cho iPhone và iPad: đồng hồ tính giờ rao giảng, báo cáo hàng tháng, giờ tiên phong, lịch, lịch đọc Kinh Thánh, thói quen và khu vực tâm linh.",
+  "description": "Ứng dụng Nhân Chứng Giê-hô-va miễn phí dành cho iPhone và iPad: đồng hồ tính giờ rao giảng, báo cáo hàng tháng, giờ tiên phong, lịch, lịch đọc Kinh Thánh, thói quen và khu vực tâm linh (iOS & Android).",
   "keywords": "JW Ministry, jehovah, nhân chứng, phục vụ tại hiện trường, báo cáo, hẹn giờ, người tiên phong, giờ, kinh thánh, nghiên cứu, lịch, thăm lại, lãnh thổ, thói quen tâm linh, lịch đọc kinh thánh, widget, kế hoạch, ghi chú",
   "nav_screens": "Màn hình ứng dụng",
   "nav_features": "Tất cả tính năng",
@@ -13,7 +13,7 @@
   "nav_privacy": "Quyền riêng tư",
   "nav_donate": "Dự án hỗ trợ",
   "nav_faq": "Câu hỏi thường gặp",
-  "badge": "Có sẵn cho iPhone và iPad • Phiên bản 2.3 • Hơn 35 ngôn ngữ",
+  "badge": "Có sẵn cho iPhone và iPad • Phiên bản 2.3 • Hơn 35 ngôn ngữ • Android",
   "hero_title": "Đi rao giảng, giờ tiên phong, khu vực và đọc Kinh Thánh",
   "hero_sub": "Ứng dụng miễn phí, 100% riêng tư dành cho Nhân Chứng Giê-hô-va trên iPhone và iPad: đồng hồ hẹn giờ thờ phượng trực tiếp với các tiện ích, báo cáo hàng tháng, lịch tiên phong, khu vực rao giảng từng nhà, thăm lại, học Kinh Thánh, thói quen tâm linh và lịch trình đọc Kinh Thánh gồm 66 cuốn.",
   "cta_appstore": "Tải xuống trên App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Ngôn ngữ giao diện",
   "stat_2_val": "100%",
   "stat_2_lbl": "Dữ liệu ngoại tuyến và riêng tư",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Thiết kế SwiftUI gốc",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Miễn phí, Không đăng ký",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% quyền riêng tư trên thiết bị và sao lưu toàn bộ",
-      "Không đăng ký, không tài khoản, không máy chủ bên ngoài và không cần phân tích. Tất cả hồ sơ và ảnh lãnh thổ đều được lưu trữ cục bộ trên iPhone/iPad của bạn, với tính năng xuất và khôi phục bản sao lưu ngay lập tức vào iCloud Drive hoặc Tệp."
+      "Không đăng ký, không tài khoản, không máy chủ bên ngoài và không cần phân tích. Tất cả hồ sơ và ảnh lãnh thổ đều được lưu trữ cục bộ trên iOS & Android của bạn, với tính năng xuất và khôi phục bản sao lưu ngay lập tức vào iCloud Drive hoặc Tệp."
     ]
   ],
   "lang_sec_title": "Bản địa hóa hoàn toàn sang hơn 35 ngôn ngữ",
@@ -214,7 +214,7 @@
     "jw thói quen tâm linh & theo dõi thói quen",
     "kế hoạch đọc kinh thánh theo trình tự thời gian iOS"
   ],
-  "qr_scan_title": "Quét bằng iPhone/iPad",
+  "qr_scan_title": "Quét bằng iOS & Android",
   "qr_scan_sub": "Trỏ máy ảnh của bạn để mở trong App Store",
   "shot_lang_label": "Ngôn ngữ giao diện trên ảnh chụp màn hình:",
   "comp_title": "Tại sao Nhà xuất bản & Người tiên phong chuyển sang Bộ JW",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "So sánh",
-  "sticky_sub": "iPhone & iPad • Miễn phí",
+  "sticky_sub": "iPhone, iPad & Android • Miễn phí",
   "feature_badges": [
     "Theo dõi thời gian • Hoạt động trực tiếp",
     "Nghiên cứu Kinh Thánh • Tiến độ bài học",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -396,7 +396,7 @@
     "1 lần vuốt chuyển đổi bất kỳ phiên mục vụ Lịch đã lên lịch nào trực tiếp thành mục Báo cáo hàng tháng.",
     "Tìm kiếm nhanh theo địa chỉ đường phố hoặc tên cư dân trên khắp các Lãnh thổ, cùng với 10 chủ đề màu sắc cho thẻ lãnh thổ.",
     "Hỗ trợ Năm dịch vụ sắp tới (2026–2027) trong tab Báo cáo với bản tóm tắt số dư hàng năm đẹp mắt.",
-    "Tối ưu hóa hoàn toàn cho các bản phát hành iOS & iPadOS mới nhất cũng như nâng cao khả năng bảo vệ sao lưu trên thiết bị."
+    "Tối ưu hóa hoàn toàn cho các bản phát hành iOS, iPadOS & Android mới nhất cũng như nâng cao khả năng bảo vệ sao lưu trên thiết bị."
   ],
   "bible_page": {
     "title": "6 Kế hoạch Lịch trình Đọc Kinh thánh & Theo dõi Thói quen Tâm linh | Bộ JW",
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Có gì mới trong phiên bản 2.3 (bao gồm 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Hỗ trợ iOS 16+ & «Bài tập của tôi»:</strong> lại có sẵn trên nhiều thiết bị hơn; Màn hình chính hiển thị tối đa 3 bài tập sắp tới (giữa tuần, cuối tuần, cộng với danh mục «Khác» mới dành cho nhiệm vụ cá nhân) và các viên thuốc hẹn giờ (+ / -) sẽ được áp dụng ngay lập tức.",
+    "<strong>Hỗ trợ iOS 16+ & Android & «Bài tập của tôi»:</strong> lại có sẵn trên nhiều thiết bị hơn; Màn hình chính hiển thị tối đa 3 bài tập sắp tới (giữa tuần, cuối tuần, cộng với danh mục «Khác» mới dành cho nhiệm vụ cá nhân) và các viên thuốc hẹn giờ (+ / -) sẽ được áp dụng ngay lập tức.",
     "<strong>Tổng quan về Năm phục vụ (Bản đồ nhiệt 365 ngày):</strong> bản đồ nhiệt hoạt động tương tác trong 365 ngày với bản tóm tắt chi tiết về mục vụ hàng năm.",
     "<strong>«Giờ tín dụng» & Xuất nhà xuất bản sạch:</strong> theo dõi số giờ tín dụng được bao gồm trong tổng số hàng năm của người tiên phong và được liệt kê riêng trong xuất báo cáo, cùng với định dạng báo cáo rõ ràng dành cho Nhà xuất bản.",
     "<strong>Trình theo dõi thời gian lưu giữ theo lãnh thổ:</strong> nhắc nhở trả lại tự động trong 2 tuần và dọn dẹp ghi chú bằng một cú chạm (trong khi vẫn giữ địa chỉ và dấu \"Không gọi\").",
@@ -478,7 +478,7 @@
     "hm_less": "Ít hơn",
     "hm_more": "Thêm",
     "cta_h2": "Chức vụ của bạn đang đi đúng hướng.",
-    "cta_p": "Tải xuống JW Ministry miễn phí cho iPhone, iPad và iPhone Duo. Hỗ trợ iOS 16 trở lên.",
+    "cta_p": "Tải xuống JW Ministry miễn phí cho iPhone, iPad & Android và iPhone Duo. Hỗ trợ iOS 16 trở lên.",
     "cta_meta": "Miễn phí mãi mãi · Không có quảng cáo · Hơn 35 ngôn ngữ · Riêng tư 100%",
     "cta_qr_lbl": "Quét để tải xuống",
     "bento_head_t": "Được thiết kế tỉ mỉ đến từng chi tiết nhỏ nhất.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Hỗ trợ rộng rãi hơn",
-        "Bộ đôi iPhone, iPad và iPhone",
+        "Bộ đôi iPhone, iPad & Android và iPhone",
         "Lại có sẵn trên nhiều thiết bị hơn với Đảo động, Hoạt động trực tiếp gốc và bố cục có thể gập lại."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Chuyến thăm trở lại",
     "vs_kicker": "TRƯỚC & SAU",
     "vs_title": "Sổ tay giấy vs Bộ JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> từ hơn 100 đánh giá trên App Store & Google Play",
+  "support_rate_title": "Cách tốt nhất để ủng hộ ứng dụng",
+  "support_rate_desc": "Hãy để lại đánh giá 5 sao trên App Store hoặc Google Play — điều này giúp các người công bố khác tìm thấy JW Ministry.",
+  "support_dev_desc": "Nếu bạn muốn hỗ trợ chi phí duy trì tài khoản nhà phát triển hằng năm, vui lòng gửi email:",
+  "support_email_btn": "Gửi Email"
 }

@@ -5,7 +5,7 @@
   "name": "Dansk",
   "flag": "🇩🇰",
   "title": "JW Ministry — App til Jehovas Vidner: forkyndelse, rapport og distrikter",
-  "description": "Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier.",
+  "description": "Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier (iOS & Android).",
   "keywords": "JW Ministry, jehovas, vidner, forkyndelse, distrikter, rapport, pioner, timer, bibel, studium, genbesøg, kalender, ur, planlægger, noter, widget",
   "nav_screens": "Skærmbilleder",
   "nav_features": "Funktioner",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privatliv",
   "nav_donate": "Støt",
   "nav_faq": "FAQ",
-  "badge": "Til iPhone & iPad • Version 2.3 • 60+ Sprog",
+  "badge": "Til iPhone, iPad & Android • Version 2.3 • 60+ Sprog",
   "hero_title": "Forkyndelse, rapport, pionertimer, distrikter og bibellæseplan",
   "hero_sub": "Gratis og privat app til Jehovas Vidner på iPhone og iPad: timer med widgets, tjenesterapport, pionerkalender, distriktskort, genbesøg, bibelstudier, åndelige vaner og bibellæseplan.",
   "cta_appstore": "Hent i App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Sprog",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokalt & Privat",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Native iOS-design",
   "stat_4_val": "0 Reklamer",
   "stat_4_lbl": "Helt gratis",
@@ -111,7 +111,7 @@
     [
       "",
       "100% Lokal Privatlivsbeskyttelse & iCloud-backup",
-      "Ingen registrering og ingen eksterne servere. Alle data og fotos bliver lokalt på din iPhone/iPad."
+      "Ingen registrering og ingen eksterne servere. Alle data og fotos bliver lokalt på din iOS & Android."
     ]
   ],
   "lang_sec_title": "Fuldt oversat til over 35 sprog",
@@ -270,7 +270,7 @@
     ]
   ],
   "nav_comp": "Sammenligning",
-  "sticky_sub": "iPhone & iPad • Gratis",
+  "sticky_sub": "iPhone, iPad & Android • Gratis",
   "feature_badges": [
     "Timer • Live Activities",
     "Bibelstudier • Lektioner",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. 100 % lokal lagring på enheden og ingen tredjepartsdeling",
     "s2_ul": [
-      "Alle data gemmes <strong>kun på din iPhone, iPad eller Android</strong> i den sikre iOS / iPadOS / Android-lagerbeholder.",
+      "Alle data gemmes <strong>kun på din iPhone, iPad & Android eller Android</strong> i den sikre iOS / iPadOS / Android-lagerbeholder.",
       "Appen kræver <strong>ingen registrering</strong> og ingen brugerkonto.",
       "Udvikleren har <strong>ingen adgang</strong> til dine optegnelser, indsamler ingen analyse- eller placeringsdata og <strong>sender eller deler aldrig</strong> nogen data med eksterne servere eller tredjeparter."
     ],
@@ -365,13 +365,13 @@
     "Konverter en planlagt tjenesteaftale i Kalenderen direkte til rapporten med ét swipe.",
     "Lynhurtig søgning efter adresse eller navn i alle distrikter samt 10 farvetemaer til distriktskort.",
     "Understøttelse af det kommende tjenesteår (2026–2027) under fanen Rapport.",
-    "Fuld optimering til nyeste iOS & iPadOS og forbedret backup-sikkerhed."
+    "Fuld optimering til nyeste iOS, iPadOS & Android og forbedret backup-sikkerhed."
   ],
   "bible_page": {
     "title": "6 bibellæseplaner & tracker til åndelige vaner | JW Ministry",
-    "desc": "Praktisk daglig bibellæseplan til iPhone & iPad: alle 66 bøger, 6 varianter (klassisk, kronologisk m.fl.), slutdatoprognose og JW Library-integration.",
+    "desc": "Praktisk daglig bibellæseplan til iPhone, iPad & Android: alle 66 bøger, 6 varianter (klassisk, kronologisk m.fl.), slutdatoprognose og JW Library-integration.",
     "h1": "5 bibellæseplaner & tracker til åndelige vaner",
-    "intro": "Praktisk daglig bibellæseplan til iPhone & iPad: alle 66 bøger, 6 varianter (klassisk, kronologisk m.fl.), slutdatoprognose og JW Library-integration.",
+    "intro": "Praktisk daglig bibellæseplan til iPhone, iPad & Android: alle 66 bøger, 6 varianter (klassisk, kronologisk m.fl.), slutdatoprognose og JW Library-integration.",
     "routes_title": "6 indbyggede bibellæsningsplaner",
     "s1_t": "66 bøger Interaktivt gitter",
     "s1_d": "Sæt kryds ved kapitler og følg fremskridt på tværs af hebraiske og kristne græske skrifter.",
@@ -425,7 +425,7 @@
   },
   "wn_title_23": "Hvad er nyt i version 2.3 (inkl. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ Support & «Mine opgaver»:</strong> tilgængelig på flere enheder igen; Startskærmen viser op til 3 kommende opgaver (midt på ugen, weekend plus ny kategori «Andet» til personlige opgaver), og timerpiller (+/-) gælder med det samme.",
+    "<strong>iOS 16+ & Android Support & «Mine opgaver»:</strong> tilgængelig på flere enheder igen; Startskærmen viser op til 3 kommende opgaver (midt på ugen, weekend plus ny kategori «Andet» til personlige opgaver), og timerpiller (+/-) gælder med det samme.",
     "<strong>Serviceårsoversigt (365-dages varmekort):</strong> interaktivt 365-dages aktivitetsvarmekort med et detaljeret årligt ministeriumsoversigt.",
     "<strong>«Credit Hours» & Clean Publisher Export:</strong> Spor kredittimer inkluderet i pionerens årlige totaler og opført separat i rapporteksporter, plus et rent rapportformat for Publishers.",
     "<strong>Territory Holding Period Tracker:</strong> automatisk 2-ugers returpåmindelse og noteoprydning med et enkelt tryk (mens adresser og \"Ring ikke\"-mærker opbevares).",
@@ -447,7 +447,7 @@
     "hm_less": "Mindre",
     "hm_more": "Mere",
     "cta_h2": "Dit ministerium på vej.",
-    "cta_p": "Download JW Ministry gratis til iPhone, iPad og iPhone Duo. Understøtter iOS 16 og nyere.",
+    "cta_p": "Download JW Ministry gratis til iPhone, iPad & Android og iPhone Duo. Understøtter iOS 16 og nyere.",
     "cta_meta": "Gratis for evigt · Ingen annoncer · 60+ sprog · 100 % privat",
     "cta_qr_lbl": "Scan for at downloade",
     "bento_head_t": "Designet ned til mindste detalje.",
@@ -462,9 +462,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Bredere støtte",
-        "iPhone, iPad og iPhone Duo",
+        "iPhone, iPad & Android og iPhone Duo",
         "Tilgængelig på flere enheder igen med native Dynamic Island, Live Activities og foldbare layouts."
       ],
       [
@@ -567,5 +567,10 @@
     "a_l3": "Genbesøg",
     "vs_kicker": "FØR & EFTER",
     "vs_title": "Paper Notebook vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> fra 100+ bedømmelser i App Store & Google Play",
+  "support_rate_title": "Den bedste måde at støtte appen på",
+  "support_rate_desc": "Giv en 5-stjernet bedømmelse i App Store eller Google Play — det hjælper andre forkyndere med at finde JW Ministry.",
+  "support_dev_desc": "Hvis du vil hjælpe med at dække det årlige udviklerabonnement, er du velkommen til at sende en e-mail:",
+  "support_email_btn": "Send e-mail"
 }

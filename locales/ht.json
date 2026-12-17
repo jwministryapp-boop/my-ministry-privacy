@@ -5,7 +5,7 @@
   "name": "Kreyòl ayisyen",
   "flag": "🇭🇹",
   "title": "JW Ministry — Aplikasyon pou Temwen Jewova yo: Predikasyon, rapò ak teritwa",
-  "description": "Aplikasyon Temwen Jewova gratis pou iPhone ak iPad: revèy sèvis predikasyon, rapò chak mwa, èdtan pyonye, kalandriye, orè lekti Labib, abitid espirityèl ak teritwa.",
+  "description": "Aplikasyon Temwen Jewova gratis pou iPhone ak iPad: revèy sèvis predikasyon, rapò chak mwa, èdtan pyonye, kalandriye, orè lekti Labib, abitid espirityèl ak teritwa (iOS & Android).",
   "keywords": "JW Ministry, Jewova, temwen, predikasyon, rapò, revèy, pyonye, èdtan, bib, etid, kalandriye, retounen vizit, teritwa, abitid espirityèl, orè lekti Labib, widget, planifikatè, nòt",
   "nav_screens": "Ekran aplikasyon yo",
   "nav_features": "Tout Karakteristik",
@@ -13,7 +13,7 @@
   "nav_privacy": "Konfidansyalite",
   "nav_donate": "Pwojè Sipò",
   "nav_faq": "FAQ",
-  "badge": "Disponib pou iPhone & iPad • Version 2.3 • 60+ Lang",
+  "badge": "Disponib pou iPhone, iPad & Android • Version 2.3 • 60+ Lang",
   "hero_title": "Sèvis Predikasyon, Orè Pyonye, Teritwa ak Lekti Labib",
   "hero_sub": "Aplikasyon 100% prive gratis pou Temwen Jewova yo sou iPhone ak iPad: revèy sèvis an dirèk ak widgets, rapò chak mwa, kalandriye pyonye, teritwa kay an kay, vizit retounen, etid biblik, abitid espirityèl, ak yon orè pou lekti Labib 66 liv.",
   "cta_appstore": "Telechaje sou App Store la",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Lang entèfas",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline & Done Prive",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Natif SwiftUI Design",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Gratis, pa gen abònman",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% Konfidansyalite sou Aparèy & Sovgad konplè",
-      "Pa gen enskripsyon, pa gen kont, pa gen okenn sèvè ekstèn, ak zewo analytics. Tout dosye ak foto teritwa yo rete lokalman sou iPhone/iPad ou a, ak ekspòtasyon backup enstantane ak restore nan iCloud Drive oswa Files."
+      "Pa gen enskripsyon, pa gen kont, pa gen okenn sèvè ekstèn, ak zewo analytics. Tout dosye ak foto teritwa yo rete lokalman sou iOS & Android ou a, ak ekspòtasyon backup enstantane ak restore nan iCloud Drive oswa Files."
     ]
   ],
   "lang_sec_title": "Konplètman lokalize nan plis pase 35 lang",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Konparezon",
-  "sticky_sub": "iPhone & iPad • Gratis",
+  "sticky_sub": "iPhone, iPad & Android • Gratis",
   "feature_badges": [
     "Tan Tracking • Aktivite Live",
     "Etid biblik • Pwogrè leson",
@@ -334,7 +334,7 @@
     ],
     [
       "Swiv leson egzak nan 'Jwi lavi pou tout tan!' pou chak elèv",
-      "Bati natif natal pou iOS & iPadOS ak Dynamic Island & OLED Dark Mode",
+      "Bati natif natal pou iOS, iPadOS & Android ak Dynamic Island & OLED Dark Mode",
       "Ranplasman modèn konplè pou eritaj aplikasyon ServicePlanner ak MyTime"
     ]
   ],
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Ki nouvo nan vèsyon 2.3 (enkli 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Sipò iOS 16+ ak «Devwa mwen yo»:</strong> disponib sou plis aparèy ankò; Ekran lakay montre jiska 3 devwa k ap vini yo (midweek, wikenn, plis nouvo kategori «Lòt» pou travay pèsonèl), ak grenn revèy (+ / -) aplike imedyatman.",
+    "<strong>Sipò iOS 16+ & Android ak «Devwa mwen yo»:</strong> disponib sou plis aparèy ankò; Ekran lakay montre jiska 3 devwa k ap vini yo (midweek, wikenn, plis nouvo kategori «Lòt» pou travay pèsonèl), ak grenn revèy (+ / -) aplike imedyatman.",
     "<strong>Apèsi sou Ane Sèvis (Heatmap 365 jou):</strong> kat chalè entèaktif aktivite 365 jou ak yon rezime ministè detaye chak ane.",
     "<strong>«Kredi Orè» & Ekspòtasyon Piblikatè Pwòp:</strong> swiv èdtan kredi ki enkli nan total chak ane pyonye yo epi lis separeman nan ekspòtasyon rapò, plis yon fòma rapò pwòp pou Piblikatè yo.",
     "<strong>Tracker Peryòd Kenbe Teritwa:</strong> rapèl retounen otomatik 2 semèn ak netwayaj nòt yon sèl-tape (pandan w ap kenbe adrès ak mak «Pa rele»).",
@@ -478,7 +478,7 @@
     "hm_less": "Mwens",
     "hm_more": "Plis",
     "cta_h2": "Ministè w, sou wout.",
-    "cta_p": "Telechaje JW Ministry gratis pou iPhone, iPad, ak iPhone Duo. Sipòte iOS 16 ak pita.",
+    "cta_p": "Telechaje JW Ministry gratis pou iPhone, iPad & Android, ak iPhone Duo. Sipòte iOS 16 ak pita.",
     "cta_meta": "Gratis pou tout tan · Pa gen piblisite · 60+ lang · 100% prive",
     "cta_qr_lbl": "Eskane pou telechaje",
     "bento_head_t": "Ki fèt nan pi piti detay.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Pi laj sipò",
-        "iPhone, iPad & iPhone Duo",
+        "iPhone, iPad & Android & iPhone Duo",
         "Disponib sou plis aparèy ankò ak natif natal Dynamic Island, Aktivite Live, ak layout pliable."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Retounen vizit",
     "vs_kicker": "ANVAN & APRÈ",
     "vs_title": "Kaye papye vs Ministè JW"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> sou plis pase 100 evalyasyon nan App Store ak Google Play",
+  "support_rate_title": "Pi bon fason pou sipòte aplikasyon an",
+  "support_rate_desc": "Kite yon nòt 5 zetwal nan App Store oswa Google Play — sa ede lòt pwoklamatè jwenn JW Ministry.",
+  "support_dev_desc": "Si w ta renmen ede peye abònman anyèl kont devlopè a, tanpri voye yon imèl:",
+  "support_email_btn": "Voye yon imèl"
 }

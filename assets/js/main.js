@@ -573,3 +573,58 @@ document.addEventListener('DOMContentLoaded', function() {
     oledImgs.forEach(img => mo.observe(img, { attributes: true, attributeFilter: ['src'] }));
   }
 });
+
+
+/* === JWMINISTRY_MOBILE_MENU_GP_PATCH === */
+function toggleMobileMenu() {
+  const drawer = document.getElementById('mobile-drawer');
+  const backdrop = document.getElementById('mobile-menu-backdrop');
+  const iconOpen = document.getElementById('burger-icon-open');
+  const iconClose = document.getElementById('burger-icon-close');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (!drawer) return;
+
+  const isOpen = drawer.classList.toggle('open');
+  if (backdrop) backdrop.classList.toggle('open', isOpen);
+  drawer.setAttribute('aria-hidden', String(!isOpen));
+  if (btn) btn.setAttribute('aria-expanded', String(isOpen));
+  if (iconOpen) iconOpen.style.display = isOpen ? 'none' : 'block';
+  if (iconClose) iconClose.style.display = isOpen ? 'block' : 'none';
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+}
+
+function closeMobileMenu() {
+  const drawer = document.getElementById('mobile-drawer');
+  const backdrop = document.getElementById('mobile-menu-backdrop');
+  const iconOpen = document.getElementById('burger-icon-open');
+  const iconClose = document.getElementById('burger-icon-close');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (!drawer) return;
+
+  drawer.classList.remove('open');
+  if (backdrop) backdrop.classList.remove('open');
+  drawer.setAttribute('aria-hidden', 'true');
+  if (btn) btn.setAttribute('aria-expanded', 'false');
+  if (iconOpen) iconOpen.style.display = 'block';
+  if (iconClose) iconClose.style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') closeMobileMenu();
+});
+
+window.addEventListener('resize', function () {
+  if (window.innerWidth > 1160) closeMobileMenu();
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+  const stickyBtn = document.getElementById('sticky-store-btn');
+  if (stickyBtn && /Android/i.test(navigator.userAgent)) {
+    const androidUrl = stickyBtn.getAttribute('data-android-url');
+    if (androidUrl) {
+      stickyBtn.href = androidUrl;
+      stickyBtn.textContent = '▶ Google Play';
+    }
+  }
+});

@@ -5,7 +5,7 @@
   "name": "简体中文",
   "flag": "🇨🇳",
   "title": "JW Ministry — 耶和华见证人应用程序：现场服务、报告和领土",
-  "description": "适用于 iPhone 和 iPad 的免费耶和华见证人应用程序：现场服务计时器、月度报告、先驱时间、日历、圣经阅读时间表、属灵习惯和领地。",
+  "description": "适用于 iPhone 和 iPad 的免费耶和华见证人应用程序：现场服务计时器、月度报告、先驱时间、日历、圣经阅读时间表、属灵习惯和领地。 (iOS & Android).",
   "keywords": "JW事工、耶和华、见证人、外勤服务、报告、计时器、先驱、时间、圣经、学习、日历、回访、领地、属灵习惯、圣经阅读时间表、小部件、计划表、笔记",
   "nav_screens": "应用程序屏幕",
   "nav_features": "所有功能",
@@ -13,7 +13,7 @@
   "nav_privacy": "隐私",
   "nav_donate": "支持项目",
   "nav_faq": "常见问题解答",
-  "badge": "适用于 iPhone 和 iPad • 版本 2.3 • 超过 35 种语言",
+  "badge": "适用于 iPhone 和 iPad • 版本 2.3 • 超过 35 种语言 • Android",
   "hero_title": "外勤服务、先驱时间、地区和圣经阅读",
   "hero_sub": "iPhone 和 iPad 上耶和华见证人的免费、100% 私人应用程序：带小部件的实时服务计时器、月度报告、先驱日历、挨家挨户的地区、回访、圣经研究、属灵习惯和 66 本书的圣经阅读时间表。",
   "cta_appstore": "在应用商店下载",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "界面语言",
   "stat_2_val": "100%",
   "stat_2_lbl": "离线和私人数据",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "原生 SwiftUI 设计",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "免费，无需订阅",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% 设备上隐私和完整备份",
-      "无需注册，无需帐户，无需外部服务器，零分析。所有记录和领土照片都保存在您的 iPhone/iPad 本地，并可即时备份导出并恢复到 iCloud 驱动器或文件。"
+      "无需注册，无需帐户，无需外部服务器，零分析。所有记录和领土照片都保存在您的 iOS & Android 本地，并可即时备份导出并恢复到 iCloud 驱动器或文件。"
     ]
   ],
   "lang_sec_title": "完全本地化为 35 多种语言",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "版本 2.3 中的新增功能（包括 2.1–2.2）",
   "wn_items_23": [
-    "iOS 16+ 支持和“我的作业”：再次在更多设备上可用；主屏幕最多显示 3 个即将进行的任务（周中、周末，以及用于个人任务的新“其他”类别），并且定时药丸（+/-）立即应用。",
+    "iOS 16+ & Android 支持和“我的作业”：再次在更多设备上可用；主屏幕最多显示 3 个即将进行的任务（周中、周末，以及用于个人任务的新“其他”类别），并且定时药丸（+/-）立即应用。",
     "服务年度概览（365 天热图）：交互式 365 天活动热图，包含详细的年度事工摘要。",
     "《学分》和干净的出版商导出：跟踪先驱年度总计中包含的学分并在报告导出中单独列出，以及为出版商提供干净的报告格式。",
     "领土持有期跟踪器：自动 2 周返回提醒和一键式注释清理（同时保留地址和“请勿致电”标记）。",
@@ -493,7 +493,7 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "更广泛的支持",
         "iPhone、iPad 和 iPhone 双核",
         "通过原生动态岛、实时活动和可折叠布局，再次在更多设备上可用。"
@@ -598,5 +598,10 @@
     "a_l3": "回访",
     "vs_kicker": "之前和之后",
     "vs_title": "纸质笔记本 vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> · App Store 与 Google Play 超过 100 条评分",
+  "support_rate_title": "支持本应用的最佳方式",
+  "support_rate_desc": "在 App Store 或 Google Play 留下 5 星好评，能帮助更多传道员发现 JW Ministry。",
+  "support_dev_desc": "如果您愿意协助分担年度开发者账号订阅费用，欢迎发送电子邮件联系：",
+  "support_email_btn": "发送电子邮件"
 }

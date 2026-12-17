@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW ministeerium – rakendus Jehoova tunnistajatele: väliteenistus, aruanne ja territooriumid</title>
-  <meta name="description" content="Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid." />
+  <meta name="description" content="Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid (iOS & Android)." />
   <meta name="keywords" content="JW ministeerium, Jehoova, tunnistaja, väliteenistus, aruanne, taimer, pioneer, tunnid, piibel, uurimine, kalender, korduskülastus, territooriumid, vaimsed harjumused, piibli lugemise ajakava, vidin, planeerija, märkmed" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="et_EE" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW ministeerium – rakendus Jehoova tunnistajatele: väliteenistus, aruanne ja territooriumid" />
-  <meta property="og:description" content="Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid." />
+  <meta property="og:description" content="Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid (iOS & Android)." />
   <meta property="og:url" content="https://jwministry.org/et/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/English/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW ministeerium – rakendus Jehoova tunnistajatele: väliteenistus, aruanne ja territooriumid" />
-  <meta name="twitter:description" content="Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid." />
+  <meta name="twitter:description" content="Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid (iOS & Android)." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/English/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/et/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid.",
+    "description": "Tasuta Jehoova tunnistajate rakendus iPhone'ile ja iPadile: väliteenistuse taimer, igakuine aruanne, pioneeritunnid, kalender, piibli lugemise ajakava, vaimsed harjumused ja territooriumid (iOS & Android).",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/English/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -447,36 +450,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>Rakenduste ekraanid</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Kõik funktsioonid</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Võrdlus</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ keelt</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>KKK</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privaatsus</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Toetusprojekt</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">Rakenduste ekraanid</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Kõik funktsioonid</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Võrdlus</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ keelt</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">KKK</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Privaatsus</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Toetusprojekt</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Saadaval iPhone'i ja iPadi jaoks • Versioon 2.3 • 60+ keelt</span>
+          <span class="badge">Saadaval iPhone'i ja iPadi jaoks • Versioon 2.3 • 60+ keelt • Android</span>
           <h1>Väliteenistus, pioneeritunnid, territooriumid ja piiblilugemine</h1>
           <p class="lead">Tasuta 100% privaatne rakendus Jehoova tunnistajatele iPhone'is ja iPadis: reaalajas teenistuse taimer koos vidinatega, kuuaruanne, pioneerikalender, majast majja territooriumid, korduskülastused, piibliuurimised, vaimsed harjumused ja 66-raamatuline piibli lugemise ajakava.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Laadige alla App Store'ist
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Toetage arendajat
-            </a>
-          </div>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4,9</strong> enam kui 100 hinnangust App Store'is ja Google Plays</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -499,7 +545,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Liidese keeled</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Võrguühenduseta ja privaatsed andmed</div></div>
-          <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Native SwiftUI disain</div></div>
+          <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">Native SwiftUI disain</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Tasuta, tellimusi pole</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Suunake kaamera App Store'is avamiseks">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -610,7 +656,7 @@
           <h2>Disainitud väikseima detailini.</h2>
           <p>JW&nbsp;Ministry 2.3 tipphetked – kiire, rahulik ja läbimõeldult Apple'i seadmete jaoks loodud.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Teenusaasta ülevaade</span><div class="ab-big-num">365</div></div><div><h3>Interaktiivne 365 päeva tegevuste soojuskaart</h3><p>Vaadake lühidalt kogu oma teenistusaastat koos krediiditundide ja teerajaja aasta koguarvuga.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Laiem tugi</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad ja iPhone Duo</h3><p>Taas saadaval rohkemates seadmetes koos loomuliku Dynamic Islandi, reaalajas tegevuste ja kokkupandavate paigutustega.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Liidese keeled</span><div class="ab-big-num">60+</div></div><div><h3>Tõeliselt globaalne lokaliseerimine</h3><p>Peaaegu kaks korda rohkem keeli kui alternatiive. Vidinad ja märguanded sobivad teie seadmega automaatselt.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Seadmes ja võrguühenduseta</span><div class="ab-big-num">100%</div></div><div><h3>Disainiga privaatne</h3><p>Pole kontosid, pole väliseid servereid, pole jälgijaid. 1-puudutage JSON + Photos varundamine iCloud Drive'i.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Igavesti. Null reklaame.</span><div class="ab-big-num">Free</div></div><div><h3>Ei mingeid tellimusi ega tasumüüre</h3><p>Kõik funktsioonid – Spiritual Garden, Minu ülesanded ja Piibli lugemise ajakava – on 100% tasuta.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Teenusaasta ülevaade</span><div class="ab-big-num">365</div></div><div><h3>Interaktiivne 365 päeva tegevuste soojuskaart</h3><p>Vaadake lühidalt kogu oma teenistusaastat koos krediiditundide ja teerajaja aasta koguarvuga.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Laiem tugi</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android ja iPhone Duo</h3><p>Taas saadaval rohkemates seadmetes koos loomuliku Dynamic Islandi, reaalajas tegevuste ja kokkupandavate paigutustega.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Liidese keeled</span><div class="ab-big-num">60+</div></div><div><h3>Tõeliselt globaalne lokaliseerimine</h3><p>Peaaegu kaks korda rohkem keeli kui alternatiive. Vidinad ja märguanded sobivad teie seadmega automaatselt.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Seadmes ja võrguühenduseta</span><div class="ab-big-num">100%</div></div><div><h3>Disainiga privaatne</h3><p>Pole kontosid, pole väliseid servereid, pole jälgijaid. 1-puudutage JSON + Photos varundamine iCloud Drive'i.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Igavesti. Null reklaame.</span><div class="ab-big-num">Free</div></div><div><h3>Ei mingeid tellimusi ega tasumüüre</h3><p>Kõik funktsioonid – Spiritual Garden, Minu ülesanded ja Piibli lugemise ajakava – on 100% tasuta.</p></div></article></div>
       </div>
     </section>
 
@@ -683,7 +729,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>iOS 16+ tugi ja "Minu ülesanded":</strong> saadaval taas rohkemates seadmetes; Avakuval kuvatakse kuni 3 eelseisvat ülesannet (kesknädal, nädalavahetus, pluss uus isiklike ülesannete kategooria «Muu») ja taimeriga pillid (+ / −) rakenduvad kohe.</li>
+            <li><strong>iOS 16+ & Android tugi ja "Minu ülesanded":</strong> saadaval taas rohkemates seadmetes; Avakuval kuvatakse kuni 3 eelseisvat ülesannet (kesknädal, nädalavahetus, pluss uus isiklike ülesannete kategooria «Muu») ja taimeriga pillid (+ / −) rakenduvad kohe.</li>
             <li><strong>Teenuseaasta ülevaade (365-päevane soojuskaart):</strong> interaktiivne 365-päevane tegevuste kaart koos üksikasjaliku iga-aastase ministeeriumi kokkuvõttega.</li>
             <li><strong>"Krediiditunnid" ja puhas väljaandja eksport:</strong> jälgige krediiditunde, mis sisalduvad iga-aastastes teerajajate kogusummades ja on aruannete ekspordis eraldi loetletud, lisaks puhas aruandevorming avaldajatele.</li>
             <li><strong>Territooriumi hoidmise perioodi jälgija:</strong> automaatne 2-nädalane tagastamise meeldetuletus ja ühe puudutusega märkmete puhastamine (säilitades aadressid ja märgid "Ära helista".</li>
@@ -1007,58 +1053,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Sõltumatu ja reklaamivaba projekt</span>
             <h2>Toetage JW ministeeriumi arengut</h2>
-            <p>JW&nbsp;Ministry on isiklikuks kasutamiseks loonud ja hooldanud sõltumatu arendaja. Pole reklaame, tasulisi tasemeid ega tellimusi. Kui rakendus muudab teie ministeeriumi lihtsamaks, saate toetada tulevasi iOS-i värskendusi ja Apple Developeri litsentsi uuendamist.</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Kaardi tugi (ülemaailmne)</h3>
-              <p>Kiire ühekordne näpunäide või igakuine tugi mis tahes riigist Boosty või Patreoni kaudu:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Boosty tugi (kaardid / Apple Pay)</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Patreoni tugi</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Parim viis rakenduse toetamiseks</h3>
+              <p class="support-lead">Jäta App Store'is või Google Plays 5 tärni hinnang — see aitab teistel kuulutajatel JW&nbsp;Ministry üles leida.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Muud makseviisid (krüpto · 0% tasu)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Vahetu ülekanne otse arendaja rahakotti:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (ainult TRC-20 / TRON võrk):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Kopeeritud!" onclick="copyWalletText('usdt-addr', this)">Kopeeri</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (TON Network):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Kopeeritud!" onclick="copyWalletText('ton-addr', this)">Kopeeri</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Kui soovid aidata katta iga-aastase arendajakonto tasu, kirjuta palun e-posti aadressile:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Saada e-kiri</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1095,7 +1127,7 @@
             <h2>Teie ministeerium on õigel teel.</h2>
             <p>Laadige JW&nbsp;Ministry tasuta alla iPhone'i, iPadi ja iPhone Duo jaoks. Toetab iOS 16 ja uuemaid versioone.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Laadige alla App Store'ist</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Igavesti tasuta · Reklaame pole · 60+ keelt · 100% privaatne</div>
           </div>
@@ -1151,9 +1183,10 @@
         <div class="sticky-mobile-sub">iPhone ja iPad • Tasuta</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

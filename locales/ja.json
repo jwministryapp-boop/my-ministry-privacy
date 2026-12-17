@@ -5,7 +5,7 @@
   "name": "日本語",
   "flag": "🇯🇵",
   "title": "JW Ministry — エホバの証人向けアプリ：野外奉仕・報告・区域管理",
-  "description": "エホバの証人のための無料iPhone・iPadアプリ：奉仕タイマー、月間報告、開拓時間、カレンダー、聖書通読スケジュール、霊的な習慣、個人区域、聖書研究の進度管理。",
+  "description": "エホバの証人のための無料iPhone・iPadアプリ：奉仕タイマー、月間報告、開拓時間、カレンダー、聖書通読スケジュール、霊的な習慣、個人区域、聖書研究の進度管理。 (iOS & Android).",
   "keywords": "JW Ministry, エホバの証人, 宣教, 野外奉仕, 報告, 開拓者, 時間, 聖書研究, 聖書通読, 再訪問, カレンダー, 予定, メモ, ウィジェット",
   "nav_screens": "画面一覧",
   "nav_features": "主な機能",
@@ -13,7 +13,7 @@
   "nav_privacy": "プライバシー",
   "nav_donate": "開発を支援",
   "nav_faq": "よくある質問",
-  "badge": "iPhone & iPad対応 • バージョン 2.3 • 35以上の言語",
+  "badge": "iPhone & iPad対応 • バージョン 2.3 • 35以上の言語 • Android",
   "hero_title": "野外奉仕の記録・開拓時間・個人区域・聖書通読スケジュール",
   "hero_sub": "エホバの証人のための無料・完全プライバシー設計のiPhone・iPadアプリ。ウィジェット対応タイマー、月間報告、開拓カレンダー、個人区域カード、再訪問、聖書研究、霊的な習慣、全66巻の聖書通読スケジュールに対応。",
   "cta_appstore": "App Storeからダウンロード",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "対応言語",
   "stat_2_val": "100%",
   "stat_2_lbl": "端末内保存・秘密厳守",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "iOSネイティブ設計",
   "stat_4_val": "広告なし",
   "stat_4_lbl": "完全無料",
@@ -270,7 +270,7 @@
     ]
   ],
   "nav_comp": "機能比較",
-  "sticky_sub": "iPhone & iPad • 無料",
+  "sticky_sub": "iPhone, iPad & Android • 無料",
   "feature_badges": [
     "時間計測 • Live Activities",
     "聖書研究 • 進度管理",
@@ -462,7 +462,7 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "より幅広いサポート",
         "iPhone、iPad、iPhone Duo",
         "ネイティブのダイナミック アイランド、ライブ アクティビティ、折りたたみ可能なレイアウトを使用して、より多くのデバイスで再び利用できるようになりました。"
@@ -567,5 +567,10 @@
     "a_l3": "再訪問",
     "vs_kicker": "前後",
     "vs_title": "紙のノート vs JW Ministries"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> · App Store・Google Playで100件以上の評価",
+  "support_rate_title": "アプリを応援する一番の方法",
+  "support_rate_desc": "App StoreまたはGoogle Playで5つ星の評価を付けていただけると、他の伝道者にも見つけてもらいやすくなります。",
+  "support_dev_desc": "開発者アカウントの年間維持費をご支援いただける場合は、メールにてご連絡ください。",
+  "support_email_btn": "メールを送る"
 }

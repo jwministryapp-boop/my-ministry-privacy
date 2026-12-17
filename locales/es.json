@@ -5,7 +5,7 @@
   "name": "Español",
   "flag": "🇪🇸",
   "title": "JW Ministry — App para Testigos de Jehová: predicación, informe y territorios",
-  "description": "App gratuita para Testigos de Jehová en iPhone y iPad: temporizador, informe mensual, horas de precursor, calendario, lectura de la Biblia, hábitos espirituales y territorios.",
+  "description": "App gratuita para Testigos de Jehová en iPhone, iPad y Android: temporizador, informe mensual, horas de precursor, calendario, lectura de la Biblia, hábitos espirituales y territorios.",
   "keywords": "JW Ministry, testigos, jehova, predicación, informe, territorios, precursor, horas, biblia, curso, revisita, calendario, temporizador, hábitos espirituales, widget, notas",
   "nav_screens": "Capturas",
   "nav_features": "Funciones",
@@ -13,16 +13,16 @@
   "nav_privacy": "Privacidad",
   "nav_donate": "Apoyar",
   "nav_faq": "Preguntas",
-  "badge": "Disponible para iPhone y iPad • Versión 2.3 • 60+ Idiomas",
+  "badge": "Disponible para iPhone, iPad y Android • Versión 2.3 • 60+ Idiomas",
   "hero_title": "Predicación, informe, precursorado, territorios y lectura bíblica",
-  "hero_sub": "App gratuita y privada para Testigos de Jehová en iPhone y iPad: temporizador con widgets, informe mensual, horario de precursor, calendario, territorios personales, revisitas, cursos bíblicos, hábitos espirituales y lectura de la Biblia.",
+  "hero_sub": "App gratuita y privada para Testigos de Jehová en iPhone, iPad y Android: temporizador con widgets, informe mensual, horario de precursor, calendario, territorios personales, revisitas, cursos bíblicos, hábitos espirituales y lectura de la Biblia.",
   "cta_appstore": "Descargar en App Store",
   "cta_donate": "Apoyar al desarrollador",
   "stat_1_val": "60+",
   "stat_1_lbl": "Idiomas incluidos",
   "stat_2_val": "100%",
   "stat_2_lbl": "Privado en tu dispositivo",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Diseño nativo iOS",
   "stat_4_val": "Sin anuncios",
   "stat_4_lbl": "Totalmente gratis",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "Privacidad 100% local y copias de seguridad",
-      "Sin cuentas ni servidores externos. Tus datos están solo en tu iPhone/iPad con respaldo fácil en iCloud Drive."
+      "Sin cuentas ni servidores externos. Tus datos están solo en tu iOS & Android con respaldo fácil en iCloud Drive."
     ]
   ],
   "lang_sec_title": "Traducido a más de 35 idiomas",
@@ -181,7 +181,7 @@
     ],
     [
       "Cursos bíblicos y alternativa moderna a ServicePlanner / MyTime",
-      "Registra a cada estudiante de la Biblia con su progreso en el libro «¡Disfrute de la vida para siempre!» (lección y punto). Diseñada nativamente para iPhone y iPad con widgets, Live Activities y modo oscuro OLED."
+      "Registra a cada estudiante de la Biblia con su progreso en el libro «¡Disfrute de la vida para siempre!» (lección y punto). Diseñada nativamente para iPhone, iPad y Android con widgets, Live Activities y modo oscuro OLED."
     ]
   ],
   "seo_tags_title": "Búsquedas frecuentes sobre el ministerio:",
@@ -284,7 +284,7 @@
     ]
   ],
   "nav_comp": "Comparativa",
-  "sticky_sub": "iPhone y iPad • Gratis",
+  "sticky_sub": "iPhone, iPad y Android • Gratis",
   "feature_badges": [
     "Cronómetro • Live Activities",
     "Cursos Bíblicos • Avance de lecciones",
@@ -318,7 +318,7 @@
     [
       "Control de lecciones del libro «¡Disfrute de la vida para siempre!»",
       "Diseño nativo con widgets, Dynamic Island y modo oscuro OLED",
-      "La alternativa moderna a ServicePlanner y MyTime en iPhone y iPad"
+      "La alternativa moderna a ServicePlanner y MyTime en iPhone, iPad y Android"
     ]
   ],
   "rev_title": "Opiniones de publicadores y precursores",
@@ -359,7 +359,7 @@
     ],
     "s2_t": "2. Almacenamiento 100% local y sin transferencia a terceros",
     "s2_ul": [
-      "Todos los datos se almacenan <strong>únicamente de forma local en tu iPhone, iPad o Android</strong> dentro del contenedor seguro de iOS / iPadOS / Android.",
+      "Todos los datos se almacenan <strong>únicamente de forma local en tu iPhone, iPad & Android o Android</strong> dentro del contenedor seguro de iOS / iPadOS / Android.",
       "La Aplicación <strong>no requiere registro</strong> ni creación de cuenta.",
       "El desarrollador <strong>no tiene acceso</strong> a tus registros, no recopila analíticas ni ubicación, y <strong>nunca envía ni comparte</strong> datos con servidores externos ni terceros."
     ],
@@ -383,7 +383,7 @@
   ],
   "bible_page": {
     "title": "6 planes de lectura de la Biblia y hábitos espirituales | JW Ministry",
-    "desc": "Práctico programa diario de lectura de la Biblia para iPhone y iPad: los 66 libros, 6 planes (clásico, cronológico y más), previsión de finalización e integración con JW Library.",
+    "desc": "Práctico programa diario de lectura de la Biblia para iPhone, iPad y Android: los 66 libros, 6 planes (clásico, cronológico y más), previsión de finalización e integración con JW Library.",
     "h1": "Programa de lectura de la Biblia y hábitos espirituales",
     "intro": "Marca cada capítulo de los 66 libros bíblicos, elige entre 6 planes de lectura, consulta la fecha estimada de finalización y abre el siguiente capítulo o el texto diario directamente en JW Library.",
     "routes_title": "6 planes integrados de lectura de la Biblia",
@@ -439,7 +439,7 @@
   },
   "wn_title_23": "Novedades de la versión 2.3 (incl. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Soporte para iOS 16+ y «Mis tareas»:</strong> disponible nuevamente en más dispositivos; La pantalla de inicio muestra hasta 3 tareas próximas (entre semana, fin de semana y la nueva categoría «Otros» para tareas personales) y las píldoras del cronómetro (+/-) se aplican inmediatamente.",
+    "<strong>Soporte para iOS 16+ & Android y «Mis tareas»:</strong> disponible nuevamente en más dispositivos; La pantalla de inicio muestra hasta 3 tareas próximas (entre semana, fin de semana y la nueva categoría «Otros» para tareas personales) y las píldoras del cronómetro (+/-) se aplican inmediatamente.",
     "<strong>Resumen del año de servicio (mapa de actividad de 365 días):</strong> mapa de actividad interactivo de 365 días con un resumen detallado del ministerio anual.",
     "<strong>«Horas de crédito» y exportación limpia de editores:</strong> realice un seguimiento de las horas de crédito incluidas en los totales anuales de Pioneer y enumeradas por separado en las exportaciones de informes, además de un formato de informe limpio para editores.",
     "<strong>Seguimiento del período de tenencia del territorio:</strong> recordatorio automático de devolución de 2 semanas y limpieza de notas con un solo toque (mientras se mantienen las direcciones y las marcas de \"No llamar\").",
@@ -461,7 +461,7 @@
     "hm_less": "menos",
     "hm_more": "Más",
     "cta_h2": "Su ministerio, en camino.",
-    "cta_p": "Descarga JW Ministry gratis para iPhone, iPad y iPhone Duo. Admite iOS 16 y posteriores.",
+    "cta_p": "Descarga JW Ministry gratis para iPhone, iPad y Android. Admite iOS 16 y posteriores.",
     "cta_meta": "Gratis para siempre · Sin anuncios · Más de 35 idiomas · 100% privado",
     "cta_qr_lbl": "Escanear para descargar",
     "bento_head_t": "Diseñado hasta el más mínimo detalle.",
@@ -476,9 +476,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Soporte más amplio",
-        "iPhone, iPad y iPhone Dúo",
+        "iPhone, iPad & Android y iPhone Dúo",
         "Disponible nuevamente en más dispositivos con Dynamic Island nativo, actividades en vivo y diseños plegables."
       ],
       [
@@ -581,5 +581,10 @@
     "a_l3": "Visita de regreso",
     "vs_kicker": "ANTES Y DESPUÉS",
     "vs_title": "Paper Notebook vs Ministerio JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> en más de 100 reseñas en App Store y Google Play",
+  "support_rate_title": "La mejor forma de apoyar el proyecto",
+  "support_rate_desc": "Deja una valoración de 5 estrellas en App Store o Google Play — ayuda a otros publicadores a encontrar JW Ministry.",
+  "support_dev_desc": "Si deseas ayudar a cubrir la suscripción anual de la cuenta de desarrollador, escríbeme por correo:",
+  "support_email_btn": "Enviar correo"
 }

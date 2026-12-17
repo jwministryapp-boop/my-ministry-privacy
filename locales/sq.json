@@ -5,7 +5,7 @@
   "name": "Shqip",
   "flag": "🇦🇱",
   "title": "JW Ministry — Aplikacioni për Dëshmitarët e Jehovait: Shërbimi në terren, Raporti dhe Territoret",
-  "description": "Aplikacioni falas i Dëshmitarëve të Jehovait për iPhone dhe iPad: kohëmatës i shërbimit në terren, raporti mujor, orët e pionierit, kalendar, orari i leximit të Biblës, zakonet dhe territoret shpirtërore.",
+  "description": "Aplikacioni falas i Dëshmitarëve të Jehovait për iPhone dhe iPad: kohëmatës i shërbimit në terren, raporti mujor, orët e pionierit, kalendar, orari i leximit të Biblës, zakonet dhe territoret shpirtërore (iOS & Android).",
   "keywords": "JW Ministry, Jehovai, dëshmitar, shërbim në terren, raport, kohëmatës, pionier, orë, bibël, studim, kalendar, rivizitë, territore, zakone shpirtërore, orar leximi të Biblës, miniaplikacion, planifikues, shënime",
   "nav_screens": "Ekranet e aplikacioneve",
   "nav_features": "Të gjitha veçoritë",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privatësia",
   "nav_donate": "Projekti Mbështetës",
   "nav_faq": "FAQ",
-  "badge": "E disponueshme për iPhone dhe iPad • Versioni 2.3 • 60+ gjuhë",
+  "badge": "E disponueshme për iPhone dhe iPad • Versioni 2.3 • 60+ gjuhë • Android",
   "hero_title": "Shërbimi në terren, Orari i Pionierit, Territoret dhe Leximi i Biblës",
   "hero_sub": "Aplikacion falas, 100% privat për Dëshmitarët e Jehovait në iPhone dhe iPad: kohëmatës shërbimi i drejtpërdrejtë me miniaplikacione, raporte mujore, kalendar pionierësh, territore shtëpi më shtëpi, rivizita, studime biblike, zakone shpirtërore dhe një orar leximi i Biblës me 66 libra.",
   "cta_appstore": "Shkarkoni në App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Gjuhët e ndërfaqes",
   "stat_2_val": "100%",
   "stat_2_lbl": "Të dhëna jashtë linje dhe private",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Dizajni vendas SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Falas, pa abonime",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% privatësi në pajisje dhe kopje rezervë të plotë",
-      "Pa regjistrim, pa llogari, pa serverë të jashtëm dhe zero analitikë. Të gjitha regjistrimet dhe fotot e territorit qëndrojnë në vend në iPhone/iPad, me eksportimin dhe rivendosjen e menjëhershme të rezervimit në iCloud Drive ose Files."
+      "Pa regjistrim, pa llogari, pa serverë të jashtëm dhe zero analitikë. Të gjitha regjistrimet dhe fotot e territorit qëndrojnë në vend në iOS & Android, me eksportimin dhe rivendosjen e menjëhershme të rezervimit në iCloud Drive ose Files."
     ]
   ],
   "lang_sec_title": "Lokalizuar plotësisht në 60+ gjuhë",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Krahasimi",
-  "sticky_sub": "iPhone & iPad • Falas",
+  "sticky_sub": "iPhone, iPad & Android • Falas",
   "feature_badges": [
     "Ndjekja e kohës • Aktivitete të drejtpërdrejta",
     "Studime biblike • Ecuria e mësimit",
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Çfarë ka të re në versionin 2.3 (përfshirë 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Mbështetje për iOS 16+ dhe «Detyrat e mia»:</strong> ofrohet sërish në më shumë pajisje; Ekrani bazë tregon deri në 3 detyra të ardhshme (mesjavë, fundjavë, plus kategorinë e re «Të tjera» për detyrat personale) dhe pilulat e kohëmatësit (+ / −) zbatohen menjëherë.",
+    "<strong>Mbështetje për iOS 16+ & Android dhe «Detyrat e mia»:</strong> ofrohet sërish në më shumë pajisje; Ekrani bazë tregon deri në 3 detyra të ardhshme (mesjavë, fundjavë, plus kategorinë e re «Të tjera» për detyrat personale) dhe pilulat e kohëmatësit (+ / −) zbatohen menjëherë.",
     "<strong>Përmbledhje e Vitit të Shërbimit (Hartë Nxehtësie 365-ditore):</strong> Harta e ngrohjes interaktive 365-ditore e aktivitetit me një përmbledhje të detajuar vjetore të ministrisë.",
     "<strong>«Ora e kreditit» dhe Eksporti i pastër i botuesve:</strong> gjurmoni orët e kreditit të përfshira në totalet vjetore pioniere dhe të listuara veçmas në eksportet e raporteve, plus një format raporti të pastër për Publishers.",
     "<strong>Gjurmuesi i periudhës së mbajtjes së territorit:</strong> rikujtues automatik 2-javor i kthimit dhe pastrim me një trokitje të shënimeve (duke mbajtur adresat dhe shenjat \"Mos telefono\").",
@@ -478,7 +478,7 @@
     "hm_less": "Më pak",
     "hm_more": "Më shumë",
     "cta_h2": "Ministria juaj, në rrugën e duhur.",
-    "cta_p": "Shkarkoni JW Ministry falas për iPhone, iPad dhe iPhone Duo. Mbështet iOS 16 dhe më vonë.",
+    "cta_p": "Shkarkoni JW Ministry falas për iPhone, iPad & Android dhe iPhone Duo. Mbështet iOS 16 dhe më vonë.",
     "cta_meta": "Pa pagesë përgjithmonë · Pa reklama · 60+ gjuhë · 100% private",
     "cta_qr_lbl": "Skanoni për të shkarkuar",
     "bento_head_t": "Projektuar deri në detajet më të vogla.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Mbështetje më e gjerë",
-        "iPhone, iPad dhe iPhone Duo",
+        "iPhone, iPad & Android dhe iPhone Duo",
         "I disponueshëm përsëri në më shumë pajisje me \"Ishullin dinamik\" vendas, \"Aktivitetet e drejtpërdrejta\" dhe paraqitjet e palosshme."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Vizita e kthimit",
     "vs_kicker": "PARA & PAS",
     "vs_title": "Fletore letre kundrejt Ministrisë së JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> nga 100+ vlerësime në App Store dhe Google Play",
+  "support_rate_title": "Mënyra më e mirë për ta mbështetur aplikacionin",
+  "support_rate_desc": "Lini një vlerësim me 5 yje në App Store ose Google Play — kjo i ndihmon lajmëtarët e tjerë të gjejnë JW Ministry.",
+  "support_dev_desc": "Nëse dëshironi të ndihmoni me abonimin vjetor të llogarisë së zhvilluesit, ju lutem shkruani me email:",
+  "support_email_btn": "Dërgo email"
 }

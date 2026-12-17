@@ -5,7 +5,7 @@
   "name": "Azərbaycan",
   "flag": "🇦🇿",
   "title": "JW Nazirliyi — Yehovanın Şahidləri üçün Tətbiq: Sahə Xidməti, Hesabat və Ərazilər",
-  "description": "iPhone və iPad üçün pulsuz Yehovanın Şahidləri proqramı: sahə xidməti taymeri, aylıq hesabat, pioner saatları, təqvim, Müqəddəs Kitabı oxumaq cədvəli, ruhani vərdişlər və ərazilər.",
+  "description": "iPhone və iPad üçün pulsuz Yehovanın Şahidləri proqramı: sahə xidməti taymeri, aylıq hesabat, pioner saatları, təqvim, Müqəddəs Kitabı oxumaq cədvəli, ruhani vərdişlər və ərazilər (iOS & Android).",
   "keywords": "JW Nazirliyi, Yehova, şahid, sahə xidməti, hesabat, taymer, pioner, saatlar, İncil, öyrənmə, təqvim, təkrar səfər, ərazilər, ruhani vərdişlər, Müqəddəs Kitabı oxumaq cədvəli, vidjet, planlaşdırıcı, qeydlər",
   "nav_screens": "Proqram Ekranları",
   "nav_features": "Bütün Xüsusiyyətlər",
@@ -13,7 +13,7 @@
   "nav_privacy": "Məxfilik",
   "nav_donate": "Dəstək Layihəsi",
   "nav_faq": "Tez-tez verilən suallar",
-  "badge": "iPhone və iPad üçün mövcuddur • Versiya 2.3 • 60+ Dil",
+  "badge": "iPhone və iPad üçün mövcuddur • Versiya 2.3 • 60+ Dil • Android",
   "hero_title": "Sahə Xidməti, Pioner Saatları, Ərazilər və Müqəddəs Kitab Oxuması",
   "hero_sub": "iPhone və iPad-də Yehovanın Şahidləri üçün pulsuz, 100% özəl proqram: vidjetlərlə canlı xidmət taymer, aylıq hesabat, pioner təqvimi, evdən-evə ərazilər, təkrar ziyarətlər, Müqəddəs Kitab öyrənmələri, ruhani vərdişlər və 66 kitabdan ibarət Müqəddəs Kitab oxuma cədvəli.",
   "cta_appstore": "App Store-da yükləyin",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "İnterfeys Dilləri",
   "stat_2_val": "100%",
   "stat_2_lbl": "Oflayn və Şəxsi Məlumat",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Doğma SwiftUI Dizaynı",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Pulsuz, Abunəlik yoxdur",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% Cihazda Məxfilik və Tam Yedəkləmələr",
-      "Qeydiyyat yoxdur, hesab yoxdur, xarici server yoxdur və analitika sıfırdır. Bütün qeydlər və ərazi fotoşəkilləri iPhone/iPad-də yerli olaraq qalır, ani ehtiyat nüsxəsi ixracı və iCloud Disk və ya Fayllara bərpası ilə."
+      "Qeydiyyat yoxdur, hesab yoxdur, xarici server yoxdur və analitika sıfırdır. Bütün qeydlər və ərazi fotoşəkilləri iOS & Android-də yerli olaraq qalır, ani ehtiyat nüsxəsi ixracı və iCloud Disk və ya Fayllara bərpası ilə."
     ]
   ],
   "lang_sec_title": "60+ Dildə Tamamilə Lokallaşdırılıb",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Versiya 2.3-də yeniliklər (2.1–2.2 daxil olmaqla)",
   "wn_items_23": [
-    "<strong>iOS 16+ Dəstəyi və «Mənim tapşırıqlarım»:</strong> yenidən daha çox cihazda mövcuddur; Əsas ekran 3-ə qədər qarşıdan gələn tapşırığı göstərir (həftə içi, həftəsonu, üstəlik şəxsi tapşırıqlar üçün yeni “Digər” kateqoriyası) və taymer həbləri (+ / −) dərhal tətbiq olunur.",
+    "<strong>iOS 16+ & Android Dəstəyi və «Mənim tapşırıqlarım»:</strong> yenidən daha çox cihazda mövcuddur; Əsas ekran 3-ə qədər qarşıdan gələn tapşırığı göstərir (həftə içi, həftəsonu, üstəlik şəxsi tapşırıqlar üçün yeni “Digər” kateqoriyası) və taymer həbləri (+ / −) dərhal tətbiq olunur.",
     "<strong>Xidmət İlinə Baxış (365 Günlük İstilik Xəritəsi):</strong> ətraflı illik nazirlik xülasəsi ilə interaktiv 365 günlük fəaliyyət istilik xəritəsi.",
     "<strong>«Kredit Saatları» və Təmiz Nəşriyyat İxracatı:</strong> qabaqcıl illik cəmlərə daxil edilmiş və hesabat ixracında ayrıca siyahıya alınmış kredit saatlarını, üstəgəl Nəşriyyatçılar üçün təmiz hesabat formatını izləyin.",
     "<strong>Ərazinin saxlanma müddəti izləyicisi:</strong> avtomatik 2 həftəlik qaytarma xatırladıcısı və bir toxunuşla qeydin təmizlənməsi (ünvanları və “Zəng etməyin” işarələrini saxlayarkən).",
@@ -478,7 +478,7 @@
     "hm_less": "Daha az",
     "hm_more": "Daha çox",
     "cta_h2": "Nazirlik yoldadır.",
-    "cta_p": "iPhone, iPad və iPhone Duo üçün JW Nazirliyini pulsuz yükləyin. iOS 16 və sonrakı versiyaları dəstəkləyir.",
+    "cta_p": "iPhone, iPad & Android və iPhone Duo üçün JW Nazirliyini pulsuz yükləyin. iOS 16 və sonrakı versiyaları dəstəkləyir.",
     "cta_meta": "Əbədi pulsuz · Reklamsız · 60+ dil · 100% özəl",
     "cta_qr_lbl": "Yükləmək üçün skan edin",
     "bento_head_t": "Ən kiçik detallara qədər dizayn edilmişdir.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Daha Geniş Dəstək",
-        "iPhone, iPad və iPhone Duo",
+        "iPhone, iPad & Android və iPhone Duo",
         "Doğma Dinamik Ada, Canlı Fəaliyyətlər və qatlana bilən tərtibatlarla yenidən daha çox cihazda əlçatandır."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Qayıdış ziyarəti",
     "vs_kicker": "ƏVVƏL VƏ SONRA",
     "vs_title": "Kağız dəftər JW Nazirliyinə qarşı"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> · App Store və Google Play-də 100+ rəy",
+  "support_rate_title": "Tətbiqi dəstəkləməyin ən yaxşı yolu",
+  "support_rate_desc": "App Store və ya Google Play-də 5 ulduzlu qiymət verin — bu, digər təbliğçilərə JW Ministry-ni tapmağa kömək edir.",
+  "support_dev_desc": "İllik tərtibatçı hesabı abunəliyini ödəməyə kömək etmək istəyirsinizsə, e-poçt vasitəsilə yazın:",
+  "support_email_btn": "E-poçt göndər"
 }

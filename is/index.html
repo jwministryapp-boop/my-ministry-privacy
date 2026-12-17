@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — App fyrir votta Jehóva: Vettvangsþjónusta, skýrsla og svæði</title>
-  <meta name="description" content="Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði." />
+  <meta name="description" content="Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði (iOS & Android)." />
   <meta name="keywords" content="JW þjónusta, Jehóva, vitnisburður, vettvangsþjónusta, skýrsla, tímamælir, brautryðjandi, stundir, biblía, nám, dagatal, endurheimsókn, svæði, andlegar venjur, biblíulestraráætlun, búnaður, skipuleggjandi, minnismiðar" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="is_IS" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — App fyrir votta Jehóva: Vettvangsþjónusta, skýrsla og svæði" />
-  <meta property="og:description" content="Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði." />
+  <meta property="og:description" content="Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði (iOS & Android)." />
   <meta property="og:url" content="https://jwministry.org/is/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/English/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — App fyrir votta Jehóva: Vettvangsþjónusta, skýrsla og svæði" />
-  <meta name="twitter:description" content="Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði." />
+  <meta name="twitter:description" content="Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði (iOS & Android)." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/English/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/is/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði.",
+    "description": "Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði (iOS & Android).",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/English/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -447,36 +450,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>App skjáir</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Allir eiginleikar</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Samanburður</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ tungumál</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>Algengar spurningar</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Persónuvernd</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Stuðningsverkefni</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">App skjáir</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Allir eiginleikar</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Samanburður</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ tungumál</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">Algengar spurningar</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Persónuvernd</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Stuðningsverkefni</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Í boði fyrir iPhone og iPad • Útgáfa 2.3 • 60+ tungumál</span>
+          <span class="badge">Í boði fyrir iPhone og iPad • Útgáfa 2.3 • 60+ tungumál • Android</span>
           <h1>Vettvangsþjónusta, brautryðjendastundir, svæði og biblíulestur</h1>
           <p class="lead">Ókeypis, 100% einkaforrit fyrir votta Jehóva á iPhone og iPad: þjónustutímamælir í beinni með búnaði, mánaðarskýrslu, brautryðjendadagatal, svæði hús úr húsi, endurheimsóknir, biblíunám, andlegar venjur og 66 bóka biblíulestraráætlun.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Sækja í App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Styðjið þróunaraðilann
-            </a>
-          </div>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4,9</strong> úr 100+ einkunnum í App Store og Google Play</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -499,7 +545,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Tungumál viðmóts</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Ótengdur og einkagögn</div></div>
-          <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Innfædd SwiftUI hönnun</div></div>
+          <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">Innfædd SwiftUI hönnun</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Ókeypis, engin áskrift</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Beindu myndavélinni til að opna hana í App Store">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -610,7 +656,7 @@
           <h2>Hannað niður í minnstu smáatriði.</h2>
           <p>Hápunktar JW&nbsp;Ministry 2.3 — hratt, rólegt og vandað fyrir Apple tæki.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Yfirlit yfir þjónustuár</span><div class="ab-big-num">365</div></div><div><h3>Gagnvirkt 365 daga virkni hitakort</h3><p>Sjáðu allt þjónustuárið þitt í fljótu bragði, heill með lánstíma og árlegar heildartölur brautryðjenda.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Víðtækari stuðningur</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad og iPhone Duo</h3><p>Aftur fáanlegt á fleiri tækjum með innfæddum Dynamic Island, Live Activities og samanbrjótanlegu skipulagi.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Tungumál viðmóts</span><div class="ab-big-num">60+</div></div><div><h3>Sannarlega alþjóðleg staðsetning</h3><p>Næstum tvöfalt fleiri tungumál en önnur tungumál. Græjur og viðvaranir passa sjálfkrafa við tækið þitt.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Á tækinu og án nettengingar</span><div class="ab-big-num">100%</div></div><div><h3>Einkamál að hönnun</h3><p>Engir reikningar, engir ytri netþjónar, engin rekja spor einhvers. 1-smelltu á JSON + Photos öryggisafrit á iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Að eilífu. Núll auglýsingar.</span><div class="ab-big-num">Free</div></div><div><h3>Engar áskriftir eða greiðsluveggir</h3><p>Sérhver eiginleiki - Andlegur garður, verkefnin mín og biblíulestraráætlun - er 100% ókeypis.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Yfirlit yfir þjónustuár</span><div class="ab-big-num">365</div></div><div><h3>Gagnvirkt 365 daga virkni hitakort</h3><p>Sjáðu allt þjónustuárið þitt í fljótu bragði, heill með lánstíma og árlegar heildartölur brautryðjenda.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Víðtækari stuðningur</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android og iPhone Duo</h3><p>Aftur fáanlegt á fleiri tækjum með innfæddum Dynamic Island, Live Activities og samanbrjótanlegu skipulagi.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Tungumál viðmóts</span><div class="ab-big-num">60+</div></div><div><h3>Sannarlega alþjóðleg staðsetning</h3><p>Næstum tvöfalt fleiri tungumál en önnur tungumál. Græjur og viðvaranir passa sjálfkrafa við tækið þitt.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Á tækinu og án nettengingar</span><div class="ab-big-num">100%</div></div><div><h3>Einkamál að hönnun</h3><p>Engir reikningar, engir ytri netþjónar, engin rekja spor einhvers. 1-smelltu á JSON + Photos öryggisafrit á iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Að eilífu. Núll auglýsingar.</span><div class="ab-big-num">Free</div></div><div><h3>Engar áskriftir eða greiðsluveggir</h3><p>Sérhver eiginleiki - Andlegur garður, verkefnin mín og biblíulestraráætlun - er 100% ókeypis.</p></div></article></div>
       </div>
     </section>
 
@@ -667,7 +713,7 @@
             <span class="feat-kicker">Persónuvernd á tækinu • iCloud öryggisafrit</span>
           </div>
           <h3>100% næði í tækinu og fullt öryggisafrit</h3>
-          <p>Engin skráning, engir reikningar, engir ytri netþjónar og engin greining. Allar skrár og landsvæðismyndir eru staðbundnar á iPhone/iPad þínum, með tafarlausum útflutningi og endurheimt á iCloud Drive eða skrár.</p>
+          <p>Engin skráning, engir reikningar, engir ytri netþjónar og engin greining. Allar skrár og landsvæðismyndir eru staðbundnar á iOS & Android þínum, með tafarlausum útflutningi og endurheimt á iCloud Drive eða skrár.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -683,7 +729,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>iOS 16+ Stuðningur & «My Assignments»:</strong> aftur fáanlegt á fleiri tækjum; Heimaskjár sýnir allt að 3 væntanleg verkefni (miðja viku, helgi, auk nýs «Annað» flokks fyrir persónuleg verkefni), og tímamælipillur (+ / −) gilda strax.</li>
+            <li><strong>iOS 16+ & Android Stuðningur & «My Assignments»:</strong> aftur fáanlegt á fleiri tækjum; Heimaskjár sýnir allt að 3 væntanleg verkefni (miðja viku, helgi, auk nýs «Annað» flokks fyrir persónuleg verkefni), og tímamælipillur (+ / −) gilda strax.</li>
             <li><strong>Yfirlit yfir þjónustuár (365 daga hitakort):</strong> gagnvirkt 365 daga hitakort með ítarlegu árlegu yfirliti yfir ráðuneytið.</li>
             <li><strong>«Kredit Hours» & Clean Publisher Export:</strong> fylgist með lánstíma sem eru innifalin í árlegum heildartölum brautryðjenda og eru skráðar sérstaklega í skýrsluútflutningi, auk hreins skýrslusniðs fyrir útgefendur.</li>
             <li><strong>Landsvæðishaldstímabilsmæling:</strong> sjálfvirk 2ja vikna áminning um skil og hreinsun minnismiða með einum smelli (meðan heimilisföng og «Ekki hringja»-merki eru geymd).</li>
@@ -702,7 +748,7 @@
             <li>Umbreyta með 1 höggi á hvaða tímaáætlun dagatalsþjónustu sem er beint í mánaðarlega skýrslufærslu.</li>
             <li>Augnablik leit eftir götuheiti eða íbúanafni yfir landssvæði, auk 10 litaþemu fyrir svæðiskort.</li>
             <li>Stuðningur á komandi þjónustuári (2026–2027) á skýrsluflipanum með sléttu yfirliti yfir árlega stöðu.</li>
-            <li>Full fínstilling fyrir nýjustu iOS & iPadOS útgáfurnar og aukin öryggisafritunarvörn í tækinu.</li>
+            <li>Full fínstilling fyrir nýjustu iOS, iPadOS & Android útgáfurnar og aukin öryggisafritunarvörn í tækinu.</li>
           </ul>
         </div>
       </div>
@@ -1007,58 +1053,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Sjálfstætt og auglýsingalaust verkefni</span>
             <h2>Styðja þróun JW ráðuneytisins</h2>
-            <p>JW&nbsp;Ministry er búið til og viðhaldið af óháðum þróunaraðila til einkanota. Það eru engar auglýsingar, engin greidd stig og engar áskriftir. Ef appið gerir ráðuneytið þitt auðveldara geturðu stutt framtíðaruppfærslur á iOS og endurnýjun Apple Developer leyfis:</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Stuðningur með korti (um allan heim)</h3>
-              <p>Fljótleg einu sinni ábending eða mánaðarlegur stuðningur frá hvaða landi sem er í gegnum Boosty eða Patreon:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Stuðningur við Boosty (kort / Apple Pay)</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Stuðningur á Patreon</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Besta leiðin til að styðja appið</h3>
+              <p class="support-lead">Gefðu 5 stjörnur í App Store eða Google Play — það hjálpar öðrum boðberum að finna JW&nbsp;Ministry.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Aðrir greiðslumátar (Crypto · 0% gjald)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Augnablik millifærsla beint í veski þróunaraðila:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (aðeins TRC-20 / TRON netkerfi):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Afritað!" onclick="copyWalletText('usdt-addr', this)">Afrita</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (TON net):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Afritað!" onclick="copyWalletText('ton-addr', this)">Afrita</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Ef þú vilt hjálpa til við árgjald þróunaraðgangsins, sendu mér vinsamlegast tölvupóst:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Senda tölvupóst</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1093,9 +1125,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Þitt ráðuneyti, á réttri leið.</h2>
-            <p>Sæktu JW&nbsp;Ministry ókeypis fyrir iPhone, iPad og iPhone Duo. Styður iOS 16 og nýrri.</p>
+            <p>Sæktu JW&nbsp;Ministry ókeypis fyrir iPhone, iPad & Android og iPhone Duo. Styður iOS 16 og nýrri.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Sækja í App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Ókeypis að eilífu · Engar auglýsingar · 60+ tungumál · 100% einkamál</div>
           </div>
@@ -1148,12 +1180,13 @@
       <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
         <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
-        <div class="sticky-mobile-sub">iPhone & iPad • Ókeypis</div>
+        <div class="sticky-mobile-sub">iPhone, iPad & Android • Ókeypis</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

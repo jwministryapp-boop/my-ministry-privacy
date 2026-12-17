@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — Toepassing vir Jehovah se Getuies: Velddiens, Verslag en Gebiede</title>
-  <meta name="description" content="Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede." />
+  <meta name="description" content="Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede (iOS & Android)." />
   <meta name="keywords" content="JW Ministry, jehovah, getuienis, velddiens, verslag, tydhouer, pionier, ure, bybel, studie, kalender, herbesoek, gebiede, geestelike gewoontes, bybelleesrooster, legstuk, beplanner, notas" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="af_ZA" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — Toepassing vir Jehovah se Getuies: Velddiens, Verslag en Gebiede" />
-  <meta property="og:description" content="Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede." />
+  <meta property="og:description" content="Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede (iOS & Android)." />
   <meta property="og:url" content="https://jwministry.org/af/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/Afrikaans/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — Toepassing vir Jehovah se Getuies: Velddiens, Verslag en Gebiede" />
-  <meta name="twitter:description" content="Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede." />
+  <meta name="twitter:description" content="Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede (iOS & Android)." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/Afrikaans/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/af/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede.",
+    "description": "Gratis Jehovah se Getuies-toepassing vir iPhone en iPad: velddienstydhouer, maandelikse verslag, pionierure, kalender, Bybelleesskedule, geestelike gewoontes en gebiede (iOS & Android).",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Afrikaans/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -447,36 +450,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>App skerms</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Alle kenmerke</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Vergelyking</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ tale</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>Gereelde vrae</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privaatheid</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Ondersteuningsprojek</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">App skerms</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Alle kenmerke</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Vergelyking</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ tale</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">Gereelde vrae</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Privaatheid</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Ondersteuningsprojek</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Beskikbaar vir iPhone en iPad • Weergawe 2.3 • 60+ tale</span>
+          <span class="badge">Beskikbaar vir iPhone en iPad • Weergawe 2.3 • 60+ tale • Android</span>
           <h1>Velddiens, Pionier-ure, Gebiede en Bybellees</h1>
           <p class="lead">Gratis, 100% privaat toepassing vir Jehovah se Getuies op iPhone en iPad: regstreekse dienstydhouer met legstukke, maandelikse verslag, pionierkalender, huis-tot-huis-gebiede, herbesoeke, Bybelstudies, geestelike gewoontes en 'n Bybelleesskedule van 66 boeke.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Laai af op die App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Ondersteun die ontwikkelaar
-            </a>
-          </div>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4,9</strong> uit 100+ graderings in App Store & Google Play</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -499,7 +545,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Interface Tale</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Vanlyn en privaat data</div></div>
-          <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Inheemse SwiftUI-ontwerp</div></div>
+          <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">Inheemse SwiftUI-ontwerp</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Gratis, geen intekeninge nie</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Wys jou kamera om in die App Store oop te maak">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -610,7 +656,7 @@
           <h2>Ontwerp tot in die kleinste detail.</h2>
           <p>Die hoogtepunte van JW&nbsp;Ministry 2.3 - vinnig, kalm en bedagsaam gemaak vir Apple-toestelle.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Diensjaaroorsig</span><div class="ab-big-num">365</div></div><div><h3>Interaktiewe 365-dae aktiwiteit hittekaart</h3><p>Sien jou hele jaar van diens in 'n oogopslag, kompleet met kredieture en jaarlikse pionierstotale.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Breër ondersteuning</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad en iPhone Duo</h3><p>Weer beskikbaar op meer toestelle met inheemse Dynamic Island, Live Activities, en opvoubare uitlegte.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Interface Tale</span><div class="ab-big-num">60+</div></div><div><h3>Werklik globale lokalisering</h3><p>Byna twee keer soveel tale as alternatiewe. Legstukke en waarskuwings pas outomaties by jou toestel.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Op-toestel en vanlyn</span><div class="ab-big-num">100%</div></div><div><h3>Privaat deur ontwerp</h3><p>Geen rekeninge, geen eksterne bedieners, geen spoorsnyers nie. 1-tik JSON + Foto's-rugsteun na iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Vir altyd. Geen advertensies nie.</span><div class="ab-big-num">Free</div></div><div><h3>Geen intekeninge of betaalmure nie</h3><p>Elke kenmerk - Geestelike Tuin, My Opdragte en Bybelleesskedule - is 100% gratis.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Diensjaaroorsig</span><div class="ab-big-num">365</div></div><div><h3>Interaktiewe 365-dae aktiwiteit hittekaart</h3><p>Sien jou hele jaar van diens in 'n oogopslag, kompleet met kredieture en jaarlikse pionierstotale.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Breër ondersteuning</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android en iPhone Duo</h3><p>Weer beskikbaar op meer toestelle met inheemse Dynamic Island, Live Activities, en opvoubare uitlegte.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Interface Tale</span><div class="ab-big-num">60+</div></div><div><h3>Werklik globale lokalisering</h3><p>Byna twee keer soveel tale as alternatiewe. Legstukke en waarskuwings pas outomaties by jou toestel.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Op-toestel en vanlyn</span><div class="ab-big-num">100%</div></div><div><h3>Privaat deur ontwerp</h3><p>Geen rekeninge, geen eksterne bedieners, geen spoorsnyers nie. 1-tik JSON + Foto's-rugsteun na iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Vir altyd. Geen advertensies nie.</span><div class="ab-big-num">Free</div></div><div><h3>Geen intekeninge of betaalmure nie</h3><p>Elke kenmerk - Geestelike Tuin, My Opdragte en Bybelleesskedule - is 100% gratis.</p></div></article></div>
       </div>
     </section>
 
@@ -667,7 +713,7 @@
             <span class="feat-kicker">Privaatheid op die toestel • iCloud-rugsteun</span>
           </div>
           <h3>100% privaatheid op die toestel en volledige rugsteun</h3>
-          <p>Geen registrasie, geen rekeninge, geen eksterne bedieners en geen ontledings nie. Alle rekords en gebiedfoto's bly plaaslik op jou iPhone/iPad, met onmiddellike rugsteunuitvoer en herstel na iCloud Drive of lêers.</p>
+          <p>Geen registrasie, geen rekeninge, geen eksterne bedieners en geen ontledings nie. Alle rekords en gebiedfoto's bly plaaslik op jou iOS & Android, met onmiddellike rugsteunuitvoer en herstel na iCloud Drive of lêers.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -683,7 +729,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>iOS 16+ Ondersteuning & «My Opdragte»:</strong> weer beskikbaar op meer toestelle; Tuisskerm wys tot 3 komende opdragte (midweek, naweek, plus nuwe «Ander»-kategorie vir persoonlike take), en timerpille (+ / −) is onmiddellik van toepassing.</li>
+            <li><strong>iOS 16+ & Android Ondersteuning & «My Opdragte»:</strong> weer beskikbaar op meer toestelle; Tuisskerm wys tot 3 komende opdragte (midweek, naweek, plus nuwe «Ander»-kategorie vir persoonlike take), en timerpille (+ / −) is onmiddellik van toepassing.</li>
             <li><strong>Diensjaaroorsig (365-dae hittekaart):</strong> interaktiewe 365-dae aktiwiteithittekaart met 'n gedetailleerde jaarlikse bedieningsopsomming.</li>
             <li><strong>«Kredieture» & Skoon Uitgewer Uitvoer:</strong> Volg kredieture wat ingesluit is by jaarlikse pionierstotale en afsonderlik in verslaguitvoere gelys, plus 'n skoon verslagformaat vir Uitgewers.</li>
             <li><strong>Territory Holding Period Tracker:</strong> outomatiese 2-week-terugstuurherinnering en een-tik-nootopruiming (terwyl adresse en «Moenie bel nie»-merke gehou word).</li>
@@ -1007,58 +1053,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Onafhanklike en advertensievrye projek</span>
             <h2>Ondersteun die ontwikkeling van JW&nbsp;Ministry</h2>
-            <p>JW&nbsp;Ministry word geskep en onderhou deur 'n onafhanklike ontwikkelaar vir persoonlike gebruik. Daar is geen advertensies, geen betaalde vlakke en geen intekeninge nie. As die toepassing jou bediening makliker maak, kan jy toekomstige iOS-opdaterings en Apple-ontwikkelaarlisensie-hernuwing ondersteun:</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Ondersteuning per kaart (wêreldwyd)</h3>
-              <p>Vinnige eenmalige wenk of maandelikse ondersteuning van enige land via Boosty of Patreon:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Ondersteuning op Boosty (kaarte / Apple Pay)</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Ondersteuning op Patreon</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Die beste manier om die app te ondersteun</h3>
+              <p class="support-lead">Gee 'n 5-ster-gradering in die App Store of Google Play — dit help ander verkondigers om JW&nbsp;Ministry te vind.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Ander betaalmetodes (Crypto · 0% fooi)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Onmiddellike oordrag direk na die ontwikkelaar se beursie:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (slegs TRC-20 / TRON-netwerk):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Gekopieer!" onclick="copyWalletText('usdt-addr', this)">Kopieer</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (TON-netwerk):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Gekopieer!" onclick="copyWalletText('ton-addr', this)">Kopieer</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">As jy wil help om die jaarlikse ontwikkelaarrekening-intekening te dek, stuur asseblief 'n e-pos:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Stuur 'n e-pos</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1093,9 +1125,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Jou bediening, op koers.</h2>
-            <p>Laai JW&nbsp;Ministry gratis af vir iPhone, iPad en iPhone Duo. Ondersteun iOS 16 en later.</p>
+            <p>Laai JW&nbsp;Ministry gratis af vir iPhone, iPad & Android en iPhone Duo. Ondersteun iOS 16 en later.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Laai af op die App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Vir ewig gratis · Geen advertensies · 60+ tale · 100% privaat</div>
           </div>
@@ -1148,12 +1180,13 @@
       <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
         <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
-        <div class="sticky-mobile-sub">iPhone & iPad • Gratis</div>
+        <div class="sticky-mobile-sub">iPhone, iPad & Android • Gratis</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

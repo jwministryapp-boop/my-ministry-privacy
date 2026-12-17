@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — App para sa mga Saksi ni Jehova: Field Service, Report at Teritoryo</title>
-  <meta name="description" content="Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo." />
+  <meta name="description" content="Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo (iOS & Android)." />
   <meta name="keywords" content="JW Ministry, jehova, saksi, paglilingkod sa larangan, ulat, timer, pioneer, oras, bibliya, pag-aaral, kalendaryo, pagbisita muli, teritoryo, espirituwal na gawi, iskedyul ng pagbabasa ng bibliya, widget, planner, mga tala" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="fil_PH" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — App para sa mga Saksi ni Jehova: Field Service, Report at Teritoryo" />
-  <meta property="og:description" content="Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo." />
+  <meta property="og:description" content="Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo (iOS & Android)." />
   <meta property="og:url" content="https://jwministry.org/fil/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/Filipino/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — App para sa mga Saksi ni Jehova: Field Service, Report at Teritoryo" />
-  <meta name="twitter:description" content="Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo." />
+  <meta name="twitter:description" content="Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo (iOS & Android)." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/Filipino/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/fil/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo.",
+    "description": "Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo (iOS & Android).",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Filipino/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -447,36 +450,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>Mga Screen ng App</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Lahat ng Mga Tampok</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Paghahambing</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Wika</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Pagkapribado</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Proyekto ng Suporta</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">Mga Screen ng App</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Lahat ng Mga Tampok</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Paghahambing</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ Wika</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">FAQ</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Pagkapribado</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Proyekto ng Suporta</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Available para sa iPhone at iPad • Bersyon 2.3 • 60+ Wika</span>
+          <span class="badge">Available para sa iPhone at iPad • Bersyon 2.3 • 60+ Wika • Android</span>
           <h1>Field Service, Pioneer Hours, Teritoryo at Pagbabasa ng Bibliya</h1>
           <p class="lead">Libre, 100% pribadong app para sa mga Saksi ni Jehova sa iPhone at iPad: live service timer na may mga widget, buwanang ulat, kalendaryo ng mga pioneer, mga teritoryo sa bahay-bahay, mga pagdalaw-muli, pag-aaral sa Bibliya, espirituwal na mga gawi, at 66-aklat na iskedyul ng pagbabasa ng Bibliya.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               I-download sa App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Suportahan ang Developer
-            </a>
-          </div>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4.9</strong> mula sa 100+ rating sa App Store at Google Play</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -499,7 +545,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Mga Wika sa Interface</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Offline at Pribadong Data</div></div>
-          <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Native SwiftUI Design</div></div>
+          <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">Native SwiftUI Design</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Libre, Walang Subscription</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Ituro ang iyong camera para buksan sa App Store">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -610,7 +656,7 @@
           <h2>Dinisenyo hanggang sa pinakamaliit na detalye.</h2>
           <p>Ang mga highlight ng JW&nbsp;Ministry 2.3 — mabilis, mahinahon, at maingat na ginawa para sa mga Apple device.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Pangkalahatang-ideya ng Taon ng Serbisyo</span><div class="ab-big-num">365</div></div><div><h3>Interactive na 365-araw na heatmap ng aktibidad</h3><p>Tingnan ang iyong buong taon ng paglilingkod sa isang sulyap, kumpleto sa Mga Oras ng Kredito at mga taunang kabuuan ng pioneer.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Mas malawak na Suporta</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad at iPhone Duo</h3><p>Available muli sa mas maraming device gamit ang native Dynamic Island, Mga Live na Aktibidad, at mga foldable na layout.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Mga Wika sa Interface</span><div class="ab-big-num">60+</div></div><div><h3>Tunay na global na lokalisasyon</h3><p>Halos doble ang dami ng mga wika kaysa sa mga alternatibo. Awtomatikong tumutugma ang mga widget at alerto sa iyong device.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">On-Device at Offline</span><div class="ab-big-num">100%</div></div><div><h3>Pribado ayon sa disenyo</h3><p>Walang mga account, walang mga panlabas na server, walang mga tagasubaybay. 1-tap ang JSON + Photos backup sa iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Magpakailanman. Zero Ads.</span><div class="ab-big-num">Free</div></div><div><h3>Walang mga subscription o paywall</h3><p>Bawat feature — Spiritual Garden, My Assignment, at Bible Reading Schedule — ay 100% libre.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Pangkalahatang-ideya ng Taon ng Serbisyo</span><div class="ab-big-num">365</div></div><div><h3>Interactive na 365-araw na heatmap ng aktibidad</h3><p>Tingnan ang iyong buong taon ng paglilingkod sa isang sulyap, kumpleto sa Mga Oras ng Kredito at mga taunang kabuuan ng pioneer.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Mas malawak na Suporta</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android at iPhone Duo</h3><p>Available muli sa mas maraming device gamit ang native Dynamic Island, Mga Live na Aktibidad, at mga foldable na layout.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Mga Wika sa Interface</span><div class="ab-big-num">60+</div></div><div><h3>Tunay na global na lokalisasyon</h3><p>Halos doble ang dami ng mga wika kaysa sa mga alternatibo. Awtomatikong tumutugma ang mga widget at alerto sa iyong device.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">On-Device at Offline</span><div class="ab-big-num">100%</div></div><div><h3>Pribado ayon sa disenyo</h3><p>Walang mga account, walang mga panlabas na server, walang mga tagasubaybay. 1-tap ang JSON + Photos backup sa iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Magpakailanman. Zero Ads.</span><div class="ab-big-num">Free</div></div><div><h3>Walang mga subscription o paywall</h3><p>Bawat feature — Spiritual Garden, My Assignment, at Bible Reading Schedule — ay 100% libre.</p></div></article></div>
       </div>
     </section>
 
@@ -667,7 +713,7 @@
             <span class="feat-kicker">On-Device Privacy • iCloud Backup</span>
           </div>
           <h3>100% On-Device na Privacy at Mga Buong Backup</h3>
-          <p>Walang pagpaparehistro, walang account, walang panlabas na server, at zero analytics. Ang lahat ng mga talaan at mga larawan sa teritoryo ay nananatili nang lokal sa iyong iPhone/iPad, na may instant backup na pag-export at pag-restore sa iCloud Drive o Files.</p>
+          <p>Walang pagpaparehistro, walang account, walang panlabas na server, at zero analytics. Ang lahat ng mga talaan at mga larawan sa teritoryo ay nananatili nang lokal sa iyong iOS & Android, na may instant backup na pag-export at pag-restore sa iCloud Drive o Files.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -683,7 +729,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>Suporta sa iOS 16+ at «Aking Mga Assignment»:</strong> magagamit muli sa higit pang mga device; Ang home screen ay nagpapakita ng hanggang 3 paparating na takdang-aralin (kalagitnaan ng linggo, katapusan ng linggo, kasama ang bagong kategoryang «Iba pa» para sa mga personal na gawain), at ang mga timer pills (+ / −) ay nalalapat kaagad.</li>
+            <li><strong>Suporta sa iOS 16+ & Android at «Aking Mga Assignment»:</strong> magagamit muli sa higit pang mga device; Ang home screen ay nagpapakita ng hanggang 3 paparating na takdang-aralin (kalagitnaan ng linggo, katapusan ng linggo, kasama ang bagong kategoryang «Iba pa» para sa mga personal na gawain), at ang mga timer pills (+ / −) ay nalalapat kaagad.</li>
             <li><strong>Pangkalahatang-ideya ng Taon ng Serbisyo (365-Day Heatmap):</strong> interactive na 365-araw na heatmap ng aktibidad na may detalyadong taunang buod ng ministeryo.</li>
             <li><strong>«Mga Oras ng Kredito» at Malinis na Pag-export ng Publisher:</strong> subaybayan ang mga oras ng kredito na kasama sa mga taunang kabuuan ng pioneer at nakalista nang hiwalay sa mga pag-export ng ulat, kasama ang malinis na format ng ulat para sa Mga Publisher.</li>
             <li><strong>Tagasubaybay ng Panahon ng Paghawak ng Teritoryo:</strong> awtomatikong 2-linggong paalala sa pagbabalik at one-tap na paglilinis ng tala (habang pinapanatili ang mga address at mga markang «Huwag tumawag»).</li>
@@ -1007,58 +1053,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Independent at Ad-Free na Proyekto</span>
             <h2>Suportahan ang Pag-unlad ng JW&nbsp;Ministry</h2>
-            <p>Ang JW&nbsp;Ministry ay nilikha at pinananatili ng isang independiyenteng developer para sa personal na paggamit. Walang mga ad, walang bayad na tier, at walang mga subscription. Kung pinapadali ng app ang iyong ministeryo, maaari mong suportahan ang mga update sa iOS sa hinaharap at pag-renew ng lisensya ng Apple Developer:</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Suporta sa pamamagitan ng Card (Worldwide)</h3>
-              <p>Mabilis na isang beses na tip o buwanang suporta mula sa anumang bansa sa pamamagitan ng Boosty o Patreon:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Suporta sa Boosty (Mga Card / Apple Pay)</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Suporta sa Patreon</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Ang pinakamainam na paraan upang suportahan ang app</h3>
+              <p class="support-lead">Mag-iwan ng 5-star na rating sa App Store o Google Play — nakakatulong ito sa ibang mamamahayag na mahanap ang JW&nbsp;Ministry.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Iba pang paraan ng pagbabayad (Crypto · 0% na bayad)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Agad na paglipat nang direkta sa wallet ng developer:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (TRC-20 / TRON Network lang):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Kinopya!" onclick="copyWalletText('usdt-addr', this)">Kopyahin</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (TON Network):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Kinopya!" onclick="copyWalletText('ton-addr', this)">Kopyahin</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Kung nais mong tumulong sa taunang bayarin ng developer account, mangyaring mag-email:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Magpadala ng Email</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1093,9 +1125,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Ang iyong ministeryo, nasa landas.</h2>
-            <p>I-download ang JW&nbsp;Ministry nang libre para sa iPhone, iPad, at iPhone Duo. Sinusuportahan ang iOS 16 at mas bago.</p>
+            <p>I-download ang JW&nbsp;Ministry nang libre para sa iPhone, iPad & Android, at iPhone Duo. Sinusuportahan ang iOS 16 at mas bago.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> I-download sa App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Libre magpakailanman · Walang mga ad · 60+ wika · 100% pribado</div>
           </div>
@@ -1151,9 +1183,10 @@
         <div class="sticky-mobile-sub">iPhone at iPad • Libre</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

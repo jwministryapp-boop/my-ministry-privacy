@@ -5,7 +5,7 @@
   "name": "Türkçe",
   "flag": "🇹🇷",
   "title": "JW Ministry — Yehova'nın Şahitleri için uygulama: tarla hizmeti, rapor ve sahalar",
-  "description": "iPhone ve iPad için ücretsiz Yehova'nın Şahitleri uygulaması: sayaç, aylık rapor, öncü saatleri, takvim, Kutsal Kitap okuma programı, ruhi alışkanlıklar, sahalar ve tetkikler.",
+  "description": "iPhone ve iPad için ücretsiz Yehova'nın Şahitleri uygulaması: sayaç, aylık rapor, öncü saatleri, takvim, Kutsal Kitap okuma programı, ruhi alışkanlıklar, sahalar ve tetkikler (iOS & Android).",
   "keywords": "JW Ministry, yehova, şahitleri, tarla hizmeti, sahalar, rapor, öncü, saat, kutsal kitap, tetkik, tekrar ziyaret, takvim, zamanlayıcı, notlar",
   "nav_screens": "Ekranlar",
   "nav_features": "Özellikler",
@@ -13,7 +13,7 @@
   "nav_privacy": "Gizlilik",
   "nav_donate": "Destek Ol",
   "nav_faq": "SSS",
-  "badge": "iPhone ve iPad • Sürüm 2.3 • 60+ Dil",
+  "badge": "iPhone ve iPad • Sürüm 2.3 • 60+ Dil • Android",
   "hero_title": "Tarla hizmeti, rapor, öncülük, sahalar ve Kutsal Kitap okuma",
   "hero_sub": "iPhone ve iPad için ücretsiz ve gizli Yehova'nın Şahitleri uygulaması: widget'lı sayaç, aylık rapor, öncü takvimi, saha kartları, tekrar ziyaretler, Kutsal Kitap tetkikleri, ruhi alışkanlıklar ve okuma programı.",
   "cta_appstore": "App Store'dan İndir",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Arayüz Dili",
   "stat_2_val": "100%",
   "stat_2_lbl": "Yerel ve Gizli",
-  "stat_3_val": "iPhone ve iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Yerel iOS Tasarımı",
   "stat_4_val": "0 Reklam",
   "stat_4_lbl": "Tamamen Ücretsiz",
@@ -111,7 +111,7 @@
     [
       "",
       "%100 Cihaz İçi Gizlilik ve iCloud Yedekleme",
-      "Kayıt yok, dış sunucu yok. Tüm kayıtlar ve saha fotoğrafları yalnızca iPhone/iPad'inizde kalır ve iCloud Drive'a yedeklenir."
+      "Kayıt yok, dış sunucu yok. Tüm kayıtlar ve saha fotoğrafları yalnızca iOS & Android'inizde kalır ve iCloud Drive'a yedeklenir."
     ]
   ],
   "lang_sec_title": "35'ten Fazla Dile Tamamen Çevrildi",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. %100 Yerel Cihaz İçi Depolama ve Üçüncü Taraf Paylaşımı Yok",
     "s2_ul": [
-      "Tüm veriler <strong>yalnızca iPhone, iPad veya Android'inizde</strong> güvenli iOS / iPadOS / Android depolama konteynerinde saklanır.",
+      "Tüm veriler <strong>yalnızca iPhone, iPad & Android veya Android'inizde</strong> güvenli iOS / iPadOS / Android depolama konteynerinde saklanır.",
       "Uygulama <strong>kayıt gerektirmez</strong> ve kullanıcı hesabı gerektirmez.",
       "Geliştiricinin kayıtlarınıza <strong>erişimi</strong> yoktur, hiçbir analiz veya konum verisi toplamaz ve herhangi bir veriyi harici sunucularla veya üçüncü taraflarla <strong>asla iletmez veya paylaşmaz</strong>."
     ],
@@ -425,7 +425,7 @@
   },
   "wn_title_23": "Sürüm 2.3'teki Yenilikler (2.1–2.2 dahil)",
   "wn_items_23": [
-    "<strong>iOS 16+ Desteği ve «Ödevlerim»:</strong> yine daha fazla cihazda mevcut; Ana ekran yaklaşan 3 ödevi gösterir (hafta ortası, hafta sonu artı kişisel görevler için yeni \"Diğer\" kategorisi) ve zamanlayıcı hapları (+ / −) hemen uygulanır.",
+    "<strong>iOS 16+ & Android Desteği ve «Ödevlerim»:</strong> yine daha fazla cihazda mevcut; Ana ekran yaklaşan 3 ödevi gösterir (hafta ortası, hafta sonu artı kişisel görevler için yeni \"Diğer\" kategorisi) ve zamanlayıcı hapları (+ / −) hemen uygulanır.",
     "<strong>Hizmet Yılına Genel Bakış (365 Günlük Isı Haritası):</strong> Ayrıntılı yıllık bakanlık özetini içeren etkileşimli 365 günlük aktivite ısı haritası.",
     "<strong>«Kredi Saatleri» ve Temiz Yayıncı Dışa Aktarımı:</strong> öncü yıllık toplamlara dahil edilen ve rapor dışa aktarımlarında ayrı olarak listelenen kredi saatlerinin yanı sıra Yayıncılar için temiz bir rapor formatını izleyin.",
     "<strong>Bölge Bekletme Dönemi Takibi:</strong> 2 haftalık otomatik iade hatırlatıcısı ve tek dokunuşla not temizleme (adresleri ve \"Arama\" işaretlerini korurken).",
@@ -447,7 +447,7 @@
     "hm_less": "Daha az",
     "hm_more": "Daha Fazla",
     "cta_h2": "Bakanlığınız yolunda.",
-    "cta_p": "JW Minister'ı iPhone, iPad ve iPhone Duo için ücretsiz indirin. iOS 16 ve sonraki sürümleri destekler.",
+    "cta_p": "JW Minister'ı iPhone, iPad & Android ve iPhone Duo için ücretsiz indirin. iOS 16 ve sonraki sürümleri destekler.",
     "cta_meta": "Sonsuza kadar ücretsiz · Reklamsız · 60+ dil · %100 özel",
     "cta_qr_lbl": "İndirmek için tarayın",
     "bento_head_t": "En küçük ayrıntısına kadar tasarlandı.",
@@ -462,9 +462,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Daha Geniş Destek",
-        "iPhone, iPad ve iPhone Duo",
+        "iPhone, iPad & Android ve iPhone Duo",
         "Yerel Dinamik Ada, Canlı Etkinlikler ve katlanabilir düzenlerle yeniden daha fazla cihazda kullanılabilir."
       ],
       [
@@ -567,5 +567,10 @@
     "a_l3": "Tekrar ziyaret",
     "vs_kicker": "ÖNCE & SONRA",
     "vs_title": "Kağıt Defter vs JW Bakanlığı"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> · App Store ve Google Play'de 100+ değerlendirme",
+  "support_rate_title": "Uygulamayı desteklemenin en iyi yolu",
+  "support_rate_desc": "App Store veya Google Play'de 5 yıldız verin — bu, diğer müjdecilerin JW Ministry'yi bulmasına yardımcı olur.",
+  "support_dev_desc": "Yıllık geliştirici hesabı aboneliğine katkıda bulunmak isterseniz lütfen e-posta gönderin:",
+  "support_email_btn": "E-posta Gönder"
 }

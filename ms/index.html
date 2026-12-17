@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — Aplikasi untuk Saksi-Saksi Yehuwa: Perkhidmatan Lapangan, Laporan & Wilayah</title>
-  <meta name="description" content="Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone & iPad: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah." />
+  <meta name="description" content="Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone, iPad & Android: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah." />
   <meta name="keywords" content="Kementerian JW, jehovah, saksi, dinas lapangan, laporan, pemasa, perintis, jam, Alkitab, belajar, kalendar, lawatan kembali, wilayah, tabiat rohani, jadual membaca Alkitab, widget, perancang, nota" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="ms_MY" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — Aplikasi untuk Saksi-Saksi Yehuwa: Perkhidmatan Lapangan, Laporan & Wilayah" />
-  <meta property="og:description" content="Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone & iPad: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah." />
+  <meta property="og:description" content="Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone, iPad & Android: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah." />
   <meta property="og:url" content="https://jwministry.org/ms/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/English/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — Aplikasi untuk Saksi-Saksi Yehuwa: Perkhidmatan Lapangan, Laporan & Wilayah" />
-  <meta name="twitter:description" content="Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone & iPad: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah." />
+  <meta name="twitter:description" content="Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone, iPad & Android: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/English/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/ms/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone & iPad: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah.",
+    "description": "Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone, iPad & Android: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah.",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/English/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -447,36 +450,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>Skrin Apl</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Semua Ciri</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Perbandingan</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Bahasa</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>Soalan Lazim</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privasi</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Projek Sokongan</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">Skrin Apl</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Semua Ciri</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Perbandingan</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ Bahasa</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">Soalan Lazim</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Privasi</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Projek Sokongan</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Tersedia untuk iPhone & iPad • Versi 2.3 • 60+ Bahasa</span>
+          <span class="badge">Tersedia untuk iPhone, iPad & Android • Versi 2.3 • 60+ Bahasa</span>
           <h1>Perkhidmatan Lapangan, Waktu Perintis, Wilayah & Pembacaan Bible</h1>
           <p class="lead">Apl peribadi 100% percuma untuk Saksi-Saksi Yehuwa di iPhone dan iPad: pemasa perkhidmatan secara langsung dengan widget, laporan bulanan, kalendar perintis, wilayah dari rumah ke rumah, lawatan kembali, pembelajaran Bible, tabiat rohani dan jadual membaca Bible 66 buku.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Muat turun di App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Sokong Pembangun
-            </a>
-          </div>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4.9</strong> daripada 100+ penilaian di App Store & Google Play</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -499,7 +545,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Bahasa Antara Muka</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Data Luar Talian & Peribadi</div></div>
-          <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Reka Bentuk SwiftUI Asli</div></div>
+          <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">Reka Bentuk SwiftUI Asli</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Percuma, Tiada Langganan</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Halakan kamera anda untuk dibuka di App Store">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -610,7 +656,7 @@
           <h2>Direka hingga ke perincian terkecil.</h2>
           <p>Sorotan JW&nbsp;Ministry 2.3 — pantas, tenang dan direka dengan teliti untuk peranti Apple.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Gambaran Keseluruhan Tahun Perkhidmatan</span><div class="ab-big-num">365</div></div><div><h3>Peta haba aktiviti 365 hari interaktif</h3><p>Lihat sepanjang tahun perkhidmatan anda sepintas lalu, lengkap dengan Waktu Kredit dan jumlah tahunan perintis.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Sokongan Lebih Luas</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad & iPhone Duo</h3><p>Tersedia pada lebih banyak peranti lagi dengan Pulau Dinamik asli, Aktiviti Langsung dan reka letak boleh lipat.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Bahasa Antara Muka</span><div class="ab-big-num">60+</div></div><div><h3>Penyetempatan yang benar-benar global</h3><p>Hampir dua kali lebih banyak bahasa daripada bahasa alternatif. Widget dan makluman sepadan dengan peranti anda secara automatik.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Dalam Peranti & Luar Talian</span><div class="ab-big-num">100%</div></div><div><h3>Persendirian mengikut reka bentuk</h3><p>Tiada akaun, tiada pelayan luaran, sifar penjejak. 1-ketik sandaran JSON + Foto ke iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Selamanya. Iklan Sifar.</span><div class="ab-big-num">Free</div></div><div><h3>Tiada langganan atau paywall</h3><p>Setiap ciri — Taman Rohani, Tugasan Saya dan Jadual Pembacaan Bible — adalah 100% percuma.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Gambaran Keseluruhan Tahun Perkhidmatan</span><div class="ab-big-num">365</div></div><div><h3>Peta haba aktiviti 365 hari interaktif</h3><p>Lihat sepanjang tahun perkhidmatan anda sepintas lalu, lengkap dengan Waktu Kredit dan jumlah tahunan perintis.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Sokongan Lebih Luas</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android & iPhone Duo</h3><p>Tersedia pada lebih banyak peranti lagi dengan Pulau Dinamik asli, Aktiviti Langsung dan reka letak boleh lipat.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Bahasa Antara Muka</span><div class="ab-big-num">60+</div></div><div><h3>Penyetempatan yang benar-benar global</h3><p>Hampir dua kali lebih banyak bahasa daripada bahasa alternatif. Widget dan makluman sepadan dengan peranti anda secara automatik.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Dalam Peranti & Luar Talian</span><div class="ab-big-num">100%</div></div><div><h3>Persendirian mengikut reka bentuk</h3><p>Tiada akaun, tiada pelayan luaran, sifar penjejak. 1-ketik sandaran JSON + Foto ke iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Selamanya. Iklan Sifar.</span><div class="ab-big-num">Free</div></div><div><h3>Tiada langganan atau paywall</h3><p>Setiap ciri — Taman Rohani, Tugasan Saya dan Jadual Pembacaan Bible — adalah 100% percuma.</p></div></article></div>
       </div>
     </section>
 
@@ -667,7 +713,7 @@
             <span class="feat-kicker">Privasi Pada Peranti • Sandaran iCloud</span>
           </div>
           <h3>100% Privasi Pada Peranti & Sandaran Penuh</h3>
-          <p>Tiada pendaftaran, tiada akaun, tiada pelayan luaran dan analisis sifar. Semua rekod dan foto wilayah kekal setempat pada iPhone/iPad anda, dengan eksport sandaran segera & pulihkan ke iCloud Drive atau Files.</p>
+          <p>Tiada pendaftaran, tiada akaun, tiada pelayan luaran dan analisis sifar. Semua rekod dan foto wilayah kekal setempat pada iOS & Android anda, dengan eksport sandaran segera & pulihkan ke iCloud Drive atau Files.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -683,7 +729,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>Sokongan iOS 16+ & «Tugas Saya»:</strong> tersedia pada lebih banyak peranti lagi; Skrin utama menunjukkan sehingga 3 tugasan akan datang (pertengahan minggu, hujung minggu, serta kategori «Lain» baharu untuk tugasan peribadi) dan pil pemasa (+ / −) dikenakan serta-merta.</li>
+            <li><strong>Sokongan iOS 16+ & Android & «Tugas Saya»:</strong> tersedia pada lebih banyak peranti lagi; Skrin utama menunjukkan sehingga 3 tugasan akan datang (pertengahan minggu, hujung minggu, serta kategori «Lain» baharu untuk tugasan peribadi) dan pil pemasa (+ / −) dikenakan serta-merta.</li>
             <li><strong>Gambaran Keseluruhan Tahun Perkhidmatan (Peta Haba 365 Hari):</strong> peta haba aktiviti 365 hari interaktif dengan ringkasan kementerian tahunan yang terperinci.</li>
             <li><strong>«Jam Kredit» & Eksport Penerbit Bersih:</strong> jejak jam kredit yang disertakan dalam jumlah tahunan perintis dan disenaraikan secara berasingan dalam eksport laporan, serta format laporan bersih untuk Penerbit.</li>
             <li><strong>Penjejak Tempoh Pegangan Wilayah:</strong> peringatan pemulangan 2 minggu automatik dan pembersihan nota satu ketik (sambil menyimpan alamat dan tanda «Jangan panggil»).</li>
@@ -702,7 +748,7 @@
             <li>1-leret penukaran mana-mana sesi kementerian Kalendar yang dijadualkan terus ke dalam entri Laporan bulanan.</li>
             <li>Carian segera mengikut alamat jalan atau nama penduduk di seluruh Wilayah, serta 10 tema warna untuk kad wilayah.</li>
             <li>Sokongan Tahun Perkhidmatan Akan Datang (2026–2027) dalam tab Laporan dengan ringkasan baki tahunan yang kemas.</li>
-            <li>Pengoptimuman penuh untuk keluaran iOS & iPadOS terkini dan perlindungan sandaran pada peranti yang dipertingkatkan.</li>
+            <li>Pengoptimuman penuh untuk keluaran iOS, iPadOS & Android terkini dan perlindungan sandaran pada peranti yang dipertingkatkan.</li>
           </ul>
         </div>
       </div>
@@ -880,7 +926,7 @@
         <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
       </div>
           <p>Kekalkan senarai terperinci pelajar Bible anda bersama dengan penerbitan pengajian semasa mereka (seperti 'Nikmati Kehidupan Selamanya!'), nombor pelajaran, dan bahagian. Lampirkan pelajar terus ke sesi pemasa anda supaya kiraan pengajian bulanan anda sentiasa tepat. Dibina secara asli dengan SwiftUI untuk model iPhone dan iPad terbaharu, JW&nbsp;Ministry ialah alternatif moden yang ideal untuk apl yang dihentikan seperti ServicePlanner, MyTime, NW Publisher, My Service & Bible, Pembantu Khidmat Lapangan dan Pembantu Kementerian.</p>
-          <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Jejaki pelajaran yang tepat dalam 'Nikmati Kehidupan Selamanya!' bagi setiap pelajar</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dibina secara asli untuk iOS & iPadOS dengan Dynamic Island & Mod Gelap OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Penggantian moden yang lengkap untuk apl ServicePlanner & MyTime legasi</span></li></ul>
+          <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Jejaki pelajaran yang tepat dalam 'Nikmati Kehidupan Selamanya!' bagi setiap pelajar</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Dibina secara asli untuk iOS, iPadOS & Android dengan Dynamic Island & Mod Gelap OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Penggantian moden yang lengkap untuk apl ServicePlanner & MyTime legasi</span></li></ul>
         </article>
         </div>
                 <div class="seo-spotlight-wrap">
@@ -1007,58 +1053,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Projek Bebas & Tanpa Iklan</span>
             <h2>Sokong Pembangunan Kementerian JW</h2>
-            <p>JW&nbsp;Ministry dicipta dan diselenggara oleh pembangun bebas untuk kegunaan peribadi. Tiada iklan, tiada peringkat berbayar dan tiada langganan. Jika apl memudahkan perkhidmatan anda, anda boleh menyokong kemas kini iOS masa hadapan dan pembaharuan lesen Pembangun Apple:</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Sokongan melalui Kad (Seluruh Dunia)</h3>
-              <p>Petua sekali sahaja atau sokongan bulanan dari mana-mana negara melalui Boosty atau Patreon:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Sokongan pada Boosty (Kad / Apple Pay)</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Sokongan pada Patreon</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Cara terbaik untuk menyokong aplikasi ini</h3>
+              <p class="support-lead">Tinggalkan penilaian 5 bintang di App Store atau Google Play — ini membantu penyiar lain menemui JW&nbsp;Ministry.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Kaedah pembayaran lain (Crypto · yuran 0%)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Pemindahan segera terus ke dompet pembangun:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (Rangkaian TRC-20 / TRON sahaja):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="disalin!" onclick="copyWalletText('usdt-addr', this)">salin</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (Rangkaian TON):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="disalin!" onclick="copyWalletText('ton-addr', this)">salin</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Jika anda ingin membantu menampung langganan tahunan akaun pembangun, sila hantarkan e-mel:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Hantar E-mel</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1093,9 +1125,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Kementerian anda, di landasan yang betul.</h2>
-            <p>Muat turun JW&nbsp;Ministry percuma untuk iPhone, iPad dan iPhone Duo. Menyokong iOS 16 dan lebih baru.</p>
+            <p>Muat turun JW&nbsp;Ministry percuma untuk iPhone, iPad & Android dan iPhone Duo. Menyokong iOS 16 dan lebih baru.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Muat turun di App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Percuma selamanya · Tiada iklan · 60+ bahasa · 100% peribadi</div>
           </div>
@@ -1148,12 +1180,13 @@
       <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
         <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
-        <div class="sticky-mobile-sub">iPhone & iPad • Percuma</div>
+        <div class="sticky-mobile-sub">iPhone, iPad & Android • Percuma</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

@@ -5,7 +5,7 @@
   "name": "Română",
   "flag": "🇷🇴",
   "title": "JW Ministry — Aplicație pentru Martorii lui Iehova: predicare, raport și teritorii",
-  "description": "Aplicație gratuită pentru Martorii lui Iehova pe iPhone și iPad: cronometru, raport lunar, ore pionier, calendar, program de citire a Bibliei, obiceiuri spirituale și teritorii.",
+  "description": "Aplicație gratuită pentru Martorii lui Iehova pe iPhone și iPad: cronometru, raport lunar, ore pionier, calendar, program de citire a Bibliei, obiceiuri spirituale și teritorii (iOS & Android).",
   "keywords": "JW Ministry, martorii, iehova, predicare, raport, teritorii, pionier, ore, biblie, studiu, vizită ulterioară, calendar, cronometru, planificator, note",
   "nav_screens": "Capturi",
   "nav_features": "Funcții",
@@ -13,7 +13,7 @@
   "nav_privacy": "Confidențialitate",
   "nav_donate": "Susține",
   "nav_faq": "Întrebări",
-  "badge": "Disponibil pentru iPhone și iPad • Versiunea 2.3 • 60+ Limbi",
+  "badge": "Disponibil pentru iPhone și iPad • Versiunea 2.3 • 60+ Limbi • Android",
   "hero_title": "Predicare, raport, pionierat, teritorii și citirea Bibliei",
   "hero_sub": "Aplicație gratuită și privată pentru Martorii lui Iehova pe iPhone și iPad: cronometru cu widgeturi, raport lunar, calendar de pionier, fișe de teritorii, vizite ulterioare, studii biblice, obiceiuri spirituale și program de citire a Bibliei.",
   "cta_appstore": "Descarcă din App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Limbi de interfață",
   "stat_2_val": "100%",
   "stat_2_lbl": "Date offline și private",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Design nativ SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Gratuit, fără abonamente",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% confidențialitate pe dispozitiv și copii de rezervă complete",
-      "Fără înregistrare, fără conturi, fără servere externe și fără analize. Toate înregistrările și fotografiile din teritoriu rămân local pe iPhone/iPad-ul dvs., cu export și restaurare instantanee de backup în iCloud Drive sau Files."
+      "Fără înregistrare, fără conturi, fără servere externe și fără analize. Toate înregistrările și fotografiile din teritoriu rămân local pe iOS & Android-ul dvs., cu export și restaurare instantanee de backup în iCloud Drive sau Files."
     ]
   ],
   "lang_sec_title": "Tradusă complet în peste 35 de limbi",
@@ -185,7 +185,7 @@
     ],
     [
       "Progresul studenților în Biblie și înlocuirea modernă a iOS pentru aplicațiile vechi",
-      "Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime."
+      "Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone, iPad and Android models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime."
     ]
   ],
   "seo_tags_title": "Căutări frecvente despre serviciul pe teren:",
@@ -361,7 +361,7 @@
     ],
     "s2_t": "2. Stocare 100% locală pe dispozitiv și fără partajare terță parte",
     "s2_ul": [
-      "Toate datele sunt stocate <strong>exclusiv pe iPhone, iPad sau Android</strong> în containerul de stocare securizat iOS / iPadOS / Android.",
+      "Toate datele sunt stocate <strong>exclusiv pe iPhone, iPad & Android sau Android</strong> în containerul de stocare securizat iOS / iPadOS / Android.",
       "Aplicația necesită <strong>nicio înregistrare</strong> și niciun cont de utilizator.",
       "Dezvoltatorul nu are <strong>acces</strong> la înregistrările dvs., nu colectează date de analiză sau locație și nu <strong>nu transmite sau partajează niciodată</strong> date cu servere externe sau terțe părți."
     ],
@@ -441,7 +441,7 @@
   },
   "wn_title_23": "Ce este nou în versiunea 2.3 (inclusiv 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Asistență iOS 16+ și „Tesiunile mele”:</strong> disponibil din nou pe mai multe dispozitive; Ecranul de pornire afișează până la 3 sarcini viitoare (la mijlocul săptămânii, weekend, plus noua categorie „Altele” pentru sarcini personale), iar pastilele de cronometru (+ / −) se aplică imediat.",
+    "<strong>Asistență iOS 16+ & Android și „Tesiunile mele”:</strong> disponibil din nou pe mai multe dispozitive; Ecranul de pornire afișează până la 3 sarcini viitoare (la mijlocul săptămânii, weekend, plus noua categorie „Altele” pentru sarcini personale), iar pastilele de cronometru (+ / −) se aplică imediat.",
     "<strong>Prezentare generală a anului de serviciu (Hartă termică 365 de zile):</strong> hartă termică interactivă de 365 de zile cu un rezumat anual detaliat al ministerului.",
     "<strong>„Ore de credit” și Export Clean Publisher:</strong> urmăriți orele de credit incluse în totalurile anuale de pionier și listate separat în exporturile de rapoarte, plus un format de raport curat pentru editori.",
     "<strong>Monitorizarea perioadei de deținere a teritoriului:</strong> memento automat de retur de 2 săptămâni și curățarea notelor cu o singură atingere (în timp ce se păstrează adresele și marcajele „Nu suna”).",
@@ -463,7 +463,7 @@
     "hm_less": "Mai puțin",
     "hm_more": "Mai mult",
     "cta_h2": "Ministerul tău, pe drumul cel bun.",
-    "cta_p": "Descărcați JW Ministry gratuit pentru iPhone, iPad și iPhone Duo. Suportă iOS 16 și versiuni ulterioare.",
+    "cta_p": "Descărcați JW Ministry gratuit pentru iPhone, iPad & Android și iPhone Duo. Suportă iOS 16 și versiuni ulterioare.",
     "cta_meta": "Gratuit pentru totdeauna · Fără reclame · Peste 35 de limbi · 100% privat",
     "cta_qr_lbl": "Scanează pentru a descărca",
     "bento_head_t": "Conceput până la cel mai mic detaliu.",
@@ -478,9 +478,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Suport mai larg",
-        "iPhone, iPad și iPhone Duo",
+        "iPhone, iPad & Android și iPhone Duo",
         "Disponibil din nou pe mai multe dispozitive cu Dynamic Island nativ, Activități live și aspecte pliabile."
       ],
       [
@@ -583,5 +583,10 @@
     "a_l3": "Vizită de întoarcere",
     "vs_kicker": "ÎNAINTE ȘI DUPĂ",
     "vs_title": "Caiet de hârtie vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> din peste 100 de evaluări în App Store și Google Play",
+  "support_rate_title": "Cel mai bun mod de a susține aplicația",
+  "support_rate_desc": "Lasă o evaluare de 5 stele în App Store sau Google Play — îi ajută pe alți vestitori să descopere JW Ministry.",
+  "support_dev_desc": "Dacă dorești să ajuți la acoperirea abonamentului anual al contului de dezvoltator, trimite un e-mail:",
+  "support_email_btn": "Trimite e-mail"
 }

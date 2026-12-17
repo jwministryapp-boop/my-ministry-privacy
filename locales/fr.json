@@ -5,7 +5,7 @@
   "name": "Français",
   "flag": "🇫🇷",
   "title": "JW Ministry — App pour Témoins de Jéhovah : prédication, rapport et territoires",
-  "description": "App gratuite pour Témoins de Jéhovah sur iPhone et iPad : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires.",
+  "description": "App gratuite pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires.",
   "keywords": "JW Ministry, temoins, jehovah, prédication, territoires, rapport, pionnier, heures, bible, cours, nouvelle visite, calendrier, chrono, habitudes spirituelles, widget, notes",
   "nav_screens": "Captures",
   "nav_features": "Fonctionnalités",
@@ -13,16 +13,16 @@
   "nav_privacy": "Confidentialité",
   "nav_donate": "Soutenir",
   "nav_faq": "FAQ",
-  "badge": "Disponible sur iPhone & iPad • Version 2.3 • 60+ Langues",
+  "badge": "Disponible sur iPhone, iPad & Android • Version 2.3 • 60+ Langues",
   "hero_title": "Prédication, rapport, pionnier, territoires et lecture de la Bible",
-  "hero_sub": "App gratuite et privée pour Témoins de Jéhovah sur iPhone et iPad : chronomètre avec widgets, rapport mensuel, calendrier de pionnier, territoires, nouvelles visites, cours bibliques, habitudes spirituelles et programme de lecture biblique.",
+  "hero_sub": "App gratuite et privée pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre avec widgets, rapport mensuel, calendrier de pionnier, territoires, nouvelles visites, cours bibliques, habitudes spirituelles et programme de lecture biblique.",
   "cta_appstore": "Télécharger sur l'App Store",
   "cta_donate": "Soutenir le développeur",
   "stat_1_val": "60+",
   "stat_1_lbl": "Langues disponibles",
   "stat_2_val": "100%",
   "stat_2_lbl": "Local & Privé",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Design natif iOS",
   "stat_4_val": "0 Publicité",
   "stat_4_lbl": "Gratuit, sans abonnement",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "Confidentialité 100 % locale & Sauvegarde iCloud",
-      "Aucun compte ni serveur externe. Toutes vos données restent sur votre iPhone/iPad."
+      "Aucun compte ni serveur externe. Toutes vos données restent sur votre iOS & Android."
     ]
   ],
   "lang_sec_title": "Entièrement traduit dans plus de 35 langues",
@@ -141,7 +141,7 @@
       "Uniquement dans la mémoire interne de votre iPhone ou iPad. Aucune donnée n'est transmise à des serveurs externes."
     ],
     [
-      "Comment transférer mes données vers un nouvel iPhone ?",
+      "Comment transférer mes données vers un nouveau téléphone ?",
       "Dans l'onglet Réglages, touchez l'icône de nuage avec une flèche vers le haut pour exporter votre sauvegarde vers iCloud Drive, puis restaurez-la sur votre nouvel appareil."
     ],
     [
@@ -181,7 +181,7 @@
     ],
     [
       "Cours bibliques et alternative moderne à ServicePlanner / MyTime",
-      "Suivez la progression de chaque étudiant dans le livre « Vivez pour toujours ! » (leçon et section). Compatible Dynamic Island, widgets iOS et mode sombre OLED sur iPhone et iPad."
+      "Suivez la progression de chaque étudiant dans le livre « Vivez pour toujours ! » (leçon et section). Compatible Dynamic Island, widgets iOS et mode sombre OLED sur iPhone, iPad et Android."
     ]
   ],
   "seo_tags_title": "Recherches fréquentes autour du ministère :",
@@ -282,7 +282,7 @@
     ]
   ],
   "nav_comp": "Comparatif",
-  "sticky_sub": "iPhone & iPad • Gratuit",
+  "sticky_sub": "iPhone, iPad & Android • Gratuit",
   "feature_badges": [
     "Chronomètre • Live Activities",
     "Cours Bibliques • Progression",
@@ -315,7 +315,7 @@
     ],
     [
       "Suivi précis des leçons du livre « Vivez pour toujours ! »",
-      "Conçu pour iPhone et iPad avec Dynamic Island et mode OLED",
+      "Conçu pour iPhone, iPad et Android avec Dynamic Island et mode OLED",
       "Alternative moderne aux anciennes applications ServicePlanner et MyTime"
     ]
   ],
@@ -357,7 +357,7 @@
     ],
     "s2_t": "2. Stockage 100 % local et aucun partage avec des tiers",
     "s2_ul": [
-      "Toutes les données sont conservées <strong>uniquement en local sur votre iPhone, iPad ou Android</strong> dans le conteneur sécurisé d'iOS / iPadOS / Android.",
+      "Toutes les données sont conservées <strong>uniquement en local sur votre iPhone, iPad & Android ou Android</strong> dans le conteneur sécurisé d'iOS / iPadOS / Android.",
       "L'Application <strong>ne nécessite aucune inscription</strong> ni création de compte.",
       "Le développeur <strong>n'a aucun accès</strong> à vos données, ne collecte aucune statistique ni géolocalisation, et <strong>ne transmet jamais</strong> vos informations à des serveurs externes ou à des tiers."
     ],
@@ -381,7 +381,7 @@
   ],
   "bible_page": {
     "title": "6 plans de lecture de la Bible et habitudes spirituelles | JW Ministry",
-    "desc": "Programme quotidien de lecture de la Bible sur iPhone et iPad : les 66 livres, 6 options (classique, chronologique et plus), estimation de fin et intégration JW Library.",
+    "desc": "Programme quotidien de lecture de la Bible sur iPhone, iPad et Android : les 66 livres, 6 options (classique, chronologique et plus), estimation de fin et intégration JW Library.",
     "h1": "Programme de lecture de la Bible et habitudes spirituelles",
     "intro": "Cochez chaque chapitre des 66 livres bibliques, choisissez parmi 6 parcours de lecture, suivez la date estimée de fin et ouvrez le chapitre suivant ou le texte du jour dans JW Library.",
     "routes_title": "6 parcours intégrés de lecture de la Bible",
@@ -437,7 +437,7 @@
   },
   "wn_title_23": "Quoi de neuf dans la version 2.3 (y compris 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Prise en charge iOS 16+ et « Mes affectations » :</strong> à nouveau disponible sur davantage d'appareils ; L'écran d'accueil affiche jusqu'à 3 missions à venir (en milieu de semaine, week-end, plus la nouvelle catégorie «Autre» pour les tâches personnelles) et les pilules de minuterie (+ / −) s'appliquent immédiatement.",
+    "<strong>Prise en charge iOS 16+ & Android et « Mes affectations » :</strong> à nouveau disponible sur davantage d'appareils ; L'écran d'accueil affiche jusqu'à 3 missions à venir (en milieu de semaine, week-end, plus la nouvelle catégorie «Autre» pour les tâches personnelles) et les pilules de minuterie (+ / −) s'appliquent immédiatement.",
     "<strong>Aperçu de l'année de service (carte thermique de 365 jours) :</strong> carte thermique interactive des activités sur 365 jours avec un résumé annuel détaillé du ministère.",
     "<strong>« Heures de crédit » et exportation propre des éditeurs :</strong> suivez les heures de crédit incluses dans les totaux annuels pionniers et répertoriées séparément dans les exportations de rapports, ainsi qu'un format de rapport propre pour les éditeurs.",
     "<strong>Suivi de la période de détention du territoire :</strong> rappel de retour automatique de 2 semaines et nettoyage des notes en un seul clic (tout en conservant les adresses et les marques « Ne pas appeler »).",
@@ -459,7 +459,7 @@
     "hm_less": "Moins",
     "hm_more": "Plus",
     "cta_h2": "Votre ministère, sur la bonne voie.",
-    "cta_p": "Téléchargez JW Ministry gratuitement pour iPhone, iPad et iPhone Duo. Prend en charge iOS 16 et versions ultérieures.",
+    "cta_p": "Téléchargez JW Ministry gratuitement pour iPhone, iPad et Android. Prend en charge iOS 16 et versions ultérieures.",
     "cta_meta": "Gratuit pour toujours · Pas de publicité · Plus de 35 langues · 100 % privé",
     "cta_qr_lbl": "Scannez pour télécharger",
     "bento_head_t": "Conçu dans les moindres détails.",
@@ -474,9 +474,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Prise en charge plus large",
-        "iPhone, iPad et iPhone Duo",
+        "iPhone, iPad & Android et iPhone Duo",
         "À nouveau disponible sur davantage d'appareils avec Dynamic Island natif, activités en direct et mises en page pliables."
       ],
       [
@@ -579,5 +579,10 @@
     "a_l3": "Visite de retour",
     "vs_kicker": "AVANT ET APRÈS",
     "vs_title": "Paper Notebook vs Ministère JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> sur plus de 100 avis sur l'App Store et Google Play",
+  "support_rate_title": "La meilleure façon de soutenir l'application",
+  "support_rate_desc": "Laissez une note de 5 étoiles sur l'App Store ou Google Play — cela aide d'autres proclamateurs à découvrir JW Ministry.",
+  "support_dev_desc": "Si vous souhaitez aider à financer l'abonnement annuel du compte développeur, écrivez-moi par e-mail :",
+  "support_email_btn": "Envoyer un e-mail"
 }

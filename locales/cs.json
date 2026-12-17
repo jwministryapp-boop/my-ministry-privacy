@@ -5,7 +5,7 @@
   "name": "Čeština",
   "flag": "🇨🇿",
   "title": "JW Ministry — Aplikace pro svědky Jehovovy: služba, zpráva a obvody",
-  "description": "Bezplatná aplikace svědků Jehovových pro iPhone a iPad: časovač, měsíční zpráva, hodiny průkopníka, kalendář, plán čtení Bible, duchovní návyky, obvody a biblická studia.",
+  "description": "Bezplatná aplikace svědků Jehovových pro iPhone a iPad: časovač, měsíční zpráva, hodiny průkopníka, kalendář, plán čtení Bible, duchovní návyky, obvody a biblická studia (iOS & Android).",
   "keywords": "JW Ministry, svedkove, jehovovi, služba, zpráva, obvody, průkopník, hodiny, bible, studium, návštěva, kalendář, časovač, plánovač, poznámky",
   "nav_screens": "Snímky",
   "nav_features": "Funkce",
@@ -13,7 +13,7 @@
   "nav_privacy": "Soukromí",
   "nav_donate": "Podpořit",
   "nav_faq": "Časté dotazy",
-  "badge": "Pro iPhone a iPad • Verze 2.3 • 60+ Jazyků",
+  "badge": "Pro iPhone a iPad • Verze 2.3 • 60+ Jazyků • Android",
   "hero_title": "Služba, zpráva, průkopník, obvody a plán čtení Bible",
   "hero_sub": "Bezplatná a soukromá aplikace svědků Jehovových pro iPhone a iPad: časovač s widgety, měsíční zpráva, kalendář průkopníka, karty obvodů, opětovné návštěvy, biblická studia, duchovní návyky a plán čtení Bible.",
   "cta_appstore": "Stáhnout v App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Jazyky rozhraní",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline a soukromá data",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Nativní design SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Zdarma, žádné předplatné",
@@ -185,7 +185,7 @@
     ],
     [
       "Pokrok studentů Bible a moderní náhrada iOS za starší aplikace",
-      "Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime."
+      "Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone, iPad and Android models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner or MyTime."
     ]
   ],
   "seo_tags_title": "Časté vyhledávací dotazy ke kazatelské službě:",
@@ -441,7 +441,7 @@
   },
   "wn_title_23": "Co je nového ve verzi 2.3 (včetně 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Podpora iOS 16+ a «Moje úkoly»:</strong> opět k dispozici na více zařízeních; Domovská obrazovka zobrazuje až 3 nadcházející úkoly (uprostřed týdne, víkend, plus nová kategorie «Ostatní» pro osobní úkoly) a tabletky časovače (+ / −) platí okamžitě.",
+    "<strong>Podpora iOS 16+ & Android a «Moje úkoly»:</strong> opět k dispozici na více zařízeních; Domovská obrazovka zobrazuje až 3 nadcházející úkoly (uprostřed týdne, víkend, plus nová kategorie «Ostatní» pro osobní úkoly) a tabletky časovače (+ / −) platí okamžitě.",
     "<strong>Přehled služebního roku (365denní teplotní mapa):</strong> interaktivní 365denní teplotní mapa aktivit s podrobným ročním shrnutím služby.",
     "<strong>«Credit Hours» & Clean Publisher Export:</strong> Sledujte kreditní hodiny zahrnuté v průkopnických ročních součtech a uvedené samostatně v exportech reportů, plus čistý formát reportu pro vydavatele.",
     "<strong>Sledování období držení území:</strong> automatické 2týdenní připomenutí návratu a vyčištění poznámek jedním klepnutím (při zachování adres a značek «Nevolat»).",
@@ -463,7 +463,7 @@
     "hm_less": "Méně",
     "hm_more": "více",
     "cta_h2": "Vaše ministerstvo, na dobré cestě.",
-    "cta_p": "Stáhněte si JW Ministry zdarma pro iPhone, iPad a iPhone Duo. Podporuje iOS 16 a novější.",
+    "cta_p": "Stáhněte si JW Ministry zdarma pro iPhone, iPad & Android a iPhone Duo. Podporuje iOS 16 a novější.",
     "cta_meta": "Navždy zdarma · Žádné reklamy · 60+ jazyků · 100% soukromé",
     "cta_qr_lbl": "Naskenujte pro stažení",
     "bento_head_t": "Navrženo do nejmenšího detailu.",
@@ -478,9 +478,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Širší podpora",
-        "iPhone, iPad a iPhone Duo",
+        "iPhone, iPad & Android a iPhone Duo",
         "Opět k dispozici na více zařízeních s nativním Dynamic Island, živými aktivitami a skládacím rozložením."
       ],
       [
@@ -583,5 +583,10 @@
     "a_l3": "Zpáteční návštěva",
     "vs_kicker": "PŘED A PO",
     "vs_title": "Papírový notebook vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> ze 100+ hodnocení v App Store a Google Play",
+  "support_rate_title": "Nejlepší způsob, jak aplikaci podpořit",
+  "support_rate_desc": "Zanechte 5hvězdičkové hodnocení v App Store nebo Google Play — pomůže to dalším zvěstovatelům najít JW Ministry.",
+  "support_dev_desc": "Pokud chcete pomoci s ročním předplatným vývojářského účtu, napište mi prosím e-mail:",
+  "support_email_btn": "Napsat e-mail"
 }

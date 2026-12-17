@@ -5,7 +5,7 @@
   "name": "Nederlands",
   "flag": "🇳🇱",
   "title": "JW Ministry — App voor Jehovah's Getuigen: velddienst, bericht & gebied",
-  "description": "Gratis app voor Jehovah's Getuigen op iPhone & iPad: timer, maandrapport, pioniersuren, kalender, Bijbelleesschema, geestelijke gewoonten, gebiedskaarten en Bijbelstudies.",
+  "description": "Gratis app voor Jehovah's Getuigen op iPhone, iPad & Android: timer, maandrapport, pioniersuren, kalender, Bijbelleesschema, geestelijke gewoonten, gebiedskaarten en Bijbelstudies.",
   "keywords": "JW Ministry, jehovah, getuigen, velddienst, bericht, gebied, pionier, uren, bijbel, bijbelleesschema, studie, nabezoek, kalender, timer, planner, widget, notities",
   "nav_screens": "Schermen",
   "nav_features": "Functies",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privacy",
   "nav_donate": "Steunen",
   "nav_faq": "FAQ",
-  "badge": "Voor iPhone & iPad • Versie 2.3 • 60+ Talen",
+  "badge": "Voor iPhone, iPad & Android • Versie 2.3 • 60+ Talen",
   "hero_title": "Velddienst, bericht, pioniersuren, gebied & Bijbelleesschema",
   "hero_sub": "Gratis, 100% privé-app voor Jehovah's Getuigen op iPhone en iPad: timer met widgets, maandrapport, pionierskalender, gebiedskaarten, nabezoeken, Bijbelstudies, geestelijke gewoonten en een Bijbelleesschema.",
   "cta_appstore": "Download in de App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Interfacetalen",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokaal en privé",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Soepele iOS-weergave",
   "stat_4_val": "Geen reclame",
   "stat_4_lbl": "Volledig gratis",
@@ -362,13 +362,13 @@
     "<strong>Automatische som van geplande uren:</strong> De kalender telt nu automatisch al je geplande uren voor de maand op en vergelijkt ze met je maanddoel en werkelijke tijd.",
     "<strong>Met één veeg van Kalender naar Rapport:</strong> Veeg een voltooide velddienstafspraak naar links en tik op 'Naar rapport' — de uren worden direct bijgeschreven en uit de openstaande planning gehaald.",
     "<strong>Zoeken in gebieden & 10 kleurthema's:</strong> Vind direct elk appartement of elke notitie op adres of naam en geef gebiedskaarten één van de 10 stijlvolle achtergrondkleuren.",
-    "<strong>Volledig geoptimaliseerd voor de nieuwste iOS & iPadOS:</strong> Vernieuwde voortgangsring, directe synchronisatie met widgets en maximale gegevensbescherming bij een lege batterij of herstart."
+    "<strong>Volledig geoptimaliseerd voor de nieuwste iOS, iPadOS & Android:</strong> Vernieuwde voortgangsring, directe synchronisatie met widgets en maximale gegevensbescherming bij een lege batterij of herstart."
   ],
   "bible_page": {
     "title": "6 Bijbelleesschema's & tracker voor geestelijke gewoonten | JW Ministry",
-    "desc": "Handig dagelijks Bijbelleesschema voor iPhone & iPad: alle 66 boeken, 6 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
+    "desc": "Handig dagelijks Bijbelleesschema voor iPhone, iPad & Android: alle 66 boeken, 6 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
     "h1": "5 Bijbelleesschema's & tracker voor geestelijke gewoonten",
-    "intro": "Handig dagelijks Bijbelleesschema voor iPhone & iPad: alle 66 boeken, 6 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
+    "intro": "Handig dagelijks Bijbelleesschema voor iPhone, iPad & Android: alle 66 boeken, 6 opties (klassiek, chronologisch en meer), einddatumvoorspelling en JW Library-integratie.",
     "routes_title": "6 Ingebouwde Bijbelleesplannen",
     "s1_t": "66 Boeken Interactief raster",
     "s1_d": "Vink hoofdstukken af en volg de voortgang in de Hebreeuwse en christelijke Griekse Geschriften.",
@@ -422,7 +422,7 @@
   },
   "wn_title_23": "Wat is er nieuw in versie 2.3 (incl. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ ondersteuning & «Mijn opdrachten»:</strong> weer beschikbaar op meer apparaten; Het startscherm toont maximaal 3 aankomende opdrachten (midweek, weekend, plus de nieuwe categorie 'Overig' voor persoonlijke taken), en timerpillen (+ / −) zijn onmiddellijk van toepassing.",
+    "<strong>iOS 16+ & Android ondersteuning & «Mijn opdrachten»:</strong> weer beschikbaar op meer apparaten; Het startscherm toont maximaal 3 aankomende opdrachten (midweek, weekend, plus de nieuwe categorie 'Overig' voor persoonlijke taken), en timerpillen (+ / −) zijn onmiddellijk van toepassing.",
     "<strong>Overzicht dienstjaar (365-dagen-hittekaart):</strong> interactieve 365-daagse activiteiten-hittekaart met een gedetailleerd jaarlijks overzicht van de bediening.",
     "<strong>«Credit Hours» en schone uitgeversexport:</strong> houd de kredieturen bij die zijn opgenomen in de jaartotalen van Pioneer en afzonderlijk worden vermeld in rapportexports, plus een schoon rapportformaat voor uitgevers.",
     "<strong>Territory Holding Period Tracker:</strong> automatische terugkeerherinnering van 2 weken en het opschonen van notities met één tik (met behoud van adressen en 'Bel niet'-markeringen).",
@@ -444,7 +444,7 @@
     "hm_less": "Minder",
     "hm_more": "Meer",
     "cta_h2": "Uw bediening, op koers.",
-    "cta_p": "Download JW Ministry gratis voor iPhone, iPad en iPhone Duo. Ondersteunt iOS 16 en hoger.",
+    "cta_p": "Download JW Ministry gratis voor iPhone, iPad & Android en iPhone Duo. Ondersteunt iOS 16 en hoger.",
     "cta_meta": "Voor altijd gratis · Geen advertenties · 60+ talen · 100% privé",
     "cta_qr_lbl": "Scannen om te downloaden",
     "bento_head_t": "Ontworpen tot in het kleinste detail.",
@@ -459,9 +459,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Bredere ondersteuning",
-        "iPhone, iPad en iPhone Duo",
+        "iPhone, iPad & Android en iPhone Duo",
         "Opnieuw beschikbaar op meer apparaten met native Dynamic Island, Live-activiteiten en opvouwbare lay-outs."
       ],
       [
@@ -564,5 +564,10 @@
     "a_l3": "Terugbezoek",
     "vs_kicker": "VOOR & NA",
     "vs_title": "Papieren notitieboekje versus JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> uit 100+ beoordelingen in de App Store & Google Play",
+  "support_rate_title": "De beste manier om de app te steunen",
+  "support_rate_desc": "Laat een 5-sterrenbeoordeling achter in de App Store of Google Play — zo vinden andere verkondigers JW Ministry makkelijker.",
+  "support_dev_desc": "Wil je helpen de jaarlijkse kosten van het ontwikkelaarsaccount te dekken? Stuur dan gerust een e-mail:",
+  "support_email_btn": "Stuur een e-mail"
 }

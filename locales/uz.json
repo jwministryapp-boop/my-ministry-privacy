@@ -5,7 +5,7 @@
   "name": "Oʻzbekcha",
   "flag": "🇺🇿",
   "title": "JW vazirligi — Iegova guvohlari uchun ilova: dala xizmati, hisobot va hududlar",
-  "description": "iPhone va iPad uchun bepul Yahovaning Shohidlari ilovasi: dala xizmati taymer, oylik hisobot, kashshoflik soatlari, taqvim, Muqaddas Kitobni o‘qish jadvali, ruhiy odatlar va hududlar.",
+  "description": "iPhone va iPad uchun bepul Yahovaning Shohidlari ilovasi: dala xizmati taymer, oylik hisobot, kashshoflik soatlari, taqvim, Muqaddas Kitobni o‘qish jadvali, ruhiy odatlar va hududlar (iOS & Android).",
   "keywords": "JW vazirligi, Yahova, guvoh, va'zgo'ylik xizmati, hisobot, taymer, kashshof, soatlar, Injil, tadqiq, kalendar, takroriy tashrif, hududlar, ma'naviy odatlar, Injil o'qish jadvali, vidjet, rejalashtiruvchi, eslatmalar",
   "nav_screens": "Ilova ekranlari",
   "nav_features": "Barcha xususiyatlar",
@@ -13,7 +13,7 @@
   "nav_privacy": "Maxfiylik",
   "nav_donate": "Qo'llab-quvvatlash loyihasi",
   "nav_faq": "Tez-tez so'raladigan savollar",
-  "badge": "iPhone va iPad uchun mavjud • Versiya 2.3 • 60+ tillar",
+  "badge": "iPhone va iPad uchun mavjud • Versiya 2.3 • 60+ tillar • Android",
   "hero_title": "Dala xizmati, kashshoflik soatlari, hududlar va Muqaddas Kitobni o'qish",
   "hero_sub": "iPhone va iPad’dagi Iegova Shohidlari uchun bepul, 100% shaxsiy ilova: vidjetlar bilan jonli xizmat taymer, oylik hisobot, kashshoflar taqvimi, uyma-uy hududlar, takroriy tashriflar, Muqaddas Kitob tadqiqlari, ruhiy odatlar va 66 kitobdan iborat Muqaddas Kitob o‘qish jadvali.",
   "cta_appstore": "App Store-da yuklab oling",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Interfeys tillari",
   "stat_2_val": "100%",
   "stat_2_lbl": "Oflayn va shaxsiy maʼlumotlar",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Mahalliy SwiftUI dizayni",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Bepul, obunalarsiz",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% qurilmadagi maxfiylik va toʻliq zaxira nusxalari",
-      "Ro‘yxatdan o‘tish, hisob qaydnomalari, tashqi serverlar va tahlillar yo‘q. Barcha yozuvlar va hududdagi fotosuratlar iPhone/iPad-da saqlanadi, zahira nusxasi iCloud Drive yoki Files-ga darhol eksport qilinadi va tiklanadi."
+      "Ro‘yxatdan o‘tish, hisob qaydnomalari, tashqi serverlar va tahlillar yo‘q. Barcha yozuvlar va hududdagi fotosuratlar iOS & Android-da saqlanadi, zahira nusxasi iCloud Drive yoki Files-ga darhol eksport qilinadi va tiklanadi."
     ]
   ],
   "lang_sec_title": "60+ tilda toʻliq mahalliylashtirilgan",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "2.3-versiyadagi yangiliklar (2.1–2.2-ni o'z ichiga oladi)",
   "wn_items_23": [
-    "<strong>iOS 16+ qo'llab-quvvatlash va \"Mening topshiriqlarim\":</strong> yana boshqa qurilmalarda mavjud; Bosh ekranda 3 tagacha bo‘lajak topshiriq (hafta o‘rtasi, dam olish kunlari va shaxsiy vazifalar uchun yangi “Boshqa” toifasi) ko‘rsatiladi va taymer tabletkalari (+/−) darhol qo‘llaniladi.",
+    "<strong>iOS 16+ & Android qo'llab-quvvatlash va \"Mening topshiriqlarim\":</strong> yana boshqa qurilmalarda mavjud; Bosh ekranda 3 tagacha bo‘lajak topshiriq (hafta o‘rtasi, dam olish kunlari va shaxsiy vazifalar uchun yangi “Boshqa” toifasi) ko‘rsatiladi va taymer tabletkalari (+/−) darhol qo‘llaniladi.",
     "<strong>Xizmat yiliga umumiy nuqtai (365 kunlik issiqlik xaritasi):</strong> vazirlikning yillik qisqacha mazmuni bilan interaktiv 365 kunlik faoliyat issiqlik xaritasi.",
     "<strong>“Kredit soatlari” va nashriyotlarni eksport qilish:</strong> yillik kashshoflar yig‘indisiga kiritilgan va hisobot eksportida alohida ko‘rsatilgan kredit soatlarini kuzatib boring, shuningdek, nashriyotchilar uchun toza hisobot formati.",
     "<strong>Hududni ushlab turish davri kuzatuvchisi:</strong> 2 haftalik avtomatik eslatma va eslatmani bir marta bosish bilan tozalash (manzillar va \"Qo'ng'iroq qilmang\" belgilarini saqlab turganda).",
@@ -478,7 +478,7 @@
     "hm_less": "Kamroq",
     "hm_more": "Batafsil",
     "cta_h2": "Vazirligingiz yo'lda.",
-    "cta_p": "JW vazirligini iPhone, iPad va iPhone Duo uchun bepul yuklab oling. iOS 16 va undan keyingi versiyalarni qo'llab-quvvatlaydi.",
+    "cta_p": "JW vazirligini iPhone, iPad & Android va iPhone Duo uchun bepul yuklab oling. iOS 16 va undan keyingi versiyalarni qo'llab-quvvatlaydi.",
     "cta_meta": "Abadiy bepul · Reklamasiz · 60+ til · 100% shaxsiy",
     "cta_qr_lbl": "Yuklab olish uchun skanerlash",
     "bento_head_t": "Eng kichik detallargacha ishlab chiqilgan.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Kengroq qo'llab-quvvatlash",
-        "iPhone, iPad va iPhone Duo",
+        "iPhone, iPad & Android va iPhone Duo",
         "Mahalliy Dynamic Island, Live Activities va yig‘iladigan maketlari bilan yana ko‘proq qurilmalarda mavjud."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Qaytish tashrifi",
     "vs_kicker": "OLDIN VA KEYIN",
     "vs_title": "Qog'oz daftar va JW vazirligi"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> · App Store va Google Play'da 100+ baho",
+  "support_rate_title": "Ilovani qo'llab-quvvatlashning eng yaxshi usuli",
+  "support_rate_desc": "App Store yoki Google Play'da 5 yulduzli baho qoldiring — bu boshqa va'zgo'ylarga JW Ministry'ni topishga yordam beradi.",
+  "support_dev_desc": "Yillik dasturchi hisobi obunasini to'lashda yordam bermoqchi bo'lsangiz, elektron pochta orqali yozing:",
+  "support_email_btn": "Xat yozish"
 }

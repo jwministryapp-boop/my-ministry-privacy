@@ -5,7 +5,7 @@
   "name": "Português",
   "flag": "🇧🇷",
   "title": "JW Ministry — App para Testemunhas de Jeová: serviço de campo, relatório e territórios",
-  "description": "App gratuito para Testemunhas de Jeová no iPhone e iPad: cronômetro, relatório mensal, horas de pioneiro, calendário, leitura da Bíblia, hábitos espirituais e territórios.",
+  "description": "App gratuito para Testemunhas de Jeová no iPhone, iPad e Android: cronômetro, relatório mensal, horas de pioneiro, calendário, leitura da Bíblia, hábitos espirituais e territórios.",
   "keywords": "JW Ministry, testemunhas, jeova, serviço de campo, relatório, territorio, pioneiro, horas, biblia, estudo, revisita, calendario, cronometro, hábitos espirituais, widget",
   "nav_screens": "Telas do App",
   "nav_features": "Recursos",
@@ -13,16 +13,16 @@
   "nav_privacy": "Privacidade",
   "nav_donate": "Apoiar",
   "nav_faq": "Perguntas",
-  "badge": "Disponível para iPhone e iPad • Versão 2.3 • 60+ Idiomas",
+  "badge": "Disponível para iPhone, iPad e Android • Versão 2.3 • 60+ Idiomas",
   "hero_title": "Serviço de campo, relatório, pioneiro, territórios e leitura bíblica",
-  "hero_sub": "App gratuito e privado para Testemunhas de Jeová no iPhone e iPad: cronômetro com widgets, relatório mensal, horas de pioneiro, calendário, territórios, revisitas, estudos bíblicos, hábitos espirituais e programação de leitura da Bíblia.",
+  "hero_sub": "App gratuito e privado para Testemunhas de Jeová no iPhone, iPad e Android: cronômetro com widgets, relatório mensal, horas de pioneiro, calendário, territórios, revisitas, estudos bíblicos, hábitos espirituais e programação de leitura da Bíblia.",
   "cta_appstore": "Baixar na App Store",
   "cta_donate": "Apoiar o desenvolvedor",
   "stat_1_val": "60+",
   "stat_1_lbl": "Idiomas disponíveis",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline e Privado",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Design nativo iOS",
   "stat_4_val": "Sem anúncios",
   "stat_4_lbl": "100% Gratuito",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "Privacidade 100% no Aparelho e Backup iCloud",
-      "Sem cadastro e sem servidores externos. Seus dados ficam apenas no seu iPhone/iPad."
+      "Sem cadastro e sem servidores externos. Seus dados ficam apenas no seu iOS & Android."
     ]
   ],
   "lang_sec_title": "Traduzido para mais de 35 idiomas",
@@ -181,7 +181,7 @@
     ],
     [
       "Estudos Bíblicos e substituto moderno para ServicePlanner / MyTime",
-      "Anote a publicação, lição e ponto de cada estudante (como o livro «Seja Feliz para Sempre!»). Com suporte a Live Activities, Dynamic Island, widgets e modo escuro OLED, é a melhor opção moderna para iPhone e iPad."
+      "Anote a publicação, lição e ponto de cada estudante (como o livro «Seja Feliz para Sempre!»). Com suporte a Live Activities, Dynamic Island, widgets e modo escuro OLED, é a melhor opção moderna para iPhone, iPad e Android."
     ]
   ],
   "seo_tags_title": "Buscas populares sobre o serviço de campo:",
@@ -282,7 +282,7 @@
     ]
   ],
   "nav_comp": "Comparação",
-  "sticky_sub": "iPhone e iPad • Grátis",
+  "sticky_sub": "iPhone, iPad e Android • Grátis",
   "feature_badges": [
     "Cronômetro • Live Activities",
     "Estudos Bíblicos • Lições",
@@ -315,7 +315,7 @@
     ],
     [
       "Progresso de lições no livro «Seja Feliz para Sempre!»",
-      "Design nativo iOS & iPadOS com Dynamic Island e modo OLED",
+      "Design nativo iOS, iPadOS & Android com Dynamic Island e modo OLED",
       "Substituto moderno ideal para ServicePlanner e MyTime"
     ]
   ],
@@ -357,7 +357,7 @@
     ],
     "s2_t": "2. Armazenamento 100% local e sem compartilhamento com terceiros",
     "s2_ul": [
-      "Todos os dados são armazenados <strong>apenas localmente no seu iPhone, iPad ou Android</strong> no armazenamento seguro do iOS / iPadOS / Android.",
+      "Todos os dados são armazenados <strong>apenas localmente no seu iPhone, iPad & Android ou Android</strong> no armazenamento seguro do iOS / iPadOS / Android.",
       "O Aplicativo <strong>não exige cadastro</strong> nem criação de conta.",
       "O desenvolvedor <strong>não tem acesso</strong> às suas anotações, não coleta dados analíticos ou de localização e <strong>jamais envia ou compartilha</strong> dados com servidores externos ou terceiros."
     ],
@@ -381,7 +381,7 @@
   ],
   "bible_page": {
     "title": "6 planos de leitura da Bíblia e hábitos espirituais | JW Ministry",
-    "desc": "Programação diária de leitura da Bíblia para iPhone e iPad: todos os 66 livros, 6 opções (clássico, cronológico e mais), previsão de conclusão e integração com o JW Library.",
+    "desc": "Programação diária de leitura da Bíblia para iPhone, iPad e Android: todos os 66 livros, 6 opções (clássico, cronológico e mais), previsão de conclusão e integração com o JW Library.",
     "h1": "Programação de leitura da Bíblia e hábitos espirituais",
     "intro": "Marque cada capítulo dos 66 livros da Bíblia, escolha entre 6 planos de leitura, veja a previsão de término e abra o próximo capítulo ou texto diário direto no JW Library.",
     "routes_title": "6 planos integrados de leitura da Bíblia",
@@ -437,7 +437,7 @@
   },
   "wn_title_23": "O que há de novo na versão 2.3 (incl. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Suporte para iOS 16+ e «Minhas tarefas»:</strong> disponível novamente em mais dispositivos; A tela inicial mostra até três tarefas futuras (meio da semana, fim de semana, além da nova categoria «Outros» para tarefas pessoais) e os comprimidos de cronômetro (+/-) são aplicados imediatamente.",
+    "<strong>Suporte para iOS 16+ & Android e «Minhas tarefas»:</strong> disponível novamente em mais dispositivos; A tela inicial mostra até três tarefas futuras (meio da semana, fim de semana, além da nova categoria «Outros» para tarefas pessoais) e os comprimidos de cronômetro (+/-) são aplicados imediatamente.",
     "<strong>Visão geral do ano de serviço (mapa de calor de 365 dias):</strong> mapa de calor de atividades interativo de 365 dias com um resumo detalhado do ministério anual.",
     "<strong>«Horas de crédito» e exportação limpa de editores:</strong> rastreie as horas de crédito incluídas nos totais anuais da Pioneer e listadas separadamente nas exportações de relatórios, além de um formato de relatório limpo para editores.",
     "<strong>Rastreador de período de retenção de território:</strong> lembrete de retorno automático de 2 semanas e limpeza de notas com um toque (mantendo endereços e marcas «Não ligar»).",
@@ -459,7 +459,7 @@
     "hm_less": "Menos",
     "hm_more": "Mais",
     "cta_h2": "Seu ministério, no caminho certo.",
-    "cta_p": "Baixe JW Ministry gratuitamente para iPhone, iPad e iPhone Duo. Suporta iOS 16 e posterior.",
+    "cta_p": "Baixe JW Ministry gratuitamente para iPhone, iPad e Android. Suporta iOS 16 e posterior.",
     "cta_meta": "Gratuito para sempre · Sem anúncios · Mais de 35 idiomas · 100% privado",
     "cta_qr_lbl": "Digitalize para baixar",
     "bento_head_t": "Projetado nos mínimos detalhes.",
@@ -474,9 +474,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Suporte mais amplo",
-        "iPhone, iPad e iPhone Duo",
+        "iPhone, iPad & Android e iPhone Duo",
         "Disponível novamente em mais dispositivos com Dynamic Island nativo, atividades ao vivo e layouts dobráveis."
       ],
       [
@@ -579,5 +579,10 @@
     "a_l3": "Visita de retorno",
     "vs_kicker": "ANTES E DEPOIS",
     "vs_title": "Caderno de papel vs Ministério JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> com mais de 100 avaliações na App Store e Google Play",
+  "support_rate_title": "A melhor forma de apoiar o aplicativo",
+  "support_rate_desc": "Deixe uma avaliação de 5 estrelas na App Store ou no Google Play — isso ajuda outros publicadores a encontrar o JW Ministry.",
+  "support_dev_desc": "Se quiser ajudar a pagar a assinatura anual da conta de desenvolvedor, envie um e-mail:",
+  "support_email_btn": "Enviar e-mail"
 }

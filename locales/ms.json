@@ -5,7 +5,7 @@
   "name": "Bahasa Melayu",
   "flag": "🇲🇾",
   "title": "JW Ministry — Aplikasi untuk Saksi-Saksi Yehuwa: Perkhidmatan Lapangan, Laporan & Wilayah",
-  "description": "Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone & iPad: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah.",
+  "description": "Aplikasi Saksi-Saksi Yehuwa percuma untuk iPhone, iPad & Android: pemasa khidmat lapangan, laporan bulanan, waktu perintis, kalendar, jadual membaca Bible, tabiat rohani & wilayah.",
   "keywords": "Kementerian JW, jehovah, saksi, dinas lapangan, laporan, pemasa, perintis, jam, Alkitab, belajar, kalendar, lawatan kembali, wilayah, tabiat rohani, jadual membaca Alkitab, widget, perancang, nota",
   "nav_screens": "Skrin Apl",
   "nav_features": "Semua Ciri",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privasi",
   "nav_donate": "Projek Sokongan",
   "nav_faq": "Soalan Lazim",
-  "badge": "Tersedia untuk iPhone & iPad • Versi 2.3 • 60+ Bahasa",
+  "badge": "Tersedia untuk iPhone, iPad & Android • Versi 2.3 • 60+ Bahasa",
   "hero_title": "Perkhidmatan Lapangan, Waktu Perintis, Wilayah & Pembacaan Bible",
   "hero_sub": "Apl peribadi 100% percuma untuk Saksi-Saksi Yehuwa di iPhone dan iPad: pemasa perkhidmatan secara langsung dengan widget, laporan bulanan, kalendar perintis, wilayah dari rumah ke rumah, lawatan kembali, pembelajaran Bible, tabiat rohani dan jadual membaca Bible 66 buku.",
   "cta_appstore": "Muat turun di App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Bahasa Antara Muka",
   "stat_2_val": "100%",
   "stat_2_lbl": "Data Luar Talian & Peribadi",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Reka Bentuk SwiftUI Asli",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Percuma, Tiada Langganan",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% Privasi Pada Peranti & Sandaran Penuh",
-      "Tiada pendaftaran, tiada akaun, tiada pelayan luaran dan analisis sifar. Semua rekod dan foto wilayah kekal setempat pada iPhone/iPad anda, dengan eksport sandaran segera & pulihkan ke iCloud Drive atau Files."
+      "Tiada pendaftaran, tiada akaun, tiada pelayan luaran dan analisis sifar. Semua rekod dan foto wilayah kekal setempat pada iOS & Android anda, dengan eksport sandaran segera & pulihkan ke iCloud Drive atau Files."
     ]
   ],
   "lang_sec_title": "Disetempatkan sepenuhnya ke dalam 60+ Bahasa",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Perbandingan",
-  "sticky_sub": "iPhone & iPad • Percuma",
+  "sticky_sub": "iPhone, iPad & Android • Percuma",
   "feature_badges": [
     "Penjejakan Masa • Aktiviti Langsung",
     "Pengajian Bible • Kemajuan Pelajaran",
@@ -334,7 +334,7 @@
     ],
     [
       "Jejaki pelajaran yang tepat dalam 'Nikmati Kehidupan Selamanya!' bagi setiap pelajar",
-      "Dibina secara asli untuk iOS & iPadOS dengan Dynamic Island & Mod Gelap OLED",
+      "Dibina secara asli untuk iOS, iPadOS & Android dengan Dynamic Island & Mod Gelap OLED",
       "Penggantian moden yang lengkap untuk apl ServicePlanner & MyTime legasi"
     ]
   ],
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -396,11 +396,11 @@
     "1-leret penukaran mana-mana sesi kementerian Kalendar yang dijadualkan terus ke dalam entri Laporan bulanan.",
     "Carian segera mengikut alamat jalan atau nama penduduk di seluruh Wilayah, serta 10 tema warna untuk kad wilayah.",
     "Sokongan Tahun Perkhidmatan Akan Datang (2026–2027) dalam tab Laporan dengan ringkasan baki tahunan yang kemas.",
-    "Pengoptimuman penuh untuk keluaran iOS & iPadOS terkini dan perlindungan sandaran pada peranti yang dipertingkatkan."
+    "Pengoptimuman penuh untuk keluaran iOS, iPadOS & Android terkini dan perlindungan sandaran pada peranti yang dipertingkatkan."
   ],
   "bible_page": {
     "title": "6 Pelan Jadual Pembacaan Bible & Penjejak Tabiat Rohani | Kementerian JW",
-    "desc": "Jadual bacaan Bible harian yang mudah untuk iPhone & iPad: kesemua 66 buku, 6 pelan (Klasik, Kronologi dan banyak lagi), ramalan penyiapan dan integrasi Perpustakaan JW.",
+    "desc": "Jadual bacaan Bible harian yang mudah untuk iPhone, iPad & Android: kesemua 66 buku, 6 pelan (Klasik, Kronologi dan banyak lagi), ramalan penyiapan dan integrasi Perpustakaan JW.",
     "h1": "Jadual Pembacaan Bible & Penjejak Tabiat Rohani",
     "intro": "Jejaki setiap bab dalam kesemua 66 buku Bible, pilih daripada 6 rancangan bacaan, lihat anggaran tarikh anda siap, dan buka terus bab yang belum dibaca atau Teks Harian di JW Library.",
     "routes_title": "6 Rancangan Pembacaan Bible Terbina dalam",
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Apa yang Baharu dalam Versi 2.3 (termasuk. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Sokongan iOS 16+ & «Tugas Saya»:</strong> tersedia pada lebih banyak peranti lagi; Skrin utama menunjukkan sehingga 3 tugasan akan datang (pertengahan minggu, hujung minggu, serta kategori «Lain» baharu untuk tugasan peribadi) dan pil pemasa (+ / −) dikenakan serta-merta.",
+    "<strong>Sokongan iOS 16+ & Android & «Tugas Saya»:</strong> tersedia pada lebih banyak peranti lagi; Skrin utama menunjukkan sehingga 3 tugasan akan datang (pertengahan minggu, hujung minggu, serta kategori «Lain» baharu untuk tugasan peribadi) dan pil pemasa (+ / −) dikenakan serta-merta.",
     "<strong>Gambaran Keseluruhan Tahun Perkhidmatan (Peta Haba 365 Hari):</strong> peta haba aktiviti 365 hari interaktif dengan ringkasan kementerian tahunan yang terperinci.",
     "<strong>«Jam Kredit» & Eksport Penerbit Bersih:</strong> jejak jam kredit yang disertakan dalam jumlah tahunan perintis dan disenaraikan secara berasingan dalam eksport laporan, serta format laporan bersih untuk Penerbit.",
     "<strong>Penjejak Tempoh Pegangan Wilayah:</strong> peringatan pemulangan 2 minggu automatik dan pembersihan nota satu ketik (sambil menyimpan alamat dan tanda «Jangan panggil»).",
@@ -478,7 +478,7 @@
     "hm_less": "Kurang",
     "hm_more": "Lagi",
     "cta_h2": "Kementerian anda, di landasan yang betul.",
-    "cta_p": "Muat turun JW Ministry percuma untuk iPhone, iPad dan iPhone Duo. Menyokong iOS 16 dan lebih baru.",
+    "cta_p": "Muat turun JW Ministry percuma untuk iPhone, iPad & Android dan iPhone Duo. Menyokong iOS 16 dan lebih baru.",
     "cta_meta": "Percuma selamanya · Tiada iklan · 60+ bahasa · 100% peribadi",
     "cta_qr_lbl": "Imbas untuk memuat turun",
     "bento_head_t": "Direka hingga ke perincian terkecil.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Sokongan Lebih Luas",
-        "iPhone, iPad & iPhone Duo",
+        "iPhone, iPad & Android & iPhone Duo",
         "Tersedia pada lebih banyak peranti lagi dengan Pulau Dinamik asli, Aktiviti Langsung dan reka letak boleh lipat."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Lawatan balik",
     "vs_kicker": "SEBELUM & SELEPAS",
     "vs_title": "Buku Nota Kertas vs Kementerian JW"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> daripada 100+ penilaian di App Store & Google Play",
+  "support_rate_title": "Cara terbaik untuk menyokong aplikasi ini",
+  "support_rate_desc": "Tinggalkan penilaian 5 bintang di App Store atau Google Play — ini membantu penyiar lain menemui JW Ministry.",
+  "support_dev_desc": "Jika anda ingin membantu menampung langganan tahunan akaun pembangun, sila hantarkan e-mel:",
+  "support_email_btn": "Hantar E-mel"
 }

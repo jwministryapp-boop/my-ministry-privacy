@@ -5,7 +5,7 @@
   "name": "Malti",
   "flag": "🇲🇹",
   "title": "JW Ministry — App għax-Xhieda taʼ Jehovah: Field Service, Report & Territories",
-  "description": "App tax-Xhieda ta’ Jehovah b’xejn għall-iPhone u l-iPad: timer tas-servizz tal-għalqa, rapport ta’ kull xahar, sigħat ta’ pijunier, kalendarju, skeda tal-qari tal-Bibbja, drawwiet spiritwali u territorji.",
+  "description": "App tax-Xhieda ta’ Jehovah b’xejn għall-iPhone u l-iPad: timer tas-servizz tal-għalqa, rapport ta’ kull xahar, sigħat ta’ pijunier, kalendarju, skeda tal-qari tal-Bibbja, drawwiet spiritwali u territorji (iOS & Android).",
   "keywords": "Ministeru JW, Jehovah, xhieda, servizz tal-għalqa, rapport, tajmer, pijunier, sigħat, bibbja, studju, kalendarju, żjara lura, territorji, drawwiet spiritwali, skeda tal-qari tal-Bibbja, widget, pjanifikatur, noti",
   "nav_screens": "App Screens",
   "nav_features": "Il-Karatteristiċi kollha",
@@ -13,7 +13,7 @@
   "nav_privacy": "Privatezza",
   "nav_donate": "Proġett ta' Appoġġ",
   "nav_faq": "FAQ",
-  "badge": "Disponibbli għal iPhone & iPad • Verżjoni 2.3 • 60+ Lingwa",
+  "badge": "Disponibbli għal iPhone, iPad & Android • Verżjoni 2.3 • 60+ Lingwa",
   "hero_title": "Servizz tal-Qasam, Sigħat Pijunieri, Territorji u Qari tal-Bibbja",
   "hero_sub": "App 100% privata b’xejn għax-Xhieda ta’ Jehovah fuq iPhone u iPad: timer ta’ servizz dirett b’widgets, rapport ta’ kull xahar, kalendarju ta’ pijunieri, territorji minn dar għal dar, żjarat lura, studji tal-Bibbja, drawwiet spiritwali, u skeda ta’ qari tal-Bibbja ta’ 66 ktieb.",
   "cta_appstore": "Niżżel fuq l-App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Lingwi tal-Interface",
   "stat_2_val": "100%",
   "stat_2_lbl": "Dejta Offline u Privata",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Disinn Nattiv ta' SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Ħieles, Bla Abbonamenti",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "Privatezza 100% Fuq l-Apparat & Backups Sħiħ",
-      "L-ebda reġistrazzjoni, l-ebda kontijiet, l-ebda servers esterni, u analitika żero. Ir-rekords u r-ritratti tat-territorju kollha jibqgħu lokalment fuq l-iPhone/iPad tiegħek, b'esportazzjoni ta' backup instantanja u restawr fuq iCloud Drive jew Files."
+      "L-ebda reġistrazzjoni, l-ebda kontijiet, l-ebda servers esterni, u analitika żero. Ir-rekords u r-ritratti tat-territorju kollha jibqgħu lokalment fuq l-iOS & Android tiegħek, b'esportazzjoni ta' backup instantanja u restawr fuq iCloud Drive jew Files."
     ]
   ],
   "lang_sec_title": "Kompletament lokalizzat f'60+ Lingwa",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Tqabbil",
-  "sticky_sub": "iPhone & iPad • Ħieles",
+  "sticky_sub": "iPhone, iPad & Android • Ħieles",
   "feature_badges": [
     "Traċċar tal-Ħin • Attivitajiet Live",
     "Studji tal-Bibbja • Progress tal-Lezzjoni",
@@ -334,7 +334,7 @@
     ],
     [
       "Intraċċa l-lezzjonijiet eżatti f''Enjoy Life Forever!' għal kull student",
-      "Mibnija b'mod nattiv għal iOS & iPadOS b'Dynamic Island & OLED Dark Mode",
+      "Mibnija b'mod nattiv għal iOS, iPadOS & Android b'Dynamic Island & OLED Dark Mode",
       "Sostitut modern komplut għall-apps ServicePlanner & MyTime tal-wirt"
     ]
   ],
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "X'hemm Ġdid fil-Verżjoni 2.3 (inkl. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Appoġġ għall-iOS 16+ & «L-Assenjamenti Tiegħi»:</strong> disponibbli għal darb'oħra fuq aktar tagħmir; L-iskrin tad-dar juri sa 3 inkarigi li ġejjin (f'nofs il-ġimgħa, tmiem il-ġimgħa, flimkien ma' kategorija ġdida \"Oħrajn\" għal kompiti personali), u pilloli timer (+ / -) japplikaw immedjatament.",
+    "<strong>Appoġġ għall-iOS 16+ & Android & «L-Assenjamenti Tiegħi»:</strong> disponibbli għal darb'oħra fuq aktar tagħmir; L-iskrin tad-dar juri sa 3 inkarigi li ġejjin (f'nofs il-ġimgħa, tmiem il-ġimgħa, flimkien ma' kategorija ġdida \"Oħrajn\" għal kompiti personali), u pilloli timer (+ / -) japplikaw immedjatament.",
     "<strong>Ħarsa ġenerali tas-Sena tas-Servizz (Mappa tas-Sħana ta' 365 Jum):</strong> mappa tas-sħana interattiva ta' attività ta' 365 jum b'sommarju annwali dettaljat tal-ministeru.",
     "<strong>\"Sigħat ta' Kreditu\" & Esportazzjoni ta' Pubblikatur Nadif:</strong> sigħat ta' kreditu tat-track inklużi f'totali annwali ta' pijuniera u elenkati separatament f'esportazzjonijiet ta' rapporti, flimkien ma' format ta' rapport nadif għall-Pubblikaturi.",
     "<strong>Territory Holding Period Tracker:</strong> tfakkira awtomatika tar-ritorn ta’ ġimagħtejn u tindif ta’ nota b’tap wieħed (filwaqt li żżomm l-indirizzi u l-marki «Tċempelx»).",
@@ -478,7 +478,7 @@
     "hm_less": "Inqas",
     "hm_more": "Aktar",
     "cta_h2": "Il-ministeru tiegħek, fit-triq it-tajba.",
-    "cta_p": "Niżżel JW Ministry b'xejn għal iPhone, iPad, u iPhone Duo. Jappoġġja iOS 16 u aktar tard.",
+    "cta_p": "Niżżel JW Ministry b'xejn għal iPhone, iPad & Android, u iPhone Duo. Jappoġġja iOS 16 u aktar tard.",
     "cta_meta": "B'xejn għal dejjem · Ebda reklami · 60+ lingwa · 100% privat",
     "cta_qr_lbl": "Skennja biex tniżżel",
     "bento_head_t": "Iddisinjat sal-iżgħar dettall.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Appoġġ usa'",
-        "iPhone, iPad & iPhone Duo",
+        "iPhone, iPad & Android & iPhone Duo",
         "Disponibbli għal darb'oħra fuq aktar apparati b'Gżira Dinamika indiġena, Attivitajiet Live, u layouts li jintwew."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Żjara lura",
     "vs_kicker": "QABEL U WARA",
     "vs_title": "Paper Notebook vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> minn 100+ klassifikazzjoni fuq App Store u Google Play",
+  "support_rate_title": "L-aħjar mod kif tappoġġja l-app",
+  "support_rate_desc": "Ħalli klassifikazzjoni ta' 5 stilel fuq App Store jew Google Play — tgħin lil pubblikaturi oħra jsibu JW Ministry.",
+  "support_dev_desc": "Jekk tixtieq tgħin biex tkopri l-abbonament annwali tal-kont tal-iżviluppatur, jekk jogħġbok ibgħat email:",
+  "support_email_btn": "Ibgħat Email"
 }

@@ -5,7 +5,7 @@
   "name": "Kiswahili",
   "flag": "🇰🇪",
   "title": "JW Ministry — Programu ya Mashahidi wa Yehova: Utumishi wa Shambani, Ripoti na Maeneo",
-  "description": "Programu isiyolipishwa ya Mashahidi wa Yehova kwa iPhone na iPad: kipima muda cha utumishi wa shambani, ripoti ya mwezi, saa za mapainia, kalenda, ratiba ya usomaji wa Biblia, mazoea na maeneo ya kiroho.",
+  "description": "Programu isiyolipishwa ya Mashahidi wa Yehova kwa iPhone na iPad: kipima muda cha utumishi wa shambani, ripoti ya mwezi, saa za mapainia, kalenda, ratiba ya usomaji wa Biblia, mazoea na maeneo ya kiroho (iOS & Android).",
   "keywords": "JW Ministry, Yehova, shahidi, utumishi wa shambani, ripoti, kihesabu muda, painia, saa, Biblia, funzo, kalenda, ziara ya kurudia, maeneo, mazoea ya kiroho, ratiba ya kusoma Biblia, wijeti, mpangaji, maelezo",
   "nav_screens": "Skrini za Programu",
   "nav_features": "Vipengele vyote",
@@ -13,7 +13,7 @@
   "nav_privacy": "Faragha",
   "nav_donate": "Mradi wa Msaada",
   "nav_faq": "Maswali Yanayoulizwa Mara kwa Mara",
-  "badge": "Inapatikana kwa iPhone na iPad • Toleo la 2.3 • Lugha 60+",
+  "badge": "Inapatikana kwa iPhone na iPad • Toleo la 2.3 • Lugha 60+ • Android",
   "hero_title": "Utumishi wa shambani, Saa za Upainia, Maeneo na Usomaji wa Biblia",
   "hero_sub": "Programu ya faragha ya 100% ya Mashahidi wa Yehova kwenye iPhone na iPad: kipima saa cha utumishi cha moja kwa moja kilicho na wijeti, ripoti ya mwezi, kalenda ya mapainia, maeneo ya nyumba kwa nyumba, ziara za kurudia, mafunzo ya Biblia, mazoea ya kiroho, na ratiba ya kusoma Biblia yenye vitabu 66.",
   "cta_appstore": "Pakua kwenye App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Lugha za Kiolesura",
   "stat_2_val": "100%",
   "stat_2_lbl": "Data ya Nje ya Mtandao na ya Kibinafsi",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Muundo wa Asili wa SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Bila Malipo, Hakuna Usajili",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "Faragha ya 100% Kwenye Kifaa na Hifadhi Nakala Kamili",
-      "Hakuna usajili, hakuna akaunti, hakuna seva za nje, na takwimu sifuri. Rekodi zote na picha za maeneo hukaa ndani ya iPhone/iPad yako, na uhamishaji wa papo hapo na urejeshe kwenye Hifadhi ya iCloud au Faili."
+      "Hakuna usajili, hakuna akaunti, hakuna seva za nje, na takwimu sifuri. Rekodi zote na picha za maeneo hukaa ndani ya iOS & Android yako, na uhamishaji wa papo hapo na urejeshe kwenye Hifadhi ya iCloud au Faili."
     ]
   ],
   "lang_sec_title": "Imejanibishwa Kabisa katika Lugha 60+",
@@ -214,7 +214,7 @@
     "jw mazoea ya kiroho & kifuatiliaji cha kawaida",
     "mpango wa usomaji wa biblia wa mpangilio wa iOS"
   ],
-  "qr_scan_title": "Changanua kwa iPhone/iPad",
+  "qr_scan_title": "Changanua kwa iOS & Android",
   "qr_scan_sub": "Elekeza kamera yako ili ifungue kwenye App Store",
   "shot_lang_label": "Lugha ya kiolesura kwenye picha za skrini:",
   "comp_title": "Kwa Nini Wahubiri na Mapainia Wabadili kutumia Huduma ya JW",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Nini Kipya katika Toleo la 2.3 (pamoja na 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Usaidizi wa iOS 16+ & «Kazi Zangu»:</strong> inapatikana kwenye vifaa zaidi tena; Skrini ya kwanza inaonyesha hadi kazi 3 zijazo (katikati ya wiki, wikendi, pamoja na kitengo kipya cha \"Nyingine\" kwa kazi za kibinafsi), na vidonge vya kipima muda (+ / -) vitatumika mara moja.",
+    "<strong>Usaidizi wa iOS 16+ & Android & «Kazi Zangu»:</strong> inapatikana kwenye vifaa zaidi tena; Skrini ya kwanza inaonyesha hadi kazi 3 zijazo (katikati ya wiki, wikendi, pamoja na kitengo kipya cha \"Nyingine\" kwa kazi za kibinafsi), na vidonge vya kipima muda (+ / -) vitatumika mara moja.",
     "<strong>Muhtasari wa Mwaka wa Huduma (Ramani ya joto ya Siku 365):</strong> ramani shirikishi ya shughuli za siku 365 na muhtasari wa kina wa kila mwaka wa huduma.",
     "<strong>«Saa za Kulipa» & Usafirishaji Safi wa Mchapishaji:</strong> fuatilia saa za mkopo zilizojumuishwa katika jumla ya mwaka wa utangulizi na zilizoorodheshwa kando katika utumaji wa ripoti, pamoja na muundo safi wa ripoti kwa Wachapishaji.",
     "<strong>Kifuatiliaji cha Kipindi cha Umiliki wa Eneo:</strong> kikumbusho kiotomatiki cha kurudi kwa wiki 2 na usafishaji wa dokezo kwa kugusa mara moja (huku ukiweka anwani na alama za \"Usipige simu\".",
@@ -478,7 +478,7 @@
     "hm_less": "Chini",
     "hm_more": "Zaidi",
     "cta_h2": "Huduma yako iko kwenye mstari.",
-    "cta_p": "Pakua JW Ministry bila malipo kwa iPhone, iPad, na iPhone Duo. Inaauni iOS 16 na matoleo mapya zaidi.",
+    "cta_p": "Pakua JW Ministry bila malipo kwa iPhone, iPad & Android, na iPhone Duo. Inaauni iOS 16 na matoleo mapya zaidi.",
     "cta_meta": "Bila malipo milele · Hakuna matangazo · Lugha 60+ · faragha 100%.",
     "cta_qr_lbl": "Changanua ili kupakua",
     "bento_head_t": "Imeundwa kwa maelezo madogo kabisa.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Msaada mpana zaidi",
-        "iPhone, iPad na iPhone Duo",
+        "iPhone, iPad & Android na iPhone Duo",
         "Inapatikana kwenye vifaa zaidi tena kwa kutumia Kisiwa asilia cha Dynamic, Shughuli za Moja kwa Moja na miundo inayoweza kukunjwa."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Ziara ya kurudi",
     "vs_kicker": "KABLA NA BAADA",
     "vs_title": "Daftari la Karatasi dhidi ya Huduma ya JW"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> kutoka ukadiriaji 100+ kwenye App Store na Google Play",
+  "support_rate_title": "Njia bora ya kuunga mkono programu",
+  "support_rate_desc": "Toa nyota 5 kwenye App Store au Google Play — inasaidia wahubiri wengine kupata JW Ministry.",
+  "support_dev_desc": "Ikiwa ungependa kusaidia kulipia ada ya kila mwaka ya akaunti ya msanidi, tafadhali tuma barua pepe:",
+  "support_email_btn": "Tuma Barua Pepe"
 }

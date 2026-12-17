@@ -5,7 +5,7 @@
   "name": "Bahasa Indonesia",
   "flag": "🇮🇩",
   "title": "JW Ministry — Aplikasi untuk Saksi-Saksi Yehuwa: dinas lapangan, laporan & daerah",
-  "description": "Aplikasi gratis Saksi-Saksi Yehuwa untuk iPhone & iPad: timer dinas, laporan bulanan, jam perintis, kalender, jadwal baca Alkitab, kebiasaan rohani, kartu daerah & pelajar Alkitab.",
+  "description": "Aplikasi gratis Saksi-Saksi Yehuwa untuk iPhone, iPad & Android: timer dinas, laporan bulanan, jam perintis, kalender, jadwal baca Alkitab, kebiasaan rohani, kartu daerah & pelajar Alkitab.",
   "keywords": "JW Ministry, saksi, yehuwa, dinas lapangan, daerah, laporan, perintis, jam, alkitab, pelajaran, kunjungan kembali, kalender, timer, catatan",
   "nav_screens": "Tangkapan Layar",
   "nav_features": "Fitur",
@@ -13,16 +13,16 @@
   "nav_privacy": "Privasi",
   "nav_donate": "Dukung",
   "nav_faq": "FAQ",
-  "badge": "Tersedia untuk iPhone & iPad • Versi 2.3 • 60+ Bahasa",
+  "badge": "Tersedia untuk iPhone, iPad & Android • Versi 2.3 • 60+ Bahasa",
   "hero_title": "Dinas lapangan, laporan, perintis, daerah & baca Alkitab",
-  "hero_sub": "Aplikasi gratis dan pribadi Saksi-Saksi Yehuwa untuk iPhone & iPad: timer dengan widget, laporan bulanan, kalender perintis, kartu daerah, kunjungan kembali, pelajaran Alkitab, kebiasaan rohani, dan jadwal baca Alkitab.",
+  "hero_sub": "Aplikasi gratis dan pribadi Saksi-Saksi Yehuwa untuk iPhone, iPad & Android: timer dengan widget, laporan bulanan, kalender perintis, kartu daerah, kunjungan kembali, pelajaran Alkitab, kebiasaan rohani, dan jadwal baca Alkitab.",
   "cta_appstore": "Unduh di App Store",
   "cta_donate": "Dukung Pengembang",
   "stat_1_val": "60+",
   "stat_1_lbl": "Bahasa Antarmuka",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokal & Pribadi",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Desain Asli iOS",
   "stat_4_val": "0 Iklan",
   "stat_4_lbl": "100% Gratis",
@@ -111,7 +111,7 @@
     [
       "",
       "Privasi 100% di Perangkat & Cadangan iCloud",
-      "Tanpa registrasi dan tanpa server eksternal. Semua catatan dan foto daerah tersimpan lokal di iPhone/iPad Anda."
+      "Tanpa registrasi dan tanpa server eksternal. Semua catatan dan foto daerah tersimpan lokal di iOS & Android Anda."
     ]
   ],
   "lang_sec_title": "Diterjemahkan Lengkap ke 60+ Bahasa",
@@ -270,7 +270,7 @@
     ]
   ],
   "nav_comp": "Perbandingan",
-  "sticky_sub": "iPhone & iPad • Gratis",
+  "sticky_sub": "iPhone, iPad & Android • Gratis",
   "feature_badges": [
     "Timer • Live Activities",
     "Pelajaran Alkitab • Progres",
@@ -345,7 +345,7 @@
     ],
     "s2_t": "2. 100% Penyimpanan Lokal di Perangkat & Tidak Ada Berbagi dengan Pihak Ketiga",
     "s2_ul": [
-      "Semua data disimpan <strong>hanya di iPhone, iPad atau Android Anda</strong> dalam wadah penyimpanan iOS / iPadOS / Android yang aman.",
+      "Semua data disimpan <strong>hanya di iPhone, iPad & Android atau Android Anda</strong> dalam wadah penyimpanan iOS / iPadOS / Android yang aman.",
       "Aplikasi ini <strong>tidak memerlukan registrasi</strong> dan tidak memerlukan akun pengguna.",
       "Pengembang <strong>tidak memiliki akses</strong> ke catatan Anda, tidak mengumpulkan analisis atau data lokasi, dan <strong>tidak pernah mengirimkan atau membagikan</strong> data apa pun dengan server eksternal atau pihak ketiga."
     ],
@@ -365,13 +365,13 @@
     "Konversi jadwal dinas di Kalender langsung menjadi entri Laporan hanya dengan sekali geser.",
     "Pencarian instan berdasarkan alamat atau nama penghuni di semua daerah serta 10 warna kartu daerah.",
     "Dukungan untuk tahun dinas mendatang (2026–2027) di tab Laporan.",
-    "Optimalisasi penuh untuk iOS & iPadOS terbaru serta perlindungan cadangan yang ditingkatkan."
+    "Optimalisasi penuh untuk iOS, iPadOS & Android terbaru serta perlindungan cadangan yang ditingkatkan."
   ],
   "bible_page": {
     "title": "6 jadwal pembacaan Alkitab & pelacak kebiasaan rohani | JW Ministry",
-    "desc": "Jadwal pembacaan Alkitab harian untuk iPhone & iPad: semua 66 buku, 6 pilihan (klasik, kronologis, dll.), perkiraan selesai, dan integrasi JW Library.",
+    "desc": "Jadwal pembacaan Alkitab harian untuk iPhone, iPad & Android: semua 66 buku, 6 pilihan (klasik, kronologis, dll.), perkiraan selesai, dan integrasi JW Library.",
     "h1": "5 jadwal pembacaan Alkitab & pelacak kebiasaan rohani",
-    "intro": "Jadwal pembacaan Alkitab harian untuk iPhone & iPad: semua 66 buku, 6 pilihan (klasik, kronologis, dll.), perkiraan selesai, dan integrasi JW Library.",
+    "intro": "Jadwal pembacaan Alkitab harian untuk iPhone, iPad & Android: semua 66 buku, 6 pilihan (klasik, kronologis, dll.), perkiraan selesai, dan integrasi JW Library.",
     "routes_title": "6 Rencana Bacaan Alkitab Bawaan",
     "s1_t": "66 Buku Kotak Interaktif",
     "s1_d": "Periksa bab-babnya dan lacak kemajuan dalam Kitab-Kitab Ibrani dan Yunani Kristen.",
@@ -425,7 +425,7 @@
   },
   "wn_title_23": "Yang Baru di Versi 2.3 (termasuk 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Dukungan iOS 16+ & «Tugas Saya»:</strong> tersedia lagi di lebih banyak perangkat; Layar beranda menampilkan hingga 3 tugas yang akan datang (pertengahan minggu, akhir pekan, ditambah kategori baru «Lainnya» untuk tugas pribadi), dan pil pengatur waktu (+ / −) segera diterapkan.",
+    "<strong>Dukungan iOS 16+ & Android & «Tugas Saya»:</strong> tersedia lagi di lebih banyak perangkat; Layar beranda menampilkan hingga 3 tugas yang akan datang (pertengahan minggu, akhir pekan, ditambah kategori baru «Lainnya» untuk tugas pribadi), dan pil pengatur waktu (+ / −) segera diterapkan.",
     "<strong>Ikhtisar Tahun Dinas (Peta Panas 365 Hari):</strong> peta panas aktivitas 365 hari yang interaktif dengan ringkasan pelayanan tahunan yang terperinci.",
     "<strong>«Jam Kredit» & Ekspor Penerbit Bersih:</strong> lacak jam kredit yang disertakan dalam total tahunan perintis dan dicantumkan secara terpisah dalam ekspor laporan, ditambah format laporan bersih untuk Penerbit.",
     "<strong>Pelacak Periode Penyimpanan Wilayah:</strong> pengingat pengembalian otomatis selama 2 minggu dan pembersihan catatan dengan satu ketukan (sambil menyimpan alamat dan tanda “Jangan menelepon”).",
@@ -447,7 +447,7 @@
     "hm_less": "Kurang",
     "hm_more": "Lebih lanjut",
     "cta_h2": "Pelayanan Anda, berjalan sesuai rencana.",
-    "cta_p": "Unduh JW Ministry gratis untuk iPhone, iPad, dan iPhone Duo. Mendukung iOS 16 dan lebih baru.",
+    "cta_p": "Unduh JW Ministry gratis untuk iPhone, iPad & Android, dan iPhone Duo. Mendukung iOS 16 dan lebih baru.",
     "cta_meta": "Gratis selamanya · Tanpa iklan · 60+ bahasa · 100% pribadi",
     "cta_qr_lbl": "Pindai untuk mengunduh",
     "bento_head_t": "Dirancang hingga ke detail terkecil.",
@@ -462,9 +462,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Dukungan yang Lebih Luas",
-        "iPhone, iPad & iPhone Duo",
+        "iPhone, iPad & Android & iPhone Duo",
         "Tersedia lagi di lebih banyak perangkat dengan Pulau Dinamis asli, Aktivitas Langsung, dan tata letak yang dapat dilipat."
       ],
       [
@@ -567,5 +567,10 @@
     "a_l3": "Kunjungan kembali",
     "vs_kicker": "SEBELUM & SETELAH",
     "vs_title": "Buku Catatan Kertas vs Pelayanan JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> dari 100+ ulasan di App Store & Google Play",
+  "support_rate_title": "Cara terbaik mendukung aplikasi ini",
+  "support_rate_desc": "Berikan rating bintang 5 di App Store atau Google Play — ini membantu penyiar lain menemukan JW Ministry.",
+  "support_dev_desc": "Jika Anda ingin membantu biaya langganan tahunan akun pengembang, silakan kirim email:",
+  "support_email_btn": "Kirim Email"
 }

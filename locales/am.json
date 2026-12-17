@@ -5,7 +5,7 @@
   "name": "አማርኛ",
   "flag": "🇪🇹",
   "title": "JW አገልግሎት — መተግበሪያ ለይሖዋ ምሥክሮች፡ የመስክ አገልግሎት፣ ሪፖርት እና ክልሎች",
-  "description": "ነፃ የይሖዋ ምሥክሮች መተግበሪያ ለአይፎን እና አይፓድ፡ የመስክ አገልግሎት ሰዓት ቆጣሪ፣ ወርሃዊ ሪፖርት፣ የአቅኚነት ሰዓት፣ የቀን መቁጠሪያ፣ የመጽሐፍ ቅዱስ ንባብ ፕሮግራም፣ መንፈሳዊ ልማዶች እና ክልሎች።",
+  "description": "ነፃ የይሖዋ ምሥክሮች መተግበሪያ ለአይፎን እና አይፓድ፡ የመስክ አገልግሎት ሰዓት ቆጣሪ፣ ወርሃዊ ሪፖርት፣ የአቅኚነት ሰዓት፣ የቀን መቁጠሪያ፣ የመጽሐፍ ቅዱስ ንባብ ፕሮግራም፣ መንፈሳዊ ልማዶች እና ክልሎች። (iOS & Android).",
   "keywords": "JW አገልግሎት፣ ይሖዋ፣ ምሥክርነት፣ የመስክ አገልግሎት፣ ሪፖርት፣ ሰዓት ቆጣሪ፣ አቅኚ፣ ሰዓት፣ መጽሐፍ ቅዱስ፣ ጥናት፣ የቀን መቁጠሪያ፣ ተመላልሶ መጠየቅ፣ ክልሎች፣ መንፈሳዊ ልማዶች፣ የመጽሐፍ ቅዱስ ንባብ ፕሮግራም፣ መግብር፣ እቅድ አውጪ፣ ማስታወሻዎች",
   "nav_screens": "የመተግበሪያ ማያ ገጾች",
   "nav_features": "ሁሉም ባህሪያት",
@@ -13,7 +13,7 @@
   "nav_privacy": "ግላዊነት",
   "nav_donate": "የድጋፍ ፕሮጀክት",
   "nav_faq": "የሚጠየቁ ጥያቄዎች",
-  "badge": "ለአይፎን እና አይፓድ • ስሪት 2.3 • 60+ ቋንቋዎች ይገኛል።",
+  "badge": "ለአይፎን እና አይፓድ • ስሪት 2.3 • 60+ ቋንቋዎች ይገኛል። • Android",
   "hero_title": "የመስክ አገልግሎት፣ የአቅኚነት ሰዓቶች፣ ክልሎች እና የመጽሐፍ ቅዱስ ንባብ",
   "hero_sub": "ነፃ፣ 100% የግል መተግበሪያ ለይሖዋ ምሥክሮች በአይፎን እና አይፓድ፡ የቀጥታ የአገልግሎት ሰዓት ቆጣሪን በፍርግሞች፣ ወርሃዊ ሪፖርት፣ የአቅኚዎች የቀን መቁጠሪያ፣ ከቤት ወደ ቤት ክልሎች፣ ተመላልሶ መጠየቅ፣ የመጽሐፍ ቅዱስ ጥናቶች፣ መንፈሳዊ ልማዶች እና ባለ 66 መጽሐፍ የመጽሐፍ ቅዱስ ንባብ ፕሮግራም።",
   "cta_appstore": "በመተግበሪያ መደብር ላይ ያውርዱ",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "የበይነገጽ ቋንቋዎች",
   "stat_2_val": "100%",
   "stat_2_lbl": "ከመስመር ውጭ እና የግል ውሂብ",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "ቤተኛ SwiftUI ንድፍ",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "ነጻ፣ ምንም ምዝገባዎች የሉም",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "በስሪት 2.3 ውስጥ ምን አዲስ ነገር አለ (2.1–2.2 ጨምሮ)",
   "wn_items_23": [
-    "<strong>iOS 16+ ድጋፍ እና «የእኔ ምደባዎች»:</strong> እንደገና ተጨማሪ መሣሪያዎች ላይ ይገኛል; የመነሻ ስክሪን እስከ 3 የሚደርሱ መጪ ስራዎችን ያሳያል (በሳምንቱ አጋማሽ፣ ቅዳሜና እሁድ፣ እና ለግል ስራዎች አዲስ «ሌላ» ምድብ) እና የሰዓት ቆጣሪ ክኒኖች (+/-) ወዲያውኑ ይተገበራሉ።",
+    "<strong>iOS 16+ & Android ድጋፍ እና «የእኔ ምደባዎች»:</strong> እንደገና ተጨማሪ መሣሪያዎች ላይ ይገኛል; የመነሻ ስክሪን እስከ 3 የሚደርሱ መጪ ስራዎችን ያሳያል (በሳምንቱ አጋማሽ፣ ቅዳሜና እሁድ፣ እና ለግል ስራዎች አዲስ «ሌላ» ምድብ) እና የሰዓት ቆጣሪ ክኒኖች (+/-) ወዲያውኑ ይተገበራሉ።",
     "የአገልግሎት ዓመት አጠቃላይ እይታ (365-ቀን የሙቀት ካርታ)፡ በይነተገናኝ የ365-ቀን የእንቅስቃሴ ሙቀት ካርታ ከዝርዝር አመታዊ የአገልግሎት ማጠቃለያ ጋር።",
     "«የክሬዲት ሰዓቶች» እና ንጹህ አታሚ ወደ ውጭ መላክ፡ በአቅኚዎች አመታዊ ድምር ውስጥ የተካተቱትን የብድር ሰዓቶችን ይከታተሉ እና ወደ ውጭ በሚላኩ ዘገባዎች ላይ ተለይተው የተዘረዘሩ ሲሆን እንዲሁም ለአታሚዎች ንጹህ የሪፖርት ቅርጸት።",
     "የግዛት ማቆያ ጊዜ መከታተያ፡- አውቶማቲክ የ2-ሳምንት መመለሻ አስታዋሽ እና አንድ ጊዜ መታ ኖት ማፅዳት (አድራሻዎችን እና የ«አትደውል» ምልክቶችን በሚይዝበት ጊዜ)።",
@@ -493,7 +493,7 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "ሰፊ ድጋፍ",
         "iPhone፣ iPad እና iPhone Duo",
         "ቤተኛ Dynamic Island፣ Live Activities እና ታጣፊ አቀማመጦች ጋር እንደገና በብዙ መሳሪያዎች ላይ ይገኛል።"
@@ -598,5 +598,10 @@
     "a_l3": "የመመለሻ ጉብኝት",
     "vs_kicker": "በፊት እና በኋላ",
     "vs_title": "የወረቀት ማስታወሻ ደብተር vs JW ሚኒስቴር"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> ከ100+ ግምገማዎች በApp Store እና Google Play",
+  "support_rate_title": "መተግበሪያውን ለመደገፍ ምርጡ መንገድ",
+  "support_rate_desc": "በApp Store ወይም Google Play ላይ 5 ኮከብ ይስጡ — ይህ ሌሎች አስፋፊዎች JW Ministry እንዲያገኙ ይረዳል።",
+  "support_dev_desc": "ዓመታዊውን የገንቢ መለያ ክፍያ ለመሸፈን መርዳት ከፈለጉ እባክዎ በኢሜይል ይጻፉልኝ፦",
+  "support_email_btn": "ኢሜይል ይላኩ"
 }

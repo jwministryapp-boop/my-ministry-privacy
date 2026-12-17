@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — App til Jehovas Vidner: forkyndelse, rapport og distrikter</title>
-  <meta name="description" content="Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier." />
+  <meta name="description" content="Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier (iOS & Android)." />
   <meta name="keywords" content="JW Ministry, jehovas, vidner, forkyndelse, distrikter, rapport, pioner, timer, bibel, studium, genbesøg, kalender, ur, planlægger, noter, widget" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="da_DK" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — App til Jehovas Vidner: forkyndelse, rapport og distrikter" />
-  <meta property="og:description" content="Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier." />
+  <meta property="og:description" content="Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier (iOS & Android)." />
   <meta property="og:url" content="https://jwministry.org/da/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/Danish/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — App til Jehovas Vidner: forkyndelse, rapport og distrikter" />
-  <meta name="twitter:description" content="Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier." />
+  <meta name="twitter:description" content="Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier (iOS & Android)." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/Danish/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/da/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier.",
+    "description": "Gratis app til Jehovas Vidner på iPhone og iPad: timer, tjenesterapport, pionertimer, kalender, bibellæseplan, åndelige vaner, distriktskort og bibelstudier (iOS & Android).",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/Danish/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -399,36 +402,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>Skærmbilleder</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Funktioner</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Sammenligning</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Sprog</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privatliv</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Støt</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">Skærmbilleder</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Funktioner</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Sammenligning</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ Sprog</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">FAQ</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Privatliv</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Støt</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Til iPhone & iPad • Version 2.3 • 60+ Sprog</span>
+          <span class="badge">Til iPhone, iPad & Android • Version 2.3 • 60+ Sprog</span>
           <h1>Forkyndelse, rapport, pionertimer, distrikter og bibellæseplan</h1>
           <p class="lead">Gratis og privat app til Jehovas Vidner på iPhone og iPad: timer med widgets, tjenesterapport, pionerkalender, distriktskort, genbesøg, bibelstudier, åndelige vaner og bibellæseplan.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Hent i App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Støt udvikleren
-            </a>
-          </div>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4,9</strong> fra 100+ bedømmelser i App Store & Google Play</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -451,7 +497,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Sprog</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Lokalt & Privat</div></div>
-          <div class="stat-box"><div class="stat-val">iPhone & iPad</div><div class="stat-lbl">Native iOS-design</div></div>
+          <div class="stat-box"><div class="stat-val">iPhone, iPad & Android</div><div class="stat-lbl">Native iOS-design</div></div>
           <div class="stat-box"><div class="stat-val">0 Reklamer</div><div class="stat-lbl">Helt gratis</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Scan med kameraet for at hente i App Store">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -562,7 +608,7 @@
           <h2>Designet ned til mindste detalje.</h2>
           <p>Højdepunkterne i JW&nbsp;Ministry 2.3 - hurtig, rolig og gennemtænkt udformet til Apple-enheder.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Serviceårsoversigt</span><div class="ab-big-num">365</div></div><div><h3>Interaktivt 365-dages aktivitetsvarmekort</h3><p>Se hele dit tjenesteår på et øjeblik, komplet med kredittimer og pioner årlige totaler.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Bredere støtte</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad og iPhone Duo</h3><p>Tilgængelig på flere enheder igen med native Dynamic Island, Live Activities og foldbare layouts.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Interface sprog</span><div class="ab-big-num">60+</div></div><div><h3>Virkelig global lokalisering</h3><p>Næsten dobbelt så mange sprog som alternativer. Widgets og advarsler matcher automatisk din enhed.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">On-Device & Offline</span><div class="ab-big-num">100%</div></div><div><h3>Privat af design</h3><p>Ingen konti, ingen eksterne servere, nul trackere. 1-tryk JSON + Fotos backup til iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">For evigt. Nul annoncer.</span><div class="ab-big-num">Free</div></div><div><h3>Ingen abonnementer eller betalingsvægge</h3><p>Hver feature – Spirituel Have, Mine Opgaver og Bibellæsningsplan – er 100 % gratis.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Serviceårsoversigt</span><div class="ab-big-num">365</div></div><div><h3>Interaktivt 365-dages aktivitetsvarmekort</h3><p>Se hele dit tjenesteår på et øjeblik, komplet med kredittimer og pioner årlige totaler.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Bredere støtte</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android og iPhone Duo</h3><p>Tilgængelig på flere enheder igen med native Dynamic Island, Live Activities og foldbare layouts.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Interface sprog</span><div class="ab-big-num">60+</div></div><div><h3>Virkelig global lokalisering</h3><p>Næsten dobbelt så mange sprog som alternativer. Widgets og advarsler matcher automatisk din enhed.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">On-Device & Offline</span><div class="ab-big-num">100%</div></div><div><h3>Privat af design</h3><p>Ingen konti, ingen eksterne servere, nul trackere. 1-tryk JSON + Fotos backup til iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">For evigt. Nul annoncer.</span><div class="ab-big-num">Free</div></div><div><h3>Ingen abonnementer eller betalingsvægge</h3><p>Hver feature – Spirituel Have, Mine Opgaver og Bibellæsningsplan – er 100 % gratis.</p></div></article></div>
       </div>
     </section>
 
@@ -619,7 +665,7 @@
             <span class="feat-kicker">100% Privat • iCloud-backup</span>
           </div>
           <h3>100% Lokal Privatlivsbeskyttelse & iCloud-backup</h3>
-          <p>Ingen registrering og ingen eksterne servere. Alle data og fotos bliver lokalt på din iPhone/iPad.</p>
+          <p>Ingen registrering og ingen eksterne servere. Alle data og fotos bliver lokalt på din iOS & Android.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -635,7 +681,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>iOS 16+ Support & «Mine opgaver»:</strong> tilgængelig på flere enheder igen; Startskærmen viser op til 3 kommende opgaver (midt på ugen, weekend plus ny kategori «Andet» til personlige opgaver), og timerpiller (+/-) gælder med det samme.</li>
+            <li><strong>iOS 16+ & Android Support & «Mine opgaver»:</strong> tilgængelig på flere enheder igen; Startskærmen viser op til 3 kommende opgaver (midt på ugen, weekend plus ny kategori «Andet» til personlige opgaver), og timerpiller (+/-) gælder med det samme.</li>
             <li><strong>Serviceårsoversigt (365-dages varmekort):</strong> interaktivt 365-dages aktivitetsvarmekort med et detaljeret årligt ministeriumsoversigt.</li>
             <li><strong>«Credit Hours» & Clean Publisher Export:</strong> Spor kredittimer inkluderet i pionerens årlige totaler og opført separat i rapporteksporter, plus et rent rapportformat for Publishers.</li>
             <li><strong>Territory Holding Period Tracker:</strong> automatisk 2-ugers returpåmindelse og noteoprydning med et enkelt tryk (mens adresser og "Ring ikke"-mærker opbevares).</li>
@@ -654,7 +700,7 @@
             <li>Konverter en planlagt tjenesteaftale i Kalenderen direkte til rapporten med ét swipe.</li>
             <li>Lynhurtig søgning efter adresse eller navn i alle distrikter samt 10 farvetemaer til distriktskort.</li>
             <li>Understøttelse af det kommende tjenesteår (2026–2027) under fanen Rapport.</li>
-            <li>Fuld optimering til nyeste iOS & iPadOS og forbedret backup-sikkerhed.</li>
+            <li>Fuld optimering til nyeste iOS, iPadOS & Android og forbedret backup-sikkerhed.</li>
           </ul>
         </div>
       </div>
@@ -952,58 +998,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Uafhængigt projekt uden reklamer</span>
             <h2>Støt udviklingen af JW&nbsp;Ministry</h2>
-            <p>JW&nbsp;Ministry er helt gratis og uden abonnementer. Hvis appen hjælper dig i tjenesten, kan du støtte fremtidige iOS-opdateringer og den årlige Apple Developer-licens:</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Støt med kort (Hele verden)</h3>
-              <p>Hurtig støtte via Boosty eller Patreon:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Støt på Boosty</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Støt på Patreon</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Den bedste måde at støtte appen på</h3>
+              <p class="support-lead">Giv en 5-stjernet bedømmelse i App Store eller Google Play — det hjælper andre forkyndere med at finde JW&nbsp;Ministry.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Andre betalingsmetoder (Crypto · 0% gebyr)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Direkte til udviklerens wallet:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (kun TRC-20 / TRON-netværk):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Kopieret!" onclick="copyWalletText('usdt-addr', this)">Kopiér</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (TON-netværk):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Kopieret!" onclick="copyWalletText('ton-addr', this)">Kopiér</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Hvis du vil hjælpe med at dække det årlige udviklerabonnement, er du velkommen til at sende en e-mail:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Send e-mail</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1032,9 +1064,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Dit ministerium på vej.</h2>
-            <p>Download JW&nbsp;Ministry gratis til iPhone, iPad og iPhone Duo. Understøtter iOS 16 og nyere.</p>
+            <p>Download JW&nbsp;Ministry gratis til iPhone, iPad & Android og iPhone Duo. Understøtter iOS 16 og nyere.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Hent i App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Gratis for evigt · Ingen annoncer · 60+ sprog · 100 % privat</div>
           </div>
@@ -1087,12 +1119,13 @@
       <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
         <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
-        <div class="sticky-mobile-sub">iPhone & iPad • Gratis</div>
+        <div class="sticky-mobile-sub">iPhone, iPad & Android • Gratis</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

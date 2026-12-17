@@ -5,7 +5,7 @@
   "name": "Slovenščina",
   "flag": "🇸🇮",
   "title": "JW Ministry — Aplikacija za Jehovove priče: terenska služba, poročilo in ozemlja",
-  "description": "Brezplačna aplikacija Jehovovih prič za iPhone in iPad: časovnik oznanjevanja, mesečno poročilo, pionirske ure, koledar, urnik branja Svetega pisma, duhovne navade in področja.",
+  "description": "Brezplačna aplikacija Jehovovih prič za iPhone in iPad: časovnik oznanjevanja, mesečno poročilo, pionirske ure, koledar, urnik branja Svetega pisma, duhovne navade in področja (iOS & Android).",
   "keywords": "JW Ministrstvo, jehova, priča, služba na terenu, poročilo, časovnik, pionir, ure, biblija, študij, koledar, ponovni obisk, ozemlja, duhovne navade, urnik branja Svetega pisma, pripomoček, planer, zapiski",
   "nav_screens": "Zasloni aplikacij",
   "nav_features": "Vse funkcije",
@@ -13,7 +13,7 @@
   "nav_privacy": "Zasebnost",
   "nav_donate": "Podporni projekt",
   "nav_faq": "pogosta vprašanja",
-  "badge": "Na voljo za iPhone in iPad • Različica 2.3 • 60+ jezikov",
+  "badge": "Na voljo za iPhone in iPad • Različica 2.3 • 60+ jezikov • Android",
   "hero_title": "Služba na terenu, pionirske ure, področja in branje Svetega pisma",
   "hero_sub": "Brezplačna, 100-odstotno zasebna aplikacija za Jehovove priče na iPhone in iPad: časovnik storitev v živo s pripomočki, mesečno poročilo, pionirski koledar, področja od hiše do hiše, ponovni obiski, biblijske študije, duhovne navade in urnik branja Svetega pisma s 66 knjigami.",
   "cta_appstore": "Prenesite iz App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Jeziki vmesnika",
   "stat_2_val": "100%",
   "stat_2_lbl": "Brez povezave in zasebni podatki",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Native SwiftUI Design",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Brezplačno, brez naročnin",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100-odstotna zasebnost v napravi in popolne varnostne kopije",
-      "Brez registracije, brez računov, brez zunanjih strežnikov in brez analitike. Vsi zapisi in fotografije ozemlja ostanejo lokalno na vašem iPhone/iPad, s takojšnjim izvozom varnostne kopije in obnovitvijo v iCloud Drive ali Files."
+      "Brez registracije, brez računov, brez zunanjih strežnikov in brez analitike. Vsi zapisi in fotografije ozemlja ostanejo lokalno na vašem iOS & Android, s takojšnjim izvozom varnostne kopije in obnovitvijo v iCloud Drive ali Files."
     ]
   ],
   "lang_sec_title": "Popolnoma lokalizirano v več kot 35 jezikov",
@@ -214,7 +214,7 @@
     "jw duhovne navade in rutinski sledilnik",
     "kronološki načrt branja svetega pisma iOS"
   ],
-  "qr_scan_title": "Skenirajte z iPhone/iPad",
+  "qr_scan_title": "Skenirajte z iOS & Android",
   "qr_scan_sub": "Usmerite kamero, da jo odprete v App Store",
   "shot_lang_label": "Jezik vmesnika na posnetkih zaslona:",
   "comp_title": "Zakaj založniki in pionirji preidejo na ministrstvo JW",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Kaj je novega v različici 2.3 (vključno z 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Podpora za iOS 16+ & «Moje naloge»:</strong> znova na voljo v več napravah; Na domačem zaslonu so prikazane do 3 prihajajoče naloge (sredi tedna, konec tedna in nova kategorija »Drugo« za osebna opravila), časovnik (+ / −) pa se uporabi takoj.",
+    "<strong>Podpora za iOS 16+ & Android & «Moje naloge»:</strong> znova na voljo v več napravah; Na domačem zaslonu so prikazane do 3 prihajajoče naloge (sredi tedna, konec tedna in nova kategorija »Drugo« za osebna opravila), časovnik (+ / −) pa se uporabi takoj.",
     "<strong>Pregled leta službe (365-dnevni toplotni zemljevid):</strong> interaktivni 365-dnevni toplotni zemljevid dejavnosti s podrobnim letnim povzetkom ministrstva.",
     "<strong>«Kreditne ure» & čisti izvoz založnikov:</strong> spremljajte kreditne ure, vključene v letne skupne vrednosti pionirja in navedene ločeno v izvozih poročil, poleg tega pa čista oblika poročila za založnike.",
     "<strong>Sledilnik obdobja hrambe na ozemlju:</strong> samodejni 2-tedenski opomnik za vrnitev in čiščenje zapiskov z enim dotikom (ob ohranjanju naslovov in oznak »Ne kliči«).",
@@ -478,7 +478,7 @@
     "hm_less": "Manj",
     "hm_more": "več",
     "cta_h2": "Vaše ministrstvo na dobri poti.",
-    "cta_p": "Prenesite JW Ministry brezplačno za iPhone, iPad in iPhone Duo. Podpira iOS 16 in novejše.",
+    "cta_p": "Prenesite JW Ministry brezplačno za iPhone, iPad & Android in iPhone Duo. Podpira iOS 16 in novejše.",
     "cta_meta": "Za vedno brezplačno · Brez oglasov · 60+ jezikov · 100 % zasebno",
     "cta_qr_lbl": "Skeniraj za prenos",
     "bento_head_t": "Zasnovano do najmanjše podrobnosti.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Širša podpora",
-        "iPhone, iPad in iPhone Duo",
+        "iPhone, iPad & Android in iPhone Duo",
         "Ponovno na voljo v več napravah z izvirnim dinamičnim otokom, dejavnostmi v živo in zložljivimi postavitvami."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Ponovni obisk",
     "vs_kicker": "PREJ IN POTEM",
     "vs_title": "Papirnati zvezek proti ministrstvu JW"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> iz več kot 100 ocen v App Store in Google Play",
+  "support_rate_title": "Najboljši način za podporo aplikaciji",
+  "support_rate_desc": "Pustite oceno 5 zvezdic v App Store ali Google Play — to pomaga drugim oznanjevalcem najti JW Ministry.",
+  "support_dev_desc": "Če želite pomagati pri letni naročnini za razvijalski račun, mi prosim pišite na e-pošto:",
+  "support_email_btn": "Pošlji e-pošto"
 }

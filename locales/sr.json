@@ -5,7 +5,7 @@
   "name": "Srpski",
   "flag": "🇷🇸",
   "title": "JW Ministry — апликација за Јеховине сведоке: теренска служба, извештај и територије",
-  "description": "Бесплатна апликација Јеховини сведоци за иПхоне и иПад: тајмер за службу на терену, месечни извештај, пионирски сати, календар, распоред читања Библије, духовне навике и територије.",
+  "description": "Бесплатна апликација Јеховини сведоци за иПхоне и иПад: тајмер за службу на терену, месечни извештај, пионирски сати, календар, распоред читања Библије, духовне навике и територије (iOS & Android).",
   "keywords": "JW Ministry, јехова, сведок, теренска служба, извештај, тајмер, пионир, сати, библија, проучавање, календар, узвратна посета, територије, духовне навике, распоред читања Библије, виџет, планер, белешке",
   "nav_screens": "Екрани апликација",
   "nav_features": "Све карактеристике",
@@ -13,7 +13,7 @@
   "nav_privacy": "Приватност",
   "nav_donate": "Support Project",
   "nav_faq": "ФАК",
-  "badge": "Доступно за иПхоне и иПад • Верзија 2.3 • 60+ језика",
+  "badge": "Доступно за иПхоне и иПад • Верзија 2.3 • 60+ језика • Android",
   "hero_title": "Теренска служба, Пионирски часови, територије и читање Библије",
   "hero_sub": "Бесплатна, 100% приватна апликација за Јеховине сведоке на иПхоне-у и иПад-у: тајмер за услуге уживо са виџетима, месечни извештај, пионирски календар, територије од куће до куће, повратне посете, библијске студије, духовне навике и распоред читања Библије од 66 књига.",
   "cta_appstore": "Преузмите на App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Интерфаце Лангуагес",
   "stat_2_val": "100%",
   "stat_2_lbl": "Офлајн и приватни подаци",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Изворни СвифтУИ дизајн",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Бесплатно, без претплате",
@@ -154,7 +154,7 @@
     ],
     [
       "Да ли је JW Ministry добра замена за СервицеПланнер или МиТиме на иПхоне-у?",
-      "Yes! JW Ministry is actively maintained for the latest iOS and iPadOS releases, featuring Live Activities on the Lock Screen and Dynamic Island, interactive Home Screen widgets, an apartment building generator, Planned vs. Actual calendar tracking, and 1-tap iCloud Drive backups."
+      "Yes! JW Ministry is actively maintained for the latest iOS, iPadOS and Android releases, featuring Live Activities on the Lock Screen and Dynamic Island, interactive Home Screen widgets, an apartment building generator, Planned vs. Actual calendar tracking, and 1-tap iCloud Drive backups."
     ],
     [
       "Да ли апликација ради потпуно ван мреже током службе од врата до врата?",
@@ -193,7 +193,7 @@
     ],
     [
       "Напредак ученика Библије и модерна иОС замена за старе апликације",
-      "Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone and iPad models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant, and Ministry Assistant."
+      "Maintain a detailed roster of your Bible students along with their current study publication (such as 'Enjoy Life Forever!'), lesson number, and section. Attach students directly to your timer session so your monthly study count is always accurate. Built natively with SwiftUI for the latest iPhone, iPad and Android models, JW Ministry is the ideal modern alternative to discontinued apps like ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant, and Ministry Assistant."
     ]
   ],
   "seo_tags_title": "Popular Field Service Searches Covered by JW Ministry:",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Поређење",
-  "sticky_sub": "iPhone & iPad • Free",
+  "sticky_sub": "iPhone, iPad & Android • Free",
   "feature_badges": [
     "Time Tracking • Live Activities",
     "Библијске студије • Напредак лекције",
@@ -368,22 +368,22 @@
     "s1_t": "1. Подаци креирани и ускладиштени у апликацији",
     "s1_p": "Све податке у апликацији корисник добровољно уноси за организацију и планирање личне теренске службе:",
     "s1_ul": [
-      "<стронг>Уноси и извештаји о времену служења:</стронг> датуми, трајање, број проучавања Библије и белешке о сесијама.",
-      "<стронг>Календарски распореди:</стронг> планирани догађаји у служби, датуми, времена и подешавања понављања.",
-      "<стронг>Листа студената Библије:</стронг> имена/ознаке ученика и белешке о напретку објављивања студија.",
-      "<стронг>Територије и адресе:</стронг> називи територија, спискови кућа/станова, историја посета, белешке и фотографије са карата територије које је корисник изабрао из Библиотеке фотографија.",
-      "<стронг>Подешавања апликације:</стронг> изабрана улога услуге, лични циљни месечни сат и подешавања обавештења."
+      "<strong>Уноси и извештаји о времену служења:</strong> датуми, трајање, број проучавања Библије и белешке о сесијама.",
+      "<strong>Календарски распореди:</strong> планирани догађаји у служби, датуми, времена и подешавања понављања.",
+      "<strong>Листа студената Библије:</strong> имена/ознаке ученика и белешке о напретку објављивања студија.",
+      "<strong>Територије и адресе:</strong> називи територија, спискови кућа/станова, историја посета, белешке и фотографије са карата територије које је корисник изабрао из Библиотеке фотографија.",
+      "<strong>Подешавања апликације:</strong> изабрана улога услуге, лични циљни месечни сат и подешавања обавештења."
     ],
     "s2_t": "2. 100% локално складиштење на уређају и без дељења трећих страна",
     "s2_ul": [
-      "Сви подаци се чувају <стронг>искључиво на вашем иПхоне-у или иПад-у</стронг> у оквиру безбедног иОС/иПадОС контејнера за складиштење.",
+      "Сви подаци се чувају <strong>искључиво на вашем иПхоне-у или иПад-у</strong> у оквиру безбедног иОС/иПадОС контејнера за складиштење.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
     "s3_t": "3. Дозволе за уређај (фотографије и обавештења)",
     "s3_ul": [
-      "<стронг>Библиотека фотографија:</стронг> захтева се само када одлучите да приложите карту или слику зграде уз карту територије. Изабране слике се чувају локално у фасцикли Апп на вашем уређају.",
-      "<стронг>Обавештења:</стронг> се користе искључиво за локалне подсетнике на уређају (као што су подсетници за извештај за 1. у месецу или подсетници за повратне посете)."
+      "<strong>Библиотека фотографија:</strong> захтева се само када одлучите да приложите карту или слику зграде уз карту територије. Изабране слике се чувају локално у фасцикли Апп на вашем уређају.",
+      "<strong>Обавештења:</strong> се користе искључиво за локалне подсетнике на уређају (као што су подсетници за извештај за 1. у месецу или подсетници за повратне посете)."
     ],
     "s4_t": "4. Резервне копије и брисање података",
     "s4_p": "You may export a complete backup file (including territory photos) at any time via the standard iOS / Android share sheet (for example, saving to your personal iCloud Drive / Google Drive or Files app). Uninstalling the App from your device permanently deletes all local App data.",
@@ -493,7 +493,7 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Шира подршка",
         "иПхоне, иПад и иПхоне Дуо",
         "Поново доступно на више уређаја са изворним динамичким острвом, активностима уживо и склопивим изгледима."
@@ -598,5 +598,10 @@
     "a_l3": "Узвратна посета",
     "vs_kicker": "ПРЕ И ПОСЛЕ",
     "vs_title": "Папирна свеска против ЈВ Министарства"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> од 100+ оцена на App Store-у и Google Play-у",
+  "support_rate_title": "Најбољи начин да подржите апликацију",
+  "support_rate_desc": "Оставите оцену од 5 звездица на App Store-у или Google Play-у — то помаже другим објавитељима да пронађу JW Ministry.",
+  "support_dev_desc": "Ако желите да помогнете око годишње претплате за налог програмера, пишите на имејл:",
+  "support_email_btn": "Пошаљи имејл"
 }

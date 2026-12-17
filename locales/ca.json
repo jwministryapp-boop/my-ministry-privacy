@@ -5,7 +5,7 @@
   "name": "Català",
   "flag": "🇪🇸",
   "title": "JW Ministry: aplicació per als testimonis de Jehovà: servei de camp, informes i territoris",
-  "description": "Aplicació gratuïta dels Testimonis de Jehovà per a iPhone i iPad: temporitzador del servei de camp, informe mensual, hores de pioner, calendari, horari de lectura de la Bíblia, hàbits espirituals i territoris.",
+  "description": "Aplicació gratuïta dels Testimonis de Jehovà per a iPhone, iPad i Android: temporitzador del servei de camp, informe mensual, hores de pioner, calendari, horari de lectura de la Bíblia, hàbits espirituals i territoris.",
   "keywords": "JW Ministry, Jehovà, testimoni, servei de camp, informe, temporitzador, pioner, hores, bíblia, estudi, calendari, visita de tornada, territoris, hàbits espirituals, programació de lectura de la Bíblia, giny, planificador, notes",
   "nav_screens": "Pantalles d'aplicacions",
   "nav_features": "Totes les característiques",
@@ -13,16 +13,16 @@
   "nav_privacy": "Privadesa",
   "nav_donate": "Projecte de suport",
   "nav_faq": "Preguntes freqüents",
-  "badge": "Disponible per a iPhone i iPad • Versió 2.3 • Més de 35 idiomes",
+  "badge": "Disponible per a iPhone, iPad i Android • Versió 2.3 • Més de 35 idiomes",
   "hero_title": "Servei de camp, hores de pioners, territoris i lectura de la Bíblia",
-  "hero_sub": "Aplicació gratuïta i 100% privada per als Testimonis de Jehovà a iPhone i iPad: temporitzador de servei en directe amb ginys, informe mensual, calendari de pioners, territoris casa per casa, visites de tornada, estudis bíblics, hàbits espirituals i un programa de lectura de la Bíblia de 66 llibres.",
+  "hero_sub": "Aplicació gratuïta i 100% privada per als Testimonis de Jehovà a iPhone, iPad i Android: temporitzador de servei en directe amb ginys, informe mensual, calendari de pioners, territoris casa per casa, visites de tornada, estudis bíblics, hàbits espirituals i un programa de lectura de la Bíblia de 66 llibres.",
   "cta_appstore": "Descarrega a l'App Store",
   "cta_donate": "Donar suport al desenvolupador",
   "stat_1_val": "60+",
   "stat_1_lbl": "Idiomes d'interfície",
   "stat_2_val": "100%",
   "stat_2_lbl": "Dades privades i fora de línia",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Disseny natiu de SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Gratuït, sense subscripcions",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "Privadesa 100% al dispositiu i còpies de seguretat completes",
-      "Sense registre, sense comptes, sense servidors externs i sense analítiques. Tots els registres i les fotos del territori es mantenen localment al vostre iPhone/iPad, amb l'exportació i restauració instantània de còpies de seguretat a iCloud Drive o Files."
+      "Sense registre, sense comptes, sense servidors externs i sense analítiques. Tots els registres i les fotos del territori es mantenen localment al vostre iOS & Android, amb l'exportació i restauració instantània de còpies de seguretat a iCloud Drive o Files."
     ]
   ],
   "lang_sec_title": "Totalment localitzat en més de 35 idiomes",
@@ -193,7 +193,7 @@
     ],
     [
       "Progrés dels estudiants de la Bíblia i substitució moderna d'iOS per a aplicacions heretades",
-      "Manteniu una llista detallada dels vostres estudiants de la Bíblia juntament amb la seva publicació d'estudi actual (com ara \"Gaudeu la vida per sempre!\"), el número de la lliçó i la secció. Connecteu els estudiants directament a la vostra sessió de temporitzador perquè el vostre recompte d'estudis mensual sigui sempre precís. Construït de manera nativa amb SwiftUI per als últims models d'iPhone i iPad, JW Ministry és l'alternativa moderna ideal a les aplicacions descontinuades com ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant i Ministry Assistant."
+      "Manteniu una llista detallada dels vostres estudiants de la Bíblia juntament amb la seva publicació d'estudi actual (com ara \"Gaudeu la vida per sempre!\"), el número de la lliçó i la secció. Connecteu els estudiants directament a la vostra sessió de temporitzador perquè el vostre recompte d'estudis mensual sigui sempre precís. Construït de manera nativa amb SwiftUI per als últims models d'iPhone, iPad i Android, JW Ministry és l'alternativa moderna ideal a les aplicacions descontinuades com ServicePlanner, MyTime, NW Publisher, My Service & Bible, Field Service Assistant i Ministry Assistant."
     ]
   ],
   "seo_tags_title": "Cerques populars del servei de camp cobertes per JW Ministry:",
@@ -214,7 +214,7 @@
     "jw hàbits espirituals i seguiment de rutines",
     "pla de lectura cronològica de la Bíblia iOS"
   ],
-  "qr_scan_title": "Escaneja amb iPhone/iPad",
+  "qr_scan_title": "Escaneja amb iOS & Android",
   "qr_scan_sub": "Apunteu la càmera per obrir-la a l'App Store",
   "shot_lang_label": "Idioma de la interfície a les captures de pantalla:",
   "comp_title": "Per què els editors i els pioners canvien a JW Ministry",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Comparació",
-  "sticky_sub": "iPhone i iPad • Gratuït",
+  "sticky_sub": "iPhone, iPad i Android • Gratuït",
   "feature_badges": [
     "Seguiment del temps • Activitats en directe",
     "Estudis bíblics • Progrés de la lliçó",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -400,7 +400,7 @@
   ],
   "bible_page": {
     "title": "6 plans de lectura de la Bíblia i seguiment d'hàbits espirituals | Ministeri JW",
-    "desc": "Pràctic programa diari de lectura de la Bíblia per a iPhone i iPad: els 66 llibres, 6 plans (clàssic, cronològic i més), previsió de finalització i integració de JW Library.",
+    "desc": "Pràctic programa diari de lectura de la Bíblia per a iPhone, iPad i Android: els 66 llibres, 6 plans (clàssic, cronològic i més), previsió de finalització i integració de JW Library.",
     "h1": "Horari de lectura de la Bíblia i seguiment d'hàbits espirituals",
     "intro": "Feu un seguiment de cada capítol dels 66 llibres de la Bíblia, trieu entre 6 plans de lectura, consulteu la vostra data estimada de finalització i obriu el següent capítol no llegit o el text diari directament a JW Library.",
     "routes_title": "6 plans de lectura de la Bíblia integrats",
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Novetats a la versió 2.3 (inclòs 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Suport d'iOS 16+ i «Les meves tasques»:</strong> disponible de nou en més dispositius; La pantalla d'inici mostra fins a 3 properes tasques (entre setmana, cap de setmana, a més de la nova categoria «Altres» per a tasques personals) i les píndoles del temporitzador (+ / −) s'apliquen immediatament.",
+    "<strong>Suport d'iOS 16+ & Android i «Les meves tasques»:</strong> disponible de nou en més dispositius; La pantalla d'inici mostra fins a 3 properes tasques (entre setmana, cap de setmana, a més de la nova categoria «Altres» per a tasques personals) i les píndoles del temporitzador (+ / −) s'apliquen immediatament.",
     "<strong>Visió general de l'any de servei (mapa de calor de 365 dies):</strong> mapa de calor d'activitat interactiu de 365 dies amb un resum anual detallat del ministeri.",
     "<strong>«Hores de crèdit» i Exportació neta de l'editor:</strong> feu un seguiment de les hores de crèdit incloses en els totals anuals pioners i s'inclouen per separat a les exportacions d'informes, a més d'un format d'informe net per als editors.",
     "<strong>Seguiment del període de retenció del territori:</strong> recordatori automàtic de devolució de 2 setmanes i neteja de notes amb un sol toc (tot mantenint les adreces i les marques \"No truquis\").",
@@ -478,7 +478,7 @@
     "hm_less": "Menys",
     "hm_more": "Més",
     "cta_h2": "El teu ministeri, en bon camí.",
-    "cta_p": "Baixeu JW Ministry gratuïtament per a iPhone, iPad i iPhone Duo. Admet iOS 16 i posteriors.",
+    "cta_p": "Baixeu JW Ministry gratuïtament per a iPhone, iPad & Android i iPhone Duo. Admet iOS 16 i posteriors.",
     "cta_meta": "Gratis per sempre · Sense anuncis · Més de 35 idiomes · 100% privat",
     "cta_qr_lbl": "Escaneja per descarregar",
     "bento_head_t": "Dissenyat fins al més mínim detall.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Suport més ampli",
-        "iPhone, iPad i iPhone Duo",
+        "iPhone, iPad & Android i iPhone Duo",
         "Disponible de nou en més dispositius amb Dynamic Island nadius, Activitats en directe i dissenys plegables."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Visita de tornada",
     "vs_kicker": "ABANS I DESPRÉS",
     "vs_title": "Paper Notebook vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> de més de 100 valoracions a l'App Store i Google Play",
+  "support_rate_title": "La millor manera de donar suport a l'app",
+  "support_rate_desc": "Deixa una valoració de 5 estrelles a l'App Store o Google Play — ajuda altres publicadors a descobrir JW Ministry.",
+  "support_dev_desc": "Si vols ajudar a cobrir la subscripció anual del compte de desenvolupador, escriu-me per correu:",
+  "support_email_btn": "Envia un correu"
 }

@@ -5,7 +5,7 @@
   "name": "Hrvatski",
   "flag": "🇭🇷",
   "title": "JW Ministry — Aplikacija za Jehovine svjedoke: služba, izvještaj i područja",
-  "description": "Besplatna aplikacija Jehovinih svjedoka za iPhone i iPad: mjerač vremena, izvještaj, sati pionira, kalendar, raspored čitanja Biblije, duhovne navike, područja i tečajevi.",
+  "description": "Besplatna aplikacija Jehovinih svjedoka za iPhone, iPad i Android: mjerač vremena, izvještaj, sati pionira, kalendar, raspored čitanja Biblije, duhovne navike, područja i tečajevi.",
   "keywords": "JW Ministry, jehovini, svjedoci, služba, izvještaj, područja, pionir, sati, biblija, tečaj, ponovni posjet, kalendar, mjerač, planer, bilješke",
   "nav_screens": "Snimke zaslona",
   "nav_features": "Značajke",
@@ -13,16 +13,16 @@
   "nav_privacy": "Privatnost",
   "nav_donate": "Podrži",
   "nav_faq": "Česta pitanja",
-  "badge": "Za iPhone i iPad • Verzija 2.3 • 60+ Jezika",
+  "badge": "Za iPhone, iPad i Android • Verzija 2.3 • 60+ Jezika",
   "hero_title": "Služba, izvještaj, pioniri, područja i raspored čitanja Biblije",
-  "hero_sub": "Besplatna i privatna aplikacija Jehovinih svjedoka za iPhone i iPad: mjerač vremena s widgetima, mjesečni izvještaj, kalendar pionira, kartice područja, ponovni posjeti, biblijski tečajevi, duhovne navike i čitanje Biblije.",
+  "hero_sub": "Besplatna i privatna aplikacija Jehovinih svjedoka za iPhone, iPad i Android: mjerač vremena s widgetima, mjesečni izvještaj, kalendar pionira, kartice područja, ponovni posjeti, biblijski tečajevi, duhovne navike i čitanje Biblije.",
   "cta_appstore": "Preuzmi u App Storeu",
   "cta_donate": "Podrži autora",
   "stat_1_val": "60+",
   "stat_1_lbl": "Jezika sučelja",
   "stat_2_val": "100%",
   "stat_2_lbl": "Lokalno i privatno",
-  "stat_3_val": "iPhone i iPad",
+  "stat_3_val": "iPhone, iPad i Android",
   "stat_3_lbl": "Izvorni iOS dizajn",
   "stat_4_val": "0 Reklama",
   "stat_4_lbl": "Potpuno besplatno",
@@ -169,7 +169,7 @@
     ],
     [
       "Praćenje biblijskih tečajeva i moderna zamjena za ServicePlanner / MyTime",
-      "Spremite trenutnu lekciju svakog interesenta u knjizi „Sretan život – sada i zauvijek!”. Izrađeno za iPhone i iPad."
+      "Spremite trenutnu lekciju svakog interesenta u knjizi „Sretan život – sada i zauvijek!”. Izrađeno za iPhone, iPad i Android."
     ]
   ],
   "seo_tags_title": "Popularna pretraživanja vezana uz službu propovijedanja:",
@@ -270,7 +270,7 @@
     ]
   ],
   "nav_comp": "Usporedba",
-  "sticky_sub": "iPhone i iPad • Besplatno",
+  "sticky_sub": "iPhone, iPad i Android • Besplatno",
   "feature_badges": [
     "Štoperica • Live Activities",
     "Biblijski tečajevi • Lekcije",
@@ -369,9 +369,9 @@
   ],
   "bible_page": {
     "title": "6 varijanti rasporeda čitanja Biblije i duhovne navike | JW Ministry",
-    "desc": "Praktičan dnevni raspored čitanja Biblije za iPhone i iPad: svih 66 knjiga, 6 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
+    "desc": "Praktičan dnevni raspored čitanja Biblije za iPhone, iPad i Android: svih 66 knjiga, 6 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
     "h1": "5 varijanti rasporeda čitanja Biblije i duhovne navike",
-    "intro": "Praktičan dnevni raspored čitanja Biblije za iPhone i iPad: svih 66 knjiga, 6 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
+    "intro": "Praktičan dnevni raspored čitanja Biblije za iPhone, iPad i Android: svih 66 knjiga, 6 varijanti (klasični, kronološki i druge), procjena završetka i integracija s JW Libraryjem.",
     "routes_title": "6 ugrađenih planova čitanja Biblije",
     "s1_t": "66 knjiga Interaktivna mreža",
     "s1_d": "Označite poglavlja i pratite napredak u Hebrejskim i Kršćanskim grčkim spisima.",
@@ -425,7 +425,7 @@
   },
   "wn_title_23": "Što je novo u verziji 2.3 (uključujući 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Podrška za iOS 16+ & «Moji zadaci»:</strong> ponovno dostupno na više uređaja; Početni zaslon prikazuje do 3 nadolazeća zadatka (sredinom tjedna, vikendom, plus nova kategorija «Ostalo» za osobne zadatke), a mjerenje vremena (+ / −) primjenjuje se odmah.",
+    "<strong>Podrška za iOS 16+ & Android & «Moji zadaci»:</strong> ponovno dostupno na više uređaja; Početni zaslon prikazuje do 3 nadolazeća zadatka (sredinom tjedna, vikendom, plus nova kategorija «Ostalo» za osobne zadatke), a mjerenje vremena (+ / −) primjenjuje se odmah.",
     "<strong>Pregled službene godine (365-dnevna toplinska karta):</strong> interaktivna 365-dnevna toplinska karta aktivnosti s detaljnim godišnjim sažetkom službe.",
     "<strong>«Kreditni sati» & Clean Publisher Export:</strong> pratite kreditne sate uključene u pionir godišnje ukupne iznose i navedene zasebno u izvozima izvješća, plus čisti format izvješća za izdavače.",
     "<strong>Praćenje razdoblja zadržavanja teritorija:</strong> automatski 2-tjedni podsjetnik za povratak i čišćenje bilješke jednim dodirom (uz zadržavanje adresa i oznaka «Ne zovi»).",
@@ -447,7 +447,7 @@
     "hm_less": "Manje",
     "hm_more": "Više",
     "cta_h2": "Vaše ministarstvo, na pravom putu.",
-    "cta_p": "Preuzmite JW Ministry besplatno za iPhone, iPad i iPhone Duo. Podržava iOS 16 i novije.",
+    "cta_p": "Preuzmite JW Ministry besplatno za iPhone, iPad & Android i iPhone Duo. Podržava iOS 16 i novije.",
     "cta_meta": "Zauvijek besplatno · Bez oglasa · 60+ jezika · 100% privatno",
     "cta_qr_lbl": "Skeniraj za preuzimanje",
     "bento_head_t": "Dizajniran do najsitnijih detalja.",
@@ -462,9 +462,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Šira podrška",
-        "iPhone, iPad i iPhone Duo",
+        "iPhone, iPad & Android i iPhone Duo",
         "Ponovno dostupno na više uređaja s izvornim Dynamic Islandom, Live Activities i sklopivim izgledima."
       ],
       [
@@ -567,5 +567,10 @@
     "a_l3": "Uzvratni posjet",
     "vs_kicker": "PRIJE & POSLIJE",
     "vs_title": "Papirnata bilježnica protiv JW Ministarstva"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> od 100+ ocjena na App Storeu i Google Playu",
+  "support_rate_title": "Najbolji način da podržite aplikaciju",
+  "support_rate_desc": "Ostavite ocjenu od 5 zvjezdica na App Storeu ili Google Playu — to pomaže drugim objaviteljima da pronađu JW Ministry.",
+  "support_dev_desc": "Ako želite pomoći u pokrivanju godišnje pretplate za razvojni račun, javite se e-poštom:",
+  "support_email_btn": "Pošalji e-poštu"
 }

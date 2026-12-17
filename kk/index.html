@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — App for Jehovah's Witnesses: Field Service, Report & Territories</title>
-  <meta name="description" content="Free Jehovah's Witnesses app for iPhone & iPad: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories." />
+  <meta name="description" content="Free Jehovah's Witnesses app for iPhone, iPad & Android: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories." />
   <meta name="keywords" content="JW Ministry, jehovah, witness, field service, report, timer, pioneer, hours, bible, study, calendar, return visit, territories, spiritual habits, bible reading schedule, widget, planner, notes" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="kk_KZ" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — App for Jehovah's Witnesses: Field Service, Report & Territories" />
-  <meta property="og:description" content="Free Jehovah's Witnesses app for iPhone & iPad: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories." />
+  <meta property="og:description" content="Free Jehovah's Witnesses app for iPhone, iPad & Android: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories." />
   <meta property="og:url" content="https://jwministry.org/kk/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/English/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — App for Jehovah's Witnesses: Field Service, Report & Territories" />
-  <meta name="twitter:description" content="Free Jehovah's Witnesses app for iPhone & iPad: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories." />
+  <meta name="twitter:description" content="Free Jehovah's Witnesses app for iPhone, iPad & Android: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/English/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/kk/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "Free Jehovah's Witnesses app for iPhone & iPad: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories.",
+    "description": "Free Jehovah's Witnesses app for iPhone, iPad & Android: field service timer, monthly report, pioneer hours, calendar, Bible reading schedule, spiritual habits & territories.",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/English/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -447,36 +450,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>App Screens</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>All Features</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Салыстыру</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Languages</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Privacy</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Support Project</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">App Screens</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">All Features</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Салыстыру</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ Languages</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">FAQ</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Privacy</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Support Project</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Available for iPhone & iPad • Version 2.3 • 60+ Languages</span>
+          <span class="badge">Available for iPhone, iPad & Android • Version 2.3 • 60+ Languages</span>
           <h1>Field Service, Pioneer Hours, Territories & Bible Reading</h1>
-          <p class="lead">Free, 100% private app for Jehovah's Witnesses on iPhone and iPad: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Download on the App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Support the Developer
-            </a>
-          </div>
+          <p class="lead">Free, 100% private app for Jehovah's Witnesses on iPhone, iPad and Android: live service timer with widgets, monthly report, pioneer calendar, house-to-house territories, return visits, Bible studies, spiritual habits, and a 66-book Bible reading schedule.</p>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4,9</strong> · App Store және Google Play-де 100+ пікір</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -499,7 +545,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Interface Languages</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Offline & Private Data</div></div>
-          <div class="stat-box"><div class="stat-val">iOS & iPad</div><div class="stat-lbl">Native SwiftUI Design</div></div>
+          <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">Native SwiftUI Design</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">Free, No Subscriptions</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="App Store дүкенінде ашу үшін камераны бағыттаңыз">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -610,7 +656,7 @@
           <h2>Ең кішкентай бөлшектерге дейін жобаланған.</h2>
           <p>JW Министрлігінің 2.3 маңызды сәттері — Apple құрылғылары үшін жылдам, сабырлы және мұқият жасалған.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Қызмет көрсету жылына шолу</span><div class="ab-big-num">365</div></div><div><h3>Интерактивті 365 күндік белсенділік жылу картасы</h3><p>Несие сағаттарымен және жыл сайынғы ізашарлар жиынымен толық қызмет еткен жылыңызды бір қарағанда қараңыз.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Кеңірек қолдау</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad және iPhone Duo</h3><p>Жергілікті Динамикалық аралы, Live әрекеттері және жиналмалы орналасулары бар көбірек құрылғыларда қайтадан қолжетімді.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Интерфейс тілдері</span><div class="ab-big-num">60+</div></div><div><h3>Шын мәнінде жаһандық локализация</h3><p>Тілдер баламалардан екі есе дерлік көп. Виджеттер мен ескертулер құрылғыңызға автоматты түрде сәйкес келеді.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Құрылғыда және офлайн</span><div class="ab-big-num">100%</div></div><div><h3>Дизайн бойынша жеке</h3><p>Тіркелгілер жоқ, сыртқы серверлер жоқ, нөлдік трекерлер жоқ. JSON + Photos сақтық көшірмесін iCloud Drive-қа 1 түртіңіз.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Мәңгі. Нөлдік жарнамалар.</span><div class="ab-big-num">Free</div></div><div><h3>Жазылымдар немесе төлем қабырғалары жоқ</h3><p>Әрбір мүмкіндік — Рухани бақ, Менің тапсырмаларым және Киелі кітапты оқу кестесі — 100% тегін.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Қызмет көрсету жылына шолу</span><div class="ab-big-num">365</div></div><div><h3>Интерактивті 365 күндік белсенділік жылу картасы</h3><p>Несие сағаттарымен және жыл сайынғы ізашарлар жиынымен толық қызмет еткен жылыңызды бір қарағанда қараңыз.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Кеңірек қолдау</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android және iPhone Duo</h3><p>Жергілікті Динамикалық аралы, Live әрекеттері және жиналмалы орналасулары бар көбірек құрылғыларда қайтадан қолжетімді.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Интерфейс тілдері</span><div class="ab-big-num">60+</div></div><div><h3>Шын мәнінде жаһандық локализация</h3><p>Тілдер баламалардан екі есе дерлік көп. Виджеттер мен ескертулер құрылғыңызға автоматты түрде сәйкес келеді.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Құрылғыда және офлайн</span><div class="ab-big-num">100%</div></div><div><h3>Дизайн бойынша жеке</h3><p>Тіркелгілер жоқ, сыртқы серверлер жоқ, нөлдік трекерлер жоқ. JSON + Photos сақтық көшірмесін iCloud Drive-қа 1 түртіңіз.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Мәңгі. Нөлдік жарнамалар.</span><div class="ab-big-num">Free</div></div><div><h3>Жазылымдар немесе төлем қабырғалары жоқ</h3><p>Әрбір мүмкіндік — Рухани бақ, Менің тапсырмаларым және Киелі кітапты оқу кестесі — 100% тегін.</p></div></article></div>
       </div>
     </section>
 
@@ -667,7 +713,7 @@
             <span class="feat-kicker">Құрылғыдағы құпиялылық • iCloud сақтық көшірмесі</span>
           </div>
           <h3>100% құрылғыдағы құпиялылық және толық сақтық көшірмелер</h3>
-          <p>Тіркеу, тіркелгілер, сыртқы серверлер және нөлдік аналитика. Барлық жазбалар мен аумақтық фотосуреттер iPhone/iPad құрылғысында жергілікті түрде сақталады, резервтік көшірме iCloud Drive немесе Files файлдарына жылдам экспортталады және қалпына келтіріледі.</p>
+          <p>Тіркеу, тіркелгілер, сыртқы серверлер және нөлдік аналитика. Барлық жазбалар мен аумақтық фотосуреттер iOS & Android құрылғысында жергілікті түрде сақталады, резервтік көшірме iCloud Drive немесе Files файлдарына жылдам экспортталады және қалпына келтіріледі.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -683,7 +729,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>iOS 16+ қолдауы және «Менің тапсырмаларым»:</strong> тағы басқа құрылғыларда қолжетімді; Негізгі экран 3-ке дейін алдағы тапсырманы көрсетеді (апта ортасы, демалыс күндері, сонымен қатар жеке тапсырмаларға арналған жаңа «Басқа» категориясы) және таймер таблеткалары (+ / −) дереу қолданылады.</li>
+            <li><strong>iOS 16+ & Android қолдауы және «Менің тапсырмаларым»:</strong> тағы басқа құрылғыларда қолжетімді; Негізгі экран 3-ке дейін алдағы тапсырманы көрсетеді (апта ортасы, демалыс күндері, сонымен қатар жеке тапсырмаларға арналған жаңа «Басқа» категориясы) және таймер таблеткалары (+ / −) дереу қолданылады.</li>
             <li><strong>Қызмет көрсету жылына шолу (365 күндік жылу картасы):</strong> министрліктің егжей-тегжейлі жылдық қорытындысы бар 365 күндік әрекеттің интерактивті жылу картасы.</li>
             <li><strong>«Несие сағаттары» және баспагердің таза экспорты:</strong> жыл сайынғы алғашқы жиынтыққа енгізілген және есеп экспортында бөлек тізімделген несие сағаттарын, сонымен қатар Publishers үшін таза есеп пішімін қадағалаңыз.</li>
             <li><strong>Аумақты ұстау мерзімін бақылау құралы:</strong> автоматты 2 апталық қайтару туралы еске салғыш және бір рет түрту арқылы жазбаны тазалау (мекенжайлар мен «Қоңырау шалмау» белгілерін сақтай отырып).</li>
@@ -1007,58 +1053,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Тәуелсіз және жарнамасыз жоба</span>
             <h2>JW министрлігінің дамуына қолдау көрсету</h2>
-            <p>JW министрлігін жеке қолдану үшін тәуелсіз әзірлеуші жасайды және жүргізеді. Жарнамалар, ақылы деңгейлер және жазылымдар жоқ. Қолданба сіздің қызметіңізді жеңілдетсе, болашақ iOS жаңартуларына және Apple Developer лицензиясын жаңартуға қолдау көрсете аласыз:</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Карта бойынша қолдау (бүкіл әлем бойынша)</h3>
-              <p>Boosty немесе Patreon арқылы кез келген елден жылдам бір реттік кеңес немесе ай сайынғы қолдау:</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Boosty қолдауы (карталар / Apple Pay)</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Patreon-да қолдау</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>Қолданбаны қолдаудың ең жақсы жолы</h3>
+              <p class="support-lead">App Store немесе Google Play-де 5 жұлдыз қойыңыз — бұл басқа жариялаушыларға JW&nbsp;Ministry-ді табуға көмектеседі.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Басқа төлем әдістері (Крипто · 0% комиссия)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Тікелей әзірлеушінің әмиянына жылдам аудару:</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (тек TRC-20 / TRON желісі үшін):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Көшірілген!" onclick="copyWalletText('usdt-addr', this)">Көшіру</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (TON желісі):</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Көшірілген!" onclick="copyWalletText('ton-addr', this)">Көшіру</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Әзірлеуші аккаунтының жылдық жазылымын төлеуге көмектескіңіз келсе, поштаға жазыңыз:</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Хат жазу</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1093,9 +1125,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Сіздің министрлік жолда.</h2>
-            <p>iPhone, iPad және iPhone Duo үшін JW министрлігін тегін жүктеп алыңыз. iOS 16 және одан кейінгі нұсқаларды қолдайды.</p>
+            <p>iPhone, iPad & Android және iPhone Duo үшін JW министрлігін тегін жүктеп алыңыз. iOS 16 және одан кейінгі нұсқаларды қолдайды.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Download on the App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Мәңгі тегін · Жарнамасыз · 60+ тіл · 100% жеке</div>
           </div>
@@ -1151,9 +1183,10 @@
         <div class="sticky-mobile-sub">iPhone және iPad • Тегін</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

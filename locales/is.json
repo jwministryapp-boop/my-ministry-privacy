@@ -5,7 +5,7 @@
   "name": "Íslenska",
   "flag": "🇮🇸",
   "title": "JW Ministry — App fyrir votta Jehóva: Vettvangsþjónusta, skýrsla og svæði",
-  "description": "Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði.",
+  "description": "Ókeypis Vottar Jehóva app fyrir iPhone og iPad: tímamælir á vettvangi, mánaðarskýrsla, brautryðjendatímar, dagatal, biblíulestraráætlun, andlegar venjur og svæði (iOS & Android).",
   "keywords": "JW þjónusta, Jehóva, vitnisburður, vettvangsþjónusta, skýrsla, tímamælir, brautryðjandi, stundir, biblía, nám, dagatal, endurheimsókn, svæði, andlegar venjur, biblíulestraráætlun, búnaður, skipuleggjandi, minnismiðar",
   "nav_screens": "App skjáir",
   "nav_features": "Allir eiginleikar",
@@ -13,7 +13,7 @@
   "nav_privacy": "Persónuvernd",
   "nav_donate": "Stuðningsverkefni",
   "nav_faq": "Algengar spurningar",
-  "badge": "Í boði fyrir iPhone og iPad • Útgáfa 2.3 • 60+ tungumál",
+  "badge": "Í boði fyrir iPhone og iPad • Útgáfa 2.3 • 60+ tungumál • Android",
   "hero_title": "Vettvangsþjónusta, brautryðjendastundir, svæði og biblíulestur",
   "hero_sub": "Ókeypis, 100% einkaforrit fyrir votta Jehóva á iPhone og iPad: þjónustutímamælir í beinni með búnaði, mánaðarskýrslu, brautryðjendadagatal, svæði hús úr húsi, endurheimsóknir, biblíunám, andlegar venjur og 66 bóka biblíulestraráætlun.",
   "cta_appstore": "Sækja í App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Tungumál viðmóts",
   "stat_2_val": "100%",
   "stat_2_lbl": "Ótengdur og einkagögn",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Innfædd SwiftUI hönnun",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Ókeypis, engin áskrift",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% næði í tækinu og fullt öryggisafrit",
-      "Engin skráning, engir reikningar, engir ytri netþjónar og engin greining. Allar skrár og landsvæðismyndir eru staðbundnar á iPhone/iPad þínum, með tafarlausum útflutningi og endurheimt á iCloud Drive eða skrár."
+      "Engin skráning, engir reikningar, engir ytri netþjónar og engin greining. Allar skrár og landsvæðismyndir eru staðbundnar á iOS & Android þínum, með tafarlausum útflutningi og endurheimt á iCloud Drive eða skrár."
     ]
   ],
   "lang_sec_title": "Alveg staðfært á 60+ tungumál",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Samanburður",
-  "sticky_sub": "iPhone & iPad • Ókeypis",
+  "sticky_sub": "iPhone, iPad & Android • Ókeypis",
   "feature_badges": [
     "Tímamæling • Virkni í beinni",
     "Biblíufræði • Framvinda kennslustunda",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -396,7 +396,7 @@
     "Umbreyta með 1 höggi á hvaða tímaáætlun dagatalsþjónustu sem er beint í mánaðarlega skýrslufærslu.",
     "Augnablik leit eftir götuheiti eða íbúanafni yfir landssvæði, auk 10 litaþemu fyrir svæðiskort.",
     "Stuðningur á komandi þjónustuári (2026–2027) á skýrsluflipanum með sléttu yfirliti yfir árlega stöðu.",
-    "Full fínstilling fyrir nýjustu iOS & iPadOS útgáfurnar og aukin öryggisafritunarvörn í tækinu."
+    "Full fínstilling fyrir nýjustu iOS, iPadOS & Android útgáfurnar og aukin öryggisafritunarvörn í tækinu."
   ],
   "bible_page": {
     "title": "6 Biblíulestraráætlunaráætlanir og andlegar venjur | JW ráðuneytið",
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Hvað er nýtt í útgáfu 2.3 (þ.mt 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ Stuðningur & «My Assignments»:</strong> aftur fáanlegt á fleiri tækjum; Heimaskjár sýnir allt að 3 væntanleg verkefni (miðja viku, helgi, auk nýs «Annað» flokks fyrir persónuleg verkefni), og tímamælipillur (+ / −) gilda strax.",
+    "<strong>iOS 16+ & Android Stuðningur & «My Assignments»:</strong> aftur fáanlegt á fleiri tækjum; Heimaskjár sýnir allt að 3 væntanleg verkefni (miðja viku, helgi, auk nýs «Annað» flokks fyrir persónuleg verkefni), og tímamælipillur (+ / −) gilda strax.",
     "<strong>Yfirlit yfir þjónustuár (365 daga hitakort):</strong> gagnvirkt 365 daga hitakort með ítarlegu árlegu yfirliti yfir ráðuneytið.",
     "<strong>«Kredit Hours» & Clean Publisher Export:</strong> fylgist með lánstíma sem eru innifalin í árlegum heildartölum brautryðjenda og eru skráðar sérstaklega í skýrsluútflutningi, auk hreins skýrslusniðs fyrir útgefendur.",
     "<strong>Landsvæðishaldstímabilsmæling:</strong> sjálfvirk 2ja vikna áminning um skil og hreinsun minnismiða með einum smelli (meðan heimilisföng og «Ekki hringja»-merki eru geymd).",
@@ -478,7 +478,7 @@
     "hm_less": "Minna",
     "hm_more": "Meira",
     "cta_h2": "Þitt ráðuneyti, á réttri leið.",
-    "cta_p": "Sæktu JW Ministry ókeypis fyrir iPhone, iPad og iPhone Duo. Styður iOS 16 og nýrri.",
+    "cta_p": "Sæktu JW Ministry ókeypis fyrir iPhone, iPad & Android og iPhone Duo. Styður iOS 16 og nýrri.",
     "cta_meta": "Ókeypis að eilífu · Engar auglýsingar · 60+ tungumál · 100% einkamál",
     "cta_qr_lbl": "Skanna til að sækja",
     "bento_head_t": "Hannað niður í minnstu smáatriði.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Víðtækari stuðningur",
-        "iPhone, iPad og iPhone Duo",
+        "iPhone, iPad & Android og iPhone Duo",
         "Aftur fáanlegt á fleiri tækjum með innfæddum Dynamic Island, Live Activities og samanbrjótanlegu skipulagi."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Endurheimsókn",
     "vs_kicker": "FYRIR & EFTIR",
     "vs_title": "Paper Notebook vs JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> úr 100+ einkunnum í App Store og Google Play",
+  "support_rate_title": "Besta leiðin til að styðja appið",
+  "support_rate_desc": "Gefðu 5 stjörnur í App Store eða Google Play — það hjálpar öðrum boðberum að finna JW Ministry.",
+  "support_dev_desc": "Ef þú vilt hjálpa til við árgjald þróunaraðgangsins, sendu mér vinsamlegast tölvupóst:",
+  "support_email_btn": "Senda tölvupóst"
 }

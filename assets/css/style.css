@@ -3959,3 +3959,536 @@ header a[href*="#donate"] {
   max-width: 155px;
   flex-shrink: 0;
 }
+
+/* === JWMINISTRY_MODERN_UI_PATCH === */
+/* 1. Fix Desktop Header: пункты меню никогда не наезжают друг на друга */
+header.topbar .container.topbar-inner {
+  max-width: 1240px !important;
+  gap: 16px !important;
+  flex-wrap: nowrap !important;
+}
+header.topbar .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+header.topbar .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px !important;
+  flex: 0 1 auto;
+}
+header.topbar .nav-links a {
+  max-width: none !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  font-size: 0.86rem !important;
+  line-height: 1.2 !important;
+  padding: 7px 10px !important;
+  border-radius: 10px;
+}
+header.topbar .nav-links a.nav-donate-pill {
+  padding: 7px 14px !important;
+  margin-left: 4px;
+}
+@media (max-width: 1160px) {
+  header.topbar .nav-links {
+    display: none !important;
+  }
+  header.topbar .mobile-menu-btn {
+    display: inline-flex !important;
+  }
+}
+
+/* 2. Фирменные бейджи App Store и Google Play (как на референсе) */
+.store-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  margin-bottom: 18px;
+}
+.store-badges-center {
+  justify-content: center;
+}
+@media (max-width: 900px) {
+  .hero .store-badges-row {
+    justify-content: center;
+  }
+}
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #0A0A0C;
+  color: #FFFFFF !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  padding: 9px 18px 9px 14px;
+  min-width: 172px;
+  text-decoration: none !important;
+  box-shadow: 0 10px 24px rgba(10, 10, 18, 0.22);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.store-badge:hover {
+  transform: translateY(-2px);
+  background: #17171D;
+  border-color: rgba(255, 255, 255, 0.42);
+  box-shadow: 0 14px 30px rgba(10, 10, 18, 0.3);
+}
+.store-badge:active {
+  transform: translateY(0) scale(0.98);
+}
+.store-badge .sb-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: block;
+}
+.store-badge .sb-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+  text-align: left;
+}
+.store-badge .sb-sub {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.82);
+}
+.store-badge .sb-main {
+  font-size: 1.06rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #FFFFFF;
+  margin-top: 1px;
+}
+
+/* 3. Ультрасовременное мобильное меню (iOS-style Slide-Over Sheet) */
+.mobile-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 10, 26, 0.48);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+  z-index: 998;
+}
+.mobile-menu-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.mobile-drawer {
+  display: flex !important;
+  flex-direction: column;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  bottom: 10px;
+  left: auto;
+  width: min(340px, calc(100vw - 20px));
+  max-height: calc(100dvh - 20px);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: saturate(200%) blur(24px);
+  -webkit-backdrop-filter: saturate(200%) blur(24px);
+  border: 1px solid rgba(108, 65, 143, 0.14);
+  border-radius: 24px;
+  padding: 16px;
+  box-shadow: 0 24px 60px rgba(18, 10, 34, 0.26);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(28px) scale(0.97);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease, visibility 0.24s;
+}
+.mobile-drawer.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0) scale(1);
+}
+html[dir="rtl"] .mobile-drawer {
+  right: auto;
+  left: 10px;
+  transform: translateX(-28px) scale(0.97);
+}
+html[dir="rtl"] .mobile-drawer.open {
+  transform: translateX(0) scale(1);
+}
+.mobile-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 14px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(108, 65, 143, 0.1);
+}
+.mobile-drawer-head .brand {
+  font-size: 1.04rem;
+}
+.mobile-drawer-head .brand-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+.mobile-drawer-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  border: 1px solid rgba(108, 65, 143, 0.14);
+  background: rgba(108, 65, 143, 0.06);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s;
+}
+.mobile-drawer-close:hover {
+  background: rgba(108, 65, 143, 0.14);
+  transform: rotate(90deg);
+}
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  flex: 1 1 auto;
+  padding-right: 2px;
+}
+.mobile-nav-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text);
+  transition: background 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+.mobile-nav-list a:hover,
+.mobile-nav-list a:active {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  transform: translateX(3px);
+}
+.mobile-nav-list .m-nav-lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.mobile-nav-list .m-arrow {
+  opacity: 0.4;
+  font-size: 1.15rem;
+}
+.mobile-nav-list a.mobile-donate-highlight {
+  margin-top: 6px;
+  background: linear-gradient(135deg, rgba(108, 65, 143, 0.12), rgba(108, 65, 143, 0.06));
+  color: var(--accent-dark);
+  border: 1px solid rgba(108, 65, 143, 0.16);
+}
+.mobile-drawer-footer {
+  margin-top: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(108, 65, 143, 0.1);
+}
+.mobile-drawer-stores {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.store-badge-sm {
+  width: 100%;
+  min-width: 0;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+.store-badge-sm .sb-icon {
+  width: 20px;
+  height: 20px;
+}
+.store-badge-sm .sb-main {
+  font-size: 0.96rem;
+}
+
+
+/* === JWMINISTRY_RATING_SUPPORT_PATCH === */
+/* Рейтинг под кнопками скачивания в Hero */
+.hero-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+  margin-bottom: 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.hero-rating-stars {
+  color: #F5B301;
+  font-size: 1.05rem;
+  letter-spacing: 1.5px;
+  line-height: 1;
+}
+.hero-rating-text strong {
+  color: var(--text);
+  font-weight: 800;
+}
+@media (max-width: 900px) {
+  .hero-rating {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+/* Обновлённый блок поддержки (#donate) */
+.support-clean-card {
+  text-align: center;
+  padding: 34px 28px !important;
+}
+.support-stars-big {
+  font-size: 2rem;
+  letter-spacing: 4px;
+  color: #F5B301;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+.support-lead {
+  max-width: 560px;
+  margin: 0 auto 22px !important;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.support-store-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+.support-dev-box {
+  margin-top: 8px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+.support-dev-box p {
+  max-width: 540px;
+  margin: 0 auto 14px !important;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+.support-email-btn {
+  font-size: 0.92rem !important;
+  padding: 11px 20px !important;
+  word-break: break-word;
+}
+
+
+/* === JWMINISTRY_MOBILE_MENU_ZINDEX_FIX === */
+.mobile-menu-backdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  z-index: 9998 !important;
+}
+.mobile-drawer {
+  position: fixed !important;
+  top: 12px !important;
+  right: 12px !important;
+  bottom: 12px !important;
+  left: auto !important;
+  height: calc(100dvh - 24px) !important;
+  max-height: calc(100dvh - 24px) !important;
+  padding: 18px !important;
+  z-index: 9999 !important;
+  background: #FFFFFF !important;
+}
+.mobile-drawer .mobile-nav-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+}
+.mobile-drawer .mobile-nav-list a {
+  color: #1B1924 !important;
+  background: transparent;
+}
+
+
+/* === JWMINISTRY_SUPPORT_CONTRAST_FIX === */
+#donate .support-clean-card {
+  text-align: center;
+  padding: 38px 30px !important;
+}
+#donate .support-clean-card h3 {
+  color: #FFFFFF !important;
+  font-size: 1.45rem;
+  margin-bottom: 10px;
+}
+#donate .support-lead {
+  color: rgba(255, 255, 255, 0.88) !important;
+  max-width: 560px;
+  margin: 0 auto 24px !important;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+#donate .support-badges-row {
+  margin-top: 0 !important;
+  margin-bottom: 28px !important;
+  gap: 14px;
+}
+#donate .support-badges-row .store-badge {
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+#donate .support-dev-box {
+  margin-top: 8px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16) !important;
+}
+#donate .support-dev-text {
+  color: rgba(255, 255, 255, 0.82) !important;
+  max-width: 540px;
+  margin: 0 auto 16px !important;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+#donate .support-email-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  color: #2A163D !important;
+  font-weight: 700;
+  font-size: 0.94rem;
+  text-decoration: none !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+#donate .support-email-pill:hover {
+  transform: translateY(-2px);
+  background: #F6F2FA;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+}
+#donate .support-email-addr {
+  color: #6C418F;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+
+/* === JWMINISTRY_HEADER_WRAP_AND_STICKY_FIX === */
+/* Запрещаем раздувание плашек в шапке на страницах инструментов (калькулятор, график Библии) */
+header.topbar .lang-trigger,
+header.topbar .nav-donate-pill,
+header.topbar a[href*="index.html"]:not(.brand) {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  flex-wrap: nowrap !important;
+}
+header.topbar .lang-trigger {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  height: 36px !important;
+  padding: 0 11px !important;
+  line-height: 1 !important;
+}
+@media (max-width: 600px) {
+  header.topbar .container.topbar-inner {
+    gap: 8px !important;
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+  header.topbar .brand {
+    gap: 7px !important;
+    font-size: 0.96rem !important;
+  }
+  header.topbar .brand-logo {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  header.topbar .nav-donate-pill,
+  header.topbar a[href*="index.html"]:not(.brand) {
+    font-size: 0.78rem !important;
+    padding: 7px 11px !important;
+    height: 34px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+  header.topbar .lang-trigger {
+    height: 34px !important;
+    padding: 0 9px !important;
+    font-size: 0.78rem !important;
+  }
+}
+
+/* Две аккуратные кнопки (iOS + Android) во всплывающей нижней панели */
+.sticky-mobile-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.sticky-mobile-actions .sticky-mobile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none !important;
+}
+.sticky-mobile-actions .sticky-ios {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+.sticky-mobile-actions .sticky-android {
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* === JWMINISTRY_MOBILE_HERO_CENTER === */
+@media (max-width: 900px) {
+  .hero,
+  .hero .container,
+  .hero-grid > div:first-child,
+  main > section:first-child,
+  main > section:first-child .container,
+  .calc-hero,
+  .bible-hero {
+    text-align: center !important;
+  }
+  .badge {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .hero h1,
+  main > section:first-child h1,
+  .hero .lead,
+  main > section:first-child .lead,
+  main > section:first-child > .container > p {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}

@@ -5,7 +5,7 @@
   "name": "Deutsch",
   "flag": "🇩🇪",
   "title": "JW Ministry — App für Zeugen Jehovas: Predigtdienst, Bericht & Gebiete",
-  "description": "Kostenlose App für Zeugen Jehovas auf iPhone & iPad: Dienst-Timer, Monatsbericht, Pionierstunden, Kalender, Bibelleseplan, geistige Gewohnheiten, Gebiete und Bibelstudien.",
+  "description": "Kostenlose App für Zeugen Jehovas auf iPhone, iPad & Android: Dienst-Timer, Monatsbericht, Pionierstunden, Kalender, Bibelleseplan, geistige Gewohnheiten, Gebiete und Bibelstudien.",
   "keywords": "JW Ministry, zeugen, jehovas, predigtdienst, gebiete, bericht, pionier, stunden, bibel, bibelleseplan, studium, rückbesuch, kalender, timer, planer, notizen",
   "nav_screens": "Screenshots",
   "nav_features": "Funktionen",
@@ -13,16 +13,16 @@
   "nav_privacy": "Datenschutz",
   "nav_donate": "Unterstützen",
   "nav_faq": "FAQ",
-  "badge": "Für iPhone & iPad • Version 2.3 • 60+ Sprachen",
+  "badge": "Für iPhone, iPad & Android • Version 2.3 • 60+ Sprachen",
   "hero_title": "Predigtdienst, Bericht, Pionierstunden, Gebiete & Bibelleseplan",
-  "hero_sub": "Kostenlose, 100 % private App für Zeugen Jehovas auf iPhone & iPad: Dienst-Timer mit Widgets, Monatsbericht, Pionier-Kalender, persönliche Gebiete, Rückbesuche, Bibelstudien, geistige Gewohnheiten und Bibelleseplan.",
+  "hero_sub": "Kostenlose, 100 % private App für Zeugen Jehovas auf iPhone, iPad & Android: Dienst-Timer mit Widgets, Monatsbericht, Pionier-Kalender, persönliche Gebiete, Rückbesuche, Bibelstudien, geistige Gewohnheiten und Bibelleseplan.",
   "cta_appstore": "Im App Store laden",
   "cta_donate": "Entwickler unterstützen",
   "stat_1_val": "60+",
   "stat_1_lbl": "Sprachen verfügbar",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline & Privat",
-  "stat_3_val": "iPhone & iPad",
+  "stat_3_val": "iPhone, iPad & Android",
   "stat_3_lbl": "Natives iOS-Design",
   "stat_4_val": "Werbefrei",
   "stat_4_lbl": "Keine Abos",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100 % Datenschutz auf deinem Gerät",
-      "Keine Registrierung, keine Server. Alle Daten bleiben lokal auf deinem iPhone/iPad mit einfachem Backup in iCloud Drive."
+      "Keine Registrierung, keine Server. Alle Daten bleiben lokal auf deinem iOS & Android mit einfachem Backup in iCloud Drive."
     ]
   ],
   "lang_sec_title": "Vollständig übersetzt in über 35 Sprachen",
@@ -141,7 +141,7 @@
       "Ausschließlich lokal auf deinem iPhone oder iPad. Es gibt keine externen Server."
     ],
     [
-      "Wie übertrage ich meine Daten auf ein neues iPhone?",
+      "Wie übertrage ich meine Daten auf ein neues Smartphone?",
       "Tippe in den Einstellungen oben rechts auf das Cloud-Upload-Symbol, um ein komplettes Backup in iCloud Drive zu sichern, und spiele es auf dem neuen Gerät wieder ein."
     ],
     [
@@ -192,7 +192,7 @@
     "hilfspionier zeugen jehovas 15 & 30 std",
     "allgemeiner pionier 50 stunden",
     "dienstjahr jehovas zeugen 2026",
-    "jw predigtdienst app iPhone & iPad",
+    "jw predigtdienst app iPhone, iPad & Android",
     "persönliche gebiete & rückbesuche"
   ],
   "qr_scan_title": "Mit iPhone / iPad scannen",
@@ -282,7 +282,7 @@
     ]
   ],
   "nav_comp": "Vorteile",
-  "sticky_sub": "iPhone & iPad • Kostenlos",
+  "sticky_sub": "iPhone, iPad & Android • Kostenlos",
   "feature_badges": [
     "Zeiterfassung • Live Activities",
     "Bibelstudien • Lektionsfortschritt",
@@ -315,7 +315,7 @@
     ],
     [
       "Lektionsfortschritt für „Glücklich – für immer!“ speichern",
-      "Nativ für iPhone & iPad mit Dynamic Island & OLED-Dunkelmodus",
+      "Nativ für iPhone, iPad & Android mit Dynamic Island & OLED-Dunkelmodus",
       "Moderner Nachfolger für ältere Apps wie ServicePlanner & MyTime"
     ]
   ],
@@ -357,7 +357,7 @@
     ],
     "s2_t": "2. 100 % lokale Speicherung & keine Weitergabe an Dritte",
     "s2_ul": [
-      "Sämtliche Daten werden <strong>ausschließlich lokal auf deinem iPhone, iPad oder Android</strong> im geschützten iOS, iPadOS-/Android-Speicher abgelegt.",
+      "Sämtliche Daten werden <strong>ausschließlich lokal auf deinem iPhone, iPad & Android oder Android</strong> im geschützten iOS, iPadOS-/Android-Speicher abgelegt.",
       "Die App erfordert <strong>keine Registrierung</strong> und kein Benutzerkonto.",
       "Der Entwickler hat <strong>keinen Zugriff</strong> auf deine Aufzeichnungen, erhebt keine Analyse- oder Standortdaten und <strong>überträgt keinerlei Daten</strong> an externe Server oder Dritte."
     ],
@@ -381,7 +381,7 @@
   ],
   "bible_page": {
     "title": "6 Bibellesepläne & Tracker für geistige Gewohnheiten | JW Ministry",
-    "desc": "Praktischer täglicher Bibelleseplan für iPhone & iPad: alle 66 Bücher, 6 Optionen (klassisch, chronologisch und mehr), Abschlussprognose und JW Library-Integration.",
+    "desc": "Praktischer täglicher Bibelleseplan für iPhone, iPad & Android: alle 66 Bücher, 6 Optionen (klassisch, chronologisch und mehr), Abschlussprognose und JW Library-Integration.",
     "h1": "Bibelleseplan & Tracker für geistige Gewohnheiten",
     "intro": "Hake jedes Kapitel aller 66 Bibelbücher ab, wähle aus 6 Leseplänen, sieh dein voraussichtliches Abschlussdatum und öffne das nächste Kapitel oder den Tagestext direkt in JW Library.",
     "routes_title": "6 integrierte Bibellesepläne",
@@ -437,7 +437,7 @@
   },
   "wn_title_23": "Was ist neu in Version 2.3 (inkl. 2.1–2.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ Support & „Meine Aufgaben“:</strong> wieder auf mehr Geräten verfügbar; Auf dem Startbildschirm werden bis zu drei anstehende Aufgaben angezeigt (unter der Woche, am Wochenende sowie die neue Kategorie „Sonstiges“ für persönliche Aufgaben). Timer-Pillen (+ / −) werden sofort angewendet.",
+    "<strong>iOS 16+ & Android Support & „Meine Aufgaben“:</strong> wieder auf mehr Geräten verfügbar; Auf dem Startbildschirm werden bis zu drei anstehende Aufgaben angezeigt (unter der Woche, am Wochenende sowie die neue Kategorie „Sonstiges“ für persönliche Aufgaben). Timer-Pillen (+ / −) werden sofort angewendet.",
     "<strong>Übersicht über das Dienstjahr (365-Tage-Heatmap):</strong> interaktive 365-Tage-Aktivitäts-Heatmap mit einer detaillierten jährlichen Zusammenfassung des Dienstes.",
     "<strong>„Kreditstunden“ und sauberer Verlagsexport:</strong> Verfolgen Sie die Kreditstunden, die in den jährlichen Gesamtbeträgen der Pioniere enthalten sind und separat in Berichtsexporten aufgeführt sind, sowie ein sauberes Berichtsformat für Verlage.",
     "<strong>Territory Holding Period Tracker:</strong> Automatische 2-wöchige Rückkehrerinnerung und Bereinigen von Notizen mit nur einem Fingertipp (unter Beibehaltung von Adressen und „Nicht anrufen“-Markierungen).",
@@ -459,7 +459,7 @@
     "hm_less": "Weniger",
     "hm_more": "Mehr",
     "cta_h2": "Ihr Ministerium ist auf dem richtigen Weg.",
-    "cta_p": "Laden Sie JW Ministry kostenlos für iPhone, iPad und iPhone Duo herunter. Unterstützt iOS 16 und höher.",
+    "cta_p": "Laden Sie JW Ministry kostenlos für iPhone, iPad und Android herunter. Unterstützt iOS 16 und höher.",
     "cta_meta": "Für immer kostenlos · Keine Werbung · 60+ Sprachen · 100 % privat",
     "cta_qr_lbl": "Zum Herunterladen scannen",
     "bento_head_t": "Bis ins kleinste Detail durchdacht.",
@@ -474,9 +474,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Breitere Unterstützung",
-        "iPhone, iPad und iPhone Duo",
+        "iPhone, iPad & Android und iPhone Duo",
         "Wieder verfügbar auf mehr Geräten mit nativem Dynamic Island, Live-Aktivitäten und faltbaren Layouts."
       ],
       [
@@ -579,5 +579,10 @@
     "a_l3": "Gegenbesuch",
     "vs_kicker": "VORHER & NACHHER",
     "vs_title": "Paper Notebook vs. JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4,9</strong> bei über 100 Bewertungen im App Store & Google Play",
+  "support_rate_title": "Die beste Art, die App zu unterstützen",
+  "support_rate_desc": "Hinterlasse eine 5-Sterne-Bewertung im App Store oder bei Google Play — das hilft anderen, JW Ministry zu finden.",
+  "support_dev_desc": "Wenn du bei den jährlichen Kosten für das Entwicklerkonto helfen möchtest, schreib mir bitte eine E-Mail:",
+  "support_email_btn": "E-Mail schreiben"
 }

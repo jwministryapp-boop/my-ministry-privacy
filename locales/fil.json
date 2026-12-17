@@ -5,7 +5,7 @@
   "name": "Filipino",
   "flag": "🇵🇭",
   "title": "JW Ministry — App para sa mga Saksi ni Jehova: Field Service, Report at Teritoryo",
-  "description": "Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo.",
+  "description": "Libreng Jehovah's Witnesses app para sa iPhone at iPad: field service timer, buwanang ulat, oras ng pioneer, kalendaryo, iskedyul ng pagbabasa ng Bibliya, espirituwal na gawi at teritoryo (iOS & Android).",
   "keywords": "JW Ministry, jehova, saksi, paglilingkod sa larangan, ulat, timer, pioneer, oras, bibliya, pag-aaral, kalendaryo, pagbisita muli, teritoryo, espirituwal na gawi, iskedyul ng pagbabasa ng bibliya, widget, planner, mga tala",
   "nav_screens": "Mga Screen ng App",
   "nav_features": "Lahat ng Mga Tampok",
@@ -13,7 +13,7 @@
   "nav_privacy": "Pagkapribado",
   "nav_donate": "Proyekto ng Suporta",
   "nav_faq": "FAQ",
-  "badge": "Available para sa iPhone at iPad • Bersyon 2.3 • 60+ Wika",
+  "badge": "Available para sa iPhone at iPad • Bersyon 2.3 • 60+ Wika • Android",
   "hero_title": "Field Service, Pioneer Hours, Teritoryo at Pagbabasa ng Bibliya",
   "hero_sub": "Libre, 100% pribadong app para sa mga Saksi ni Jehova sa iPhone at iPad: live service timer na may mga widget, buwanang ulat, kalendaryo ng mga pioneer, mga teritoryo sa bahay-bahay, mga pagdalaw-muli, pag-aaral sa Bibliya, espirituwal na mga gawi, at 66-aklat na iskedyul ng pagbabasa ng Bibliya.",
   "cta_appstore": "I-download sa App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Mga Wika sa Interface",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline at Pribadong Data",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Native SwiftUI Design",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Libre, Walang Subscription",
@@ -111,7 +111,7 @@
     [
       "🔒",
       "100% On-Device na Privacy at Mga Buong Backup",
-      "Walang pagpaparehistro, walang account, walang panlabas na server, at zero analytics. Ang lahat ng mga talaan at mga larawan sa teritoryo ay nananatili nang lokal sa iyong iPhone/iPad, na may instant backup na pag-export at pag-restore sa iCloud Drive o Files."
+      "Walang pagpaparehistro, walang account, walang panlabas na server, at zero analytics. Ang lahat ng mga talaan at mga larawan sa teritoryo ay nananatili nang lokal sa iyong iOS & Android, na may instant backup na pag-export at pag-restore sa iCloud Drive o Files."
     ]
   ],
   "lang_sec_title": "Ganap na Na-localize sa 60+ Wika",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Lokal na On-Device na Storage at Walang Third-Party na Pagbabahagi",
     "s2_ul": [
-      "Ang lahat ng data ay naka-store <strong>sa iyong iPhone, iPad o Android lamang</strong> sa loob ng secure na iOS / iPadOS / Android storage container.",
+      "Ang lahat ng data ay naka-store <strong>sa iyong iPhone, iPad & Android o Android lamang</strong> sa loob ng secure na iOS / iPadOS / Android storage container.",
       "Ang App ay nangangailangan ng <strong>walang pagpaparehistro</strong> at walang user account.",
       "Ang developer ay <strong>walang access</strong> sa iyong mga talaan, walang nangongolekta ng analytics o data ng lokasyon, at <strong>hindi kailanman nagpapadala o nagbabahagi</strong> ng anumang data sa mga panlabas na server o mga third party."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Ano ang Bago sa Bersyon 2.3 (kasama ang 2.1–2.2)",
   "wn_items_23": [
-    "<strong>Suporta sa iOS 16+ at «Aking Mga Assignment»:</strong> magagamit muli sa higit pang mga device; Ang home screen ay nagpapakita ng hanggang 3 paparating na takdang-aralin (kalagitnaan ng linggo, katapusan ng linggo, kasama ang bagong kategoryang «Iba pa» para sa mga personal na gawain), at ang mga timer pills (+ / −) ay nalalapat kaagad.",
+    "<strong>Suporta sa iOS 16+ & Android at «Aking Mga Assignment»:</strong> magagamit muli sa higit pang mga device; Ang home screen ay nagpapakita ng hanggang 3 paparating na takdang-aralin (kalagitnaan ng linggo, katapusan ng linggo, kasama ang bagong kategoryang «Iba pa» para sa mga personal na gawain), at ang mga timer pills (+ / −) ay nalalapat kaagad.",
     "<strong>Pangkalahatang-ideya ng Taon ng Serbisyo (365-Day Heatmap):</strong> interactive na 365-araw na heatmap ng aktibidad na may detalyadong taunang buod ng ministeryo.",
     "<strong>«Mga Oras ng Kredito» at Malinis na Pag-export ng Publisher:</strong> subaybayan ang mga oras ng kredito na kasama sa mga taunang kabuuan ng pioneer at nakalista nang hiwalay sa mga pag-export ng ulat, kasama ang malinis na format ng ulat para sa Mga Publisher.",
     "<strong>Tagasubaybay ng Panahon ng Paghawak ng Teritoryo:</strong> awtomatikong 2-linggong paalala sa pagbabalik at one-tap na paglilinis ng tala (habang pinapanatili ang mga address at mga markang «Huwag tumawag»).",
@@ -478,7 +478,7 @@
     "hm_less": "Mas kaunti",
     "hm_more": "Higit pa",
     "cta_h2": "Ang iyong ministeryo, nasa landas.",
-    "cta_p": "I-download ang JW Ministry nang libre para sa iPhone, iPad, at iPhone Duo. Sinusuportahan ang iOS 16 at mas bago.",
+    "cta_p": "I-download ang JW Ministry nang libre para sa iPhone, iPad & Android, at iPhone Duo. Sinusuportahan ang iOS 16 at mas bago.",
     "cta_meta": "Libre magpakailanman · Walang mga ad · 60+ wika · 100% pribado",
     "cta_qr_lbl": "I-scan para mag-download",
     "bento_head_t": "Dinisenyo hanggang sa pinakamaliit na detalye.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Mas malawak na Suporta",
-        "iPhone, iPad at iPhone Duo",
+        "iPhone, iPad & Android at iPhone Duo",
         "Available muli sa mas maraming device gamit ang native Dynamic Island, Mga Live na Aktibidad, at mga foldable na layout."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Balik-bisita",
     "vs_kicker": "BAGO at PAGKATAPOS",
     "vs_title": "Paper Notebook kumpara sa JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> mula sa 100+ rating sa App Store at Google Play",
+  "support_rate_title": "Ang pinakamainam na paraan upang suportahan ang app",
+  "support_rate_desc": "Mag-iwan ng 5-star na rating sa App Store o Google Play — nakakatulong ito sa ibang mamamahayag na mahanap ang JW Ministry.",
+  "support_dev_desc": "Kung nais mong tumulong sa taunang bayarin ng developer account, mangyaring mag-email:",
+  "support_email_btn": "Magpadala ng Email"
 }

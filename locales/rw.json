@@ -5,7 +5,7 @@
   "name": "Ikinyarwanda",
   "flag": "🇷🇼",
   "title": "JW Ministry - Gusaba Abahamya ba Yehova: Serivise yo mu murima, Raporo & Intara",
-  "description": "Porogaramu y'Abahamya ba Yehova ku buntu kuri iPhone & iPad: igihe cyo gutanga serivisi mu murima, raporo ya buri kwezi, amasaha y'abapayiniya, ikirangaminsi, gahunda yo gusoma Bibiliya, ingeso zo mu mwuka n'uturere.",
+  "description": "Porogaramu y'Abahamya ba Yehova ku buntu kuri iPhone, iPad & Android: igihe cyo gutanga serivisi mu murima, raporo ya buri kwezi, amasaha y'abapayiniya, ikirangaminsi, gahunda yo gusoma Bibiliya, ingeso zo mu mwuka n'uturere.",
   "keywords": "JW Ministry, Yehova, umutangabuhamya, umurimo wo mu murima, raporo, igihe, umupayiniya, amasaha, bibiliya, kwiga, ikirangaminsi, gusura, uturere, ingeso zumwuka, gahunda yo gusoma bibiliya, widget, umuteguro, inyandiko",
   "nav_screens": "Mugaragaza",
   "nav_features": "Ibiranga byose",
@@ -13,7 +13,7 @@
   "nav_privacy": "Amabanga",
   "nav_donate": "Umushinga",
   "nav_faq": "Ibibazo",
-  "badge": "Iraboneka kuri iPhone & iPad • Version 2.3 • 60+ Indimi",
+  "badge": "Iraboneka kuri iPhone, iPad & Android • Version 2.3 • 60+ Indimi",
   "hero_title": "Serivisi yo mu murima, Amasaha yubupayiniya, Intara & Gusoma Bibiliya",
   "hero_sub": "Ubuntu, porogaramu 100% yigenga kubatangabuhamya ba Yehova kuri iPhone na iPad: igihe cya serivisi kizima hamwe na widgets, raporo ya buri kwezi, ikirangaminsi cyabapayiniya, uturere ku nzu, gusura, kwiga Bibiliya, ingeso zumwuka, hamwe na gahunda yo gusoma Bibiliya y'ibitabo 66.",
   "cta_appstore": "Kuramo App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "Indimi",
   "stat_2_val": "100%",
   "stat_2_lbl": "Offline & Amakuru yihariye",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "Igishushanyo kavukire cya SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "Ubuntu, Nta Kwiyandikisha",
@@ -301,7 +301,7 @@
     ]
   ],
   "nav_comp": "Kugereranya",
-  "sticky_sub": "iPhone & iPad • Ubuntu",
+  "sticky_sub": "iPhone, iPad & Android • Ubuntu",
   "feature_badges": [
     "Gukurikirana Igihe • Ibikorwa bya Live",
     "Kwiga Bibiliya • Isomo ryiterambere",
@@ -334,7 +334,7 @@
     ],
     [
       "Kurikirana amasomo nyayo muri 'Ishimire Ubuzima Iteka!' kuri buri munyeshuri",
-      "Yubatswe kavukire ya iOS & iPadOS hamwe na Dynamic Island & OLED Dark Mode",
+      "Yubatswe kavukire ya iOS, iPadOS & Android hamwe na Dynamic Island & OLED Dark Mode",
       "Uzuza ibyasimbuwe bigezweho kumurage ServicePlanner & MyTime porogaramu"
     ]
   ],
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Byibanze Kubikoresho-Kubika & Nta Mugabane wa gatatu",
     "s2_ul": [
-      "Amakuru yose abitswe <strong> gusa kuri iPhone, iPad cyangwa Android </strong> mububiko bwizewe bwa iOS / iPadOS / Android.",
+      "Amakuru yose abitswe <strong> gusa kuri iPhone, iPad & Android cyangwa Android </strong> mububiko bwizewe bwa iOS / iPadOS / Android.",
       "Porogaramu isaba <strong> nta kwiyandikisha </strong> kandi nta konte y'abakoresha.",
       "Iterambere rifite <strong> ntagishobora kubona </strong> inyandiko zawe, ntikusanya isesengura cyangwa amakuru yaho, kandi <strong> ntabwo yigeze yohereza cyangwa kugabana </strong> amakuru ayo ari yo yose hamwe na seriveri yo hanze cyangwa abandi bantu."
     ],
@@ -396,11 +396,11 @@
     "1-guhanagura guhindura gahunda iyo ari yo yose ya Kalendari ya minisiteri mu buryo butaziguye muri raporo yinjira buri kwezi.",
     "Shakisha ako kanya ukoresheje aderesi cyangwa izina ryumuturage hirya no hino, wongeyeho insanganyamatsiko 10 zamabara kumarita yubutaka.",
     "Umwaka wa serivisi utaha (2026–2027) inkunga muri tab ya Raporo hamwe nincamake yumwaka.",
-    "Gutezimbere byuzuye kuri iOS & iPadOS iheruka gusohora kandi byongerewe ibikoresho kurinda ibikoresho."
+    "Gutezimbere byuzuye kuri iOS, iPadOS & Android iheruka gusohora kandi byongerewe ibikoresho kurinda ibikoresho."
   ],
   "bible_page": {
     "title": "Gahunda yo Gusoma Bibiliya 6 Gahunda & Ingeso Yumwuka Mukurikirana | JW Ministry",
-    "desc": "Gahunda yo gusoma Bibiliya ya buri munsi ya iPhone & iPad: ibitabo 66 byose, gahunda 6 (Classic, Chronologie, nibindi), iteganyagihe rirangira, hamwe na JW Library.",
+    "desc": "Gahunda yo gusoma Bibiliya ya buri munsi ya iPhone, iPad & Android: ibitabo 66 byose, gahunda 6 (Classic, Chronologie, nibindi), iteganyagihe rirangira, hamwe na JW Library.",
     "h1": "Gahunda yo Gusoma Bibiliya & Ingeso Yumwuka",
     "intro": "Kurikirana buri gice mubitabo 66 byose bya Bibiliya, hitamo muri gahunda 6 yo gusoma, reba itariki yawe yo kurangiriraho, hanyuma ufungure igice gikurikira kidasomwe cyangwa inyandiko ya buri munsi mubitabo bya JW.",
     "routes_title": "6 Yubatswe muri Gahunda yo Gusoma Bibiliya",
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "Niki gishya muri verisiyo 2.3 (inc. 2.1-22.2)",
   "wn_items_23": [
-    "<strong>iOS 16+ Inkunga & «Inshingano zanjye»:</strong> iraboneka kubindi bikoresho byongeye; Home home yerekana imirimo igera kuri 3 igiye kuza (midweek, weekend, wongeyeho icyiciro gishya «Ibindi» kubikorwa byumuntu ku giti cye), hamwe n'ibinini byigihe (+ / -) bisaba ako kanya.",
+    "<strong>iOS 16+ & Android Inkunga & «Inshingano zanjye»:</strong> iraboneka kubindi bikoresho byongeye; Home home yerekana imirimo igera kuri 3 igiye kuza (midweek, weekend, wongeyeho icyiciro gishya «Ibindi» kubikorwa byumuntu ku giti cye), hamwe n'ibinini byigihe (+ / -) bisaba ako kanya.",
     "<strong>Umwaka wa Serivisi Incamake (365-Umunsi Heatmap):</strong> guhuza ibikorwa byiminsi 365 yubushyuhe hamwe nincamake yumurimo wa buri mwaka.",
     "<strong>«Amasaha y'inguzanyo» & Isuku yo gusohora ibicuruzwa byoherejwe:</strong> gukurikirana amasaha y'inguzanyo yashyizwe mubikorwa byabapayiniya buri mwaka kandi byashyizwe ku rutonde bitandukanye mubyoherezwa muri raporo, hiyongereyeho na raporo isukuye kubatangaza.",
     "<strong>Intara Ifata Igihe Cyakurikiranwe:</strong> byikora ibyumweru 2 byibutsa kugaruka hamwe no gusukura inoti imwe (mugihe ubika aderesi na \"Ntuhamagare\").",
@@ -478,7 +478,7 @@
     "hm_less": "Bike",
     "hm_more": "Ibindi",
     "cta_h2": "Umurimo wawe, uri munzira.",
-    "cta_p": "Kuramo Minisiteri ya JW kubuntu kuri iPhone, iPad, na iPhone Duo. Shyigikira iOS 16 hanyuma.",
+    "cta_p": "Kuramo Minisiteri ya JW kubuntu kuri iPhone, iPad & Android, na iPhone Duo. Shyigikira iOS 16 hanyuma.",
     "cta_meta": "Ubuntu ubuziraherezo · Nta matangazo · Indimi 60+ · 100% wenyine",
     "cta_qr_lbl": "Sikana gukuramo",
     "bento_head_t": "Byashizweho kugeza kumurongo muto.",
@@ -493,9 +493,9 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "Inkunga yagutse",
-        "iPhone, iPad & iPhone Duo",
+        "iPhone, iPad & Android & iPhone Duo",
         "Kuboneka kubikoresho byinshi byongeye hamwe na Dynamic Island kavukire, Ibikorwa bya Live, hamwe nuburyo bugaragara."
       ],
       [
@@ -598,5 +598,10 @@
     "a_l3": "Garuka",
     "vs_kicker": "MBERE & NYUMA",
     "vs_title": "Impapuro Ikaye vs Minisiteri ya JW"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> mu bisubizo 100+ kuri App Store na Google Play",
+  "support_rate_title": "Uburyo bwiza bwo gushyigikira porogaramu",
+  "support_rate_desc": "Tanga inyenyeri 5 kuri App Store cyangwa Google Play — bifasha abandi babwiriza kubona JW Ministry.",
+  "support_dev_desc": "Niba ushaka gufasha kwishyura ifatabuguzi ry'umwaka rya konti y'umuhanga, twandikire kuri imeyili:",
+  "support_email_btn": "Ohereza imeyili"
 }

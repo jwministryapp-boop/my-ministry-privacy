@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JW Ministry — App pour Témoins de Jéhovah : prédication, rapport et territoires</title>
-  <meta name="description" content="App gratuite pour Témoins de Jéhovah sur iPhone et iPad : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires." />
+  <meta name="description" content="App gratuite pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires." />
   <meta name="keywords" content="JW Ministry, temoins, jehovah, prédication, territoires, rapport, pionnier, heures, bible, cours, nouvelle visite, calendrier, chrono, habitudes spirituelles, widget, notes" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id=6756040136" />
@@ -80,12 +80,12 @@
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="JW Ministry" />
   <meta property="og:title" content="JW Ministry — App pour Témoins de Jéhovah : prédication, rapport et territoires" />
-  <meta property="og:description" content="App gratuite pour Témoins de Jéhovah sur iPhone et iPad : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires." />
+  <meta property="og:description" content="App gratuite pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires." />
   <meta property="og:url" content="https://jwministry.org/fr/" />
   <meta property="og:image" content="https://jwministry.org/screenshots/French/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JW Ministry — App pour Témoins de Jéhovah : prédication, rapport et territoires" />
-  <meta name="twitter:description" content="App gratuite pour Témoins de Jéhovah sur iPhone et iPad : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires." />
+  <meta name="twitter:description" content="App gratuite pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires." />
   <meta name="twitter:image" content="https://jwministry.org/screenshots/French/1.jpg" />
 
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -95,10 +95,13 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "JW Ministry",
-    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, Android",
     "applicationCategory": "LifestyleApplication",
     "url": "https://jwministry.org/fr/",
-    "downloadUrl": "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+    "downloadUrl": [
+      "https://apps.apple.com/us/app/jw-ministry/id6756040136",
+      "https://play.google.com/store/apps/details?id=com.misters.ministryplanner"
+    ],
     "inLanguage": [
       "af",
       "id",
@@ -163,7 +166,7 @@
       "te",
       "et"
     ],
-    "description": "App gratuite pour Témoins de Jéhovah sur iPhone et iPad : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires.",
+    "description": "App gratuite pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre, rapport mensuel, heures de pionnier, calendrier, lecture de la Bible, habitudes spirituelles et territoires.",
     "softwareVersion": "2.3",
     "screenshot": [
       "https://jwministry.org/screenshots/French/1.jpg",
@@ -196,9 +199,9 @@
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "5.0",
+      "ratingValue": "4.9",
       "bestRating": "5",
-      "ratingCount": "28"
+      "ratingCount": "100"
     }
   },
   {
@@ -223,7 +226,7 @@
       },
       {
         "@type": "Question",
-        "name": "Comment transférer mes données vers un nouvel iPhone ?",
+        "name": "Comment transférer mes données vers un nouveau téléphone ?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Dans l'onglet Réglages, touchez l'icône de nuage avec une flèche vers le haut pour exporter votre sauvegarde vers iCloud Drive, puis restaurez-la sur votre nouvel appareil."
@@ -423,36 +426,79 @@
         </button>
       </div>
     </div>
-
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav-list">
-        <a href="#screens" onclick="closeMobileMenu()"><span>Captures</span><span>›</span></a>
-        <a href="#features" onclick="closeMobileMenu()"><span>Fonctionnalités</span><span>›</span></a>
-        <a href="#comparison" onclick="closeMobileMenu()"><span>Comparatif</span><span>›</span></a>
-        <a href="#languages" onclick="closeMobileMenu()"><span>60+ Langues</span><span>›</span></a>
-        <a href="#faq" onclick="closeMobileMenu()"><span>FAQ</span><span>›</span></a>
-        <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span>Confidentialité</span><span>›</span></a>
-        <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span>Soutenir</span><span>›</span></a>
-      </nav>
-    </div>
-      <div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
+<div class="read-progress-track"><div class="read-progress-bar" id="read-progress-bar"></div></div>
   </header>
+
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-head">
+      <a href="../index.html" class="brand" onclick="closeMobileMenu()">
+        <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="brand-logo" width="32" height="32" />
+        <span>JW&nbsp;Ministry</span>
+      </a>
+      <button type="button" class="mobile-drawer-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="#screens" onclick="closeMobileMenu()"><span class="m-nav-lbl">Captures</span><span class="m-arrow">›</span></a>
+      <a href="#features" onclick="closeMobileMenu()"><span class="m-nav-lbl">Fonctionnalités</span><span class="m-arrow">›</span></a>
+      <a href="#comparison" onclick="closeMobileMenu()"><span class="m-nav-lbl">Comparatif</span><span class="m-arrow">›</span></a>
+      <a href="#languages" onclick="closeMobileMenu()"><span class="m-nav-lbl">60+ Langues</span><span class="m-arrow">›</span></a>
+      <a href="#faq" onclick="closeMobileMenu()"><span class="m-nav-lbl">FAQ</span><span class="m-arrow">›</span></a>
+      <a href="../privacy-policy.html" onclick="closeMobileMenu()"><span class="m-nav-lbl">Confidentialité</span><span class="m-arrow">›</span></a>
+      <a href="#donate" class="mobile-donate-highlight" onclick="closeMobileMenu()"><span class="m-nav-lbl">Soutenir</span><span class="m-arrow">›</span></a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <div class="mobile-drawer-stores">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge store-badge-sm" target="_blank" rel="noopener" onclick="closeMobileMenu()">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
 
   <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Disponible sur iPhone & iPad • Version 2.3 • 60+ Langues</span>
+          <span class="badge">Disponible sur iPhone, iPad & Android • Version 2.3 • 60+ Langues</span>
           <h1>Prédication, rapport, pionnier, territoires et lecture de la Bible</h1>
-          <p class="lead">App gratuite et privée pour Témoins de Jéhovah sur iPhone et iPad : chronomètre avec widgets, rapport mensuel, calendrier de pionnier, territoires, nouvelles visites, cours bibliques, habitudes spirituelles et programme de lecture biblique.</p>
-          <div class="cta-row">
-            <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener">
-               Télécharger sur l'App Store
-            </a>
-            <a href="#donate" class="btn btn-secondary">
-              Soutenir le développeur
-            </a>
-          </div>
+          <p class="lead">App gratuite et privée pour Témoins de Jéhovah sur iPhone, iPad et Android : chronomètre avec widgets, rapport mensuel, calendrier de pionnier, territoires, nouvelles visites, cours bibliques, habitudes spirituelles et programme de lecture biblique.</p>
+          <div class="store-badges-row">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">Download on the</span>
+            <span class="sb-main">App Store</span>
+          </span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+          <span class="sb-text">
+            <span class="sb-sub">GET IT ON</span>
+            <span class="sb-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <div class="hero-rating" aria-label="App Rating 4.9 out of 5">
+        <span class="hero-rating-stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-rating-text"><strong>4,9</strong> sur plus de 100 avis sur l'App Store et Google Play</span>
+      </div>
           <div class="live-island-demo" id="live-island-demo" aria-label="Interactive Dynamic Island Timer">
             <span class="di-dot" id="di-dot"></span>
             <span class="di-time" id="di-time">00:00:00</span>
@@ -475,7 +521,7 @@
         <div class="stats-row">
           <div class="stat-box"><div class="stat-val">60+</div><div class="stat-lbl">Langues disponibles</div></div>
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">Local & Privé</div></div>
-          <div class="stat-box"><div class="stat-val">iPhone & iPad</div><div class="stat-lbl">Design natif iOS</div></div>
+          <div class="stat-box"><div class="stat-val">iPhone, iPad & Android</div><div class="stat-lbl">Design natif iOS</div></div>
           <div class="stat-box"><div class="stat-val">0 Publicité</div><div class="stat-lbl">Gratuit, sans abonnement</div></div>
           <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="Pointez l'appareil photo pour ouvrir l'App Store">
             <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
@@ -586,7 +632,7 @@
           <h2>Conçu dans les moindres détails.</h2>
           <p>Les points forts de JW&nbsp;Ministry 2.3 : rapide, calme et soigneusement conçu pour les appareils Apple.</p>
         </div>
-        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Aperçu de l'année de service</span><div class="ab-big-num">365</div></div><div><h3>Carte thermique interactive des activités sur 365 jours</h3><p>Visualisez toute votre année de service en un coup d’œil, avec les heures de crédit et les totaux annuels pionniers.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Prise en charge plus large</span><div class="ab-big-num">iOS 16+</div></div><div><h3>iPhone, iPad et iPhone Duo</h3><p>À nouveau disponible sur davantage d'appareils avec Dynamic Island natif, activités en direct et mises en page pliables.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Langues d'interface</span><div class="ab-big-num">60+</div></div><div><h3>Localisation véritablement mondiale</h3><p>Près de deux fois plus de langues que d’alternatives. Les widgets et les alertes correspondent automatiquement à votre appareil.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Sur appareil et hors ligne</span><div class="ab-big-num">100%</div></div><div><h3>Privé par conception</h3><p>Pas de comptes, pas de serveurs externes, zéro tracker. 1-appuyez sur Sauvegarde JSON + Photos sur iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Pour toujours. Zéro publicité.</span><div class="ab-big-num">Free</div></div><div><h3>Pas d'abonnement ni de paywall</h3><p>Chaque fonctionnalité – Jardin spirituel, Mes devoirs et Programme de lecture de la Bible – est 100 % gratuite.</p></div></article></div>
+        <div class="apple-bento-grid"><article class="ab-card ab-span-7 ab-accent"><div><span class="ab-kicker">Aperçu de l'année de service</span><div class="ab-big-num">365</div></div><div><h3>Carte thermique interactive des activités sur 365 jours</h3><p>Visualisez toute votre année de service en un coup d’œil, avec les heures de crédit et les totaux annuels pionniers.</p></div></article><article class="ab-card ab-span-5"><div><span class="ab-kicker">Prise en charge plus large</span><div class="ab-big-num">iOS 16+ & Android</div></div><div><h3>iPhone, iPad & Android et iPhone Duo</h3><p>À nouveau disponible sur davantage d'appareils avec Dynamic Island natif, activités en direct et mises en page pliables.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Langues d'interface</span><div class="ab-big-num">60+</div></div><div><h3>Localisation véritablement mondiale</h3><p>Près de deux fois plus de langues que d’alternatives. Les widgets et les alertes correspondent automatiquement à votre appareil.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Sur appareil et hors ligne</span><div class="ab-big-num">100%</div></div><div><h3>Privé par conception</h3><p>Pas de comptes, pas de serveurs externes, zéro tracker. 1-appuyez sur Sauvegarde JSON + Photos sur iCloud Drive.</p></div></article><article class="ab-card ab-span-4"><div><span class="ab-kicker">Pour toujours. Zéro publicité.</span><div class="ab-big-num">Free</div></div><div><h3>Pas d'abonnement ni de paywall</h3><p>Chaque fonctionnalité – Jardin spirituel, Mes devoirs et Programme de lecture de la Bible – est 100 % gratuite.</p></div></article></div>
       </div>
     </section>
 
@@ -643,7 +689,7 @@
             <span class="feat-kicker">Confidentialité • Sauvegarde iCloud</span>
           </div>
           <h3>Confidentialité 100 % locale & Sauvegarde iCloud</h3>
-          <p>Aucun compte ni serveur externe. Toutes vos données restent sur votre iPhone/iPad.</p>
+          <p>Aucun compte ni serveur externe. Toutes vos données restent sur votre iOS & Android.</p>
         </div>
         </div>
         <div class="changelog-box">
@@ -659,7 +705,7 @@
             </div>
           </div>
           <ul class="changelog-list" id="cl-panel-23" data-cl-panel="23">
-            <li><strong>Prise en charge iOS 16+ et « Mes affectations » :</strong> à nouveau disponible sur davantage d'appareils ; L'écran d'accueil affiche jusqu'à 3 missions à venir (en milieu de semaine, week-end, plus la nouvelle catégorie «Autre» pour les tâches personnelles) et les pilules de minuterie (+ / −) s'appliquent immédiatement.</li>
+            <li><strong>Prise en charge iOS 16+ & Android et « Mes affectations » :</strong> à nouveau disponible sur davantage d'appareils ; L'écran d'accueil affiche jusqu'à 3 missions à venir (en milieu de semaine, week-end, plus la nouvelle catégorie «Autre» pour les tâches personnelles) et les pilules de minuterie (+ / −) s'appliquent immédiatement.</li>
             <li><strong>Aperçu de l'année de service (carte thermique de 365 jours) :</strong> carte thermique interactive des activités sur 365 jours avec un résumé annuel détaillé du ministère.</li>
             <li><strong>« Heures de crédit » et exportation propre des éditeurs :</strong> suivez les heures de crédit incluses dans les totaux annuels pionniers et répertoriées séparément dans les exportations de rapports, ainsi qu'un format de rapport propre pour les éditeurs.</li>
             <li><strong>Suivi de la période de détention du territoire :</strong> rappel de retour automatique de 2 semaines et nettoyage des notes en un seul clic (tout en conservant les adresses et les marques « Ne pas appeler »).</li>
@@ -855,8 +901,8 @@
         <div class="pi-study-top"><strong>Profitez de la vie pour toujours !</strong><span>Leçon 24 · Section 3</span></div>
         <div class="pi-track"><div class="pi-fill" style="--w:68%"></div></div>
       </div>
-          <p>Suivez la progression de chaque étudiant dans le livre « Vivez pour toujours ! » (leçon et section). Compatible Dynamic Island, widgets iOS et mode sombre OLED sur iPhone et iPad.</p>
-          <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Suivi précis des leçons du livre « Vivez pour toujours ! »</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Conçu pour iPhone et iPad avec Dynamic Island et mode OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Alternative moderne aux anciennes applications ServicePlanner et MyTime</span></li></ul>
+          <p>Suivez la progression de chaque étudiant dans le livre « Vivez pour toujours ! » (leçon et section). Compatible Dynamic Island, widgets iOS et mode sombre OLED sur iPhone, iPad et Android.</p>
+          <ul class="pillar-list"><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Suivi précis des leçons du livre « Vivez pour toujours ! »</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Conçu pour iPhone, iPad et Android avec Dynamic Island et mode OLED</span></li><li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Alternative moderne aux anciennes applications ServicePlanner et MyTime</span></li></ul>
         </article>
         </div>
                 <div class="seo-spotlight-wrap">
@@ -976,58 +1022,44 @@
       </div>
     </section>
 
-    <section id="donate">
+            <section id="donate">
       <div class="container">
         <div class="donate-wrap">
           <div class="donate-head">
             <span class="donate-badge">Projet indépendant sans publicité</span>
             <h2>Soutenir le développement de JW&nbsp;Ministry</h2>
-            <p>JW&nbsp;Ministry est gratuite et sans abonnement. Si l'application vous aide dans votre ministère, vous pouvez soutenir les futures mises à jour iOS et la licence Apple Developer :</p>
           </div>
           <div class="donate-single-col">
-            <div class="donate-card donate-card-main">
-              <h3>Soutenir par Carte (International)</h3>
-              <p>Don rapide via Boosty ou Patreon :</p>
-              <div class="donate-btns">
-                <a href="https://boosty.to/jwministry" target="_blank" rel="noopener" class="btn btn-boosty">Soutenir sur Boosty</a>
-                <a href="https://www.patreon.com/cw/JWMinistry" target="_blank" rel="noopener" class="btn btn-patreon">Soutenir sur Patreon</a>
+            <div class="donate-card donate-card-main support-clean-card">
+              <div class="support-stars-big" aria-hidden="true">★★★★★</div>
+              <h3>La meilleure façon de soutenir l'application</h3>
+              <p class="support-lead">Laissez une note de 5 étoiles sur l'App Store ou Google Play — cela aide d'autres proclamateurs à découvrir JW&nbsp;Ministry.</p>
+
+              <div class="store-badges-row store-badges-center support-badges-row">
+                <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on the App Store">
+                  <svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">Download on the</span>
+                    <span class="sb-main">App Store</span>
+                  </span>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener" aria-label="Rate on Google Play">
+                  <svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg>
+                  <span class="sb-text">
+                    <span class="sb-sub">GET IT ON</span>
+                    <span class="sb-main">Google Play</span>
+                  </span>
+                </a>
               </div>
 
-              <details class="crypto-accordion">
-                <summary>
-                  <span>Autres modes de paiement (Crypto · 0% de frais)</span>
-                  <span class="crypto-acc-chevron">▾</span>
-                </summary>
-                <div class="crypto-acc-body">
-                  <p class="crypto-acc-desc">Transfert direct vers le portefeuille du développeur :</p>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">USDT (réseau TRC-20 / TRON uniquement) :</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="usdt-addr">TQQxYhThQGngj887Lvq9TnKtyyYMcUDFNw</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-usdt')">QR</button>
-                        <button class="copy-btn" data-copied="Copié !" onclick="copyWalletText('usdt-addr', this)">Copier</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-usdt">
-                      <img src="../assets/img/qr-usdt.png" alt="USDT TRC20 QR" loading="lazy" />
-                    </div>
-                  </div>
-                  <div class="wallet-box">
-                    <span class="wallet-lbl">TON / USDT (réseau TON) :</span>
-                    <div class="wallet-row">
-                      <code class="wallet-code" id="ton-addr">UQBNBroTUyMG0YqgiHGXwVKO_rKe5d2y7gXqvICREjBwuKYk</code>
-                      <div style="display:flex; gap:6px;">
-                        <button class="qr-toggle-btn" onclick="toggleWalletQR('qr-ton')">QR</button>
-                        <button class="copy-btn" data-copied="Copié !" onclick="copyWalletText('ton-addr', this)">Copier</button>
-                      </div>
-                    </div>
-                    <div class="wallet-qr-pop" id="qr-ton">
-                      <img src="../assets/img/qr-ton.png" alt="TON QR" loading="lazy" />
-                    </div>
-                  </div>
-                </div>
-              </details>
+              <div class="support-dev-box">
+                <p class="support-dev-text">Si vous souhaitez aider à financer l'abonnement annuel du compte développeur, écrivez-moi par e-mail :</p>
+                <a href="mailto:jwministry.app@outlook.com?subject=JW%20Ministry%20%E2%80%94%20Developer%20Support" class="support-email-pill">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>Envoyer un e-mail</span>
+                  <span class="support-email-addr">jwministry.app@outlook.com</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1042,7 +1074,7 @@
         <div class="faq-list">
           <details class="faq-item"><summary>L'application prend-elle en charge le service de pionnier permanent et de pionnier auxiliaire ?</summary><p>Oui, vous pouvez sélectionner votre rôle de Proclamateur, Pionnier auxiliaire (15 h ou 30 h), Pionnier permanent (50 h) ou Pionnier spécial (90 / 100 h) et suivre votre programme mensuel ainsi que votre objectif sur toute l'année de service.</p></details>
           <details class="faq-item"><summary>Où sont stockés mes rapports et notes de territoires ?</summary><p>Uniquement dans la mémoire interne de votre iPhone ou iPad. Aucune donnée n'est transmise à des serveurs externes.</p></details>
-          <details class="faq-item"><summary>Comment transférer mes données vers un nouvel iPhone ?</summary><p>Dans l'onglet Réglages, touchez l'icône de nuage avec une flèche vers le haut pour exporter votre sauvegarde vers iCloud Drive, puis restaurez-la sur votre nouvel appareil.</p></details>
+          <details class="faq-item"><summary>Comment transférer mes données vers un nouveau téléphone ?</summary><p>Dans l'onglet Réglages, touchez l'icône de nuage avec une flèche vers le haut pour exporter votre sauvegarde vers iCloud Drive, puis restaurez-la sur votre nouvel appareil.</p></details>
           <details class="faq-item"><summary>Comment fonctionnent les rappels de nouvelles visites ?</summary><p>Dans Réglages → Notifications, activez le rappel des nouvelles visites et choisissez le délai en jours avant d'être alerté.</p></details>
           <details class="faq-item"><summary>L'année de service de septembre à août est-elle prise en charge ?</summary><p>Oui, les rapports mensuels et le bilan annuel sont calculés selon l'année de service de septembre à août.</p></details>
           <details class="faq-item"><summary>L'application fonctionne-t-elle sans connexion Internet en prédication ?</summary><p>Oui, 100 % hors ligne. Toutes vos fiches de territoires, notes et minuteurs fonctionnent sans réseau mobile.</p></details>
@@ -1059,9 +1091,9 @@
               <strong>JW&nbsp;Ministry v2.3</strong>
             </div>
             <h2>Votre ministère, sur la bonne voie.</h2>
-            <p>Téléchargez JW&nbsp;Ministry gratuitement pour iPhone, iPad et iPhone Duo. Prend en charge iOS 16 et versions ultérieures.</p>
+            <p>Téléchargez JW&nbsp;Ministry gratuitement pour iPhone, iPad et Android. Prend en charge iOS 16 et versions ultérieures.</p>
             <div class="cta-row">
-              <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="btn btn-primary" target="_blank" rel="noopener"> Télécharger sur l'App Store</a>
+              <div class="store-badges-row store-badges-center"><a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span class="sb-text"><span class="sb-sub">Download on the</span><span class="sb-main">App Store</span></span></a><a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" class="store-badge" target="_blank" rel="noopener"><svg class="sb-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span class="sb-text"><span class="sb-sub">GET IT ON</span><span class="sb-main">Google Play</span></span></a></div>
             </div>
             <div class="final-cta-meta">Gratuit pour toujours · Pas de publicité · Plus de 35 langues · 100 % privé</div>
           </div>
@@ -1114,12 +1146,13 @@
       <img src="../assets/logo.png" alt="JW&nbsp;Ministry" class="sticky-logo" width="36" height="36" />
       <div class="sticky-mobile-text">
         <div class="sticky-mobile-title">JW&nbsp;Ministry</div>
-        <div class="sticky-mobile-sub">iPhone & iPad • Gratuit</div>
+        <div class="sticky-mobile-sub">iPhone, iPad & Android • Gratuit</div>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn">
-       App Store
-    </a>
+    <div class="sticky-mobile-actions">
+    <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-ios"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg><span>iOS</span></a>
+    <a href="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" target="_blank" rel="noopener" class="sticky-mobile-btn sticky-android"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.61 1.814L13.793 12 3.61 22.186a1.2 1.2 0 0 1-.61-1.04V2.854c0-.44.23-.84.61-1.04z"/><path fill="#34A853" d="M17.24 8.553L13.793 12 3.61 1.814c.36-.2.8-.2 1.18.02l12.45 6.719z"/><path fill="#FBBC04" d="M20.43 10.275c.76.41.76 1.5 0 1.91l-3.19 1.722L13.793 12l3.447-3.447 3.19 1.722z"/><path fill="#EA4335" d="M17.24 15.447L4.79 22.166c-.38.22-.82.22-1.18.02L13.793 12l3.447 3.447z"/></svg><span>Android</span></a>
+  </div>
   </div>
 
   <script src="../assets/js/main.js"></script>

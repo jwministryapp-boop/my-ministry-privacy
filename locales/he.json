@@ -5,7 +5,7 @@
   "name": "עברית",
   "flag": "🇮🇱",
   "title": "JW Ministry - אפליקציה לעדי יהוה: שירות שטח, דו\"ח ושטחים",
-  "description": "אפליקציית עדי יהוה בחינם לאייפון ואייפד: טיימר שירות בשטח, דוח חודשי, שעות חלוץ, לוח שנה, לוח זמנים לקריאה בתנ\"ך, הרגלים וטריטוריות רוחניות.",
+  "description": "אפליקציית עדי יהוה בחינם לאייפון ואייפד: טיימר שירות בשטח, דוח חודשי, שעות חלוץ, לוח שנה, לוח זמנים לקריאה בתנ\"ך, הרגלים וטריטוריות רוחניות (iOS & Android).",
   "keywords": "JW Ministry, יהוה, עד, שירות שדה, דו\"ח, טיימר, חלוץ, שעות, תנ\"ך, לימוד, לוח שנה, ביקור חוזר, טריטוריות, הרגלים רוחניים, לוח זמנים לקריאה בתנ\"ך, יישומון, מתכנן, הערות",
   "nav_screens": "מסכי אפליקציה",
   "nav_features": "כל התכונות",
@@ -13,7 +13,7 @@
   "nav_privacy": "פרטיות",
   "nav_donate": "פרויקט תמיכה",
   "nav_faq": "שאלות נפוצות",
-  "badge": "זמין עבור iPhone ו- iPad • גרסה 2.3 • 60+ שפות",
+  "badge": "זמין עבור iPhone ו- iPad • גרסה 2.3 • 60+ שפות • Android",
   "hero_title": "שירות שטח, שעות חלוץ, טריטוריות וקריאת תנ\"ך",
   "hero_sub": "אפליקציה פרטית בחינם, 100% עבור עדי יהוה באייפון ובאייפד: טיימר שירות חי עם ווידג'טים, דוח חודשי, לוח שנה חלוצים, שטחים מבית לבית, ביקורים חוזרים, לימודי תנ\"ך, הרגלים רוחניים ולוח זמנים של 66 ספרים לקריאה בתנ\"ך.",
   "cta_appstore": "הורד ב-App Store",
@@ -22,7 +22,7 @@
   "stat_1_lbl": "שפות ממשק",
   "stat_2_val": "100%",
   "stat_2_lbl": "נתונים לא מקוונים ופרטיים",
-  "stat_3_val": "iOS & iPad",
+  "stat_3_val": "iOS & Android",
   "stat_3_lbl": "עיצוב מקורי של SwiftUI",
   "stat_4_val": "0 Ads",
   "stat_4_lbl": "חינם, ללא מנויים",
@@ -376,7 +376,7 @@
     ],
     "s2_t": "2. 100% Local On-Device Storage & No Third-Party Sharing",
     "s2_ul": [
-      "All data is stored <strong>solely on your iPhone, iPad or Android</strong> within the secure iOS / iPadOS / Android storage container.",
+      "All data is stored <strong>solely on your iPhone, iPad & Android or Android</strong> within the secure iOS / iPadOS / Android storage container.",
       "The App requires <strong>no registration</strong> and no user account.",
       "The developer has <strong>no access</strong> to your records, collects no analytics or location data, and <strong>never transmits or shares</strong> any data with external servers or third parties."
     ],
@@ -456,7 +456,7 @@
   },
   "wn_title_23": "מה חדש בגרסה 2.3 (כולל 2.1–2.2)",
   "wn_items_23": [
-    "<strong>תמיכה ב-iOS 16+ & «המשימות שלי»:</strong> זמין שוב במכשירים נוספים; מסך הבית מציג עד 3 משימות קרובות (אמצע שבוע, סוף שבוע, בתוספת קטגוריה חדשה של «אחר» למשימות אישיות), וכדורי טיימר (+/-) חלים באופן מיידי.",
+    "<strong>תמיכה ב-iOS 16+ & Android & «המשימות שלי»:</strong> זמין שוב במכשירים נוספים; מסך הבית מציג עד 3 משימות קרובות (אמצע שבוע, סוף שבוע, בתוספת קטגוריה חדשה של «אחר» למשימות אישיות), וכדורי טיימר (+/-) חלים באופן מיידי.",
     "<strong>סקירת שנת שירות (מפת חום ל-365 ימים):</strong> מפת חום אינטראקטיבית של פעילות למשך 365 ימים עם סיכום משרד שנתי מפורט.",
     "<strong>«שעות אשראי» ויצוא מוציא לאור נקי:</strong> עקוב אחר שעות האשראי הכלולות בסכומים השנתיים של חלוץ ורשומים בנפרד בייצוא דוחות, בתוספת פורמט דוח נקי לבעלי אתרים.",
     "<strong>מעקב אחר תקופת החזקת שטח:</strong> תזכורת אוטומטית להחזרה של שבועיים וניקוי הערה בלחיצה אחת (תוך שמירת כתובות וסימני \"אל תתקשר\").",
@@ -478,7 +478,7 @@
     "hm_less": "פחות",
     "hm_more": "עוד",
     "cta_h2": "המשרד שלך, בדרך.",
-    "cta_p": "הורד את JW Ministry בחינם עבור iPhone, iPad ו- iPhone Duo. תומך ב-iOS 16 ואילך.",
+    "cta_p": "הורד את JW Ministry בחינם עבור iPhone, iPad & Android ו- iPhone Duo. תומך ב-iOS 16 ואילך.",
     "cta_meta": "חינם לנצח · ללא פרסומות · 60+ שפות · 100% פרטי",
     "cta_qr_lbl": "סרוק להורדה",
     "bento_head_t": "מעוצב עד הפרט הקטן ביותר.",
@@ -493,7 +493,7 @@
       ],
       [
         "ab-span-5",
-        "iOS 16+",
+        "iOS 16+ & Android",
         "תמיכה רחבה יותר",
         "אייפון, אייפד ואייפון Duo",
         "שוב זמין במכשירים נוספים עם אי דינמי מקוריים, פעילויות חיות ופריסות מתקפלות."
@@ -599,5 +599,10 @@
     "a_l3": "ביקור חוזר",
     "vs_kicker": "לפני ואחרי",
     "vs_title": "מחברת נייר מול JW Ministry"
-  }
+  },
+  "rating_text": "<strong>4.9</strong> מתוך 100+ דירוגים ב-App Store וב-Google Play",
+  "support_rate_title": "הדרך הטובה ביותר לתמוך באפליקציה",
+  "support_rate_desc": "השאירו דירוג של 5 כוכבים ב-App Store או ב-Google Play — זה עוזר למבשרים אחרים למצוא את JW Ministry.",
+  "support_dev_desc": "אם ברצונכם לעזור בכיסוי המנוי השנתי של חשבון המפתח, אנא שלחו אימייל:",
+  "support_email_btn": "שליחת אימייל"
 }
