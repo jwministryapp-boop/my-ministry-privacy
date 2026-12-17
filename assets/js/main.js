@@ -628,3 +628,18 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 });
+
+
+/* === JWMINISTRY_QR_SWITCH_JS === */
+function switchHeroQR(platform, btn) {
+  var img = document.getElementById('hero-qr-img');
+  var link = document.getElementById('hero-qr-link');
+  var title = document.getElementById('hero-qr-title');
+  if (!img || !link) return;
+  var isAndroid = platform === 'android';
+  img.src = isAndroid ? img.dataset.androidSrc : img.dataset.iosSrc;
+  link.href = isAndroid ? img.dataset.androidUrl : img.dataset.iosUrl;
+  if (title) title.textContent = isAndroid ? 'QR Google Play' : 'QR App Store';
+  var pills = btn && btn.parentElement ? btn.parentElement.querySelectorAll('.qr-pill') : [];
+  pills.forEach(function (p) { p.classList.toggle('active', p === btn); });
+}

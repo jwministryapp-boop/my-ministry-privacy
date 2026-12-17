@@ -21,3 +21,5 @@
 5. **Calendar & Planned vs. Actual Comparison:** Schedule ministry meetings, compare planned hours vs. actual reported hours, and swipe any planned event to convert it directly into a monthly report entry.
 6. **House-to-House Territory Manager:** Create territory cards with map photos, 10 color tags, an automatic apartment building & private house generator, full-text search by address or resident name, and automatic return visit reminders.
 7. **Bible Students Tracker:** Link Bible students to report entries and track their exact progress in study publications such as "Enjoy Life Forever!" (lesson and section).
+
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.misters.ministryplanner

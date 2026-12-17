@@ -4492,3 +4492,36 @@ header.topbar .lang-trigger {
     margin-right: auto !important;
   }
 }
+
+
+/* === JWMINISTRY_QR_SWITCH_PATCH === */
+.stat-qr-link {
+  display: block;
+  flex-shrink: 0;
+}
+.qr-switch-pills {
+  display: inline-flex;
+  background: rgba(108, 65, 143, 0.08);
+  padding: 2px;
+  border-radius: 8px;
+  gap: 2px;
+  margin-bottom: 4px;
+}
+.qr-pill {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 1.1;
+  transition: all 0.16s ease;
+}
+.qr-pill.active {
+  background: var(--accent);
+  color: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(108, 65, 143, 0.28);
+}

@@ -547,13 +547,19 @@
           <div class="stat-box"><div class="stat-val">100%</div><div class="stat-lbl">ഓഫ്‌ലൈനും സ്വകാര്യ ഡാറ്റയും</div></div>
           <div class="stat-box"><div class="stat-val">iOS & Android</div><div class="stat-lbl">നേറ്റീവ് സ്വിഫ്റ്റ്യുഐ ഡിസൈൻ</div></div>
           <div class="stat-box"><div class="stat-val">0 Ads</div><div class="stat-lbl">സൗജന്യം, സബ്‌സ്‌ക്രിപ്‌ഷനുകളൊന്നുമില്ല</div></div>
-          <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" class="stat-box stat-qr-box" title="ആപ്പ് സ്റ്റോറിൽ തുറക്കാൻ നിങ്ങളുടെ ക്യാമറ പോയിൻ്റ് ചെയ്യുക">
-            <img src="../assets/img/qr-appstore.png" alt="QR Code App Store JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
-            <div class="stat-qr-text">
-              <div class="stat-qr-title">QR App Store</div>
-              <div class="stat-lbl">ആപ്പ് സ്റ്റോറിൽ തുറക്കാൻ നിങ്ങളുടെ ക്യാമറ പോയിൻ്റ് ചെയ്യുക</div>
-            </div>
-          </a>
+          <div class="stat-box stat-qr-box" id="hero-qr-card" title="ആപ്പ് സ്റ്റോറിൽ തുറക്കാൻ നിങ്ങളുടെ ക്യാമറ പോയിൻ്റ് ചെയ്യുക">
+        <a href="https://apps.apple.com/us/app/jw-ministry/id6756040136" target="_blank" rel="noopener" id="hero-qr-link" class="stat-qr-link">
+          <img id="hero-qr-img" src="../assets/img/qr-appstore.png" data-ios-src="../assets/img/qr-appstore.png" data-android-src="../assets/img/qr-googleplay.png" data-ios-url="https://apps.apple.com/us/app/jw-ministry/id6756040136" data-android-url="https://play.google.com/store/apps/details?id=com.misters.ministryplanner" alt="QR Code JW&nbsp;Ministry" width="80" height="80" loading="lazy" />
+        </a>
+        <div class="stat-qr-text">
+          <div class="qr-switch-pills" role="tablist" aria-label="QR Store Switcher">
+            <button type="button" class="qr-pill active" onclick="switchHeroQR('ios', this)">iOS</button>
+            <button type="button" class="qr-pill" onclick="switchHeroQR('android', this)">Android</button>
+          </div>
+          <div class="stat-qr-title" id="hero-qr-title">QR App Store</div>
+          <div class="stat-lbl">ആപ്പ് സ്റ്റോറിൽ തുറക്കാൻ നിങ്ങളുടെ ക്യാമറ പോയിൻ്റ് ചെയ്യുക</div>
+        </div>
+      </div>
         </div>
       </div>
     </section>
